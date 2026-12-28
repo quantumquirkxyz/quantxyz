@@ -141,3 +141,121 @@ work_items:
       - "make quality"
       - "clean-environment reproduction"
       - "independent review"
+
+
+  - id: QF-P2-STOCH-001
+    title: "Implement Brownian and geometric Brownian vertical slice"
+    phase: P2
+    status: integrated
+    owner_role: quant-research-agent
+    allowed_paths:
+      - src/quantxyz/stochastic/
+      - tests/test_stochastic_processes.py
+    dependencies:
+      - QF-P1-GATE-001
+    validation:
+      - "make quality"
+
+  - id: QF-P3-MICRO-001
+    title: "Implement validated market-data and microstructure slice"
+    phase: P3
+    status: integrated
+    owner_role: data-engineer
+    allowed_paths:
+      - src/quantxyz/microstructure/
+      - tests/test_microstructure.py
+    dependencies:
+      - QF-P1-GATE-001
+    validation:
+      - "make quality"
+
+  - id: QF-P4-8-SLICE-001
+    title: "Implement research-only interfaces for Phases 4 through 8"
+    phase: P4-P8
+    status: integrated
+    owner_role: architect
+    allowed_paths:
+      - src/quantxyz/pricing/
+      - src/quantxyz/forecasting/
+      - src/quantxyz/portfolio/
+      - src/quantxyz/backtesting/
+      - src/quantxyz/crypto/
+      - src/quantxyz/core/
+      - tests/
+    dependencies:
+      - QF-P2-STOCH-001
+      - QF-P3-MICRO-001
+    validation:
+      - "make quality"
+
+  - id: QF-P1-MC-001
+    title: "Add Monte Carlo convergence utilities"
+    phase: P1
+    status: integrated
+    owner_role: quant-research-agent
+    allowed_paths:
+      - src/quantxyz/numerics/monte_carlo.py
+      - tests/test_monte_carlo.py
+    dependencies:
+      - QF-P1-STAT-001
+    validation:
+      - "make quality"
+
+  - id: QF-P1-OPT-001
+    title: "Add constrained quadratic optimization"
+    phase: P1
+    status: integrated
+    owner_role: quant-research-agent
+    allowed_paths:
+      - src/quantxyz/numerics/optimization.py
+      - tests/test_monte_carlo.py
+    dependencies:
+      - QF-P1-LA-001
+    validation:
+      - "make quality"
+
+  - id: QF-P1-NOTEBOOKS-001
+    title: "Create executable foundations notebooks"
+    phase: P1
+    status: planned
+    owner_role: curriculum-agent
+    allowed_paths:
+      - projects/phase-01-foundations/notebooks/
+      - notebooks/
+    dependencies:
+      - QF-P1-MC-001
+      - QF-P1-OPT-001
+    validation:
+      - "clean-kernel execution"
+      - "no-network execution"
+
+  - id: QF-P1-REPORT-001
+    title: "Write numerical error and uncertainty report"
+    phase: P1
+    status: planned
+    owner_role: paper-agent
+    allowed_paths:
+      - projects/phase-01-foundations/reports/
+      - papers/
+    dependencies:
+      - QF-P1-NOTEBOOKS-001
+    validation:
+      - "claim-to-artifact review"
+      - "reproducibility review"
+
+  - id: QF-P1-GATE-001
+    title: "Approve Phase 1 completion gate"
+    phase: P1
+    status: blocked
+    owner_role: integration-agent
+    allowed_paths:
+      - governance/decision-log.md
+    dependencies:
+      - QF-P1-MC-001
+      - QF-P1-OPT-001
+      - QF-P1-NOTEBOOKS-001
+      - QF-P1-REPORT-001
+    validation:
+      - "make quality"
+      - "clean-environment reproduction"
+      - "independent review"
