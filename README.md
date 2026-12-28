@@ -23,12 +23,14 @@ A backtest is an experiment, not proof of a live trading edge.
 | Area | Purpose |
 |---|---|
 | curriculum/ | Learning phases, prerequisites, and competence checks |
-| docs/ | Architecture and research operating procedures |
+| docs/ | Architecture, roadmap, and research operating procedures |
 | src/quantxyz/ | Tested reusable Python code |
 | notebooks/ | Teaching and exploratory analysis |
 | projects/ | Bounded end-to-end quantitative projects |
 | papers/ | Protocols, reviews, drafts, and research outputs |
 | data/ | Data contracts and provenance rules; raw data stays local |
+| research/ | Questions, protocols, experiments, backtests, and risk artifacts |
+| governance/ | Swarm rules, decision logs, and review gates |
 | tests/ | Unit, integration, numerical, and statistical validation |
 
 ## Learning path
@@ -44,7 +46,19 @@ A backtest is an experiment, not proof of a live trading edge.
 | 7 | Research, backtesting, execution, and crypto/DeFi |
 | 8 | Production and professional practice |
 
-See [curriculum/roadmap.md](curriculum/roadmap.md), [docs/architecture.md](docs/architecture.md), and [docs/research-lifecycle.md](docs/research-lifecycle.md).
+Read the [implementation plan](docs/implementation-plan.md), [canonical roadmap](docs/quant-finance-roadmap.md), and [swarm operating model](governance/swarm-operating-model.md).
+
+## Current implementation
+
+Phase 0 is established. Phase 1 has begun with:
+
+- validated linear-algebra primitives;
+- empirical estimators;
+- reproducible bootstrap intervals;
+- invariant tests;
+- the data-free foundations project specification.
+
+See [projects/phase-01-foundations](projects/phase-01-foundations/README.md).
 
 ## Local development
 
@@ -63,7 +77,7 @@ Use one commit per independent logical change or newly created file. Commit mess
     test(pricing): add put-call parity checks
     docs(research): define leakage audit procedure
 
-Work on an isolated branch, run the quality gate, and keep generated data and credentials out of Git. See AGENTS.md for the repository engineering rules.
+Work on an isolated branch, run the quality gate, and keep generated data and credentials out of Git. See AGENTS.md and governance/swarm-operating-model.md for repository engineering rules.
 
 ## License
 
