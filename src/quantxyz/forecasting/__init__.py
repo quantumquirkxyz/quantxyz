@@ -1,5 +1,5 @@
 """Time-series validation primitives."""
 
-from .validation import chronological_split, assert_no_future_features
+from .validation import assert_no_future_features, chronological_split
 
 __all__ = ["assert_no_future_features", "chronological_split"]
