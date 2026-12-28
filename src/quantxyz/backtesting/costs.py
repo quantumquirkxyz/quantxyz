@@ -63,3 +63,10 @@ def cost_aware_returns(
         slippage_bps=slippage_bps,
     )
     return BacktestResult(gross_returns=gross, costs=costs, net_returns=gross - costs)
+
+
+def net_return(gross_return: float, turnover: float, cost_rate: float) -> float:
+    """Return a scalar net return for compatibility with simple exercises."""
+    if turnover < 0 or cost_rate < 0:
+        raise ValueError("turnover and cost_rate must be non-negative")
+    return gross_return - turnover * cost_rate
