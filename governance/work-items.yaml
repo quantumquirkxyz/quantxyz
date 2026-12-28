@@ -1,0 +1,143 @@
+version: "1.0"
+work_items:
+  - id: QF-P0-PLAN-001
+    title: "Define eight-phase implementation program"
+    phase: P0
+    status: integrated
+    owner_role: orchestrator
+    allowed_paths:
+      - docs/implementation-plan.md
+    dependencies: []
+    validation:
+      - "document review"
+
+  - id: QF-P0-SWARM-001
+    title: "Define bounded swarm operating model"
+    phase: P0
+    status: integrated
+    owner_role: architect
+    allowed_paths:
+      - governance/swarm-operating-model.md
+    dependencies:
+      - QF-P0-PLAN-001
+    validation:
+      - "document review"
+
+  - id: QF-P1-LA-001
+    title: "Implement validated linear algebra primitives"
+    phase: P1
+    status: integrated
+    owner_role: quant-research-agent
+    allowed_paths:
+      - src/quantxyz/numerics/
+      - tests/test_foundations.py
+    dependencies:
+      - QF-P0-PLAN-001
+    validation:
+      - "ruff check ."
+      - "mypy src"
+      - "pytest"
+
+  - id: QF-P1-STAT-001
+    title: "Implement estimators and bootstrap uncertainty"
+    phase: P1
+    status: integrated
+    owner_role: quant-research-agent
+    allowed_paths:
+      - src/quantxyz/statistics/
+      - tests/test_foundations.py
+    dependencies:
+      - QF-P0-PLAN-001
+    validation:
+      - "ruff check ."
+      - "mypy src"
+      - "pytest"
+
+  - id: QF-P1-PROTOCOL-001
+    title: "Preregister foundations reliability study"
+    phase: P1
+    status: integrated
+    owner_role: research-designer
+    allowed_paths:
+      - projects/phase-01-foundations/
+    dependencies:
+      - QF-P0-PLAN-001
+    validation:
+      - "protocol review"
+
+  - id: QF-P1-MC-001
+    title: "Add Monte Carlo convergence utilities"
+    phase: P1
+    status: ready
+    owner_role: quant-research-agent
+    allowed_paths:
+      - src/quantxyz/numerics/monte_carlo.py
+      - tests/test_monte_carlo.py
+    dependencies:
+      - QF-P1-LA-001
+      - QF-P1-STAT-001
+    validation:
+      - "ruff check ."
+      - "mypy src"
+      - "pytest"
+
+  - id: QF-P1-OPT-001
+    title: "Add constrained quadratic optimization"
+    phase: P1
+    status: ready
+    owner_role: quant-research-agent
+    allowed_paths:
+      - src/quantxyz/numerics/optimization.py
+      - tests/test_optimization.py
+    dependencies:
+      - QF-P1-LA-001
+    validation:
+      - "ruff check ."
+      - "mypy src"
+      - "pytest"
+
+  - id: QF-P1-NOTEBOOKS-001
+    title: "Create executable foundations notebooks"
+    phase: P1
+    status: planned
+    owner_role: curriculum-agent
+    allowed_paths:
+      - projects/phase-01-foundations/notebooks/
+      - notebooks/
+    dependencies:
+      - QF-P1-MC-001
+      - QF-P1-OPT-001
+    validation:
+      - "clean-kernel execution"
+      - "no-network execution"
+
+  - id: QF-P1-REPORT-001
+    title: "Write numerical error and uncertainty report"
+    phase: P1
+    status: planned
+    owner_role: paper-agent
+    allowed_paths:
+      - projects/phase-01-foundations/reports/
+      - papers/
+    dependencies:
+      - QF-P1-NOTEBOOKS-001
+    validation:
+      - "claim-to-artifact review"
+      - "reproducibility review"
+
+  - id: QF-P1-GATE-001
+    title: "Approve Phase 1 completion gate"
+    phase: P1
+    status: blocked
+    owner_role: integration-agent
+    allowed_paths:
+      - governance/decision-log.md
+    dependencies:
+      - QF-P1-MC-001
+      - QF-P1-OPT-001
+      - QF-P1-NOTEBOOKS-001
+      - QF-P1-REPORT-001
+    validation:
+      - "make quality"
+      - "clean-environment reproduction"
+      - "independent review"
