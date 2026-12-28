@@ -1,83 +1,179 @@
 # quantxyz
 
-A reproducible environment for learning quantitative finance, building research-grade projects, and producing citable research artifacts.
+> A research-grade learning and experimentation environment for quantitative finance.
 
-The repository follows a dependency-ordered path from mathematical foundations to stochastic modelling, derivatives, market microstructure, econometrics, machine learning, portfolio construction, crypto/DeFi, execution, and production research systems.
+[![CI](https://github.com/quantumquirkxyz/quantxyz/actions/workflows/quality.yml/badge.svg?branch=feat/quant-research-foundation)](https://github.com/quantumquirkxyz/quantxyz/actions/workflows/quality.yml)
+[![Python](https://img.shields.io/badge/Python-%3E%3D3.11-3776AB?logo=python&logoColor=white)](pyproject.toml)
+[![License](https://img.shields.io/badge/license-MIT-22c55e)](LICENSE)
+[![Research status](https://img.shields.io/badge/status-research--only-f59e0b)](#research-boundaries)
 
-## Research standard
+quantxyz connects mathematical study, tested quantitative software, reproducible experiments, and publication-ready research artifacts in one dependency-ordered repository.
 
-Every serious result should connect:
+It is designed for learning and research—not for unattended live trading. Every result must be traceable to its assumptions, code, data lineage, validation procedure, and limitations.
+
+## Contents
+
+- [What this repository provides](#what-this-repository-provides)
+- [Research workflow](#research-workflow)
+- [Eight-phase curriculum](#eight-phase-curriculum)
+- [Repository map](#repository-map)
+- [Current capabilities](#current-capabilities)
+- [Quick start](#quick-start)
+- [Working with the code](#working-with-the-code)
+- [Research boundaries](#research-boundaries)
+- [Where to go next](#where-to-go-next)
+
+## What this repository provides
+
+| Layer | What you get |
+|---|---|
+| **Theory** | Dependency-ordered lessons, derivations, competence checks, and curated resources |
+| **Numerics** | Linear algebra, Monte Carlo, optimization, estimation, bootstrap, and stochastic simulation |
+| **Markets** | Typed market-data records, event ordering, spread, imbalance, microprice, and signed notional |
+| **Pricing** | Black–Scholes pricing, Greeks, implied volatility, and one-step delta-hedging diagnostics |
+| **Risk** | Portfolio constraints, variance, VaR, expected shortfall, drawdown, stress loss, and crypto protocol-risk metadata |
+| **Research systems** | Cost-aware returns, order/fill reconciliation, time-series splits, reproducibility IDs, and monitoring alerts |
+| **Publication** | Research protocols, model-card templates, risk reports, paper structure, provenance, and release gates |
+
+## Research workflow
+
+The project treats quantitative finance as an evidence pipeline:
+
+```text
+learn → formulate → specify → implement → test → validate → reproduce → publish
+```
+
+A serious result must connect:
 
 1. a precise question and falsifiable hypothesis;
-2. a documented data contract with point-in-time semantics;
-3. a mathematical model and explicit assumptions;
-4. tested implementation;
+2. a mathematical model with explicit assumptions;
+3. a point-in-time data contract and provenance record;
+4. tested implementation and deterministic configuration;
 5. leakage-aware, cost-aware validation;
-6. risk, capacity, and failure analysis;
-7. reproducible artifacts and a written conclusion.
+6. risk, capacity, sensitivity, and failure analysis;
+7. reproducible outputs and a written conclusion.
 
-A backtest is an experiment, not proof of a live trading edge.
+A backtest is an experiment. It is not, by itself, proof of a live trading edge.
+
+## Eight-phase curriculum
+
+| Phase | Capability | Primary output |
+|---:|---|---|
+| **1** | Mathematics, probability, statistics, and numerics | Tested primitives and numerical-error study |
+| **2** | Stochastic processes and computational finance | SDE simulation, discretization, pricing, and calibration diagnostics |
+| **3** | Markets and microstructure | Event-time data contracts, book reconstruction, and cost analysis |
+| **4** | Derivatives and asset pricing | Pricing, Greeks, curves, volatility, and hedging study |
+| **5** | Econometrics, time series, and ML | Leakage-safe forecasting experiment |
+| **6** | Risk and portfolio construction | Constrained portfolio and stress report |
+| **7** | Backtesting, execution, crypto, and DeFi | Cost-aware walk-forward research system |
+| **8** | Production and publication | Reproducible monitored artifact and citable report |
+
+Start with the [canonical roadmap](docs/quant-finance-roadmap.md), then use the [implementation plan](docs/implementation-plan.md) and [phase completion matrix](docs/phase-completion-matrix.md) to track evidence.
 
 ## Repository map
 
-| Area | Purpose |
-|---|---|
-| curriculum/ | Learning phases, prerequisites, and competence checks |
-| docs/ | Architecture, roadmap, and research operating procedures |
-| src/quantxyz/ | Tested reusable Python code |
-| notebooks/ | Teaching and exploratory analysis |
-| projects/ | Bounded end-to-end quantitative projects |
-| papers/ | Protocols, reviews, drafts, and research outputs |
-| data/ | Data contracts and provenance rules; raw data stays local |
-| research/ | Questions, protocols, experiments, backtests, and risk artifacts |
-| governance/ | Swarm rules, decision logs, and review gates |
-| tests/ | Unit, integration, numerical, and statistical validation |
+```text
+quantxyz/
+├── curriculum/       Learning path and phase entry points
+├── docs/             Architecture, lessons, resources, and operating procedures
+├── src/quantxyz/    Reusable Python package
+├── tests/            Numerical, statistical, and contract validation
+├── projects/         Bounded end-to-end research projects
+├── research/         Questions, protocols, reports, backtests, and model cards
+├── papers/           Paper templates and publication artifacts
+├── data/             Data contracts and provenance rules
+├── governance/       Swarm policy, work items, and decision records
+├── notebooks/        Notebook conventions and teaching entry points
+└── configs/          Reproducible research configurations
+```
 
-## Learning path
+Raw datasets, credentials, private keys, and generated research outputs do not belong in the repository unless their provenance and licensing explicitly allow it.
 
-| Phase | Core capability |
-|---|---|
-| 1 | Mathematical and probabilistic maturity |
-| 2 | Stochastic processes and numerical computation |
-| 3 | Markets and microstructure |
-| 4 | Derivatives and asset pricing |
-| 5 | Econometrics, time series, and machine learning |
-| 6 | Risk and portfolio construction |
-| 7 | Research, backtesting, execution, and crypto/DeFi |
-| 8 | Production and professional practice |
+## Current capabilities
 
-Read the [implementation plan](docs/implementation-plan.md), [canonical roadmap](docs/quant-finance-roadmap.md), and [swarm operating model](governance/swarm-operating-model.md).
+The branch currently contains tested vertical slices across all eight phases:
 
-## Current implementation
+- numerical foundations, Monte Carlo, constrained optimization, estimators, and bootstrap;
+- Brownian motion, geometric Brownian motion, Euler–Maruyama, and Milstein simulation;
+- validated trade/quote records and microstructure metrics;
+- Black–Scholes pricing, delta, implied volatility, and discrete hedging diagnostics;
+- chronological and purged time-series validation with leakage checks;
+- portfolio constraints, variance, VaR, expected shortfall, drawdown, and stress loss;
+- cost-aware return accounting and research-only order/fill reconciliation;
+- crypto/DeFi protocol-risk metadata;
+- reproducibility identifiers, environment snapshots, and monitoring alerts.
 
-Phase 0 is established. Phase 1 has begun with:
+Educational lessons are available under [docs/education](docs/education). The [resource catalogue](docs/resources/quant-finance-resources.md) maps books, courses, official documentation, and research papers to the phases.
 
-- validated linear-algebra primitives;
-- empirical estimators;
-- reproducible bootstrap intervals;
-- invariant tests;
-- the data-free foundations project specification.
-
-See [projects/phase-01-foundations](projects/phase-01-foundations/README.md).
-
-## Local development
+## Quick start
 
 Requires Python 3.11 or newer.
 
-    python -m pip install -e ".[dev]"
-    make quality
+```bash
+git clone https://github.com/quantumquirkxyz/quantxyz.git
+cd quantxyz
+python -m pip install -e ".[dev]"
+make quality
+```
 
-The core package is intentionally lightweight. Optional research, notebook, market-data, and machine-learning dependencies should be introduced only when a project needs them.
+Run the deterministic Phase 1 demonstration:
 
-## Contribution model
+```bash
+python projects/phase-01-foundations/notebooks/monte_carlo_convergence.py
+```
 
-Use one commit per independent logical change or newly created file. Commit messages should identify the artifact and intent, for example:
+The quality gate runs linting, static typing, and tests:
 
-    feat(pricing): implement Black-Scholes analytical pricer
-    test(pricing): add put-call parity checks
-    docs(research): define leakage audit procedure
+```bash
+ruff check .
+mypy src
+pytest
+```
 
-Work on an isolated branch, run the quality gate, and keep generated data and credentials out of Git. See AGENTS.md and governance/swarm-operating-model.md for repository engineering rules.
+## Working with the code
+
+Use one commit per independent logical change or newly created file. Keep changes narrow, testable, and attributable.
+
+Example commit messages:
+
+```text
+feat(pricing): implement Black-Scholes analytical pricer
+test(pricing): add put-call parity checks
+docs(research): define leakage audit procedure
+```
+
+For a new research project:
+
+1. create the research question;
+2. write the protocol before inspecting final test results;
+3. register data and configuration provenance;
+4. implement the smallest tested slice;
+5. run the declared validation and cost analysis;
+6. record limitations, failed runs, and reproduction instructions;
+7. promote only after independent review.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md), [AGENTS.md](AGENTS.md), and the [swarm operating model](governance/swarm-operating-model.md).
+
+## Research boundaries
+
+quantxyz currently does **not** provide:
+
+- live exchange connectivity or order submission;
+- private-key, custody, or deployment infrastructure;
+- a claim of profitability or a validated live trading strategy;
+- permission to treat synthetic examples as market evidence;
+- a substitute for risk, compliance, or investment advice.
+
+Before any paper-trading or live-trading proposal, the project requires licensed data, realistic execution assumptions, independent reproduction, risk review, monitoring, rollback controls, and an explicit governance decision.
+
+## Where to go next
+
+- Learn the foundations: [curriculum/README.md](curriculum/README.md)
+- Read the operating design: [docs/architecture.md](docs/architecture.md)
+- Inspect the study protocol matrix: [research/protocols/phase-study-matrix.md](research/protocols/phase-study-matrix.md)
+- Start the Phase 1 project: [projects/phase-01-foundations](projects/phase-01-foundations/README.md)
+- Browse research templates: [research/README.md](research/README.md) and [papers/README.md](papers/README.md)
+- Review swarm governance: [governance/README.md](governance/README.md)
 
 ## License
 
