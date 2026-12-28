@@ -1,5 +1,5 @@
-"""Crypto and DeFi research-risk primitives."""
+"""Descriptive crypto and DeFi risk metadata; no chain or exchange clients."""
 
-from .risk import ProtocolRisk, validate_protocol_risk
+from .risk import CryptoRiskMetadata
 
-__all__ = ["ProtocolRisk", "validate_protocol_risk"]
+__all__ = ["CryptoRiskMetadata"]
