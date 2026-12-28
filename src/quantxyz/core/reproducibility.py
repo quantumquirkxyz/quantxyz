@@ -1,25 +1,38 @@
-"""Small reproducibility helpers for research runs."""
+"""Small deterministic helpers for experiment lineage."""
 
 from __future__ import annotations
 
 import hashlib
 import json
-import random
+import platform
+import sys
 from typing import Any
-
-import numpy as np
-
-
-def seed_everything(seed: int) -> np.random.Generator:
-    """Seed Python and NumPy and return a dedicated NumPy generator."""
-    if seed < 0:
-        raise ValueError("seed must be non-negative")
-    random.seed(seed)
-    np.random.seed(seed)
-    return np.random.default_rng(seed)
 
 
 def configuration_hash(configuration: dict[str, Any]) -> str:
-    """Return a stable SHA-256 hash for a JSON-compatible configuration."""
-    payload = json.dumps(configuration, sort_keys=True, separators=(",", ":")).encode()
-    return hashlib.sha256(payload).hexdigest()
+    """Hash JSON-compatible configuration using canonical serialization."""
+    payload = json.dumps(configuration, sort_keys=True, separators=(",", ":"), default=str)
+    return hashlib.sha256(payload.encode("utf-8")).hexdigest()
+
+
+def build_run_id(
+    *,
+    git_commit: str,
+    configuration: dict[str, Any],
+    data_manifest: str,
+    seed: int,
+) -> str:
+    """Build a stable identifier from code, config, data lineage, and seed."""
+    return configuration_hash(
+        {
+            "git_commit": git_commit,
+            "configuration": configuration,
+            "data_manifest": data_manifest,
+            "seed": seed,
+        }
+    )[:16]
+
+
+def environment_snapshot() -> dict[str, str]:
+    """Return minimal environment metadata for an experiment manifest."""
+    return {"python": sys.version.split()[0], "platform": platform.platform()}
