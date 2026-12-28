@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/quantumquirkxyz/quantxyz/actions/workflows/quality.yml/badge.svg?branch=feat/quant-research-foundation)](https://github.com/quantumquirkxyz/quantxyz/actions/workflows/quality.yml)
 [![Python](https://img.shields.io/badge/Python-%3E%3D3.11-3776AB?logo=python&logoColor=white)](pyproject.toml)
-[![License](https://img.shields.io/badge/license-MIT-22c55e)](LICENSE)
+![License](https://img.shields.io/badge/license-MIT-22c55e)
 [![Research status](https://img.shields.io/badge/status-research--only-f59e0b)](#research-boundaries)
 
 quantxyz connects mathematical study, tested quantitative software, reproducible experiments, and publication-ready research artifacts in one dependency-ordered repository.
