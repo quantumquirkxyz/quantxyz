@@ -1,7 +1,5 @@
 from datetime import UTC, datetime
 
-import pytest
-
 from quantxyz.backtesting.ledger import EventLedger, Fill, Order
 
 TIMESTAMP = datetime(2027, 1, 1, tzinfo=UTC)
