@@ -128,4 +128,3 @@ This taxonomy supports descriptive reconstruction and replay. It does not
 establish that any event, imbalance, or queue change predicts returns. A study
 of predictive content must specify a point-in-time dataset, event-to-label
 clock, benchmark, costs, multiple-testing controls, and an untouched test set.
-
