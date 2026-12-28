@@ -4,7 +4,7 @@ This matrix distinguishes implemented vertical slices from fully completed phase
 
 | Phase | Implemented slice | Missing for completion | Current gate |
 |---|---|---|---|
-| 1. Foundations | Linear algebra, estimators, bootstrap, Monte Carlo, constrained optimization, tests, protocol, educational lesson | Executed notebooks/scripts, coverage/convergence report, clean reproduction, gate decision | In progress |
+| 1. Foundations | Linear algebra, estimators, bootstrap, Monte Carlo, constrained optimization, tests, protocol, educational lesson | Completed executable study artifacts, coverage/convergence report, clean reproduction, gate decision | In progress |
 | 2. Stochastic computation | Seeded Brownian/GBM simulation, Euler/Milstein schemes, tests, educational lesson | Paired convergence study, Monte Carlo pricing, PDE methods, calibration study, gate decision | Vertical slice |
 | 3. Microstructure | Validated trade/quote records, ordering checks, spread, microprice, imbalance, signed notional, educational lesson | Snapshot/delta reconstruction, licensed venue manifest, replay study, execution-cost report, gate decision | Vertical slice |
 | 4. Derivatives | Black–Scholes price/delta, implied volatility, one-step hedge diagnostic, educational lesson | Instrument layer, curves, volatility surfaces, arbitrage diagnostics, hedging study, model card, gate decision | Vertical slice |
@@ -15,10 +15,10 @@ This matrix distinguishes implemented vertical slices from fully completed phase
 
 ## Current evidence
 
-- 46 tests pass on a clean clone.
+- 57 tests pass on a clean clone.
 - Ruff, mypy, and git diff checks pass.
 - No live exchange connectivity, private-key handling, order submission, or autonomous execution exists.
-- The branch contains more than 140 commits, each representing an atomic file or logical change.
+- The branch contains 166 commits at the latest assessment, each representing an atomic file or logical change.
 - The branch remains research-only and is not evidence of a profitable strategy.
 
 ## Remaining promotion sequence
