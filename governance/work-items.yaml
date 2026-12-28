@@ -259,3 +259,43 @@ work_items:
       - "make quality"
       - "clean-environment reproduction"
       - "independent review"
+
+
+  - id: QF-P2-DISC-001
+    title: "Add Euler and Milstein GBM discretization"
+    phase: P2
+    status: integrated
+    owner_role: quant-research-agent
+    allowed_paths:
+      - src/quantxyz/stochastic/discretization.py
+      - tests/test_discretization.py
+    dependencies:
+      - QF-P2-STOCH-001
+    validation:
+      - "make quality"
+
+  - id: QF-P4-HEDGE-001
+    title: "Add one-step delta hedging diagnostic"
+    phase: P4
+    status: integrated
+    owner_role: quant-research-agent
+    allowed_paths:
+      - src/quantxyz/pricing/hedging.py
+      - tests/test_hedging.py
+    dependencies:
+      - QF-P2-DISC-001
+    validation:
+      - "make quality"
+
+  - id: QF-P7-LEDGER-001
+    title: "Add research-only order and fill reconciliation"
+    phase: P7
+    status: integrated
+    owner_role: execution-agent
+    allowed_paths:
+      - src/quantxyz/backtesting/ledger.py
+      - tests/test_ledger.py
+    dependencies:
+      - QF-P3-MICRO-001
+    validation:
+      - "make quality"
