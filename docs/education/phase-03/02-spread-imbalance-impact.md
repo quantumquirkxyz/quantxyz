@@ -153,4 +153,3 @@ latency, cancellations during transit, and fees. Therefore a backtest must use
 timestamped executable data, explicit fill rules, and costs. It must not replace
 these controls with a claim that a low spread or high imbalance is inherently an
 edge.
-
