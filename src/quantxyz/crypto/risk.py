@@ -30,3 +30,31 @@ class CryptoRiskMetadata:
             raise ValueError("stablecoin_exposure must lie in [0, 1]")
         if not self.custody_model.strip() or not self.liquidation_risk.strip():
             raise ValueError("custody_model and liquidation_risk are required")
+
+
+@dataclass(frozen=True)
+class ProtocolRisk:
+    """Compatibility metadata for explicit protocol-risk fields."""
+
+    custody: str
+    oracle: str
+    smart_contract: str
+    bridge: str
+    finality: str
+
+    def unresolved(self) -> tuple[str, ...]:
+        fields = {
+            "custody": self.custody,
+            "oracle": self.oracle,
+            "smart_contract": self.smart_contract,
+            "bridge": self.bridge,
+            "finality": self.finality,
+        }
+        return tuple(name for name, value in fields.items() if not value.strip())
+
+
+def validate_protocol_risk(risk: ProtocolRisk) -> None:
+    """Reject protocol metadata with undocumented risk dimensions."""
+    unresolved = risk.unresolved()
+    if unresolved:
+        raise ValueError("unresolved protocol risks: " + ", ".join(unresolved))
