@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "quantxyz"
+message: "If you use this repository in academic work, please cite it."
+type: software
+authors:
+  - family-names: "Quintero"
+    given-names: "Jhuomar Boskoll"
+    orcid: ""
+repository-code: "https://github.com/quantumquirkxyz/quantxyz"
+license: "MIT"
+version: "0.1.0"
+date-released: "2026-12-28"
