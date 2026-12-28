@@ -34,4 +34,5 @@ def qr_factor(matrix: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
         raise ValueError("matrix must be two-dimensional with rows >= columns")
     if not np.isfinite(array).all():
         raise ValueError("matrix must contain only finite values")
-    return np.linalg.qr(array, mode="reduced")
+    q, r = np.linalg.qr(array, mode="reduced")
+    return np.asarray(q), np.asarray(r)
