@@ -1,5 +1,5 @@
-"""Time-series validation primitives."""
+"""Leakage-aware time-series validation primitives."""
 
-from .validation import assert_no_future_features, chronological_split
+from .validation import TimeSeriesSplit, chronological_splits, purged_splits
 
-__all__ = ["assert_no_future_features", "chronological_split"]
+__all__ = ["TimeSeriesSplit", "chronological_splits", "purged_splits"]
