@@ -141,4 +141,3 @@ An implied-volatility surface is a transformed quote surface, not a direct
 forecast of future realized volatility. Empirical work must specify quote
 selection, bid/ask treatment, maturity interpolation, stale-data handling, and
 out-of-sample evaluation.
-
