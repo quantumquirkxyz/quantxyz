@@ -1,5 +1,11 @@
-"""Stochastic-process simulation primitives."""
+"""Stochastic-process simulation utilities."""
 
-from quantxyz.stochastic.processes import brownian_motion, geometric_brownian_motion
+from .discretization import simulate_gbm_euler, simulate_gbm_milstein
+from .processes import simulate_brownian_motion, simulate_geometric_brownian_motion
 
-__all__ = ["brownian_motion", "geometric_brownian_motion"]
+__all__ = [
+    "simulate_brownian_motion",
+    "simulate_geometric_brownian_motion",
+    "simulate_gbm_euler",
+    "simulate_gbm_milstein",
+]
