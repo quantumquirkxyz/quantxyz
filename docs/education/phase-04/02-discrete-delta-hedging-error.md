@@ -117,4 +117,3 @@ Report at least four distinct components:
 A valid empirical result must state which components are included and which are
 not. It must not report a residual as a trading edge without costs, capacity,
 pathwise risk, and out-of-sample validation.
-
