@@ -1,5 +1,6 @@
 """Validate deterministic offline notebook conventions using only the standard library."""
 from __future__ import annotations
+
 import ast
 import json
 from pathlib import Path
