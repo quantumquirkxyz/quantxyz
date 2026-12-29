@@ -6,7 +6,8 @@ connect to any venue.
 
 from __future__ import annotations
 
-from dataclasses import dataclass\nfrom math import isnan
+import math
+from dataclasses import dataclass
 
 from .positions import PositionSnapshot
 
@@ -25,8 +26,8 @@ class KillSwitch:
             ("max_abs_position", self.max_abs_position),
             ("max_loss", self.max_loss),
         ):
-            if value is not None and (value < 0 or isnan(value)):
-                raise ValueError(f"{name} must be non-negative or None")
+            if value is not None and (value < 0 or not math.isfinite(value)):
+                raise ValueError(f"{name} must be finite, non-negative, or None")
 
     def reason(self, snapshot: PositionSnapshot) -> str | None:
         """Return the first breached limit, or None."""
