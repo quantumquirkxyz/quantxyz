@@ -15,10 +15,10 @@ This matrix distinguishes implemented vertical slices from fully completed phase
 
 ## Current evidence
 
-- 57 tests pass on a clean clone.
+- 94 tests pass on a clean clone.
 - Ruff, mypy, and git diff checks pass.
 - No live exchange connectivity, private-key handling, order submission, or autonomous execution exists.
-- The branch contains 166 commits at the latest assessment, each representing an atomic file or logical change.
+- The branch contains 265 commits at the latest assessment, each representing an atomic file or logical change.
 - The branch remains research-only and is not evidence of a profitable strategy.
 
 ## Remaining promotion sequence
