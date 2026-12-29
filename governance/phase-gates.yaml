@@ -1,0 +1,48 @@
+version: "1.0"
+policy:
+  promotion_requires:
+    - code
+    - tests
+    - educational_artifact
+    - research_artifact
+    - provenance
+    - independent_reproduction
+    - decision_log_entry
+  research_only_until_all_gates_pass: true
+
+gates:
+  P0:
+    status: promoted
+    evidence: [pyproject.toml, Makefile, .github/workflows/quality.yml]
+  P1:
+    status: validated_slice
+    evidence: [projects/phase-01-foundations/run_experiment.py, projects/phase-01-foundations/results/phase01-study.json]
+    blockers: [independent_external_reproduction]
+  P2:
+    status: validated_slice
+    evidence: [src/quantxyz/pde, src/quantxyz/variance_reduction, src/quantxyz/calibration]
+    blockers: [market_data_calibration]
+  P3:
+    status: validated_slice
+    evidence: [src/quantxyz/microstructure/order_book.py, src/quantxyz/microstructure/replay.py]
+    blockers: [licensed_venue_data]
+  P4:
+    status: validated_slice
+    evidence: [src/quantxyz/instruments, src/quantxyz/curves, src/quantxyz/volatility_surfaces, src/quantxyz/greeks]
+    blockers: [market_calibration_data]
+  P5:
+    status: validated_slice
+    evidence: [src/quantxyz/features, src/quantxyz/forecasting, research/forecasting]
+    blockers: [point_in_time_market_dataset]
+  P6:
+    status: validated_slice
+    evidence: [src/quantxyz/portfolio, research/portfolio]
+    blockers: [universe_specific_liquidity_and_factor_data]
+  P7:
+    status: validated_slice
+    evidence: [src/quantxyz/backtesting, research/backtests]
+    blockers: [historical_order_fill_data]
+  P8:
+    status: validated_slice
+    evidence: [scripts, release-manifest.json, research/releases]
+    blockers: [independent_external_reproduction]
