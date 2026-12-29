@@ -1,0 +1,28 @@
+name: reproducibility
+
+on:
+  push:
+    branches: [main, "feat/**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  reproducibility:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Build a fresh release manifest
+        run: python scripts/build_release_manifest.py build --output /tmp/release-manifest.json --source-revision "$GITHUB_SHA"
+      - name: Verify source artifacts and revision
+        run: python scripts/build_release_manifest.py verify --manifest /tmp/release-manifest.json --check-revision
+      - name: Install the package in the workflow environment
+        run: python -m pip install --disable-pip-version-check -e .
+      - name: Run the clean reproduction command
+        run: python scripts/reproduce_run.py --manifest /tmp/release-manifest.json -- python -m pytest
