@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from scripts.build_release_manifest import (  # noqa: E402
+from scripts.build_release_manifest import (
     build_manifest,
     verify_manifest,
     write_manifest,
