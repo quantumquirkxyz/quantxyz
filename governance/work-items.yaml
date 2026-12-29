@@ -1,301 +1,175 @@
-version: "1.0"
+version: "1.1"
+lifecycle_states:
+  - planned
+  - in_progress
+  - implemented
+  - validated
+  - blocked
+  - promoted
+
 work_items:
-  - id: QF-P0-PLAN-001
-    title: "Define eight-phase implementation program"
+  - id: QF-P0-FOUNDATION
+    title: "Repository foundation and engineering controls"
     phase: P0
-    status: integrated
-    owner_role: orchestrator
-    allowed_paths:
-      - docs/implementation-plan.md
-    dependencies: []
-    validation:
-      - "document review"
-
-  - id: QF-P0-SWARM-001
-    title: "Define bounded swarm operating model"
-    phase: P0
-    status: integrated
+    status: validated
     owner_role: architect
-    allowed_paths:
+    evidence:
+      - pyproject.toml
+      - Makefile
+      - .github/workflows/quality.yml
       - governance/swarm-operating-model.md
-    dependencies:
-      - QF-P0-PLAN-001
-    validation:
-      - "document review"
-
-  - id: QF-P1-LA-001
-    title: "Implement validated linear algebra primitives"
-    phase: P1
-    status: integrated
-    owner_role: quant-research-agent
-    allowed_paths:
-      - src/quantxyz/numerics/
-      - tests/test_foundations.py
-    dependencies:
-      - QF-P0-PLAN-001
     validation:
       - "ruff check ."
       - "mypy src"
       - "pytest"
+      - "git diff --check"
 
-  - id: QF-P1-STAT-001
-    title: "Implement estimators and bootstrap uncertainty"
+  - id: QF-P1-STUDY
+    title: "Foundations numerical reliability study"
     phase: P1
-    status: integrated
-    owner_role: quant-research-agent
-    allowed_paths:
-      - src/quantxyz/statistics/
-      - tests/test_foundations.py
-    dependencies:
-      - QF-P0-PLAN-001
+    status: validated
+    owner_role: numerical-researcher
+    evidence:
+      - src/quantxyz/experiments/phase01.py
+      - projects/phase-01-foundations/run_experiment.py
+      - projects/phase-01-foundations/results/phase01-study.json
+      - projects/phase-01-foundations/reports/phase01-study-report.md
+      - tests/test_phase01_experiment.py
     validation:
-      - "ruff check ."
-      - "mypy src"
-      - "pytest"
+      - "pytest tests/test_phase01_experiment.py"
+      - "deterministic artifact comparison"
+    blockers:
+      - "independent external reproduction"
 
-  - id: QF-P1-PROTOCOL-001
-    title: "Preregister foundations reliability study"
-    phase: P1
-    status: integrated
-    owner_role: research-designer
-    allowed_paths:
-      - projects/phase-01-foundations/
-    dependencies:
-      - QF-P0-PLAN-001
-    validation:
-      - "protocol review"
-
-  - id: QF-P1-MC-001
-    title: "Add Monte Carlo convergence utilities"
-    phase: P1
-    status: ready
-    owner_role: quant-research-agent
-    allowed_paths:
-      - src/quantxyz/numerics/monte_carlo.py
-      - tests/test_monte_carlo.py
-    dependencies:
-      - QF-P1-LA-001
-      - QF-P1-STAT-001
-    validation:
-      - "ruff check ."
-      - "mypy src"
-      - "pytest"
-
-  - id: QF-P1-OPT-001
-    title: "Add constrained quadratic optimization"
-    phase: P1
-    status: ready
-    owner_role: quant-research-agent
-    allowed_paths:
-      - src/quantxyz/numerics/optimization.py
-      - tests/test_optimization.py
-    dependencies:
-      - QF-P1-LA-001
-    validation:
-      - "ruff check ."
-      - "mypy src"
-      - "pytest"
-
-  - id: QF-P1-NOTEBOOKS-001
-    title: "Create executable foundations notebooks"
-    phase: P1
-    status: planned
-    owner_role: curriculum-agent
-    allowed_paths:
-      - projects/phase-01-foundations/notebooks/
-      - notebooks/
-    dependencies:
-      - QF-P1-MC-001
-      - QF-P1-OPT-001
-    validation:
-      - "clean-kernel execution"
-      - "no-network execution"
-
-  - id: QF-P1-REPORT-001
-    title: "Write numerical error and uncertainty report"
-    phase: P1
-    status: planned
-    owner_role: paper-agent
-    allowed_paths:
-      - projects/phase-01-foundations/reports/
-      - papers/
-    dependencies:
-      - QF-P1-NOTEBOOKS-001
-    validation:
-      - "claim-to-artifact review"
-      - "reproducibility review"
-
-  - id: QF-P1-GATE-001
-    title: "Approve Phase 1 completion gate"
-    phase: P1
-    status: blocked
-    owner_role: integration-agent
-    allowed_paths:
-      - governance/decision-log.md
-    dependencies:
-      - QF-P1-MC-001
-      - QF-P1-OPT-001
-      - QF-P1-NOTEBOOKS-001
-      - QF-P1-REPORT-001
-    validation:
-      - "make quality"
-      - "clean-environment reproduction"
-      - "independent review"
-
-
-  - id: QF-P2-STOCH-001
-    title: "Implement Brownian and geometric Brownian vertical slice"
+  - id: QF-P2-COMPUTATIONAL
+    title: "Stochastic computation and numerical finance"
     phase: P2
-    status: integrated
-    owner_role: quant-research-agent
-    allowed_paths:
+    status: validated
+    owner_role: computational-finance-engineer
+    evidence:
       - src/quantxyz/stochastic/
-      - tests/test_stochastic_processes.py
-    dependencies:
-      - QF-P1-GATE-001
+      - src/quantxyz/pde/
+      - src/quantxyz/variance_reduction/
+      - src/quantxyz/calibration/
+      - tests/test_phase2_numerics.py
     validation:
-      - "make quality"
+      - "ruff check ."
+      - "mypy src"
+      - "pytest"
+    blockers:
+      - "market-data calibration"
 
-  - id: QF-P3-MICRO-001
-    title: "Implement validated market-data and microstructure slice"
+  - id: QF-P3-MICROSTRUCTURE
+    title: "Market-data contracts and order-book reconstruction"
     phase: P3
-    status: integrated
-    owner_role: data-engineer
-    allowed_paths:
+    status: validated
+    owner_role: market-data-engineer
+    evidence:
       - src/quantxyz/microstructure/
-      - tests/test_microstructure.py
-    dependencies:
-      - QF-P1-GATE-001
+      - data/manifests/venue-template.yaml
+      - research/microstructure/README.md
+      - tests/test_order_book_replay.py
     validation:
-      - "make quality"
+      - "pytest tests/test_order_book_replay.py"
+      - "synthetic replay checks"
+    blockers:
+      - "licensed venue data"
 
-  - id: QF-P4-8-SLICE-001
-    title: "Implement research-only interfaces for Phases 4 through 8"
-    phase: P4-P8
-    status: integrated
-    owner_role: architect
-    allowed_paths:
-      - src/quantxyz/pricing/
-      - src/quantxyz/forecasting/
-      - src/quantxyz/portfolio/
-      - src/quantxyz/backtesting/
-      - src/quantxyz/crypto/
-      - src/quantxyz/core/
-      - tests/
-    dependencies:
-      - QF-P2-STOCH-001
-      - QF-P3-MICRO-001
-    validation:
-      - "make quality"
-
-  - id: QF-P1-MC-001
-    title: "Add Monte Carlo convergence utilities"
-    phase: P1
-    status: integrated
-    owner_role: quant-research-agent
-    allowed_paths:
-      - src/quantxyz/numerics/monte_carlo.py
-      - tests/test_monte_carlo.py
-    dependencies:
-      - QF-P1-STAT-001
-    validation:
-      - "make quality"
-
-  - id: QF-P1-OPT-001
-    title: "Add constrained quadratic optimization"
-    phase: P1
-    status: integrated
-    owner_role: quant-research-agent
-    allowed_paths:
-      - src/quantxyz/numerics/optimization.py
-      - tests/test_monte_carlo.py
-    dependencies:
-      - QF-P1-LA-001
-    validation:
-      - "make quality"
-
-  - id: QF-P1-NOTEBOOKS-001
-    title: "Create executable foundations notebooks"
-    phase: P1
-    status: planned
-    owner_role: curriculum-agent
-    allowed_paths:
-      - projects/phase-01-foundations/notebooks/
-      - notebooks/
-    dependencies:
-      - QF-P1-MC-001
-      - QF-P1-OPT-001
-    validation:
-      - "clean-kernel execution"
-      - "no-network execution"
-
-  - id: QF-P1-REPORT-001
-    title: "Write numerical error and uncertainty report"
-    phase: P1
-    status: planned
-    owner_role: paper-agent
-    allowed_paths:
-      - projects/phase-01-foundations/reports/
-      - papers/
-    dependencies:
-      - QF-P1-NOTEBOOKS-001
-    validation:
-      - "claim-to-artifact review"
-      - "reproducibility review"
-
-  - id: QF-P1-GATE-001
-    title: "Approve Phase 1 completion gate"
-    phase: P1
-    status: blocked
-    owner_role: integration-agent
-    allowed_paths:
-      - governance/decision-log.md
-    dependencies:
-      - QF-P1-MC-001
-      - QF-P1-OPT-001
-      - QF-P1-NOTEBOOKS-001
-      - QF-P1-REPORT-001
-    validation:
-      - "make quality"
-      - "clean-environment reproduction"
-      - "independent review"
-
-
-  - id: QF-P2-DISC-001
-    title: "Add Euler and Milstein GBM discretization"
-    phase: P2
-    status: integrated
-    owner_role: quant-research-agent
-    allowed_paths:
-      - src/quantxyz/stochastic/discretization.py
-      - tests/test_discretization.py
-    dependencies:
-      - QF-P2-STOCH-001
-    validation:
-      - "make quality"
-
-  - id: QF-P4-HEDGE-001
-    title: "Add one-step delta hedging diagnostic"
+  - id: QF-P4-DERIVATIVES
+    title: "Derivatives instruments, curves, surfaces, and Greeks"
     phase: P4
-    status: integrated
-    owner_role: quant-research-agent
-    allowed_paths:
-      - src/quantxyz/pricing/hedging.py
-      - tests/test_hedging.py
-    dependencies:
-      - QF-P2-DISC-001
+    status: validated
+    owner_role: derivatives-engineer
+    evidence:
+      - src/quantxyz/instruments/
+      - src/quantxyz/curves/
+      - src/quantxyz/volatility_surfaces/
+      - src/quantxyz/greeks/
+      - research/derivatives/README.md
+      - tests/test_phase4_derivatives.py
     validation:
-      - "make quality"
+      - "pytest tests/test_phase4_derivatives.py"
+      - "analytical-versus-finite-difference checks"
+    blockers:
+      - "market calibration data"
 
-  - id: QF-P7-LEDGER-001
-    title: "Add research-only order and fill reconciliation"
-    phase: P7
-    status: integrated
-    owner_role: execution-agent
-    allowed_paths:
-      - src/quantxyz/backtesting/ledger.py
-      - tests/test_ledger.py
-    dependencies:
-      - QF-P3-MICRO-001
+  - id: QF-P5-FORECASTING
+    title: "Leakage-safe forecasting foundations"
+    phase: P5
+    status: validated
+    owner_role: econometrics-lead
+    evidence:
+      - src/quantxyz/features/
+      - src/quantxyz/forecasting/
+      - research/forecasting/
+      - tests/test_forecasting_phase5.py
     validation:
-      - "make quality"
+      - "pytest tests/test_forecasting_phase5.py"
+      - "timestamp and leakage checks"
+    blockers:
+      - "point-in-time market dataset"
+
+  - id: QF-P6-RISK
+    title: "Covariance, factor risk, attribution, capacity, and stress"
+    phase: P6
+    status: validated
+    owner_role: risk-engineer
+    evidence:
+      - src/quantxyz/portfolio/
+      - research/portfolio/README.md
+      - tests/test_portfolio_risk_engineering.py
+    validation:
+      - "pytest tests/test_portfolio_risk_engineering.py"
+      - "constraint and stress checks"
+    blockers:
+      - "universe-specific liquidity and factor data"
+
+  - id: QF-P7-BACKTESTING
+    title: "Event-driven research backtesting and execution accounting"
+    phase: P7
+    status: validated
+    owner_role: execution-engineer
+    evidence:
+      - src/quantxyz/backtesting/
+      - research/backtests/README.md
+      - tests/test_event_backtesting.py
+      - tests/test_backtesting_ledger.py
+    validation:
+      - "pytest tests/test_event_backtesting.py tests/test_backtesting_ledger.py"
+      - "ledger reconciliation"
+    blockers:
+      - "historical order/fill data"
+
+  - id: QF-P8-REPRODUCIBILITY
+    title: "Release manifests and clean-environment reproduction"
+    phase: P8
+    status: validated
+    owner_role: reproducibility-engineer
+    evidence:
+      - scripts/build_release_manifest.py
+      - scripts/reproduce_run.py
+      - release-manifest.json
+      - .github/workflows/reproducibility.yml
+      - research/releases/README.md
+      - tests/test_phase8_reproducibility.py
+    validation:
+      - "pytest tests/test_phase8_reproducibility.py"
+      - "manifest verification"
+      - "clean-environment replay"
+    blockers:
+      - "independent external reproduction"
+
+  - id: QF-PHASE-GATES
+    title: "Formal phase promotion decisions"
+    phase: P0-P8
+    status: in_progress
+    owner_role: integration-reviewer
+    evidence:
+      - governance/phase-gates.yaml
+      - governance/evidence-registry.yaml
+      - docs/phase-completion-matrix.md
+    validation:
+      - "review evidence registry"
+      - "record decision-log entry"
+    blockers:
+      - "independent reviewers and licensed empirical datasets"
