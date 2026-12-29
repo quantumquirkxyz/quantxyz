@@ -113,6 +113,6 @@ def chronological_evaluate(
         **scores,
         "train_size": split,
         "test_size": y_values.size - split,
-        "test_start": time_values.iloc[split].isoformat(),
+        "test_start": time_values[split].isoformat(),
         "model": type(model).__name__,
     }
