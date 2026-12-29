@@ -1,8 +1,4 @@
-"""Perform source-level checks for the repository LaTeX derivations.
-
-A full PDF build depends on an installed TeX distribution. This validator does
-not replace compilation; it catches malformed source before a TeX build.
-"""
+"""Perform source-level checks for repository LaTeX derivations."""
 
 from __future__ import annotations
 
@@ -15,32 +11,20 @@ TEX_FILES = tuple(sorted((ROOT / "papers" / "latex").glob("phase-*/*.tex")))
 def validate(path: Path) -> list[str]:
     source = path.read_text(encoding="utf-8")
     errors: list[str] = []
-    if "\\documentclass" not in source:
-        errors.append("missing documentclass")
-    if "\\begin{document}" not in source:
-        errors.append("missing document start")
-    if "\\end{document}" not in source:
-        errors.append("missing document end")
-    depth = 0
-    escaped = False
-    for char in source:
-        if char == "{" and not escaped:
-            depth += 1
-        elif char == "}" and not escaped:
-            depth -= 1
-            if depth < 0:
-                errors.append("unbalanced closing brace")
-                break
-        escaped = char == "\\" and not escaped
-        if char != "\":
-            escaped = False
-    if depth != 0:
+    for marker in ("\\documentclass", "\\begin{document}", "\\end{document}"):
+        if marker not in source:
+            errors.append(f"missing {marker}")
+    if source.count("{") != source.count("}"):
         errors.append("unbalanced braces")
     return errors
 
 
 def main() -> int:
-    failures = {str(path.relative_to(ROOT)): errors for path in TEX_FILES if (errors := validate(path))}
+    failures = {}
+    for path in TEX_FILES:
+        errors = validate(path)
+        if errors:
+            failures[str(path.relative_to(ROOT))] = errors
     if failures:
         for path, errors in failures.items():
             print(path + ":")
