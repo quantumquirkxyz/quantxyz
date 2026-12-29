@@ -1,0 +1,44 @@
+# Venue data contract template
+# Synthetic example only. Replace every placeholder after selecting a licensed venue.
+
+schema_version: "1.0"
+dataset:
+  name: "synthetic-order-book-fixture"
+  synthetic_only: true
+  redistribution: "permitted-within-repository"
+  source_url: null
+  license: "synthetic"
+venue:
+  name: "synthetic"
+  instrument: "TEST-USD"
+  price_increment: 0.01
+  quantity_increment: 0.001
+  timezone: "UTC"
+  matching_model: "unknown"
+timestamps:
+  event_time_field: "event_time"
+  receive_time_field: null
+  timezone_required: true
+  ordering_key: "sequence"
+messages:
+  snapshot:
+    sequence_field: "sequence"
+    bid_levels_field: "bids"
+    ask_levels_field: "asks"
+  delta:
+    sequence_field: "sequence"
+    side_field: "side"
+    price_field: "price"
+    absolute_size_field: "size"
+    zero_size_deletes_level: true
+quality_policies:
+  sequence_gap: "skip_until_snapshot"
+  duplicate_sequence: "ignore"
+  stale_event_time: "ignore"
+  crossed_book: "raise"
+research_boundaries:
+  hidden_liquidity_modelled: false
+  queue_position_modelled: false
+  market_impact_estimated: false
+  live_trading_approved: false
+  note: "This manifest defines a synthetic contract, not a venue integration."
