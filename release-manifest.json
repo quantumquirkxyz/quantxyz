@@ -1,10 +1,15 @@
 {
-  "file_count": 181,
+  "file_count": 185,
   "files": [
     {
       "path": ".github/workflows/quality.yml",
       "sha256": "3ed357db1535670f31f5ea19facab3dc0ab6465ac97c49b169f1ca79c0e954ca",
       "size_bytes": 393
+    },
+    {
+      "path": ".github/workflows/reproducibility.yml",
+      "sha256": "6feadd752b53ac0ef10428a2c160425415398024f48d7d87a6628e9eeedc962a",
+      "size_bytes": 958
     },
     {
       "path": ".gitignore",
@@ -457,19 +462,29 @@
       "size_bytes": 385
     },
     {
+      "path": "research/releases/README.md",
+      "sha256": "fa3fda01828738d12a609a74f21d2882a3d3f300aad4e8a96f5b1cf2d334bff7",
+      "size_bytes": 1589
+    },
+    {
       "path": "research/risk-reports/README.md",
       "sha256": "617fcf7bbeb213bb0a2b356b1c1965c79cb2115f6b0b24d177aefe1d39c5c847",
       "size_bytes": 337
     },
     {
+      "path": "scripts/__init__.py",
+      "sha256": "090e5cf0ec9031359e4b13e7b6e5855209812f04743d24ee33f2dab0a3358879",
+      "size_bytes": 69
+    },
+    {
       "path": "scripts/build_release_manifest.py",
-      "sha256": "a56b537e1723d7ce6bce6f5baaddca9e77c82fc3955bae7fbcd921633d1c75e2",
-      "size_bytes": 5046
+      "sha256": "72eb414d180437849cf54a5705863a62a5917ec4d362ffd30301352af1bd1c4b",
+      "size_bytes": 5023
     },
     {
       "path": "scripts/reproduce_run.py",
-      "sha256": "a8f79e1b8d45a276fa850e49cf05b4d0ea8c5a7e98b37ccc2cc3579ae9595ee0",
-      "size_bytes": 2836
+      "sha256": "705e49e0078c08f100a16c60027b13450da1f3a84c45f3cb371bd493d5446f20",
+      "size_bytes": 2895
     },
     {
       "path": "src/quantxyz/__init__.py",
@@ -498,8 +513,8 @@
     },
     {
       "path": "src/quantxyz/backtesting/kill_switch.py",
-      "sha256": "804640d3f586ac89f98a542dad8b54f1dab9142c1e60a7e0f084c94ff27b3587",
-      "size_bytes": 1357
+      "sha256": "1fa2c1f4fd3903eee7bce8c993602fdf92a88a5bb56d832c37e09e906d8ca86a",
+      "size_bytes": 1388
     },
     {
       "path": "src/quantxyz/backtesting/ledger.py",
@@ -518,8 +533,8 @@
     },
     {
       "path": "src/quantxyz/backtesting/walk_forward.py",
-      "sha256": "708a41a604a540e51dc4d51069c9e1e4ff10dc3245c0a5916c24c825d0f94d5a",
-      "size_bytes": 2367
+      "sha256": "e26675826737ec0d640a1f8351cd4d546587224dd3dc8548340d8020458d87e4",
+      "size_bytes": 2528
     },
     {
       "path": "src/quantxyz/calibration/__init__.py",
@@ -823,8 +838,8 @@
     },
     {
       "path": "tests/test_event_backtesting.py",
-      "sha256": "307658bba45b9c3291f1b98f0e1f0957e41827bc35c1c10b6a4b8d390ce24017",
-      "size_bytes": 2263
+      "sha256": "2072176751cda35138f8b03d367ce131cb4622d36ae7c517997e055bad720110",
+      "size_bytes": 2305
     },
     {
       "path": "tests/test_forecasting_phase5.py",
@@ -887,6 +902,11 @@
       "size_bytes": 1498
     },
     {
+      "path": "tests/test_phase8_reproducibility.py",
+      "sha256": "70341d0159e5eb7913fa31a6c26cfc44b7ca58fc757e64023adf8d90bb50f3be",
+      "size_bytes": 1773
+    },
+    {
       "path": "tests/test_phase_interfaces.py",
       "sha256": "65c90ca327620f6c0ed46f12f713f848e2ef0961e73c5b02a7ab4a69ebbbdb7e",
       "size_bytes": 1191
@@ -898,8 +918,8 @@
     },
     {
       "path": "tests/test_portfolio_risk_engineering.py",
-      "sha256": "64f5fd6bcbaf1924947462ae040e0b3adab4f043355c496120932520c0093e3c",
-      "size_bytes": 3690
+      "sha256": "220db2d35c3d7901959870a66810ded8e59901ee4d0f231099890119544c6e54",
+      "size_bytes": 3713
     },
     {
       "path": "tests/test_stochastic_processes.py",
@@ -908,5 +928,5 @@
     }
   ],
   "schema": "quantxyz.release-manifest.v1",
-  "source_revision": "bb82cabc1dee29ab7eb0030de45963aaa08e69df"
+  "source_revision": "9bc655e6bd12ec83c05e09bf8d1ef57b4b4b62fe"
 }
