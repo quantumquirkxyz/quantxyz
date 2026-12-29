@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from typing import Literal, TypeAlias
 
 from .order_book import BookDelta, BookSnapshot, BookView, OrderBook
@@ -151,4 +151,4 @@ def replay(
 def utc_timestamp(seconds: int) -> datetime:
     """Return an explicit UTC timestamp for small synthetic fixtures."""
 
-    return datetime.fromtimestamp(seconds, tz=timezone.utc)
+    return datetime.fromtimestamp(seconds, tz=UTC)
