@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from collections.abc import Iterable, Iterator
+from collections.abc import Callable, Iterable, Iterator
 from dataclasses import dataclass
 
 
@@ -57,7 +57,7 @@ def collect_walk_forward_scores(
     *,
     train_size: int,
     test_size: int,
-    score,
+    score: Callable[[tuple[float, ...], tuple[float, ...]], float],
     step: int | None = None,
     expanding: bool = True,
 ) -> tuple[float, ...]:
@@ -74,5 +74,7 @@ def collect_walk_forward_scores(
         step=step,
         expanding=expanding,
     ):
-        scores.append(float(score(values[window.train_indices], values[window.test_indices])))
+        train = tuple(values[index] for index in window.train_indices)
+        test = tuple(values[index] for index in window.test_indices)
+        scores.append(float(score(train, test)))
     return tuple(scores)
