@@ -9,7 +9,7 @@ exercise, stochastic volatility, or discontinuous payoffs.
 
 from __future__ import annotations
 
-from math import exp, log, sqrt
+from math import exp, log
 
 import numpy as np
 
