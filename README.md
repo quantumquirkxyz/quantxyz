@@ -175,6 +175,19 @@ Before any paper-trading or live-trading proposal, the project requires licensed
 - Browse research templates: [research/README.md](research/README.md) and [papers/README.md](papers/README.md)
 - Review swarm governance: [governance/README.md](governance/README.md)
 
+
+## Learning interface
+
+The canonical learner-facing curriculum is now organized by conceptual lecture tracks rather than implementation phases:
+
+- [Lecture Notes](lectures/README.md)
+- [Learning graph](lectures/learning-graph.yaml)
+- [Lecture harness](governance/lecture-harness.yaml)
+- [Notebook collection](notebooks/README.md)
+- [Mathematical derivations](papers/latex/README.md)
+
+The legacy [phase roadmap](curriculum/roadmap.md) remains the dependency and project-governance map. Lecture notes explain the theory; notebooks perform the calculations and visualizations; research protocols define what can count as evidence.
+
 ## License
 
 MIT.
