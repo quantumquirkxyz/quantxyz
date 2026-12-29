@@ -23,6 +23,7 @@ dev = [
   "ruff>=0.6",
   "mypy>=1.10",
   "scipy-stubs>=1.14",
+  "pandas-stubs>=2.2",
 ]
 notebooks = [
   "jupyterlab>=4",
