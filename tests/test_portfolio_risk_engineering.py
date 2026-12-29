@@ -51,7 +51,10 @@ def test_factor_exposure_recovers_synthetic_coefficients() -> None:
     assert exposures.shape == (2, 3)
     assert np.allclose(exposures[0], [0.5, 2.0, -1.0])
     assert np.allclose(exposures[1], [-0.25, 0.5, 3.0])
-    assert np.allclose(portfolio_factor_exposure(np.array([0.25, 0.75]), exposures), exposures.T @ np.array([0.25, 0.75]))
+    assert np.allclose(
+        portfolio_factor_exposure(np.array([0.25, 0.75]), exposures),
+        exposures.T @ np.array([0.25, 0.75]),
+    )
 
 
 def test_factor_attribution_sums_to_factor_variance() -> None:
@@ -91,6 +94,6 @@ def test_capacity_and_stress_reports_are_reproducible() -> None:
         np.array([[-0.10, 0.00], [0.02, -0.20]]),
         portfolio_value=1_000.0,
     )
-    assert stress["worst_loss"] == pytest.approx(80.0)
+    assert stress["worst_loss"] == pytest.approx(68.0)
     assert stress["worst_scenario_index"] == pytest.approx(1.0)
     assert stress["losses"] == pytest.approx([60.0, 68.0])
