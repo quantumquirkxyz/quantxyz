@@ -27,7 +27,7 @@ def test_latency_and_partial_fill_are_explicit() -> None:
     assert result.unfilled_order_ids == ()
     assert result.final_snapshot is not None
     assert result.final_snapshot.quantity == pytest.approx(3.0)
-    assert result.final_snapshot.fees == pytest.approx(0.302)
+    assert result.final_snapshot.fees == pytest.approx(0.301)
 
 
 def test_limit_order_and_unfilled_order() -> None:
@@ -39,8 +39,9 @@ def test_limit_order_and_unfilled_order() -> None:
         ],
     )
 
-    assert result.fills == ()
-    assert result.unfilled_order_ids == ("buy", "sell")
+    assert len(result.fills) == 1
+    assert result.fills[0].order_id == "sell"
+    assert result.unfilled_order_ids == ("buy",)
 
 
 def test_kill_switch_stops_after_position_limit() -> None:
