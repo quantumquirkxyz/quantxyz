@@ -35,6 +35,7 @@ packages = ["src/quantxyz"]
 
 [tool.ruff]
 line-length = 100
+exclude = ["notebooks"]
 target-version = "py311"
 
 [tool.pytest.ini_options]
