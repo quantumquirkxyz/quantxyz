@@ -5,10 +5,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-NOTEBOOKS = (
-    ROOT / "notebooks" / "phase-01" / "01-numerical-foundations.ipynb",
-    ROOT / "notebooks" / "phase-02" / "01-stochastic-computation.ipynb",
-)
+NOTEBOOKS = tuple(sorted((ROOT / "notebooks").glob("phase-*/*.ipynb")))
 REQUIRED_MARKERS = ("objective", "limitations", "seed", "synthetic")
 FORBIDDEN_IMPORTS = {"requests", "urllib", "httpx", "yfinance", "ccxt"}
 
