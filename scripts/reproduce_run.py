@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Run a declared command inside a fresh local virtual environment.
 
 This is a reproducibility helper, not a deployment tool.  It installs the
