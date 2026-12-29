@@ -30,7 +30,6 @@ __all__ = [
     "order_book_imbalance",
     "relative_spread",
     "replay",
-    "relative_spread",
     "signed_trade_value",
     "spread",
     "utc_timestamp",
