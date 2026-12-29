@@ -1,0 +1,16 @@
+\documentclass{article}
+\usepackage{amsmath}
+\title{Research Engineering and Reproducibility}
+\author{Quantitative Finance Research Lab}
+\begin{document}
+\maketitle
+\section{Deterministic provenance}
+Let a dataset manifest contain byte strings $b_1,b_2$ and a canonical separator
+$s$. A reproducible digest is $h=\operatorname{SHA256}(b_1\mathbin{\|}s\mathbin{\|}b_2)$,
+where $\mathbin{\|}$ denotes concatenation. Re-running the same manifest
+produces the same $h$; changing either byte string changes the input to the
+hash and therefore invalidates the previous provenance claim.
+\section*{References}
+Peng, R. D. (2011). Reproducible research in computational science.
+\emph{Science}, 334(6060), 1226--1227.
+\end{document}

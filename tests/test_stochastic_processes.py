@@ -71,8 +71,8 @@ def test_geometric_brownian_moment_sanity() -> None:
 
     terminal = paths[-1]
     expected_mean = initial_value * np.exp(drift * horizon)
-    expected_variance = initial_value**2 * np.exp(2.0 * drift * horizon) * (
-        np.exp(volatility**2 * horizon) - 1.0
+    expected_variance = (
+        initial_value**2 * np.exp(2.0 * drift * horizon) * (np.exp(volatility**2 * horizon) - 1.0)
     )
 
     assert np.mean(terminal) == pytest.approx(expected_mean, rel=0.015)
@@ -84,8 +84,14 @@ def test_geometric_brownian_moment_sanity() -> None:
     [
         (brownian_motion, {"n_steps": 0, "horizon": 1.0}),
         (brownian_motion, {"n_steps": 4, "horizon": 0.0}),
-        (geometric_brownian_motion, {"initial_value": 0.0, "drift": 0.0, "volatility": 0.1, "n_steps": 4, "horizon": 1.0}),
-        (geometric_brownian_motion, {"initial_value": 1.0, "drift": 0.0, "volatility": -0.1, "n_steps": 4, "horizon": 1.0}),
+        (
+            geometric_brownian_motion,
+            {"initial_value": 0.0, "drift": 0.0, "volatility": 0.1, "n_steps": 4, "horizon": 1.0},
+        ),
+        (
+            geometric_brownian_motion,
+            {"initial_value": 1.0, "drift": 0.0, "volatility": -0.1, "n_steps": 4, "horizon": 1.0},
+        ),
     ],
 )
 def test_invalid_process_parameters_are_rejected(function, kwargs) -> None:

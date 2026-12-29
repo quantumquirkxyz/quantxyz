@@ -1,42 +1,72 @@
-"""Validate deterministic offline notebook conventions using only the standard library."""
+"""Validate and, optionally, execute repository notebooks.
+
+The default mode is a strict structural audit. ``--execute`` performs a real
+headless execution in memory and never writes results back to the repository.
+"""
+
 from __future__ import annotations
 
+import argparse
 import ast
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-NOTEBOOKS = tuple(sorted((ROOT / "notebooks").glob("phase-*/*.ipynb")))
-REQUIRED_MARKERS = ("objective", "limitations", "seed", "synthetic")
 FORBIDDEN_IMPORTS = {"requests", "urllib", "httpx", "yfinance", "ccxt"}
+REQUIRED_MARKERS = ("objective", "limitations", "seed", "synthetic")
+
+
+def notebook_paths() -> tuple[Path, ...]:
+    paths = set(ROOT.glob("lectures/**/*.ipynb")) | set(ROOT.glob("notebooks/**/*.ipynb"))
+    return tuple(sorted(p for p in paths if ".ipynb_checkpoints" not in p.parts))
+
 
 def source(cell: dict[str, object]) -> str:
     value = cell.get("source", [])
     return "".join(value) if isinstance(value, list) else str(value)
 
-def validate_notebook(path: Path) -> list[str]:
-    document = json.loads(path.read_text(encoding="utf-8"))
+
+def _has_latex(text: str) -> bool:
+    return any(token in text for token in ("$$", "\\(", "\\[")) or bool(
+        re.search(r"(?<!\$)\$(?!\$)", text)
+    )
+
+
+def validate_notebook(path: Path, *, require_executed: bool = True) -> list[str]:
     errors: list[str] = []
+    try:
+        document = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        return [f"cannot read notebook JSON: {exc}"]
     if document.get("nbformat") != 4:
         errors.append("nbformat must be 4")
     cells = document.get("cells", [])
-    if not cells or cells[0].get("cell_type") != "markdown":
+    if not isinstance(cells, list) or not cells:
+        return errors + ["notebook must contain a non-empty cells list"]
+    if cells[0].get("cell_type") != "markdown":
         errors.append("first cell must be markdown")
-    text = "\n".join(source(cell) for cell in cells)
+    text = "\n".join(source(cell) for cell in cells if isinstance(cell, dict))
+    lowered = text.lower()
     for marker in REQUIRED_MARKERS:
-        if marker not in text.lower():
+        if marker not in lowered:
             errors.append(f"missing required marker: {marker}")
+    markdown = "\n".join(source(cell) for cell in cells if cell.get("cell_type") == "markdown")
+    if not _has_latex(markdown):
+        errors.append("notebook Markdown must contain delimited LaTeX math")
     code_cells = [cell for cell in cells if cell.get("cell_type") == "code"]
     if not code_cells:
         errors.append("notebook must contain code cells")
+    execution_counts: list[int] = []
     for index, cell in enumerate(code_cells, start=1):
+        cell_source = source(cell)
         try:
-            tree = ast.parse(source(cell))
+            tree = ast.parse(cell_source)
         except SyntaxError as exc:
             errors.append(f"code cell {index} is invalid Python: {exc}")
             continue
         for node in ast.walk(tree):
-            names = set()
+            names: set[str] = set()
             if isinstance(node, ast.Import):
                 names = {alias.name.split(".")[0] for alias in node.names}
             elif isinstance(node, ast.ImportFrom) and node.module:
@@ -44,14 +74,62 @@ def validate_notebook(path: Path) -> list[str]:
             forbidden = names & FORBIDDEN_IMPORTS
             if forbidden:
                 errors.append(f"code cell {index} imports forbidden modules: {sorted(forbidden)}")
-    if "quantxyz." not in text:
+        if re.search(r";\s*\S", cell_source):
+            errors.append(f"code cell {index} uses semicolon-packed statements")
+        count = cell.get("execution_count")
+        if require_executed and count is None:
+            errors.append(f"code cell {index} has no execution_count; notebook is unexecuted")
+        elif count is not None:
+            if not isinstance(count, int) or isinstance(count, bool) or count < 1:
+                errors.append(f"code cell {index} has invalid execution_count: {count!r}")
+            else:
+                execution_counts.append(count)
+        outputs = cell.get("outputs", [])
+        if not isinstance(outputs, list):
+            errors.append(f"code cell {index} outputs must be a list")
+    if len(execution_counts) != len(set(execution_counts)):
+        errors.append("executed code cells contain duplicate execution_count values")
+    if "quantxyz." not in text and "from quantxyz" not in text and "import quantxyz" not in text:
         errors.append("notebook must exercise quantxyz package APIs")
     return errors
 
-def main() -> int:
-    failures = {}
-    for notebook in NOTEBOOKS:
-        errors = validate_notebook(notebook)
+
+def execute_notebook(path: Path) -> str | None:
+    """Run one notebook with nbclient, returning a diagnostic on failure."""
+    try:
+        import nbformat  # type: ignore[import-not-found]
+        from nbclient import NotebookClient  # type: ignore[import-not-found]
+    except ImportError as exc:
+        return f"execution unavailable: missing notebook execution dependency ({exc})"
+    try:
+        document = nbformat.read(path, as_version=4)
+        NotebookClient(document, timeout=120, kernel_name="python3", allow_errors=False).execute(
+            cwd=str(ROOT)
+        )
+    except Exception as exc:  # noqa: BLE001  # backend errors vary by environment
+        return f"headless execution failed: {type(exc).__name__}: {exc}"
+    return None
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--execute", action="store_true", help="also execute every notebook headlessly"
+    )
+    parser.add_argument(
+        "--allow-unexecuted",
+        action="store_true",
+        help="audit source without requiring saved execution counts",
+    )
+    args = parser.parse_args(argv)
+    failures: dict[str, list[str]] = {}
+    paths = notebook_paths()
+    for notebook in paths:
+        errors = validate_notebook(notebook, require_executed=not args.allow_unexecuted)
+        if args.execute:
+            runtime_error = execute_notebook(notebook)
+            if runtime_error:
+                errors.append(runtime_error)
         if errors:
             failures[str(notebook.relative_to(ROOT))] = errors
     if failures:
@@ -60,8 +138,10 @@ def main() -> int:
             for error in errors:
                 print("  - " + error)
         return 1
-    print(f"validated {len(NOTEBOOKS)} deterministic offline notebooks")
+    mode = " and headless execution" if args.execute else ""
+    print(f"validated {len(paths)} notebooks{mode}")
     return 0
+
 
 if __name__ == "__main__":
     raise SystemExit(main())

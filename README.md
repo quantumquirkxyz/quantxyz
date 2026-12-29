@@ -15,7 +15,7 @@ It is designed for learning and research—not for unattended live trading. Ever
 
 - [What this repository provides](#what-this-repository-provides)
 - [Research workflow](#research-workflow)
-- [Eight-phase curriculum](#eight-phase-curriculum)
+- [Conceptual curriculum](#conceptual-curriculum)
 - [Repository map](#repository-map)
 - [Current capabilities](#current-capabilities)
 - [Quick start](#quick-start)
@@ -55,35 +55,40 @@ A serious result must connect:
 
 A backtest is an experiment. It is not, by itself, proof of a live trading edge.
 
-## Eight-phase curriculum
+## Conceptual curriculum
 
-| Phase | Capability | Primary output |
-|---:|---|---|
-| **1** | Mathematics, probability, statistics, and numerics | Tested primitives and numerical-error study |
-| **2** | Stochastic processes and computational finance | SDE simulation, discretization, pricing, and calibration diagnostics |
-| **3** | Markets and microstructure | Event-time data contracts, book reconstruction, and cost analysis |
-| **4** | Derivatives and asset pricing | Pricing, Greeks, curves, volatility, and hedging study |
-| **5** | Econometrics, time series, and ML | Leakage-safe forecasting experiment |
-| **6** | Risk and portfolio construction | Constrained portfolio and stress report |
-| **7** | Backtesting, execution, crypto, and DeFi | Cost-aware walk-forward research system |
-| **8** | Production and publication | Reproducible monitored artifact and citable report |
+The learner-facing curriculum is a dependency graph of conceptual lecture
+tracks, not a sequence of artificial phase folders:
 
-Start with the [canonical roadmap](docs/quant-finance-roadmap.md), then use the [implementation plan](docs/implementation-plan.md) and [phase completion matrix](docs/phase-completion-matrix.md) to track evidence.
+- [Lecture Notes](lectures/README.md) — theory, derivations, diagrams, and references
+- [Learning graph](lectures/learning-graph.yaml) — prerequisites and mastery outputs
+- [Notebook collection](notebooks/README.md) — calculations, assertions, and visualizations
+- [Domain readiness matrix](docs/domain-readiness-matrix.md) — implementation evidence and gaps
+- [Legacy phase migration map](docs/migration/legacy-phase-map.md) — historical traceability only
+
+The [canonical roadmap](docs/quant-finance-roadmap.md) and [implementation
+plan](docs/implementation-plan.md) remain useful governance references. New
+learning material should follow the conceptual track names defined in the
+learning graph.
 
 ## Repository map
 
 ```text
 quantxyz/
-├── curriculum/       Learning path and phase entry points
-├── docs/             Architecture, lessons, resources, and operating procedures
-├── src/quantxyz/    Reusable Python package
+├── .github/workflows/ CI and reproducibility workflows
+├── curriculum/       Legacy roadmap and project-governance entry points
+├── docs/             Architecture, migration, resources, and procedures
+├── lectures/         Canonical conceptual theory and practical notebooks
+├── src/quantxyz/     Reusable Python package
 ├── tests/            Numerical, statistical, and contract validation
 ├── projects/         Bounded end-to-end research projects
 ├── research/         Questions, protocols, reports, backtests, and model cards
 ├── papers/           Paper templates and publication artifacts
 ├── data/             Data contracts and provenance rules
 ├── governance/       Swarm policy, work items, and decision records
-├── notebooks/        Notebook conventions and teaching entry points
+├── notebooks/        Notebook conventions and legacy compatibility index
+├── scripts/          Reproducibility and release helpers
+├── tools/            Structural and artifact validators
 └── configs/          Reproducible research configurations
 ```
 
@@ -91,7 +96,7 @@ Raw datasets, credentials, private keys, and generated research outputs do not b
 
 ## Current capabilities
 
-The branch currently contains tested vertical slices across all eight phases:
+The branch currently contains tested vertical slices across the conceptual tracks:
 
 - numerical foundations, Monte Carlo, constrained optimization, estimators, and bootstrap;
 - Brownian motion, geometric Brownian motion, Euler–Maruyama, and Milstein simulation;
@@ -103,7 +108,10 @@ The branch currently contains tested vertical slices across all eight phases:
 - crypto/DeFi protocol-risk metadata;
 - reproducibility identifiers, environment snapshots, and monitoring alerts.
 
-Educational lessons are available under [docs/education](docs/education). The [resource catalogue](docs/resources/quant-finance-resources.md) maps books, courses, official documentation, and research papers to the phases.
+Educational lessons are available under [Lecture Notes](lectures/README.md),
+with supporting material under [docs/education](docs/education). The [resource
+catalogue](docs/resources/quant-finance-resources.md) maps books, courses,
+official documentation, and research papers to conceptual topics.
 
 ## Quick start
 
@@ -116,7 +124,7 @@ python -m pip install -e ".[dev]"
 make quality
 ```
 
-Run the deterministic Phase 1 demonstration:
+Run the deterministic foundations demonstration:
 
 ```bash
 python projects/phase-01-foundations/notebooks/monte_carlo_convergence.py
@@ -171,7 +179,7 @@ Before any paper-trading or live-trading proposal, the project requires licensed
 - Learn the foundations: [curriculum/README.md](curriculum/README.md)
 - Read the operating design: [docs/architecture.md](docs/architecture.md)
 - Inspect the study protocol matrix: [research/protocols/phase-study-matrix.md](research/protocols/phase-study-matrix.md)
-- Start the Phase 1 project: [projects/phase-01-foundations](projects/phase-01-foundations/README.md)
+- Start with the foundations track: [lectures/01-mathematical-foundations](lectures/01-mathematical-foundations/README.md)
 - Browse research templates: [research/README.md](research/README.md) and [papers/README.md](papers/README.md)
 - Review swarm governance: [governance/README.md](governance/README.md)
 

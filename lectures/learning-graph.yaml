@@ -3,35 +3,75 @@ canonical_root: lectures
 tracks:
   - id: T01
     path: 01-mathematical-foundations
+    title: Mathematical Foundations
     prerequisites: []
+    core_concepts: [linear_algebra, multivariable_calculus, real_analysis, convexity, conditioning]
+    outputs: [conditioning_analysis, convex_optimization_experiment]
+    verification_tests: [lecture_validator, notebook_validator, linear_algebra_tests]
+    mastery_criteria: "Derive and verify a conditioning-sensitive linear model and explain each matrix operation."
     legacy_phases: [P1]
   - id: T02
     path: 02-probability-statistics
+    title: Probability and Statistics
     prerequisites: [T01]
+    core_concepts: [random_variables, expectation, covariance, inference, bootstrap]
+    outputs: [sampling_distribution_report, uncertainty_interval]
+    verification_tests: [lecture_validator, notebook_validator, statistics_tests]
+    mastery_criteria: "Compute expectation, covariance, and a bootstrap interval while stating the sampling assumptions."
     legacy_phases: [P1, P5, P6]
   - id: T03
     path: 03-stochastic-computation
+    title: Stochastic Calculus and Numerics
     prerequisites: [T01, T02]
+    core_concepts: [brownian_motion, ito_calculus, sdes, euler_maruyama, milstein, monte_carlo]
+    outputs: [sde_discretization_comparison, convergence_diagnostic]
+    verification_tests: [lecture_validator, notebook_validator, stochastic_tests]
+    mastery_criteria: "Implement and diagnose an SDE discretization without confusing a numerical approximation with the exact process."
     legacy_phases: [P2]
   - id: T04
     path: 04-markets-microstructure
+    title: Market Structure and Microstructure
     prerequisites: [T01, T02]
+    core_concepts: [order_books, spread, imbalance, microprice, liquidity, impact]
+    outputs: [order_book_replay, execution_cost_report]
+    verification_tests: [lecture_validator, notebook_validator, microstructure_tests]
+    mastery_criteria: "Reconstruct a deterministic book state and quantify spread, imbalance, and execution cost."
     legacy_phases: [P3]
   - id: T05
     path: 05-derivatives-asset-pricing
+    title: Derivatives and Asset Pricing
     prerequisites: [T02, T03, T04]
+    core_concepts: [no_arbitrage, risk_neutral_pricing, black_scholes, greeks, implied_volatility]
+    outputs: [pricing_report, parity_check, sensitivity_report]
+    verification_tests: [lecture_validator, notebook_validator, pricing_tests]
+    mastery_criteria: "Derive, calculate, and cross-check a vanilla option price and its sensitivities under stated assumptions."
     legacy_phases: [P4]
   - id: T06
     path: 06-econometrics-machine-learning
+    title: Econometrics and Machine Learning
     prerequisites: [T02, T04]
+    core_concepts: [stationarity, leakage, forecasting, covariance_estimation, walk_forward_validation]
+    outputs: [baseline_forecast, leakage_audit, evaluation_report]
+    verification_tests: [lecture_validator, notebook_validator, forecasting_tests]
+    mastery_criteria: "Build a leakage-safe baseline and distinguish predictive evaluation from causal inference."
     legacy_phases: [P5]
   - id: T07
     path: 07-risk-portfolios-execution-digital-assets
+    title: Portfolio Risk, Execution, and Digital Assets
     prerequisites: [T04, T05, T06]
+    core_concepts: [portfolio_optimization, var, cvar, drawdown, transaction_costs, on_chain_provenance]
+    outputs: [risk_report, costed_backtest, provenance_manifest]
+    verification_tests: [lecture_validator, notebook_validator, risk_tests]
+    mastery_criteria: "Produce a risk report and cost-aware backtest while documenting data provenance and limitations."
     legacy_phases: [P6, P7]
   - id: T08
     path: 08-research-engineering-publication
+    title: Research Engineering and Reproducibility
     prerequisites: [T01, T02, T03, T04, T05, T06, T07]
+    core_concepts: [research_protocols, estimands, provenance, reproducibility, model_cards, publication]
+    outputs: [reproduction_bundle, model_card, publication_draft]
+    verification_tests: [lecture_validator, notebook_validator, reproducibility_tests]
+    mastery_criteria: "Reproduce an independent result from a pinned protocol and report failures without changing the estimand post hoc."
     legacy_phases: [P8]
 contracts:
   theory_note:

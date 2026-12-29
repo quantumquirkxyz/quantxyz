@@ -16,9 +16,7 @@ def test_finite_difference_call_matches_black_scholes_reference() -> None:
 
 
 def test_finite_difference_put_call_inputs_and_expiry() -> None:
-    put = finite_difference_black_scholes_price(
-        100.0, 110.0, 0.0, 0.05, 0.2, option="put"
-    )
+    put = finite_difference_black_scholes_price(100.0, 110.0, 0.0, 0.05, 0.2, option="put")
     assert put == pytest.approx(10.0)
     with pytest.raises(ValueError, match="option"):
         finite_difference_black_scholes_price(100.0, 100.0, 1.0, 0.05, 0.2, option="digital")

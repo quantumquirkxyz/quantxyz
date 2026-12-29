@@ -1,4 +1,8 @@
-# Quant Finance Phase Completion Matrix
+# Legacy phase completion matrix
+
+This file is retained for historical references. The current learner-facing
+status is maintained in the [domain readiness matrix](domain-readiness-matrix.md)
+and the [legacy phase migration map](migration/legacy-phase-map.md).
 
 This matrix distinguishes implemented vertical slices from fully completed phases. A phase is not complete until code, educational artifacts, research evidence, independent reproduction, and its promotion gate all exist.
 

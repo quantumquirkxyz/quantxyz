@@ -51,5 +51,10 @@ def test_crypto_metadata_and_monitoring_are_descriptive() -> None:
 
 
 def test_run_id_is_stable_for_same_lineage() -> None:
-    arguments = {"git_commit": "abc", "configuration": {"alpha": 1}, "data_manifest": "m", "seed": 42}
+    arguments = {
+        "git_commit": "abc",
+        "configuration": {"alpha": 1},
+        "data_manifest": "m",
+        "seed": 42,
+    }
     assert build_run_id(**arguments) == build_run_id(**arguments)

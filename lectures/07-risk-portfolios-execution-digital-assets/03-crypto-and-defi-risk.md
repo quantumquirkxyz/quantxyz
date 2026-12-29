@@ -1,5 +1,11 @@
 # Crypto and DeFi risk
 
+## Assumptions
+
+Reserves, prices, and fees are synthetic inputs, and the displayed
+constant-product rule is assumed to be operative for each illustrative step.
+Oracle, custody, smart-contract, governance, and network risks are separate.
+
 ## 1. Risk taxonomy
 
 Digital-asset research must distinguish at least:

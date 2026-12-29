@@ -5,7 +5,9 @@ from __future__ import annotations
 import numpy as np
 
 
-def _validate(spot: float, drift: float, volatility: float, maturity: float, steps: int, paths: int) -> None:
+def _validate(
+    spot: float, drift: float, volatility: float, maturity: float, steps: int, paths: int
+) -> None:
     if spot <= 0 or volatility < 0 or maturity <= 0 or steps <= 0 or paths <= 0:
         raise ValueError("invalid geometric Brownian motion parameters")
 

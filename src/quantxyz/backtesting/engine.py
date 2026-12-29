@@ -83,7 +83,9 @@ class EventBacktestEngine:
                 if stop_reason is not None:
                     break
 
-        unfilled = tuple(sorted(order_id for order_id, quantity in remaining.items() if quantity > 0))
+        unfilled = tuple(
+            sorted(order_id for order_id, quantity in remaining.items() if quantity > 0)
+        )
         return EventBacktestResult(
             fills=tuple(fills),
             snapshots=tuple(snapshots),

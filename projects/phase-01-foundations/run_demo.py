@@ -42,7 +42,12 @@ def monte_carlo_demo(*, seed: int = SEED) -> dict[str, Any]:
                 "standard_error": standard_error,
             }
         )
-    return {"seed": seed, "target": "E[X^2], X ~ N(0, 1)", "reference": reference, "runs": estimates}
+    return {
+        "seed": seed,
+        "target": "E[X^2], X ~ N(0, 1)",
+        "reference": reference,
+        "runs": estimates,
+    }
 
 
 def bootstrap_demo(*, seed: int = SEED) -> dict[str, Any]:

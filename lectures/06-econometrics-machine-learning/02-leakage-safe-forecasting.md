@@ -1,5 +1,11 @@
 # Leakage-safe forecasting
 
+## Assumptions
+
+Observations are ordered in time, features available at time $t$ exclude future
+observations, and evaluation is chronological. Synthetic data demonstrate the
+information boundary rather than estimate a live trading edge.
+
 ## 1. The information boundary
 
 For each sample, store:

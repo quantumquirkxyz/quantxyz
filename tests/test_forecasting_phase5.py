@@ -71,6 +71,4 @@ def test_chronological_evaluation_does_not_fit_on_test_data() -> None:
 def test_chronological_evaluation_rejects_unsorted_timestamps() -> None:
     timestamps = pd.date_range("2024-01-01", periods=4, freq="h", tz="UTC")
     with pytest.raises(ValueError, match="sorted"):
-        chronological_evaluate(
-            LastValueBaseline(), None, [1.0, 2.0, 3.0, 4.0], timestamps[::-1]
-        )
+        chronological_evaluate(LastValueBaseline(), None, [1.0, 2.0, 3.0, 4.0], timestamps[::-1])

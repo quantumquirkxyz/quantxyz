@@ -1,0 +1,16 @@
+\documentclass{article}
+\usepackage{amsmath}
+\title{Econometrics and Machine Learning}
+\author{Quantitative Finance Research Lab}
+\begin{document}
+\maketitle
+\section{Leakage-safe evaluation}
+For observations $y_1,\ldots,y_n$, a chronological split places the first
+$\lfloor0.8n\rfloor$ observations in training and the remainder in testing.
+With $n=10$, training contains indices $1$ through $8$ and testing contains
+$9$ and $10$. If predictions are $(1.2,0.8)$ and outcomes are $(1.0,1.0)$,
+the squared errors are $0.04$ and $0.04$, so
+$\operatorname{MSE}=(0.04+0.04)/2=0.04$ and $\operatorname{RMSE}=0.2$.
+\section*{References}
+Hastie, T., Tibshirani, R., and Friedman, J. (2009). \emph{The Elements of Statistical Learning}. Springer.
+\end{document}

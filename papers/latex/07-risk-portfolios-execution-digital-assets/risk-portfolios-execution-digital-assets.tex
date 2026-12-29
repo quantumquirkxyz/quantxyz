@@ -1,0 +1,16 @@
+\documentclass{article}
+\usepackage{amsmath}
+\title{Portfolio Risk, Execution, and Digital Assets}
+\author{Quantitative Finance Research Lab}
+\begin{document}
+\maketitle
+\section{Two-asset variance}
+For weights $w=(0.6,0.4)^\top$, volatilities $0.2$ and $0.3$, and correlation
+$\rho=0.25$, the covariance matrix is
+$\Sigma=\begin{pmatrix}0.04&0.015\\0.015&0.09\end{pmatrix}$.
+First $\Sigma w=(0.03,0.045)^\top$; therefore
+$\sigma_p^2=w^\top\Sigma w=0.6(0.03)+0.4(0.045)=0.036$ and
+$\sigma_p=\sqrt{0.036}\approx0.189737$.
+\section*{References}
+Jorion, P. (2007). \emph{Value at Risk}. McGraw-Hill.
+\end{document}

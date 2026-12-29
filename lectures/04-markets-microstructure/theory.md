@@ -1,5 +1,11 @@
 # Markets and Market Microstructure — Theory Notes
 
+## Assumptions
+
+The examples use a deterministic finite limit-order book with price-time
+ordering, non-negative displayed quantities, no hidden liquidity, and no
+latency or cancellation race. They are mechanics exercises, not venue claims.
+
 ## Learning objectives
 
 By the end, you should be able to define a limit-order book, calculate spread and imbalance, consume depth to compute VWAP, and explain why sequence gaps invalidate silent replay.

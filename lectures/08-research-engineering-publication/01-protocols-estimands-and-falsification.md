@@ -1,5 +1,11 @@
 # Protocols, estimands, and falsification
 
+## Assumptions
+
+The protocol is fixed before evaluation, the estimand is defined independently
+of the observed result, and synthetic examples are used when licensed data are
+not available. Reproducibility does not by itself establish truth.
+
 ## 1. Research question
 
 A research question must identify:

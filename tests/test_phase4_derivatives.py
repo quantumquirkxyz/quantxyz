@@ -28,7 +28,11 @@ def test_surface_diagnostics_accept_regular_grid() -> None:
         (0.5, 1.0), (90.0, 100.0, 110.0), ((0.22, 0.20, 0.22), (0.24, 0.22, 0.24))
     )
     diagnostics = diagnose_static_arbitrage(
-        surface, spot=100.0, rate=0.03, dividend_yield=0.0,
-        maturities=(0.5, 1.0), strikes=(90.0, 100.0, 110.0)
+        surface,
+        spot=100.0,
+        rate=0.03,
+        dividend_yield=0.0,
+        maturities=(0.5, 1.0),
+        strikes=(90.0, 100.0, 110.0),
     )
     assert all(item.passed for item in diagnostics)

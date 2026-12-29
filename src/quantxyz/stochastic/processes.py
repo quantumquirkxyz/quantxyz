@@ -25,9 +25,7 @@ def _validate_grid(n_steps: int, horizon: float, n_paths: int) -> None:
         raise TypeError("n_paths must be an integer")
 
 
-def _resolve_rng(
-    *, seed: int | None, rng: ArrayGenerator | None
-) -> ArrayGenerator:
+def _resolve_rng(*, seed: int | None, rng: ArrayGenerator | None) -> ArrayGenerator:
     if seed is not None and rng is not None:
         raise ValueError("provide either seed or rng, not both")
     if seed is not None and (isinstance(seed, bool) or not isinstance(seed, (int, np.integer))):

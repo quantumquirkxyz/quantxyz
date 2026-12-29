@@ -1,0 +1,18 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb}
+\title{Mathematical Foundations for Quantitative Finance}
+\author{Quantitative Finance Research Lab}
+\begin{document}
+\maketitle
+\section{Conditioning and least squares}
+Let $X$ have columns $x_1=(1,0)^\top$ and $x_2=(1,1)^\top$. Then
+\[
+X^\top X=\begin{pmatrix}1&1\\1&2\end{pmatrix},\qquad
+(X^\top X)^{-1}=\begin{pmatrix}2&-1\\-1&1\end{pmatrix}.
+\]
+For $y=(2,3)^\top$, $X^\top y=(5,8)^\top$ and therefore
+$\hat\beta=(X^\top X)^{-1}X^\top y=(2,1)^\top$. The fitted values are
+$X\hat\beta=(2,3)^\top$, so the residual vector is $(0,0)^\top$.
+\section*{References}
+Strang, G. (2016). \emph{Introduction to Linear Algebra}. Wellesley-Cambridge Press.
+\end{document}

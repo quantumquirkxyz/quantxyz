@@ -64,7 +64,9 @@ class PositionState:
             raise ValueError("mark_price must be positive")
         equity = self.cash + self.quantity * mark_price
         self._peak_equity = max(self._peak_equity, equity)
-        drawdown = 0.0 if self._peak_equity == 0 else (self._peak_equity - equity) / self._peak_equity
+        drawdown = (
+            0.0 if self._peak_equity == 0 else (self._peak_equity - equity) / self._peak_equity
+        )
         return PositionSnapshot(
             quantity=self.quantity,
             cash=self.cash,

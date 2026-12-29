@@ -3,7 +3,7 @@
 **Assessment date:** 2026-12-28  
 **Repository:** `quantumquirkxyz/quantxyz`  
 **Branch assessed:** `feat/quant-research-foundation`  
-**Reference documents:** [canonical roadmap](quant-finance-roadmap.md), [implementation plan](implementation-plan.md), [phase completion matrix](phase-completion-matrix.md), and [Google Drive inventory](resources/google-drive-inventory.md).
+**Reference documents:** [canonical roadmap](quant-finance-roadmap.md), [implementation plan](implementation-plan.md), [domain readiness matrix](domain-readiness-matrix.md), and [Google Drive inventory](resources/google-drive-inventory.md).
 
 ## Executive verdict
 

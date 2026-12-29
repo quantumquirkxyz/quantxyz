@@ -29,11 +29,15 @@ class GridVolatilitySurface:
     def __post_init__(self) -> None:
         if not self.maturities or not self.strikes:
             raise ValueError("maturities and strikes cannot be empty")
-        if tuple(sorted(self.maturities)) != self.maturities or any(t <= 0 for t in self.maturities):
+        if tuple(sorted(self.maturities)) != self.maturities or any(
+            t <= 0 for t in self.maturities
+        ):
             raise ValueError("maturities must be strictly positive and sorted")
         if tuple(sorted(self.strikes)) != self.strikes or any(k <= 0 for k in self.strikes):
             raise ValueError("strikes must be strictly positive and sorted")
-        if len(set(self.maturities)) != len(self.maturities) or len(set(self.strikes)) != len(self.strikes):
+        if len(set(self.maturities)) != len(self.maturities) or len(set(self.strikes)) != len(
+            self.strikes
+        ):
             raise ValueError("maturities and strikes must be unique")
         if len(self.values) != len(self.maturities) or any(
             len(row) != len(self.strikes) for row in self.values

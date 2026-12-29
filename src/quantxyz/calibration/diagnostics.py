@@ -8,6 +8,9 @@ from __future__ import annotations
 
 import numpy as np
 
+from quantxyz.pricing import implied_volatility
+from quantxyz.volatility_surfaces import GridVolatilitySurface
+
 
 def calibration_diagnostics(observed: np.ndarray, fitted: np.ndarray) -> dict[str, float]:
     """Return residual, absolute-error, and relative-error summaries.
@@ -18,7 +21,12 @@ def calibration_diagnostics(observed: np.ndarray, fitted: np.ndarray) -> dict[st
     """
     actual = np.asarray(observed, dtype=float)
     prediction = np.asarray(fitted, dtype=float)
-    if actual.ndim != 1 or prediction.ndim != 1 or actual.size != prediction.size or actual.size == 0:
+    if (
+        actual.ndim != 1
+        or prediction.ndim != 1
+        or actual.size != prediction.size
+        or actual.size == 0
+    ):
         raise ValueError("observed and fitted must be non-empty equal-length vectors")
     if not np.isfinite(actual).all() or not np.isfinite(prediction).all():
         raise ValueError("observed and fitted must contain only finite values")
@@ -34,3 +42,46 @@ def calibration_diagnostics(observed: np.ndarray, fitted: np.ndarray) -> dict[st
         "relative_mae": float(relative.mean()) if relative.size else float("nan"),
         "relative_observation_count": float(relative.size),
     }
+
+
+def calibrate_implied_volatility_grid(
+    observed_prices: tuple[tuple[float, ...], ...],
+    *,
+    spot: float,
+    maturities: tuple[float, ...],
+    strikes: tuple[float, ...],
+    rate: float,
+    option: str = "call",
+    dividend_yield: float = 0.0,
+    lower: float = 1e-8,
+    upper: float = 5.0,
+) -> GridVolatilitySurface:
+    """Invert a rectangular option-price grid without smoothing or extrapolation."""
+    if len(observed_prices) != len(maturities) or any(
+        len(row) != len(strikes) for row in observed_prices
+    ):
+        raise ValueError("observed_prices must match the maturity/strike grid")
+    values: list[tuple[float, ...]] = []
+    for maturity, row in zip(maturities, observed_prices):
+        calibrated: list[float] = []
+        for strike, market_price in zip(strikes, row):
+            try:
+                calibrated.append(
+                    implied_volatility(
+                        market_price,
+                        spot,
+                        strike,
+                        maturity,
+                        rate,
+                        option,
+                        dividend_yield,
+                        lower,
+                        upper,
+                    )
+                )
+            except (RuntimeError, ValueError) as exc:
+                raise ValueError(
+                    f"cannot calibrate quote at maturity={maturity}, strike={strike}: {exc}"
+                ) from exc
+        values.append(tuple(calibrated))
+    return GridVolatilitySurface(maturities, strikes, tuple(values))

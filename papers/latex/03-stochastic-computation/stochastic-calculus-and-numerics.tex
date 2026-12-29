@@ -1,0 +1,15 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb}
+\title{Stochastic Calculus and Numerical Methods}
+\author{Quantitative Finance Research Lab}
+\begin{document}
+\maketitle
+\section{Euler--Maruyama}
+For $dS_t=\mu S_t\,dt+\sigma S_t\,dW_t$, a step of length $\Delta t$ is
+$S_{n+1}=S_n+\mu S_n\Delta t+\sigma S_n\sqrt{\Delta t}Z_n$,
+where $Z_n\sim N(0,1)$. With $S_0=100$, $\mu=0.05$, $\sigma=0.2$,
+$\Delta t=0.25$, and $Z_0=1$, the drift is $1.25$, the diffusion is
+$0.2(100)(0.5)(1)=10$, and $S_1=100+1.25+10=111.25$.
+\section*{References}
+Glasserman, P. (2004). \emph{Monte Carlo Methods in Financial Engineering}. Springer.
+\end{document}

@@ -30,6 +30,13 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path("."))
     parser.add_argument("--manifest", type=Path, default=Path("release-manifest.json"))
+    parser.add_argument(
+        "--extra",
+        action="append",
+        default=[],
+        metavar="NAME",
+        help="optional pyproject extra to install; may be supplied more than once",
+    )
     parser.add_argument("--keep-environment", action="store_true")
     parser.add_argument("command", nargs=argparse.REMAINDER, help="command after --")
     args = parser.parse_args()
@@ -55,13 +62,26 @@ def main() -> int:
     try:
         venv.EnvBuilder(with_pip=True, clear=True).create(environment)
         python = _python_in(environment)
+        package = "."
+        if args.extra:
+            package = f".[{','.join(args.extra)}]"
         subprocess.run(
-            [str(python), "-m", "pip", "install", "--disable-pip-version-check", "-e", "."],
+            [
+                str(python),
+                "-m",
+                "pip",
+                "install",
+                "--disable-pip-version-check",
+                "-e",
+                package,
+            ],
             cwd=root,
             check=True,
         )
         environment_variables = os.environ.copy()
-        environment_variables["PATH"] = f"{python.parent}{os.pathsep}{environment_variables.get('PATH', '')}"
+        environment_variables["PATH"] = (
+            f"{python.parent}{os.pathsep}{environment_variables.get('PATH', '')}"
+        )
         result = subprocess.run(command, cwd=root, env=environment_variables, check=False)
         return result.returncode
     finally:

@@ -23,12 +23,8 @@ def implied_volatility(
         raise ValueError("market_price must be positive")
     if lower <= 0 or upper <= lower:
         raise ValueError("invalid volatility bracket")
-    low_value = black_scholes_price(
-        spot, strike, maturity, rate, lower, option, dividend_yield
-    )
-    high_value = black_scholes_price(
-        spot, strike, maturity, rate, upper, option, dividend_yield
-    )
+    low_value = black_scholes_price(spot, strike, maturity, rate, lower, option, dividend_yield)
+    high_value = black_scholes_price(spot, strike, maturity, rate, upper, option, dividend_yield)
     if not low_value <= market_price <= high_value:
         raise ValueError("market price is outside the supported volatility bracket")
 

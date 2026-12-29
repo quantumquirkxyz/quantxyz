@@ -50,7 +50,11 @@ class BookSnapshot:
 
     def __post_init__(self) -> None:
         _validate_time(self.event_time)
-        if isinstance(self.sequence, bool) or not isinstance(self.sequence, int) or self.sequence < 0:
+        if (
+            isinstance(self.sequence, bool)
+            or not isinstance(self.sequence, int)
+            or self.sequence < 0
+        ):
             raise ValueError("sequence must be a non-negative integer")
         if len({level.price for level in self.bids}) != len(self.bids):
             raise ValueError("snapshot contains duplicate bid prices")
@@ -89,7 +93,11 @@ class BookDelta:
 
     def __post_init__(self) -> None:
         _validate_time(self.event_time)
-        if isinstance(self.sequence, bool) or not isinstance(self.sequence, int) or self.sequence < 0:
+        if (
+            isinstance(self.sequence, bool)
+            or not isinstance(self.sequence, int)
+            or self.sequence < 0
+        ):
             raise ValueError("sequence must be a non-negative integer")
         _validate_level(self.side, self.price, self.size)
 

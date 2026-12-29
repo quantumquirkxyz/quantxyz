@@ -41,18 +41,22 @@ def finite_difference_black_scholes_price(
     if maturity == 0:
         return max(spot - strike, 0.0) if option == "call" else max(strike - spot, 0.0)
     if volatility == 0:
-        return black_scholes_price(
-            spot, strike, maturity, rate, volatility, option, dividend_yield
-        )
+        return black_scholes_price(spot, strike, maturity, rate, volatility, option, dividend_yield)
 
     lower = spot_min if spot_min is not None else min(spot / 5.0, strike / 5.0)
     upper = spot_max if spot_max is not None else max(5.0 * spot, 5.0 * strike)
-    if lower <= 0 or upper <= lower or not (lower < min(spot, strike) and max(spot, strike) < upper):
+    if (
+        lower <= 0
+        or upper <= lower
+        or not (lower < min(spot, strike) and max(spot, strike) < upper)
+    ):
         raise ValueError("the price domain must be positive and strictly contain spot and strike")
 
     log_grid = np.linspace(log(lower), log(upper), space_steps + 1)
     prices = np.exp(log_grid)
-    terminal = np.maximum(prices - strike, 0.0) if option == "call" else np.maximum(strike - prices, 0.0)
+    terminal = (
+        np.maximum(prices - strike, 0.0) if option == "call" else np.maximum(strike - prices, 0.0)
+    )
     dt = maturity / time_steps
     dx = float(log_grid[1] - log_grid[0])
     diffusion = 0.5 * volatility**2 / dx**2

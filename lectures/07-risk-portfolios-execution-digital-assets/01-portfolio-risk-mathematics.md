@@ -1,5 +1,11 @@
 # Portfolio risk mathematics
 
+## Assumptions
+
+Weights are known at the measurement time, returns share one measurement
+period, and the covariance matrix is symmetric and positive semidefinite. The
+examples are synthetic and omit estimation error unless stated otherwise.
+
 ## 1. Portfolio return
 
 Let (r_t\in\mathbb{R}^n) be the vector of asset returns and (w\in\mathbb{R}^n) the vector of portfolio weights. If weights are fractions of current equity, the portfolio return is

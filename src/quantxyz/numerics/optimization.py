@@ -36,9 +36,7 @@ def _project_simplex(values: np.ndarray) -> np.ndarray:
     """Project a vector onto the non-negative unit simplex."""
     sorted_values = np.sort(values)[::-1]
     cumulative = np.cumsum(sorted_values)
-    rho_candidates = np.nonzero(
-        sorted_values * np.arange(1, values.size + 1) > cumulative - 1.0
-    )[0]
+    rho_candidates = np.nonzero(sorted_values * np.arange(1, values.size + 1) > cumulative - 1.0)[0]
     if rho_candidates.size == 0:
         return np.full(values.size, 1.0 / values.size)
     rho = int(rho_candidates[-1])

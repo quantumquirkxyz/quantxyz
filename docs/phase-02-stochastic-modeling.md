@@ -20,9 +20,7 @@ Gaussian innovation assumption are explicit modeling choices.
 ```python
 from quantxyz.stochastic import brownian_motion, geometric_brownian_motion
 
-times, brownian_paths = brownian_motion(
-    n_steps=252, horizon=1.0, n_paths=100, seed=42
-)
+times, brownian_paths = brownian_motion(n_steps=252, horizon=1.0, n_paths=100, seed=42)
 times, gbm_paths = geometric_brownian_motion(
     initial_value=100.0,
     drift=0.05,

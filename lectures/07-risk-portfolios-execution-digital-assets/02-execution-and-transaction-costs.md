@@ -1,5 +1,10 @@
 # Execution and transaction costs
 
+## Assumptions
+
+Execution examples use deterministic fills and explicit fees. Slippage and
+latency are included only when stated; results do not imply venue performance.
+
 ## 1. Order lifecycle
 
 A research order passes through distinct timestamps:

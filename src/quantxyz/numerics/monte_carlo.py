@@ -30,6 +30,7 @@ def monte_carlo_expectation(
 
 def monte_carlo_pi(*, samples: int, seed: int) -> dict[str, float]:
     """Estimate pi by uniform sampling in the unit square."""
+
     def sampler(rng: np.random.Generator, size: int) -> np.ndarray:
         return rng.uniform(-1.0, 1.0, size=(size, 2))
 
@@ -37,9 +38,10 @@ def monte_carlo_pi(*, samples: int, seed: int) -> dict[str, float]:
         return (np.sum(points**2, axis=1) <= 1.0).astype(float)
 
     return monte_carlo_expectation(sampler, indicator, samples=samples, seed=seed) | {
-        "estimate": monte_carlo_expectation(
-            sampler, indicator, samples=samples, seed=seed
-        )["estimate"] * 4.0
+        "estimate": monte_carlo_expectation(sampler, indicator, samples=samples, seed=seed)[
+            "estimate"
+        ]
+        * 4.0
     }
 
 

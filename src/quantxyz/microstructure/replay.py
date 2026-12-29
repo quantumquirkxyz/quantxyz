@@ -91,7 +91,9 @@ def replay(
 
         if last_sequence is not None and event.sequence == last_sequence:
             duplicate_events += 1
-            observation = ReplayObservation(event.sequence, "duplicate", book.view(), "sequence repeated")
+            observation = ReplayObservation(
+                event.sequence, "duplicate", book.view(), "sequence repeated"
+            )
             observations.append(observation)
             if duplicate_policy == "raise":
                 raise ValueError(observation.detail)
@@ -118,7 +120,11 @@ def replay(
                 awaiting_snapshot = True
                 continue
 
-        view = book.apply_snapshot(event) if isinstance(event, BookSnapshot) else book.apply_delta(event)
+        view = (
+            book.apply_snapshot(event)
+            if isinstance(event, BookSnapshot)
+            else book.apply_delta(event)
+        )
         awaiting_snapshot = False
         accepted_events += 1
 

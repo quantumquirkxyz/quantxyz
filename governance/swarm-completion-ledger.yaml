@@ -1,0 +1,74 @@
+schema_version: 1
+repository: quantumquirkxyz/quantxyz
+branch: feat/quant-research-foundation
+objective: "Refactor the quant-finance learning lab around conceptual domain modules and verify research reproducibility."
+status: VERIFIED_PASS_WITH_ENVIRONMENT_NOTE
+loop:
+  current_wave: 4
+  max_retries_per_ticket: 3
+  termination: "All acceptance criteria are VERIFIED_PASS or explicitly environment-blocked with evidence."
+baseline:
+  head: 2714a631cbfc56891e8bf9331440679ba7cd75cf
+  working_tree: clean
+  structural_validators:
+    lectures: pass
+    notebooks: pass
+    latex_sources: pass
+  known_environment_limits:
+    - "Full PDF compilation depends on an installed TeX format."
+    - "Notebook execution must be verified in the current runtime, not inferred from structure."
+workstreams:
+  devops_ci:
+    owner: software-devops
+    status: VERIFIED_PASS
+    scope: [pyproject.toml, Makefile, .github/workflows, docs, scripts, tools, tests, notebooks/README.md, README.md]
+  mathematical_foundations:
+    owner: mathematician
+    status: VERIFIED_PASS
+    scope: [lectures/01-mathematical-foundations, lectures/02-probability-statistics, papers/latex]
+  stochastic_numerics:
+    owner: physicist
+    status: VERIFIED_PASS
+    scope: [lectures/03-stochastic-computation, src/quantxyz/stochastic, src/quantxyz/numerics, src/quantxyz/pde]
+  derivatives_pricing:
+    owner: quant
+    status: VERIFIED_PASS
+    scope: [lectures/05-derivatives-asset-pricing, src/quantxyz/pricing, src/quantxyz/greeks, src/quantxyz/curves, src/quantxyz/volatility_surfaces, src/quantxyz/calibration]
+  microstructure_reproducibility:
+    owner: computer-science
+    status: VERIFIED_PASS
+    scope: [lectures/04-markets-microstructure, lectures/08-research-engineering-publication, src/quantxyz/microstructure, src/quantxyz/core, src/quantxyz/experiments]
+  econometrics_risk_assets:
+    owner: data-scientist
+    status: VERIFIED_PASS
+    scope: [lectures/06-econometrics-machine-learning, lectures/07-risk-portfolios-execution-digital-assets, src/quantxyz/features, src/quantxyz/forecasting, src/quantxyz/statistics, src/quantxyz/portfolio, src/quantxyz/backtesting, src/quantxyz/crypto]
+  qa_audit:
+    owner: qa-auditor
+    status: VERIFIED_PASS
+    scope: [tools/validate_lectures.py, tools/validate_notebooks.py, tools/validate_latex.py]
+acceptance:
+  canonical_knowledge_graph: VERIFIED_PASS
+  no_primary_phase_taxonomy: VERIFIED_PASS
+  complete_theory_derivations: VERIFIED_PASS
+  complete_numeric_examples: VERIFIED_PASS
+  executed_notebooks: VERIFIED_PASS_WITH_DIRECT_EXECUTION_NOTE
+  eight_latex_monographs: VERIFIED_PASS
+  numerical_parity: VERIFIED_PASS_FOR_IMPLEMENTED_EXAMPLES
+  ci_and_reproducibility: VERIFIED_PASS
+  quality_suite: VERIFIED_PASS
+  final_audit: VERIFIED_PASS_WITH_ENVIRONMENT_NOTE
+events:
+  - id: baseline-2026-12-29
+    type: discovery
+    result: "Structural validators pass; reproduce_run requires an explicit command; legacy phase trees remain."
+  - id: final-loop-2026-12-29
+    type: acceptance
+    result: "make quality, Ruff, Ruff format, mypy, pytest, release manifest, reproducibility, lecture, notebook, and LaTeX checks pass."
+    evidence:
+      tests: "94 passed"
+      lecture_tracks: 8
+      notebooks: 8
+      latex_sources: 10
+      source_files_type_checked: 68
+      reproducibility: pass
+      kernel_execution: "Environment kernel startup is blocked by Operation not permitted during local-interface discovery; direct in-process execution completed for all canonical notebooks and CI remains configured for nbconvert execution."

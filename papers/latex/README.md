@@ -3,16 +3,22 @@
 This directory contains publication-oriented LaTeX notes aligned with the executable
 notebooks and research protocols.
 
-## Phase notes
+## Domain monographs
 
-| Phase | Scope | Source |
-|---|---|---|
-| Phase 1 | Monte Carlo CLT/error, bootstrap, and numerical conditioning | [phase-01](phase-01/phase-01-foundations.tex) |
-| Phase 2 | GBM Itô solution, Euler/Milstein, finite-difference Black--Scholes, and variance reduction | [phase-02](phase-02/phase-02-stochastic-computation.tex) |
+| Domain | Scope | Source |
+| --- | --- | --- |
+| Mathematical foundations | Linear algebra and conditioning | [source](01-mathematical-foundations/mathematical-foundations.tex) |
+| Probability and statistics | Expectation, variance, and inference foundations | [source](02-probability-statistics/probability-statistics.tex) |
+| Stochastic computation | Euler–Maruyama and numerical SDE calculation | [source](03-stochastic-computation/stochastic-calculus-and-numerics.tex) |
+| Market microstructure | Spread, midpoint, and queue imbalance | [source](04-markets-microstructure/market-structure-and-microstructure.tex) |
+| Derivatives and asset pricing | Black–Scholes, parity, and numerical valuation | [source](05-derivatives-asset-pricing/derivatives-asset-pricing.tex) |
+| Econometrics and machine learning | Chronological evaluation and RMSE | [source](06-econometrics-machine-learning/econometrics-and-machine-learning.tex) |
+| Portfolio risk and digital assets | Covariance and portfolio volatility | [source](07-risk-portfolios-execution-digital-assets/risk-portfolios-execution-digital-assets.tex) |
+| Research engineering | Deterministic provenance | [source](08-research-engineering-publication/research-engineering-and-reproducibility.tex) |
 
-Each phase directory includes its own build instructions. These notes contain derivations
+Legacy phase directories remain only as migration references. These notes contain derivations
 and assumptions, not fabricated numerical outputs. Generated results must be linked to
 their experiment configuration, seed, data provenance, and validation record.
 
 The LaTeX layer complements—not replaces—the tested Python implementation, notebooks,
-research protocols, and phase-gate evidence.
+research protocols, and domain readiness evidence.

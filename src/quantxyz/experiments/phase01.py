@@ -93,18 +93,26 @@ def _bootstrap(config: Phase01Config) -> dict[str, Any]:
         covered += int(is_covered)
         widths.append(upper - lower)
         if trial < 5:
-            examples.append({"trial": trial, "lower": lower, "upper": upper, "covered": int(is_covered)})
+            examples.append(
+                {"trial": trial, "lower": lower, "upper": upper, "covered": int(is_covered)}
+            )
     return {
         "estimand": "Gaussian population mean",
         "true_mean": true_mean,
         "trials": config.bootstrap_trials,
         "coverage": covered / config.bootstrap_trials,
         "target_coverage": config.bootstrap_confidence,
-        "absolute_coverage_error": abs(covered / config.bootstrap_trials - config.bootstrap_confidence),
+        "absolute_coverage_error": abs(
+            covered / config.bootstrap_trials - config.bootstrap_confidence
+        ),
         "mean_interval_width": float(np.mean(widths)),
         "examples": examples,
         "method": "iid percentile bootstrap for the arithmetic mean",
-        "assumptions": ["observations are iid Gaussian", "population variance is one", "coverage is Monte Carlo estimated"],
+        "assumptions": [
+            "observations are iid Gaussian",
+            "population variance is one",
+            "coverage is Monte Carlo estimated",
+        ],
         "limitation": "This is not valid evidence for dependent financial time series without a dependence-aware bootstrap.",
     }
 
@@ -122,7 +130,9 @@ def _conditioning() -> dict[str, Any]:
             {
                 "smallest_diagonal": smallest,
                 "condition_number": condition_number(matrix),
-                "relative_solution_error": float(np.linalg.norm(solution - truth) / np.linalg.norm(truth)),
+                "relative_solution_error": float(
+                    np.linalg.norm(solution - truth) / np.linalg.norm(truth)
+                ),
                 "relative_residual": float(residual / np.linalg.norm(rhs)),
                 "diagnostic": "conditioning amplifies perturbations; residual alone is insufficient",
             }
@@ -140,7 +150,10 @@ def _optimization(config: Phase01Config) -> dict[str, Any]:
     expected_returns = np.array([0.08, 0.10, 0.06])
     risk_aversion = 3.0
     weights = solve_long_only_quadratic_program(
-        covariance, expected_returns, risk_aversion=risk_aversion, tolerance=config.optimization_tolerance
+        covariance,
+        expected_returns,
+        risk_aversion=risk_aversion,
+        tolerance=config.optimization_tolerance,
     )
     gradient = risk_aversion * covariance @ weights - expected_returns
     active = weights > 1e-8
@@ -153,10 +166,16 @@ def _optimization(config: Phase01Config) -> dict[str, Any]:
         "weights": weights.tolist(),
         "simplex_residual": abs(float(weights.sum()) - 1.0),
         "minimum_weight": float(weights.min()),
-        "stationarity_inf_norm": float(np.max(np.abs(stationarity[active]))) if np.any(active) else 0.0,
+        "stationarity_inf_norm": float(np.max(np.abs(stationarity[active])))
+        if np.any(active)
+        else 0.0,
         "complementarity_inf_norm": float(np.max(np.abs(complementarity))),
         "risk_aversion": risk_aversion,
-        "assumptions": ["long-only unit simplex", "symmetric positive-definite covariance", "quadratic objective"],
+        "assumptions": [
+            "long-only unit simplex",
+            "symmetric positive-definite covariance",
+            "quadratic objective",
+        ],
         "limitation": "Synthetic optimization feasibility is not portfolio performance evidence.",
     }
 

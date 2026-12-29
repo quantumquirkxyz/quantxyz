@@ -57,9 +57,7 @@ def build_manifest(root: Path, source_revision: str | None = None) -> dict[str, 
     files = []
     for relative in _tracked_files(root):
         path = root / relative
-        files.append(
-            {"path": relative, "sha256": _sha256(path), "size_bytes": path.stat().st_size}
-        )
+        files.append({"path": relative, "sha256": _sha256(path), "size_bytes": path.stat().st_size})
     return {
         "schema": SCHEMA_VERSION,
         "source_revision": revision,
@@ -126,7 +124,11 @@ def main() -> int:
         write_manifest(build_manifest(root, args.source_revision), output)
         print(output)
         return 0
-    errors = verify_manifest(root, args.manifest if args.manifest.is_absolute() else root / args.manifest, args.check_revision)
+    errors = verify_manifest(
+        root,
+        args.manifest if args.manifest.is_absolute() else root / args.manifest,
+        args.check_revision,
+    )
     if errors:
         print("\n".join(errors), file=sys.stderr)
         return 1

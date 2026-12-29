@@ -38,14 +38,25 @@ def diagnose_static_arbitrage(
         raise ValueError("spot must be positive and grids must be non-empty")
     vols = [[surface.volatility(t, k) for k in strikes] for t in maturities]
     nonnegative = all(v >= 0 for row in vols for v in row)
-    results = [SurfaceDiagnostic("non_negative_volatility", nonnegative, "all grid volatilities are non-negative")]
+    results = [
+        SurfaceDiagnostic(
+            "non_negative_volatility", nonnegative, "all grid volatilities are non-negative"
+        )
+    ]
 
     calendar_ok = True
     for i in range(len(maturities) - 1):
         for j in range(len(strikes)):
-            if vols[i + 1][j] ** 2 * maturities[i + 1] + tolerance < vols[i][j] ** 2 * maturities[i]:
+            if (
+                vols[i + 1][j] ** 2 * maturities[i + 1] + tolerance
+                < vols[i][j] ** 2 * maturities[i]
+            ):
                 calendar_ok = False
-    results.append(SurfaceDiagnostic("calendar_total_variance", calendar_ok, "total variance is non-decreasing on the grid"))
+    results.append(
+        SurfaceDiagnostic(
+            "calendar_total_variance", calendar_ok, "total variance is non-decreasing on the grid"
+        )
+    )
 
     convexity_ok = True
     for t, row in zip(maturities, vols):
@@ -59,7 +70,13 @@ def diagnose_static_arbitrage(
             right_slope = (calls[i + 1] - calls[i]) / (strikes[i + 1] - strikes[i])
             if right_slope + tolerance < left_slope:
                 convexity_ok = False
-        if calls and (calls[0] < max(spot * exp(-dividend_yield * t) - strikes[0] * discount, 0.0) - tolerance):
+        if calls and (
+            calls[0] < max(spot * exp(-dividend_yield * t) - strikes[0] * discount, 0.0) - tolerance
+        ):
             convexity_ok = False
-    results.append(SurfaceDiagnostic("call_convexity", convexity_ok, "call prices are convex on the strike grid"))
+    results.append(
+        SurfaceDiagnostic(
+            "call_convexity", convexity_ok, "call prices are convex on the strike grid"
+        )
+    )
     return tuple(results)

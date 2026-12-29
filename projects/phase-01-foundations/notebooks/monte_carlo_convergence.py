@@ -26,7 +26,7 @@ def main() -> None:
     print("n,estimate,standard_error,absolute_error")
     for n in (100, 400, 1_600, 6_400, 25_600):
         estimate, standard_error = estimate_mean(draws[:n])
-        print(f"{n},{estimate:.8f},{standard_error:.8f},{abs(estimate-population_mean):.8f}")
+        print(f"{n},{estimate:.8f},{standard_error:.8f},{abs(estimate - population_mean):.8f}")
 
 
 if __name__ == "__main__":

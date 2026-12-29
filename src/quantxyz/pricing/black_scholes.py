@@ -12,8 +12,29 @@ from math import exp, log, sqrt
 from scipy.stats import norm
 
 
+def black_scholes_d1_d2(
+    spot: float,
+    strike: float,
+    maturity: float,
+    rate: float,
+    volatility: float,
+    dividend_yield: float = 0.0,
+) -> tuple[float, float]:
+    """Return the BSM d1 and d2 terms for positive maturity and volatility."""
+    if spot <= 0 or strike <= 0 or maturity <= 0 or volatility <= 0:
+        raise ValueError("spot, strike, maturity, and volatility must be positive")
+    scale = volatility * sqrt(maturity)
+    d1 = (log(spot / strike) + (rate - dividend_yield + 0.5 * volatility**2) * maturity) / scale
+    return d1, d1 - scale
+
+
 def _validate_inputs(
-    spot: float, strike: float, maturity: float, rate: float, volatility: float, dividend_yield: float
+    spot: float,
+    strike: float,
+    maturity: float,
+    rate: float,
+    volatility: float,
+    dividend_yield: float,
 ) -> None:
     if spot <= 0 or strike <= 0:
         raise ValueError("spot and strike must be positive")
@@ -42,14 +63,17 @@ def black_scholes_price(
 
     if maturity == 0 or volatility == 0:
         intrinsic = max(spot - strike, 0.0) if option == "call" else max(strike - spot, 0.0)
-        return intrinsic if maturity == 0 else max(
-            discounted_spot - discounted_strike, 0.0
-        ) if option == "call" else max(discounted_strike - discounted_spot, 0.0)
+        return (
+            intrinsic
+            if maturity == 0
+            else max(discounted_spot - discounted_strike, 0.0)
+            if option == "call"
+            else max(discounted_strike - discounted_spot, 0.0)
+        )
 
     sigma_sqrt_t = volatility * sqrt(maturity)
     d1 = (
-        log(spot / strike)
-        + (rate - dividend_yield + 0.5 * volatility**2) * maturity
+        log(spot / strike) + (rate - dividend_yield + 0.5 * volatility**2) * maturity
     ) / sigma_sqrt_t
     d2 = d1 - sigma_sqrt_t
 
@@ -76,10 +100,9 @@ def black_scholes_delta(
             return exp(-dividend_yield * maturity) if spot > strike else 0.0
         return -exp(-dividend_yield * maturity) if spot < strike else 0.0
 
-    d1 = (
-        log(spot / strike)
-        + (rate - dividend_yield + 0.5 * volatility**2) * maturity
-    ) / (volatility * sqrt(maturity))
+    d1 = (log(spot / strike) + (rate - dividend_yield + 0.5 * volatility**2) * maturity) / (
+        volatility * sqrt(maturity)
+    )
     return (
         exp(-dividend_yield * maturity) * norm.cdf(d1)
         if option == "call"
