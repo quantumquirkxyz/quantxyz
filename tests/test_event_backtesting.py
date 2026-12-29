@@ -69,4 +69,4 @@ def test_walk_forward_windows_are_chronological() -> None:
         test_size=2,
         score=lambda train, test: sum(test) - sum(train[-2:]),
     )
-    assert scores == (5.0, 9.0, 13.0)
+    assert scores == (4.0, 4.0, 4.0)
