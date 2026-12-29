@@ -1,0 +1,26 @@
+# Track 06 — Econometrics and Machine Learning
+
+This track develops statistically defensible forecasting research. It is organized by concepts and research decisions rather than by repository phase numbers.
+
+## Learning sequence
+
+1. **Data-generating process and targets** — define the observable, horizon, units, timestamp semantics, and estimand.
+2. **Dependence and stationarity** — understand why financial observations are not independent and why shuffled validation is invalid.
+3. **Features and leakage** — construct features using only information available at decision time.
+4. **Forecasting baselines** — compare naive, linear, and regularized models before nonlinear models.
+5. **Inference and evaluation** — use chronological splits, uncertainty intervals, calibration, and cost-aware metrics.
+6. **Research discipline** — preregister hypotheses, control multiple testing, and report negative results.
+
+## Artifacts
+
+- [Data-generating processes](01-data-generating-processes.md)
+- [Leakage-safe forecasting](02-leakage-safe-forecasting.md)
+- [Inference and model evaluation](03-inference-and-evaluation.md)
+- [References](references.md)
+- [Practical notebook](notebooks/forecasting-leakage-and-baselines.ipynb)
+
+## Competence check
+
+Given a price series (P_t), define a one-period log-return target, construct a lagged feature, prove that the feature is measurable with respect to (mathcal{F}_t), and explain why a random shuffle can create an optimistic estimate of generalization error.
+
+All examples in this track are synthetic and educational. They do not establish a trading edge.
