@@ -1,0 +1,29 @@
+version: "1.0"
+records:
+  - phase: P0
+    status: promoted
+    artifacts: [pyproject.toml, Makefile, .github/workflows/quality.yml]
+  - phase: P1
+    status: validated_slice
+    artifacts: [src/quantxyz/experiments/phase01.py, projects/phase-01-foundations/results/phase01-study.json]
+  - phase: P2
+    status: validated_slice
+    artifacts: [src/quantxyz/pde/black_scholes.py, src/quantxyz/variance_reduction/estimators.py, src/quantxyz/calibration/diagnostics.py]
+  - phase: P3
+    status: validated_slice
+    artifacts: [src/quantxyz/microstructure/order_book.py, src/quantxyz/microstructure/replay.py, data/manifests/venue-template.yaml]
+  - phase: P4
+    status: validated_slice
+    artifacts: [src/quantxyz/instruments, src/quantxyz/curves, src/quantxyz/volatility_surfaces, src/quantxyz/greeks]
+  - phase: P5
+    status: validated_slice
+    artifacts: [src/quantxyz/features, src/quantxyz/forecasting, research/forecasting]
+  - phase: P6
+    status: validated_slice
+    artifacts: [src/quantxyz/portfolio, research/portfolio]
+  - phase: P7
+    status: validated_slice
+    artifacts: [src/quantxyz/backtesting, research/backtests]
+  - phase: P8
+    status: validated_slice
+    artifacts: [scripts/build_release_manifest.py, scripts/reproduce_run.py, release-manifest.json]
