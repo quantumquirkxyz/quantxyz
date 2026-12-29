@@ -34,7 +34,7 @@ class LastValueBaseline:
 
     value_: float | None = None
 
-    def fit(self, y: np.ndarray | list[float]) -> "LastValueBaseline":
+    def fit(self, y: np.ndarray | list[float]) -> LastValueBaseline:
         values = _as_vector(y)
         self.value_ = float(values[-1])
         return self
@@ -62,7 +62,7 @@ class LinearRegressionBaseline:
         self,
         features: np.ndarray | list[list[float]],
         targets: np.ndarray | list[float],
-    ) -> "LinearRegressionBaseline":
+    ) -> LinearRegressionBaseline:
         x_values = _as_matrix(features)
         y_values = _as_vector(targets)
         if x_values.shape[0] != y_values.size:
