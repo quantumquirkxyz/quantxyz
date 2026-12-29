@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Build or verify a deterministic source-artifact manifest.
 
 The manifest deliberately excludes itself.  This prevents a recursive hash and
