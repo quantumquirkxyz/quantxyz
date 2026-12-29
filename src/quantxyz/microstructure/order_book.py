@@ -8,7 +8,7 @@ rules. Those require a venue adapter and a documented data contract.
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from math import isfinite
 from typing import Literal
 
@@ -64,7 +64,7 @@ class BookSnapshot:
         sequence: int,
         bids: tuple[tuple[float, float], ...] = (),
         asks: tuple[tuple[float, float], ...] = (),
-    ) -> "BookSnapshot":
+    ) -> BookSnapshot:
         return cls(
             event_time,
             sequence,
@@ -152,7 +152,7 @@ class OrderBook:
             sequence=self.last_sequence if self.last_sequence is not None else -1,
             event_time=self.last_event_time
             if self.last_event_time is not None
-            else datetime.fromtimestamp(0, tz=timezone.utc),
+            else datetime.fromtimestamp(0, tz=UTC),
             best_bid=next(best_bid, None),
             best_ask=next(best_ask, None),
         )
