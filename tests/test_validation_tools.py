@@ -95,6 +95,6 @@ def test_canonical_black_scholes_example_has_parity_with_quantxyz() -> None:
 
 
 def test_markdown_math_validator_rejects_inline_display_and_unspaced_differential() -> None:
-    source = "The rule $$u_i=\int_a^b f(t),dt$$ is malformed."
+    source = r"The rule $$u_i=\int_a^b f(t),dt$$ is malformed."
     assert validate_latex._inline_markdown_display_errors(source)
     assert validate_latex._unspaced_math_differential_errors(source)
