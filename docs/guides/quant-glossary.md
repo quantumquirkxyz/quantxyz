@@ -146,6 +146,19 @@ is connected to an observable, an equation, or a software decision.
 127. **Version control** — history of changes to source artifacts.
 128. **Workflow** — automated sequence of CI/CD actions.
 
+## Wave 8 advanced terms
+
+129. **COS method** — cosine-series density expansion used for fast option pricing.
+130. **CVA** — credit valuation adjustment for expected counterparty loss.
+131. **Fourier transform** — representation of a function by complex frequencies.
+132. **HJB equation** — dynamic-programming PDE for an optimal-control problem.
+133. **Hawkes process** — self-exciting point process whose events raise future intensity.
+134. **Kalman gain** — weight that combines a state prediction with a noisy observation.
+135. **Likelihood-ratio Greek** — derivative estimator using the score of a path density.
+136. **MLMC** — multilevel Monte Carlo estimator using a telescoping sum of corrections.
+137. **PFE** — potential future exposure quantile across simulated paths.
+138. **Gaussian copula** — dependence construction using correlated latent Gaussian factors.
+
 ## Competence check
 
 Explain the difference between a feature, a label, a parameter, and a
