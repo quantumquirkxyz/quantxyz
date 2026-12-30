@@ -1,5 +1,16 @@
 # Quant finance glossary
 
+## Wave 9 frontier terms
+
+- **Conformal prediction** — a calibration method that turns residual scores into
+  finite-sample marginal prediction intervals under exchangeability.
+- **Fractional Brownian motion** — a Gaussian process with covariance determined
+  by a Hurst exponent and generally dependent increments.
+- **Rough volatility** — volatility dynamics driven by a low-Hurst, irregular
+  Gaussian factor rather than a smooth diffusion.
+- **Columnar storage** — typed contiguous data layout used by Arrow and Parquet
+  to reduce unnecessary decoding and improve analytical scans.
+
 This glossary is written for a day-one learner. A term is only useful when it
 is connected to an observable, an equation, or a software decision.
 
