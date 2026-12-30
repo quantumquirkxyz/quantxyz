@@ -4553,8 +4553,8 @@
     },
     {
       "path": "tools/validate_latex.py",
-      "sha256": "b8c005a0e30dd337044d7467205a9741cb10eb11e08fa25565cd3ca42d58f504",
-      "size_bytes": 9880
+      "sha256": "ceaefb86f34fcf22e411e94a52095f70af16000d48e3b8c90506a9f27327e302",
+      "size_bytes": 9881
     },
     {
       "path": "tools/validate_lectures.py",
@@ -4583,5 +4583,5 @@
     }
   ],
   "schema": "quantxyz.release-manifest.v1",
-  "source_revision": "624e2e2092b86237d75da2ca835b7e090a78b4c4"
+  "source_revision": "9ebd7e07af57a747efc534b0922479bcfaafd738"
 }
