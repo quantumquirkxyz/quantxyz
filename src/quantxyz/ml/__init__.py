@@ -1,7 +1,7 @@
 """Machine-learning primitives used by the alpha-research curriculum."""
 
-from .labeling import triple_barrier_label
 from .conformal import conformal_quantile, empirical_coverage, prediction_interval
+from .labeling import triple_barrier_label
 from .purged_cv import purged_train_indices, uniqueness_weights, walk_forward_splits
 from .regularization import brier_score, ridge_scalar
 
