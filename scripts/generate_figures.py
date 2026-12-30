@@ -188,15 +188,65 @@ def generate() -> None:
     )
     save("purged-cv-timeline", fig)
 
-    vol = np.linspace(0.08, 0.35, 100)
-    ret = 0.035 - 0.4 * (vol - 0.18) ** 2
-    fig, ax = plt.subplots(figsize=(7, 4))
-    ax.plot(vol, ret, color="#1b9e77")
-    ax.scatter([0.18], [0.035], color="#d95f02", label="best sample Sharpe")
-    ax.legend(frameon=False)
+    from quantxyz.portfolio.weights import portfolio_return, portfolio_variance
+
+    covariance = np.array([[0.040, 0.012, 0.008], [0.012, 0.0625, 0.015], [0.008, 0.015, 0.09]])
+    expected = np.array([0.08, 0.12, 0.17])
+    risk_free = 0.03
+    inverse = np.linalg.inv(covariance)
+    ones = np.ones(3)
+    A = float(ones @ inverse @ ones)
+    B = float(ones @ inverse @ expected)
+    C = float(expected @ inverse @ expected)
+    determinant = A * C - B**2
+    gmv_weights = inverse @ ones / A
+    gmv_return = portfolio_return(gmv_weights, expected)
+    gmv_volatility = np.sqrt(portfolio_variance(gmv_weights, covariance))
+    tangency_raw = inverse @ (expected - risk_free * ones)
+    tangency_weights = tangency_raw / tangency_raw.sum()
+    tangency_return = portfolio_return(tangency_weights, expected)
+    tangency_volatility = np.sqrt(portfolio_variance(tangency_weights, covariance))
+    target_returns = np.linspace(gmv_return - 0.10, gmv_return + 0.16, 240)
+    target_variances = (A * target_returns**2 - 2 * B * target_returns + C) / determinant
+    target_volatility = np.sqrt(target_variances)
+    efficient = target_returns >= gmv_return
+    fig, ax = plt.subplots(figsize=(7, 4.5))
+    ax.plot(
+        target_volatility[~efficient],
+        target_returns[~efficient],
+        "--",
+        color="0.45",
+        label="inefficient branch",
+    )
+    ax.plot(
+        target_volatility[efficient],
+        target_returns[efficient],
+        color="#005f73",
+        lw=2.5,
+        label="efficient branch",
+    )
+    asset_volatility = np.sqrt(np.diag(covariance))
+    ax.scatter(asset_volatility, expected, color="#d95f02", zorder=3, label="individual assets")
+    for index, (x_value, y_value) in enumerate(
+        zip(asset_volatility, expected, strict=True), start=1
+    ):
+        ax.annotate(f"Asset {index}", (x_value, y_value), xytext=(5, 5), textcoords="offset points")
+    cml_x = np.linspace(0, max(target_volatility.max(), tangency_volatility) * 1.02, 120)
+    cml_y = risk_free + (tangency_return - risk_free) / tangency_volatility * cml_x
+    ax.plot(cml_x, cml_y, color="#0a9396", ls=":", label="capital market line")
+    ax.scatter([gmv_volatility], [gmv_return], color="#ae2012", marker="D", label="GMV")
+    ax.scatter(
+        [tangency_volatility],
+        [tangency_return],
+        color="#9b2226",
+        marker="*",
+        s=110,
+        label="tangency",
+    )
+    ax.legend(frameon=False, fontsize=8)
     style(
         ax,
-        "An efficient frontier trades return for risk",
+        "Analytical Markowitz bullet and capital market line",
         "portfolio volatility",
         "expected return",
     )
