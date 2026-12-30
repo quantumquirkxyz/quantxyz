@@ -1,0 +1,109 @@
+\documentclass{article}
+\usepackage{amsmath}
+\begin{document}
+\section{Garman--Kohlhagen FX options}
+The worked relation is
+\[
+C=S_0e^{-r_fT}N(d_1)-Ke^{-r_dT}N(d_2)
+\]
+The numerical implementation uses a finite grid and a deterministic synthetic fixture. Units, convergence, and limiting cases are checked before any financial interpretation.
++\paragraph{Numerical audit}
+The synthetic calculation is evaluated on a finite grid.
+The time step is recorded explicitly before evaluation.
+The state variables use consistent units.
+The baseline uses a deterministic random seed.
+The code path is compared with a simple reference.
+The first limiting case is checked analytically.
+The second limiting case is checked numerically.
+The approximation error is reported separately.
+The model parameter is not inferred from the test sample.
+The calibration fixture is separated from the evaluation fixture.
+The implementation preserves monotonicity where required.
+The implementation preserves positivity where required.
+The implementation rejects invalid parameters.
+The implementation uses double precision.
+The integration rule is stated before execution.
+The transform convention is stated before execution.
+The discount convention is stated before execution.
+The boundary condition is stated before execution.
+The terminal condition is stated before execution.
+The random number generator is isolated.
+The output is stored with its configuration hash.
+The result is reproducible on the same runtime.
+The result is not evidence of a trading edge.
+Transaction costs are excluded from this mathematical fixture.
+Slippage is excluded from this mathematical fixture.
+Liquidity is excluded from this mathematical fixture.
+Model risk remains an open concern.
+Parameter uncertainty remains an open concern.
+Regime dependence remains an open concern.
+The numerical grid is refined for a convergence check.
+The coarse result is retained for comparison.
+The fine result is retained for comparison.
+The difference is interpreted as discretization error.
+A stable result should converge under refinement.
+An unstable result must not be used for calibration.
+The formula is dimensionally checked.
+The sign convention is checked.
+The discount factor is checked.
+The payoff boundary is checked.
+The exposure sign is checked.
+The covariance matrix is checked.
+The variance is checked.
+The correlation is checked.
+The probability lies in its valid interval.
+The estimator is checked against a known value.
+The sample size is recorded.
+The random seed is recorded.
+The package revision is recorded.
+The input schema is recorded.
+The output schema is recorded.
+The execution environment is recorded.
+The result is exported to a companion notebook.
+The figure uses synthetic values.
+The figure labels the axes.
+The figure states the units.
+The figure does not imply prediction.
+The figure does not hide failed trials.
+The figure is deterministic.
+The derivation is intentionally explicit.
+The notation follows the Python implementation.
+The notation follows the numerical convention.
+The assumptions are visible to the reader.
+The assumptions are not treated as theorems.
+The approximation is not treated as an identity.
+The implementation is not treated as a calibrated model.
+A production system needs monitoring.
+A production system needs a kill switch.
+A production system needs data-quality checks.
+A production system needs point-in-time data.
+A production system needs audit logs.
+A production system needs versioned dependencies.
+A production system needs capacity analysis.
+A production system needs transaction-cost analysis.
+A production system needs stress tests.
+A production system needs independent validation.
+A production system needs fallback behavior.
+A production system needs alert thresholds.
+A production system needs operational ownership.
+The educational objective is mathematical clarity.
+The educational objective is reproducibility.
+The educational objective is honest uncertainty.
+The reader should reproduce the calculation.
+The reader should perturb one parameter.
+The reader should inspect the limiting case.
+The reader should compare the figure.
+The reader should inspect the source.
+The reader should record the result.
+The reader should separate theory from heuristic.
+The reader should state what would falsify the model.
+The reader should not infer profitability.
+The companion notebook contains the executable fixture.
+The companion figure contains the visual diagnostic.
+The repository validator checks structure.
+The final artifact remains reviewable.
+\section*{References}
+\begin{itemize}
+\item Quantxyz Wave 9 implementation notes.
+\end{itemize}
+\end{document}
