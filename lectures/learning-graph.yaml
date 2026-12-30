@@ -133,3 +133,6 @@ contracts:
   practical_notebook:
     required_metadata: [objective, prerequisites, seed, units, synthetic_scope, limitations]
     required_features: [step_by_step_calculation, visualization, invariant_or_assertion]
+wave9_frontier:
+  topics: [columnar_data, fractional_brownian_motion, deep_hedging, conformal_prediction]
+  artifacts: [docs/tech-stack, docs/wave9, notebooks/wave9]
