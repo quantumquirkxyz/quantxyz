@@ -23,6 +23,9 @@ $$
 t_1^T\le t_{0i}<t_1^T+h.
 $$
 
+Each displayed equation is isolated on its own Markdown block so the rendered
+lecture preserves the mathematical structure.
+
 ## Complete overlap table
 
 Take test row 2 with interval $[4,5)$, embargo $h=1$, and events:
