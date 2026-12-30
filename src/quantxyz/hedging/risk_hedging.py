@@ -24,7 +24,9 @@ def cvar(losses: np.ndarray, level: float = 0.95) -> float:
     return float(values[cutoff:].mean() if cutoff < values.size else values[-1])
 
 
-def linear_hedging_policy(features: np.ndarray, weights: np.ndarray, clip: float = 1.0) -> np.ndarray:
+def linear_hedging_policy(
+    features: np.ndarray, weights: np.ndarray, clip: float = 1.0
+) -> np.ndarray:
     """Map features to hedge ratios with a bounded linear policy."""
     x = np.asarray(features, dtype=float)
     w = np.asarray(weights, dtype=float)
