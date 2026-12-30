@@ -133,6 +133,19 @@ def _inline_markdown_display_errors(source: str) -> list[str]:
     return errors
 
 
+def _unspaced_math_differential_errors(source: str) -> list[str]:
+    """Reject comma differentials without a thin-space TeX command."""
+    errors: list[str] = []
+    spans = re.compile(r"\$\$(.*?)\$\$|(?<!\$)\$(?!\$)(.*?)(?<!\$)\$(?!\$)", re.DOTALL)
+    for match in spans.finditer(source):
+        block = match.group(1) if match.group(1) is not None else match.group(2)
+        if block is None:
+            continue
+        if re.search(r",d[txsu]\b", block):
+            errors.append("unspaced differential; use \,dt, \,dx, \,ds, or \,du")
+    return errors
+
+
 def _markdown_and_notebook_math_errors() -> list[str]:
     errors: list[str] = []
     candidates = list(ROOT.rglob("*.md")) + list(ROOT.rglob("*.ipynb"))
@@ -151,6 +164,10 @@ def _markdown_and_notebook_math_errors() -> list[str]:
         errors.extend(
             f"{path.relative_to(ROOT)}: {message}"
             for message in _inline_markdown_display_errors(source)
+        )
+        errors.extend(
+            f"{path.relative_to(ROOT)}: {message}"
+            for message in _unspaced_math_differential_errors(source)
         )
     return errors
 
