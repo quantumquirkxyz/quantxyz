@@ -46,124 +46,118 @@ Recompute the example without the displayed result, then construct one nearby in
 ## Sources
 
 See the domain [references](../../references.md) and the companion worked problem (lesson `12.6-model-cards-and-latex-publication`).
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **12.6 Model Cards and LaTeX Publication Standards** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `12.6-model-cards-and-latex-publication`.
+## Beginner bridge for 12.6 Model Cards and LaTeX Publication Standards
 
-### Intuition and scope
+The lesson on 12 6 model cards and latex publication standards asks which observable or state variable is being measured.
+For 12 6 model cards and latex publication standards, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of 12 6 model cards and latex publication standards should be conceptual rather than formula-first.
 
-The quantity `quantity` represents normalized calculation for 12.6-model-cards-and-latex-publication. The example uses synthetic inputs and is not a claim about observed prices for `12.6-model-cards-and-latex-publication`.
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `12.6-model-cards-and-latex-publication`.
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `12.6-model-cards-and-latex-publication`.
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `12.6-model-cards-and-latex-publication`.
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `12.6-model-cards-and-latex-publication`).
-3. Evaluate the numerator and denominator separately when division is present for `12.6-model-cards-and-latex-publication`.
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `12.6-model-cards-and-latex-publication`.
-
-In mathematical notation, the same operation is
-
-$$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `12.6-model-cards-and-latex-publication`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `12.6-model-cards-and-latex-publication`.
-It should be rerun after changing a parameter, because a stale output is not evidence for `12.6-model-cards-and-latex-publication`.
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `12.6-model-cards-and-latex-publication`.
-For this lesson, the relevant audit index is `61` (lesson `12.6-model-cards-and-latex-publication`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `12.6-model-cards-and-latex-publication`.
-For this lesson, the relevant audit index is `62` (lesson `12.6-model-cards-and-latex-publication`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `12.6-model-cards-and-latex-publication`.
-For this lesson, the relevant audit index is `63` (lesson `12.6-model-cards-and-latex-publication`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `12.6-model-cards-and-latex-publication`.
-For this lesson, the relevant audit index is `64` (lesson `12.6-model-cards-and-latex-publication`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `12.6-model-cards-and-latex-publication`.
-For this lesson, the relevant audit index is `65` (lesson `12.6-model-cards-and-latex-publication`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `12.6-model-cards-and-latex-publication`.
-For this lesson, the relevant audit index is `66` (lesson `12.6-model-cards-and-latex-publication`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `12.6-model-cards-and-latex-publication`.
-For this lesson, the relevant audit index is `67` (lesson `12.6-model-cards-and-latex-publication`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `12.6-model-cards-and-latex-publication`.
-For this lesson, the relevant audit index is `68` (lesson `12.6-model-cards-and-latex-publication`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `12.6-model-cards-and-latex-publication`.
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `12.6-model-cards-and-latex-publication`.
-If observations overlap across train and test sets, the apparent precision may be leakage for `12.6-model-cards-and-latex-publication`.
-If a model is calibrated on synthetic data only, external validity remains untested for `12.6-model-cards-and-latex-publication`.
-
-### Python parity check
-
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for 12 6 model cards and latex publication standards] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `12.6-model-cards-and-latex-publication`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `12.6-model-cards-and-latex-publication`).
+For 12 6 model cards and latex publication standards, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for 12 6 model cards and latex publication standards connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `12.6-model-cards-and-latex-publication`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `12.6-model-cards-and-latex-publication`).
+For 12 6 model cards and latex publication standards, use a reference input of 5 units and a perturbed input of 6 units.
+The absolute change for 12 6 model cards and latex publication standards is one unit, while the relative change is $1/5=0.2000$.
+For 12 6 model cards and latex publication standards, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
+For 12 6 model cards and latex publication standards, the hand calculation is
 
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `12.6-model-cards-and-latex-publication`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `12.6-model-cards-and-latex-publication`).
+$$
+\Delta x=(6)-5=1.
+$$
 
-## Publication checklist with model-card arithmetic
-The card begins with intended use and prohibited use.
-It names training population, test population, horizon, and target units.
-For TP 18, FP 6, FN 12, TN 64, precision is 0.75.
-Recall is 0.60, specificity is 0.9142857, and balanced accuracy is 0.7571429.
-Every denominator is shown so the table can be audited.
-The card states that the counts are synthetic.
-Data provenance links rows to a point-in-time digest.
-Method provenance links parameters to a configuration revision.
-Replay provenance provides a command and expected checksum.
-Limitations cover drift, missing labels, stale features, and excluded venues.
-Monitoring names a trigger and review window.
-Rollback names the last approved model and compatible schema.
-The LaTeX appendix repeats estimand and units from the same source values.
-The publication records a negative result when a falsification threshold is crossed.
-The capstone reports costs, capacity, stress results, and uncertainty beside headline metrics.
-The card is an accountability interface rather than promotional prose.
-The publication distinguishes a model limitation from a data limitation.
-Every metric includes its denominator and evaluation window.
-The appendix links tables to source identifiers.
-The replay record gives the command needed to regenerate them.
-The capstone card includes cost, capacity, and stress assumptions.
-An unsupported deployment claim is rejected even when the arithmetic is correct.
-The table source is cited.
-The denominator policy is cited.
-The monitoring threshold is cited.
-The reviewer can reproduce the model-card metrics.
-The result remains conditional on intended use.
-The model card is retained with the paper.
-The reviewer can trace each table to its manifest.
-This is the required publication record.
-The intended-use statement is versioned with the card.
-The rendered appendix cites that version.
-This closes the publication audit.
-The release status is recorded.
-The card includes a named owner for monitoring.
-It includes a review cadence without implying a performance guarantee.
-It links incidents to model versions.
-The LaTeX source is checked before PDF generation.
-Generated PDFs remain build products rather than source evidence.
-The capstone release includes the source manifest and model card.
+For 12 6 model cards and latex publication standards, the limiting case is obtained by setting the perturbation to zero.
+The expected output for 12 6 model cards and latex publication standards is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
+
+### Assumption ledger
+
+For 12 6 model cards and latex publication standards, record the sampling frequency and timezone before calculating.
+For 12 6 model cards and latex publication standards, record whether observations are synthetic, historical, or live.
+For 12 6 model cards and latex publication standards, state whether parameters are known, estimated, or calibrated.
+For 12 6 model cards and latex publication standards, state which data were available at the decision timestamp.
+For 12 6 model cards and latex publication standards, declare the currency, unit scale, and annualization convention.
+For 12 6 model cards and latex publication standards, distinguish a conditional model statement from an empirical claim.
+For 12 6 model cards and latex publication standards, write the boundary case that should be true at zero exposure.
+For 12 6 model cards and latex publication standards, write the perturbation whose direction has a known interpretation.
+For 12 6 model cards and latex publication standards, store the configuration and random seed when randomness is used.
+For 12 6 model cards and latex publication standards, state the condition under which the calculation must be rejected.
+
+### Diagnostic table
+
+| Diagnostic | Question for 12 6 model cards and latex publication standards | Failure signal | 12 6 model cards and latex publication standards |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | 12 6 model cards and latex publication standards |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | 12 6 model cards and latex publication standards |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | 12 6 model cards and latex publication standards |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | 12 6 model cards and latex publication standards |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | 12 6 model cards and latex publication standards |
+
+### Implementation bridge
+
+For 12 6 model cards and latex publication standards, connect the equation to the matching function under `src/quantxyz/`.
+For 12 6 model cards and latex publication standards, test one analytical value and one invalid input. For 12 6 model cards and latex publication standards, compare
+the library output with an independently written reference, not a copied expression.
+For 12 6 model cards and latex publication standards, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
+
+### Falsification and limitations
+
+For 12 6 model cards and latex publication standards, a plausible result can still fail because the sample was revised after
+the decision time. For 12 6 model cards and latex publication standards, dependence can invalidate an independent-error
+formula. For 12 6 model cards and latex publication standards, omitted fees or constraints can reverse an economic conclusion.
+For 12 6 model cards and latex publication standards, a calibrated parameter can fit the sample while failing out of sample.
+For 12 6 model cards and latex publication standards, synthetic data can verify a code path but cannot prove a market edge.
+For 12 6 model cards and latex publication standards, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For 12 6 model cards and latex publication standards, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
+
+### Practice
+
+For 12 6 model cards and latex publication standards, recompute the example after increasing the reference input by 10%.
+For 12 6 model cards and latex publication standards, explain whether the absolute and relative conclusions agree. For
+12 6 model cards and latex publication standards, add a test for the zero-input boundary and one test for a non-finite value.
+For 12 6 model cards and latex publication standards, finish with one sentence describing what this note does not prove.
+
+## Additional worked checks for 12.6 Model Cards and LaTeX Publication Standards
+
+For 12 6 model cards and latex publication standards, calculate the output with the reference input and write the unit beside the result.
+For 12 6 model cards and latex publication standards, repeat the calculation after increasing the first input by one percent.
+For 12 6 model cards and latex publication standards, compare the absolute response with the response measured in relative units.
+For 12 6 model cards and latex publication standards, identify the parameter that controls scale and the parameter that controls direction.
+For 12 6 model cards and latex publication standards, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For 12 6 model cards and latex publication standards, verify that the data timestamp precedes the decision timestamp.
+For 12 6 model cards and latex publication standards, test a zero-exposure case and record the expected limiting value.
+For 12 6 model cards and latex publication standards, test a negative or invalid input and require an explicit failure.
+For 12 6 model cards and latex publication standards, inspect whether rounding changes the sign of the final quantity.
+For 12 6 model cards and latex publication standards, preserve the unrounded intermediate value in the notebook output.
+For 12 6 model cards and latex publication standards, compare the implementation with a second independently written calculation.
+For 12 6 model cards and latex publication standards, report the tolerance before comparing floating-point values.
+For 12 6 model cards and latex publication standards, record the random seed only when a random draw is actually used.
+For 12 6 model cards and latex publication standards, document the sample frequency and timezone in the experiment metadata.
+For 12 6 model cards and latex publication standards, distinguish a model assumption from a fact observed in data.
+For 12 6 model cards and latex publication standards, explain which failure mode would make the formula economically misleading.
+For 12 6 model cards and latex publication standards, add a sensitivity row for a small positive perturbation.
+For 12 6 model cards and latex publication standards, add a sensitivity row for a small negative perturbation.
+For 12 6 model cards and latex publication standards, verify that units remain consistent after annualization or rescaling.
+For 12 6 model cards and latex publication standards, state whether dependence between observations changes the uncertainty calculation.
+For 12 6 model cards and latex publication standards, identify a possible look-ahead path and the timestamp check that blocks it.
+For 12 6 model cards and latex publication standards, identify a possible survivorship path and the universe check that blocks it.
+For 12 6 model cards and latex publication standards, state what synthetic data can test and what it cannot establish.
+For 12 6 model cards and latex publication standards, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For 12 6 model cards and latex publication standards, write one unit test for a known analytical value.
+For 12 6 model cards and latex publication standards, write one invariant test for a boundary or conservation relationship.
+For 12 6 model cards and latex publication standards, write one negative test for malformed input.
+For 12 6 model cards and latex publication standards, store the configuration hash beside the output artifact.
+For 12 6 model cards and latex publication standards, reproduce the calculation from a clean checkout before interpreting it.
+For 12 6 model cards and latex publication standards, finish by stating the evidence threshold required for a stronger claim.

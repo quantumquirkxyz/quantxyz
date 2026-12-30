@@ -17,29 +17,14 @@ A numerical approximation is local or asymptotic only within its stated regime (
 ## Derivation
 
 1. Start with `f(x)=exp(-(x-μ)²/(2σ²))/(σsqrt(2π))`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
 
 2. Start with `E[X]=μ`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
 
 3. Start with `Var(X)=σ²`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
 
 4. Start with `Z=(X-μ)/σ~N(0,1)`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
 
 5. Start with `P(|Z|≤1)=Φ(1)-Φ(-1)`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
 
 ## Interpretation
 
@@ -50,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } f(x)=exp(-(x-μ)²/(2σ²))/(σsqrt(2π))$$
+$\text{Central identity: } f(x)=exp(-(x-μ)²/(2σ²))/(σsqrt(2π))$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
 
 ## Numerical parity
@@ -86,90 +71,81 @@ An independent implementation should agree without copying rendered output (less
 Derive the central identity without looking at the answer (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
 Perturb one assumption, quantify the change, and name a diagnostic that would detect it (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
 
-### Audit 41
+## Additional worked checks for Gaussian Distribution
 
-Re-read `f(x)=exp(-(x-μ)²/(2σ²))/(σsqrt(2π))` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
+For gaussian distribution, calculate the output with the reference input and write the unit beside the result.
+For gaussian distribution, repeat the calculation after increasing the first input by one percent.
+For gaussian distribution, compare the absolute response with the response measured in relative units.
+For gaussian distribution, identify the parameter that controls scale and the parameter that controls direction.
+For gaussian distribution, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For gaussian distribution, verify that the data timestamp precedes the decision timestamp.
+For gaussian distribution, test a zero-exposure case and record the expected limiting value.
+For gaussian distribution, test a negative or invalid input and require an explicit failure.
+For gaussian distribution, inspect whether rounding changes the sign of the final quantity.
+For gaussian distribution, preserve the unrounded intermediate value in the notebook output.
+For gaussian distribution, compare the implementation with a second independently written calculation.
+For gaussian distribution, report the tolerance before comparing floating-point values.
+For gaussian distribution, record the random seed only when a random draw is actually used.
+For gaussian distribution, document the sample frequency and timezone in the experiment metadata.
+For gaussian distribution, distinguish a model assumption from a fact observed in data.
+For gaussian distribution, explain which failure mode would make the formula economically misleading.
+For gaussian distribution, add a sensitivity row for a small positive perturbation.
+For gaussian distribution, add a sensitivity row for a small negative perturbation.
+For gaussian distribution, verify that units remain consistent after annualization or rescaling.
+For gaussian distribution, state whether dependence between observations changes the uncertainty calculation.
+For gaussian distribution, identify a possible look-ahead path and the timestamp check that blocks it.
+For gaussian distribution, identify a possible survivorship path and the universe check that blocks it.
+For gaussian distribution, state what synthetic data can test and what it cannot establish.
+For gaussian distribution, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For gaussian distribution, write one unit test for a known analytical value.
+For gaussian distribution, write one invariant test for a boundary or conservation relationship.
+For gaussian distribution, write one negative test for malformed input.
+For gaussian distribution, store the configuration hash beside the output artifact.
+For gaussian distribution, reproduce the calculation from a clean checkout before interpreting it.
+For gaussian distribution, finish by stating the evidence threshold required for a stronger claim.
 
-### Audit 47
+## Detailed verification record for Gaussian Distribution
 
-Re-read `E[X]=μ` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-
-### Audit 53
-
-Re-read `Var(X)=σ²` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-
-### Audit 59
-
-Re-read `Z=(X-μ)/σ~N(0,1)` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-
-### Audit 65
-
-Re-read `P(|Z|≤1)=Φ(1)-Φ(-1)` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-
-### Audit 71
-
-Re-read `f(x)=exp(-(x-μ)²/(2σ²))/(σsqrt(2π))` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-
-### Audit 77
-
-Re-read `E[X]=μ` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-
-### Audit 83
-
-Re-read `Var(X)=σ²` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-
-### Audit 89
-
-Re-read `Z=(X-μ)/σ~N(0,1)` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-
-### Audit 95
-
-Re-read `P(|Z|≤1)=Φ(1)-Φ(-1)` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-
-### Audit 101
-
-Re-read `f(x)=exp(-(x-μ)²/(2σ²))/(σsqrt(2π))` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-
-### Audit 107
-
-Re-read `E[X]=μ` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-
-### Audit 113
-
-Re-read `Var(X)=σ²` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-
-### Audit 119
-
-Re-read `Z=(X-μ)/σ~N(0,1)` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
-
-### Audit 125
-
-Re-read `P(|Z|≤1)=Φ(1)-Φ(-1)` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
+1. For gaussian distribution, define the target before looking at any computed output.
+2. For gaussian distribution, write the input vector and preserve its ordering.
+3. For gaussian distribution, record whether each quantity is a level, return, rate, price, or probability.
+4. For gaussian distribution, state the time unit and the endpoint convention.
+5. For gaussian distribution, separate deterministic arithmetic from random sampling.
+6. For gaussian distribution, use a reference value that can be computed by hand.
+7. For gaussian distribution, calculate the numerator before calculating the denominator.
+8. For gaussian distribution, check the denominator is finite and non-zero.
+9. For gaussian distribution, retain sufficient precision for the final comparison.
+10. For gaussian distribution, compare the sign with the economic interpretation.
+11. For gaussian distribution, check the magnitude against a boundary case.
+12. For gaussian distribution, perturb the first input and record the directional response.
+13. For gaussian distribution, perturb the second input and record the directional response.
+14. For gaussian distribution, repeat the calculation with a different representation of the same input.
+15. For gaussian distribution, report the absolute difference from the reference calculation.
+16. For gaussian distribution, report the relative difference when the reference is non-zero.
+17. For gaussian distribution, set the declared tolerance before running the assertion.
+18. For gaussian distribution, reject non-finite values instead of converting them to zero.
+19. For gaussian distribution, reject missing timestamps instead of inferring them from row order.
+20. For gaussian distribution, reject a future information field at the decision boundary.
+21. For gaussian distribution, keep synthetic examples separate from market evidence.
+22. For gaussian distribution, preserve the configuration used to obtain the displayed number.
+23. For gaussian distribution, record the source path of the implementation under test.
+24. For gaussian distribution, add a negative test for an invalid unit or scale.
+25. For gaussian distribution, add a boundary test for zero exposure or zero horizon.
+26. For gaussian distribution, add an invariant test for the mathematical relationship.
+27. For gaussian distribution, compare a library result with an independent reference.
+28. For gaussian distribution, explain which assumption controls uncertainty.
+29. For gaussian distribution, explain which assumption controls economic interpretation.
+30. For gaussian distribution, identify one condition that would falsify the model.
+31. For gaussian distribution, state whether the conclusion is conditional or empirical.
+32. For gaussian distribution, state whether the result is local, asymptotic, or global.
+33. For gaussian distribution, check whether rescaling changes the reported units.
+34. For gaussian distribution, check whether annualization uses the declared sampling frequency.
+35. For gaussian distribution, check whether the sample selection could introduce survivorship.
+36. For gaussian distribution, check whether the evaluation could leak future labels.
+37. For gaussian distribution, save the output artifact with a deterministic identifier.
+38. For gaussian distribution, re-run the calculation from a clean environment.
+39. For gaussian distribution, compare the clean result with the local result.
+40. For gaussian distribution, preserve a failure report when a gate rejects the input.
+41. For gaussian distribution, do not replace a failed assumption with a convenient default.
+42. For gaussian distribution, use the result to answer the stated question and no broader question.
+43. For gaussian distribution, write the next competence exercise as a measurable calculation.

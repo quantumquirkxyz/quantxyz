@@ -23,16 +23,16 @@ interpretation.
 
 For independent (X_i\sim N(0,1)), the target is
 
-\[
+$$
   \mathbb{E}[X^2]=1,
   \qquad \hat\theta_n=\frac{1}{n}\sum_{i=1}^n X_i^2.
-\]
+$$
 
 The artifact reports absolute error and
 
-\[
+$$
   \widehat{SE}(\hat\theta_n)=\frac{s(X_i^2)}{\sqrt n}.
-\]
+$$
 
 Five independent seeds are evaluated at four sample sizes. The expected
 sampling-error scale is (O(n^{-1/2})), but the finite-seed RMSE is a measured
@@ -44,10 +44,10 @@ Each trial samples 64 iid observations from (N(0.25,1)). A 95% percentile
 bootstrap interval for the sample mean is generated from 1,000 resamples. The
 coverage estimate is
 
-\[
+$$
   \widehat C=\frac{1}{T}\sum_{t=1}^T
   \mathbf{1}\{L_t\le 0.25\le U_t\}.
-\]
+$$
 
 The result is Monte Carlo uncertainty over (T=300) synthetic datasets; it is
 not a claim that percentile intervals have exact 95% coverage. Financial time
@@ -66,10 +66,10 @@ itself prove that the recovered solution is insensitive to perturbations.
 
 The convex synthetic program is
 
-\[
+$$
 \min_{w\ge0,\;\mathbf1^Tw=1}
 \frac{\gamma}{2}w^T\Sigma w-\mu^Tw.
-\]
+$$
 
 The artifact records simplex feasibility, minimum weight, active-set
 stationarity, and complementarity residuals. These diagnostics test numerical

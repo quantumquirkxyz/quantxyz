@@ -29,161 +29,128 @@ assert np.allclose(w * w * sigma * sigma, [4 / 900, 4 / 900])
 
 Estimated covariance is noisy and regime-dependent. A clean split, turnover,
 capacity, multiple-testing controls, and post-publication replay are required.
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **13.3 Capstone contract: leakage-safe factors and risk parity** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `13.3-factor-risk-parity-pipeline`.
+## Beginner bridge for 13.3 Capstone contract: leakage-safe factors and risk parity
 
-### Intuition and scope
+The lesson on 13 3 capstone contract leakage safe factors and risk parity asks which observable or state variable is being measured.
+For 13 3 capstone contract leakage safe factors and risk parity, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of 13 3 capstone contract leakage safe factors and risk parity should be conceptual rather than formula-first.
 
-The quantity `loss` represents parametric one-tail loss estimate. The example uses synthetic inputs and is not a claim about observed prices for `13.3-factor-risk-parity-pipeline`.
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `13.3-factor-risk-parity-pipeline`.
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `13.3-factor-risk-parity-pipeline`.
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `13.3-factor-risk-parity-pipeline`.
-2. Substitute into the definition: `loss = 100.0 * 0.02 * 1.65` (lesson `13.3-factor-risk-parity-pipeline`).
-3. Evaluate the numerator and denominator separately when division is present for `13.3-factor-risk-parity-pipeline`.
-4. The resulting value is `3.3`.
-5. Compare the sign with the economic interpretation and record the units for `13.3-factor-risk-parity-pipeline`.
-
-In mathematical notation, the same operation is
-
-$$
-loss = 100.0 * 0.02 * 1.65 = 3.3 (lesson `13.3-factor-risk-parity-pipeline`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `13.3-factor-risk-parity-pipeline`.
-It should be rerun after changing a parameter, because a stale output is not evidence for `13.3-factor-risk-parity-pipeline`.
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `13.3-factor-risk-parity-pipeline`.
-For this lesson, the relevant audit index is `64` (lesson `13.3-factor-risk-parity-pipeline`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `13.3-factor-risk-parity-pipeline`.
-For this lesson, the relevant audit index is `65` (lesson `13.3-factor-risk-parity-pipeline`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `13.3-factor-risk-parity-pipeline`.
-For this lesson, the relevant audit index is `66` (lesson `13.3-factor-risk-parity-pipeline`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `13.3-factor-risk-parity-pipeline`.
-For this lesson, the relevant audit index is `67` (lesson `13.3-factor-risk-parity-pipeline`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `13.3-factor-risk-parity-pipeline`.
-For this lesson, the relevant audit index is `68` (lesson `13.3-factor-risk-parity-pipeline`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `13.3-factor-risk-parity-pipeline`.
-For this lesson, the relevant audit index is `69` (lesson `13.3-factor-risk-parity-pipeline`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `13.3-factor-risk-parity-pipeline`.
-For this lesson, the relevant audit index is `70` (lesson `13.3-factor-risk-parity-pipeline`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `13.3-factor-risk-parity-pipeline`.
-For this lesson, the relevant audit index is `71`.
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `13.3-factor-risk-parity-pipeline`.
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `13.3-factor-risk-parity-pipeline`.
-If observations overlap across train and test sets, the apparent precision may be leakage for `13.3-factor-risk-parity-pipeline`.
-If a model is calibrated on synthetic data only, external validity remains untested for `13.3-factor-risk-parity-pipeline`.
-
-### Python parity check
-
-```python
-loss = 100.0 * 0.02 * 1.65
-expected = 3.3
-assert abs(loss - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for 13 3 capstone contract leakage safe factors and risk parity] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `13.3-factor-risk-parity-pipeline`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `13.3-factor-risk-parity-pipeline`).
+For 13 3 capstone contract leakage safe factors and risk parity, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for 13 3 capstone contract leakage safe factors and risk parity connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `loss` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `13.3-factor-risk-parity-pipeline`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `13.3-factor-risk-parity-pipeline`).
+For 13 3 capstone contract leakage safe factors and risk parity, use a reference input of 6 units and a perturbed input of 7 units.
+The absolute change for 13 3 capstone contract leakage safe factors and risk parity is one unit, while the relative change is $1/6=0.1667$.
+For 13 3 capstone contract leakage safe factors and risk parity, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `13.3-factor-risk-parity-pipeline`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `13.3-factor-risk-parity-pipeline`).
-## Wave 5 deepening: an auditable derivation
-
-This extension treats **13.3 Capstone contract: leakage-safe factors and risk parity** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `13.3-factor-risk-parity-pipeline`.
-
-### Intuition and scope
-
-The quantity `loss` represents parametric one-tail loss estimate. The example uses synthetic inputs and is not a claim about observed prices for `13.3-factor-risk-parity-pipeline`.
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `13.3-factor-risk-parity-pipeline`.
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `13.3-factor-risk-parity-pipeline`.
-
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `13.3-factor-risk-parity-pipeline`.
-2. Substitute into the definition: `loss = 100.0 * 0.02 * 1.65` (lesson `13.3-factor-risk-parity-pipeline`).
-3. Evaluate the numerator and denominator separately when division is present for `13.3-factor-risk-parity-pipeline`.
-4. The resulting value is `3.3`.
-5. Compare the sign with the economic interpretation and record the units for `13.3-factor-risk-parity-pipeline`.
-
-In mathematical notation, the same operation is
+For 13 3 capstone contract leakage safe factors and risk parity, the hand calculation is
 
 $$
-loss = 100.0 * 0.02 * 1.65 = 3.3 (lesson `13.3-factor-risk-parity-pipeline`).
+\Delta x=(7)-6=1.
 $$
 
-The equality is a parity check between the written derivation and the executable calculation for `13.3-factor-risk-parity-pipeline`.
-It should be rerun after changing a parameter, because a stale output is not evidence for `13.3-factor-risk-parity-pipeline`.
+For 13 3 capstone contract leakage safe factors and risk parity, the limiting case is obtained by setting the perturbation to zero.
+The expected output for 13 3 capstone contract leakage safe factors and risk parity is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
 
-### Sensitivity and failure modes
+### Assumption ledger
 
-1. The first checkpoint fixes the convention before any arithmetic is performed for `13.3-factor-risk-parity-pipeline`.
-For this lesson, the relevant audit index is `31` (lesson `13.3-factor-risk-parity-pipeline`).
+For 13 3 capstone contract leakage safe factors and risk parity, record the sampling frequency and timezone before calculating.
+For 13 3 capstone contract leakage safe factors and risk parity, record whether observations are synthetic, historical, or live.
+For 13 3 capstone contract leakage safe factors and risk parity, state whether parameters are known, estimated, or calibrated.
+For 13 3 capstone contract leakage safe factors and risk parity, state which data were available at the decision timestamp.
+For 13 3 capstone contract leakage safe factors and risk parity, declare the currency, unit scale, and annualization convention.
+For 13 3 capstone contract leakage safe factors and risk parity, distinguish a conditional model statement from an empirical claim.
+For 13 3 capstone contract leakage safe factors and risk parity, write the boundary case that should be true at zero exposure.
+For 13 3 capstone contract leakage safe factors and risk parity, write the perturbation whose direction has a known interpretation.
+For 13 3 capstone contract leakage safe factors and risk parity, store the configuration and random seed when randomness is used.
+For 13 3 capstone contract leakage safe factors and risk parity, state the condition under which the calculation must be rejected.
 
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `13.3-factor-risk-parity-pipeline`.
-For this lesson, the relevant audit index is `32` (lesson `13.3-factor-risk-parity-pipeline`).
+### Diagnostic table
 
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `13.3-factor-risk-parity-pipeline`.
-For this lesson, the relevant audit index is `33` (lesson `13.3-factor-risk-parity-pipeline`).
+| Diagnostic | Question for 13 3 capstone contract leakage safe factors and risk parity | Failure signal | 13 3 capstone contract leakage safe factors and risk parity |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | 13 3 capstone contract leakage safe factors and risk parity |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | 13 3 capstone contract leakage safe factors and risk parity |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | 13 3 capstone contract leakage safe factors and risk parity |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | 13 3 capstone contract leakage safe factors and risk parity |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | 13 3 capstone contract leakage safe factors and risk parity |
 
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `13.3-factor-risk-parity-pipeline`.
-For this lesson, the relevant audit index is `34` (lesson `13.3-factor-risk-parity-pipeline`).
+### Implementation bridge
 
-5. A useful research habit is to preserve every intermediate term in the audit trail for `13.3-factor-risk-parity-pipeline`.
-For this lesson, the relevant audit index is `35` (lesson `13.3-factor-risk-parity-pipeline`).
+For 13 3 capstone contract leakage safe factors and risk parity, connect the equation to the matching function under `src/quantxyz/`.
+For 13 3 capstone contract leakage safe factors and risk parity, test one analytical value and one invalid input. For 13 3 capstone contract leakage safe factors and risk parity, compare
+the library output with an independently written reference, not a copied expression.
+For 13 3 capstone contract leakage safe factors and risk parity, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
 
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `13.3-factor-risk-parity-pipeline`.
-For this lesson, the relevant audit index is `36` (lesson `13.3-factor-risk-parity-pipeline`).
+### Falsification and limitations
 
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `13.3-factor-risk-parity-pipeline`.
-For this lesson, the relevant audit index is `37` (lesson `13.3-factor-risk-parity-pipeline`).
+For 13 3 capstone contract leakage safe factors and risk parity, a plausible result can still fail because the sample was revised after
+the decision time. For 13 3 capstone contract leakage safe factors and risk parity, dependence can invalidate an independent-error
+formula. For 13 3 capstone contract leakage safe factors and risk parity, omitted fees or constraints can reverse an economic conclusion.
+For 13 3 capstone contract leakage safe factors and risk parity, a calibrated parameter can fit the sample while failing out of sample.
+For 13 3 capstone contract leakage safe factors and risk parity, synthetic data can verify a code path but cannot prove a market edge.
+For 13 3 capstone contract leakage safe factors and risk parity, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For 13 3 capstone contract leakage safe factors and risk parity, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
 
-8. A second implementation should reproduce the same result without copying the displayed answer for `13.3-factor-risk-parity-pipeline`.
-For this lesson, the relevant audit index is `38` (lesson `13.3-factor-risk-parity-pipeline`).
+### Practice
 
-If the input is missing, the correct result is an explicit missing-data state, not zero for `13.3-factor-risk-parity-pipeline`.
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `13.3-factor-risk-parity-pipeline`.
-If observations overlap across train and test sets, the apparent precision may be leakage for `13.3-factor-risk-parity-pipeline`.
-If a model is calibrated on synthetic data only, external validity remains untested for `13.3-factor-risk-parity-pipeline`.
+For 13 3 capstone contract leakage safe factors and risk parity, recompute the example after increasing the reference input by 10%.
+For 13 3 capstone contract leakage safe factors and risk parity, explain whether the absolute and relative conclusions agree. For
+13 3 capstone contract leakage safe factors and risk parity, add a test for the zero-input boundary and one test for a non-finite value.
+For 13 3 capstone contract leakage safe factors and risk parity, finish with one sentence describing what this note does not prove.
 
-### Python parity check
+## Additional worked checks for 13.3 Capstone contract: leakage-safe factors and risk parity
 
-```python
-loss = 100.0 * 0.02 * 1.65
-expected = 3.3
-assert abs(loss - expected) < 1e-12
-```
+For 13 3 capstone contract leakage safe factors and risk parity, calculate the output with the reference input and write the unit beside the result.
+For 13 3 capstone contract leakage safe factors and risk parity, repeat the calculation after increasing the first input by one percent.
+For 13 3 capstone contract leakage safe factors and risk parity, compare the absolute response with the response measured in relative units.
+For 13 3 capstone contract leakage safe factors and risk parity, identify the parameter that controls scale and the parameter that controls direction.
+For 13 3 capstone contract leakage safe factors and risk parity, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For 13 3 capstone contract leakage safe factors and risk parity, verify that the data timestamp precedes the decision timestamp.
+For 13 3 capstone contract leakage safe factors and risk parity, test a zero-exposure case and record the expected limiting value.
+For 13 3 capstone contract leakage safe factors and risk parity, test a negative or invalid input and require an explicit failure.
+For 13 3 capstone contract leakage safe factors and risk parity, inspect whether rounding changes the sign of the final quantity.
+For 13 3 capstone contract leakage safe factors and risk parity, preserve the unrounded intermediate value in the notebook output.
+For 13 3 capstone contract leakage safe factors and risk parity, compare the implementation with a second independently written calculation.
+For 13 3 capstone contract leakage safe factors and risk parity, report the tolerance before comparing floating-point values.
+For 13 3 capstone contract leakage safe factors and risk parity, record the random seed only when a random draw is actually used.
+For 13 3 capstone contract leakage safe factors and risk parity, document the sample frequency and timezone in the experiment metadata.
+For 13 3 capstone contract leakage safe factors and risk parity, distinguish a model assumption from a fact observed in data.
+For 13 3 capstone contract leakage safe factors and risk parity, explain which failure mode would make the formula economically misleading.
+For 13 3 capstone contract leakage safe factors and risk parity, add a sensitivity row for a small positive perturbation.
+For 13 3 capstone contract leakage safe factors and risk parity, add a sensitivity row for a small negative perturbation.
+For 13 3 capstone contract leakage safe factors and risk parity, verify that units remain consistent after annualization or rescaling.
+For 13 3 capstone contract leakage safe factors and risk parity, state whether dependence between observations changes the uncertainty calculation.
+For 13 3 capstone contract leakage safe factors and risk parity, identify a possible look-ahead path and the timestamp check that blocks it.
+For 13 3 capstone contract leakage safe factors and risk parity, identify a possible survivorship path and the universe check that blocks it.
+For 13 3 capstone contract leakage safe factors and risk parity, state what synthetic data can test and what it cannot establish.
+For 13 3 capstone contract leakage safe factors and risk parity, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For 13 3 capstone contract leakage safe factors and risk parity, write one unit test for a known analytical value.
+For 13 3 capstone contract leakage safe factors and risk parity, write one invariant test for a boundary or conservation relationship.
+For 13 3 capstone contract leakage safe factors and risk parity, write one negative test for malformed input.
+For 13 3 capstone contract leakage safe factors and risk parity, store the configuration hash beside the output artifact.
+For 13 3 capstone contract leakage safe factors and risk parity, reproduce the calculation from a clean checkout before interpreting it.
+For 13 3 capstone contract leakage safe factors and risk parity, finish by stating the evidence threshold required for a stronger claim.
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `13.3-factor-risk-parity-pipeline`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `13.3-factor-risk-parity-pipeline`).
+## Detailed verification record for 13.3 Capstone contract: leakage-safe factors and risk parity
 
-### Competence check
-
-Recompute `loss` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `13.3-factor-risk-parity-pipeline`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `13.3-factor-risk-parity-pipeline`).
-
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `13.3-factor-risk-parity-pipeline`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `13.3-factor-risk-parity-pipeline`).
+1. For 13 3 capstone contract leakage safe factors and risk parity, define the target before looking at any computed output.
+2. For 13 3 capstone contract leakage safe factors and risk parity, write the input vector and preserve its ordering.
+3. For 13 3 capstone contract leakage safe factors and risk parity, record whether each quantity is a level, return, rate, price, or probability.
+4. For 13 3 capstone contract leakage safe factors and risk parity, state the time unit and the endpoint convention.
+5. For 13 3 capstone contract leakage safe factors and risk parity, separate deterministic arithmetic from random sampling.
+6. For 13 3 capstone contract leakage safe factors and risk parity, use a reference value that can be computed by hand.
+7. For 13 3 capstone contract leakage safe factors and risk parity, calculate the numerator before calculating the denominator.

@@ -17,29 +17,14 @@ A numerical approximation is local or asymptotic only within its stated regime (
 ## Derivation
 
 1. Start with `x(t)=x₀exp(-κt)`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
 
 2. Start with `x(t+Δ)=exp(-κΔ)x(t)`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
 
 3. Start with `τ=1/κ`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
 
 4. Start with `d(x²)/dt=-2κx²`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
 
 5. Start with `Euler: x_{n+1}=(1-κΔt)x_n`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
 
 ## Interpretation
 
@@ -50,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } x(t)=x₀exp(-κt)$$
+$\text{Central identity: } x(t)=x₀exp(-κt)$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
 
 ## Numerical parity
@@ -86,90 +71,81 @@ An independent implementation should agree without copying rendered output (less
 Derive the central identity without looking at the answer (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
 Perturb one assumption, quantify the change, and name a diagnostic that would detect it (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
 
-### Audit 41
+## Additional worked checks for Linear Odes
 
-Re-read `x(t)=x₀exp(-κt)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
+For linear odes, calculate the output with the reference input and write the unit beside the result.
+For linear odes, repeat the calculation after increasing the first input by one percent.
+For linear odes, compare the absolute response with the response measured in relative units.
+For linear odes, identify the parameter that controls scale and the parameter that controls direction.
+For linear odes, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For linear odes, verify that the data timestamp precedes the decision timestamp.
+For linear odes, test a zero-exposure case and record the expected limiting value.
+For linear odes, test a negative or invalid input and require an explicit failure.
+For linear odes, inspect whether rounding changes the sign of the final quantity.
+For linear odes, preserve the unrounded intermediate value in the notebook output.
+For linear odes, compare the implementation with a second independently written calculation.
+For linear odes, report the tolerance before comparing floating-point values.
+For linear odes, record the random seed only when a random draw is actually used.
+For linear odes, document the sample frequency and timezone in the experiment metadata.
+For linear odes, distinguish a model assumption from a fact observed in data.
+For linear odes, explain which failure mode would make the formula economically misleading.
+For linear odes, add a sensitivity row for a small positive perturbation.
+For linear odes, add a sensitivity row for a small negative perturbation.
+For linear odes, verify that units remain consistent after annualization or rescaling.
+For linear odes, state whether dependence between observations changes the uncertainty calculation.
+For linear odes, identify a possible look-ahead path and the timestamp check that blocks it.
+For linear odes, identify a possible survivorship path and the universe check that blocks it.
+For linear odes, state what synthetic data can test and what it cannot establish.
+For linear odes, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For linear odes, write one unit test for a known analytical value.
+For linear odes, write one invariant test for a boundary or conservation relationship.
+For linear odes, write one negative test for malformed input.
+For linear odes, store the configuration hash beside the output artifact.
+For linear odes, reproduce the calculation from a clean checkout before interpreting it.
+For linear odes, finish by stating the evidence threshold required for a stronger claim.
 
-### Audit 47
+## Detailed verification record for Linear Odes
 
-Re-read `x(t+Δ)=exp(-κΔ)x(t)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-
-### Audit 53
-
-Re-read `τ=1/κ` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-
-### Audit 59
-
-Re-read `d(x²)/dt=-2κx²` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-
-### Audit 65
-
-Re-read `Euler: x_{n+1}=(1-κΔt)x_n` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-
-### Audit 71
-
-Re-read `x(t)=x₀exp(-κt)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-
-### Audit 77
-
-Re-read `x(t+Δ)=exp(-κΔ)x(t)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-
-### Audit 83
-
-Re-read `τ=1/κ` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-
-### Audit 89
-
-Re-read `d(x²)/dt=-2κx²` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-
-### Audit 95
-
-Re-read `Euler: x_{n+1}=(1-κΔt)x_n` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-
-### Audit 101
-
-Re-read `x(t)=x₀exp(-κt)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-
-### Audit 107
-
-Re-read `x(t+Δ)=exp(-κΔ)x(t)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-
-### Audit 113
-
-Re-read `τ=1/κ` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-
-### Audit 119
-
-Re-read `d(x²)/dt=-2κx²` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
-
-### Audit 125
-
-Re-read `Euler: x_{n+1}=(1-κΔt)x_n` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
+1. For linear odes, define the target before looking at any computed output.
+2. For linear odes, write the input vector and preserve its ordering.
+3. For linear odes, record whether each quantity is a level, return, rate, price, or probability.
+4. For linear odes, state the time unit and the endpoint convention.
+5. For linear odes, separate deterministic arithmetic from random sampling.
+6. For linear odes, use a reference value that can be computed by hand.
+7. For linear odes, calculate the numerator before calculating the denominator.
+8. For linear odes, check the denominator is finite and non-zero.
+9. For linear odes, retain sufficient precision for the final comparison.
+10. For linear odes, compare the sign with the economic interpretation.
+11. For linear odes, check the magnitude against a boundary case.
+12. For linear odes, perturb the first input and record the directional response.
+13. For linear odes, perturb the second input and record the directional response.
+14. For linear odes, repeat the calculation with a different representation of the same input.
+15. For linear odes, report the absolute difference from the reference calculation.
+16. For linear odes, report the relative difference when the reference is non-zero.
+17. For linear odes, set the declared tolerance before running the assertion.
+18. For linear odes, reject non-finite values instead of converting them to zero.
+19. For linear odes, reject missing timestamps instead of inferring them from row order.
+20. For linear odes, reject a future information field at the decision boundary.
+21. For linear odes, keep synthetic examples separate from market evidence.
+22. For linear odes, preserve the configuration used to obtain the displayed number.
+23. For linear odes, record the source path of the implementation under test.
+24. For linear odes, add a negative test for an invalid unit or scale.
+25. For linear odes, add a boundary test for zero exposure or zero horizon.
+26. For linear odes, add an invariant test for the mathematical relationship.
+27. For linear odes, compare a library result with an independent reference.
+28. For linear odes, explain which assumption controls uncertainty.
+29. For linear odes, explain which assumption controls economic interpretation.
+30. For linear odes, identify one condition that would falsify the model.
+31. For linear odes, state whether the conclusion is conditional or empirical.
+32. For linear odes, state whether the result is local, asymptotic, or global.
+33. For linear odes, check whether rescaling changes the reported units.
+34. For linear odes, check whether annualization uses the declared sampling frequency.
+35. For linear odes, check whether the sample selection could introduce survivorship.
+36. For linear odes, check whether the evaluation could leak future labels.
+37. For linear odes, save the output artifact with a deterministic identifier.
+38. For linear odes, re-run the calculation from a clean environment.
+39. For linear odes, compare the clean result with the local result.
+40. For linear odes, preserve a failure report when a gate rejects the input.
+41. For linear odes, do not replace a failed assumption with a convenient default.
+42. For linear odes, use the result to answer the stated question and no broader question.
+43. For linear odes, write the next competence exercise as a measurable calculation.

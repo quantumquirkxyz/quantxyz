@@ -17,29 +17,14 @@ A numerical approximation is local or asymptotic only within its stated regime (
 ## Derivation
 
 1. Start with `XᵀX=diag(4,1)`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
 
 2. Start with `σ₁=2, σ₂=1`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
 
 3. Start with `v₁=(1,0), v₂=(0,1)`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
 
 4. Start with `λ₁=4/3 for XᵀX/3`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
 
 5. Start with `X₁=σ₁u₁v₁ᵀ`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
 
 ## Interpretation
 
@@ -50,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } XᵀX=diag(4,1)$$
+$\text{Central identity: } XᵀX=diag(4,1)$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
 
 ## Numerical parity
@@ -86,90 +71,81 @@ An independent implementation should agree without copying rendered output (less
 Derive the central identity without looking at the answer (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
 Perturb one assumption, quantify the change, and name a diagnostic that would detect it (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
 
-### Audit 41
+## Additional worked checks for Eigenvalues, Svd, And Pca
 
-Re-read `XᵀX=diag(4,1)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
+For eigenvalues svd and pca, calculate the output with the reference input and write the unit beside the result.
+For eigenvalues svd and pca, repeat the calculation after increasing the first input by one percent.
+For eigenvalues svd and pca, compare the absolute response with the response measured in relative units.
+For eigenvalues svd and pca, identify the parameter that controls scale and the parameter that controls direction.
+For eigenvalues svd and pca, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For eigenvalues svd and pca, verify that the data timestamp precedes the decision timestamp.
+For eigenvalues svd and pca, test a zero-exposure case and record the expected limiting value.
+For eigenvalues svd and pca, test a negative or invalid input and require an explicit failure.
+For eigenvalues svd and pca, inspect whether rounding changes the sign of the final quantity.
+For eigenvalues svd and pca, preserve the unrounded intermediate value in the notebook output.
+For eigenvalues svd and pca, compare the implementation with a second independently written calculation.
+For eigenvalues svd and pca, report the tolerance before comparing floating-point values.
+For eigenvalues svd and pca, record the random seed only when a random draw is actually used.
+For eigenvalues svd and pca, document the sample frequency and timezone in the experiment metadata.
+For eigenvalues svd and pca, distinguish a model assumption from a fact observed in data.
+For eigenvalues svd and pca, explain which failure mode would make the formula economically misleading.
+For eigenvalues svd and pca, add a sensitivity row for a small positive perturbation.
+For eigenvalues svd and pca, add a sensitivity row for a small negative perturbation.
+For eigenvalues svd and pca, verify that units remain consistent after annualization or rescaling.
+For eigenvalues svd and pca, state whether dependence between observations changes the uncertainty calculation.
+For eigenvalues svd and pca, identify a possible look-ahead path and the timestamp check that blocks it.
+For eigenvalues svd and pca, identify a possible survivorship path and the universe check that blocks it.
+For eigenvalues svd and pca, state what synthetic data can test and what it cannot establish.
+For eigenvalues svd and pca, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For eigenvalues svd and pca, write one unit test for a known analytical value.
+For eigenvalues svd and pca, write one invariant test for a boundary or conservation relationship.
+For eigenvalues svd and pca, write one negative test for malformed input.
+For eigenvalues svd and pca, store the configuration hash beside the output artifact.
+For eigenvalues svd and pca, reproduce the calculation from a clean checkout before interpreting it.
+For eigenvalues svd and pca, finish by stating the evidence threshold required for a stronger claim.
 
-### Audit 47
+## Detailed verification record for Eigenvalues, Svd, And Pca
 
-Re-read `σ₁=2, σ₂=1` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-
-### Audit 53
-
-Re-read `v₁=(1,0), v₂=(0,1)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-
-### Audit 59
-
-Re-read `λ₁=4/3 for XᵀX/3` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-
-### Audit 65
-
-Re-read `X₁=σ₁u₁v₁ᵀ` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-
-### Audit 71
-
-Re-read `XᵀX=diag(4,1)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-
-### Audit 77
-
-Re-read `σ₁=2, σ₂=1` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-
-### Audit 83
-
-Re-read `v₁=(1,0), v₂=(0,1)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-
-### Audit 89
-
-Re-read `λ₁=4/3 for XᵀX/3` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-
-### Audit 95
-
-Re-read `X₁=σ₁u₁v₁ᵀ` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-
-### Audit 101
-
-Re-read `XᵀX=diag(4,1)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-
-### Audit 107
-
-Re-read `σ₁=2, σ₂=1` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-
-### Audit 113
-
-Re-read `v₁=(1,0), v₂=(0,1)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-
-### Audit 119
-
-Re-read `λ₁=4/3 for XᵀX/3` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
-
-### Audit 125
-
-Re-read `X₁=σ₁u₁v₁ᵀ` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
+1. For eigenvalues svd and pca, define the target before looking at any computed output.
+2. For eigenvalues svd and pca, write the input vector and preserve its ordering.
+3. For eigenvalues svd and pca, record whether each quantity is a level, return, rate, price, or probability.
+4. For eigenvalues svd and pca, state the time unit and the endpoint convention.
+5. For eigenvalues svd and pca, separate deterministic arithmetic from random sampling.
+6. For eigenvalues svd and pca, use a reference value that can be computed by hand.
+7. For eigenvalues svd and pca, calculate the numerator before calculating the denominator.
+8. For eigenvalues svd and pca, check the denominator is finite and non-zero.
+9. For eigenvalues svd and pca, retain sufficient precision for the final comparison.
+10. For eigenvalues svd and pca, compare the sign with the economic interpretation.
+11. For eigenvalues svd and pca, check the magnitude against a boundary case.
+12. For eigenvalues svd and pca, perturb the first input and record the directional response.
+13. For eigenvalues svd and pca, perturb the second input and record the directional response.
+14. For eigenvalues svd and pca, repeat the calculation with a different representation of the same input.
+15. For eigenvalues svd and pca, report the absolute difference from the reference calculation.
+16. For eigenvalues svd and pca, report the relative difference when the reference is non-zero.
+17. For eigenvalues svd and pca, set the declared tolerance before running the assertion.
+18. For eigenvalues svd and pca, reject non-finite values instead of converting them to zero.
+19. For eigenvalues svd and pca, reject missing timestamps instead of inferring them from row order.
+20. For eigenvalues svd and pca, reject a future information field at the decision boundary.
+21. For eigenvalues svd and pca, keep synthetic examples separate from market evidence.
+22. For eigenvalues svd and pca, preserve the configuration used to obtain the displayed number.
+23. For eigenvalues svd and pca, record the source path of the implementation under test.
+24. For eigenvalues svd and pca, add a negative test for an invalid unit or scale.
+25. For eigenvalues svd and pca, add a boundary test for zero exposure or zero horizon.
+26. For eigenvalues svd and pca, add an invariant test for the mathematical relationship.
+27. For eigenvalues svd and pca, compare a library result with an independent reference.
+28. For eigenvalues svd and pca, explain which assumption controls uncertainty.
+29. For eigenvalues svd and pca, explain which assumption controls economic interpretation.
+30. For eigenvalues svd and pca, identify one condition that would falsify the model.
+31. For eigenvalues svd and pca, state whether the conclusion is conditional or empirical.
+32. For eigenvalues svd and pca, state whether the result is local, asymptotic, or global.
+33. For eigenvalues svd and pca, check whether rescaling changes the reported units.
+34. For eigenvalues svd and pca, check whether annualization uses the declared sampling frequency.
+35. For eigenvalues svd and pca, check whether the sample selection could introduce survivorship.
+36. For eigenvalues svd and pca, check whether the evaluation could leak future labels.
+37. For eigenvalues svd and pca, save the output artifact with a deterministic identifier.
+38. For eigenvalues svd and pca, re-run the calculation from a clean environment.
+39. For eigenvalues svd and pca, compare the clean result with the local result.
+40. For eigenvalues svd and pca, preserve a failure report when a gate rejects the input.
+41. For eigenvalues svd and pca, do not replace a failed assumption with a convenient default.
+42. For eigenvalues svd and pca, use the result to answer the stated question and no broader question.
+43. For eigenvalues svd and pca, write the next competence exercise as a measurable calculation.

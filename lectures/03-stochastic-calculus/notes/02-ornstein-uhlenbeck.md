@@ -46,8 +46,8 @@ The stochastic integral has zero mean. By Itô isometry,
 $$
 \begin{aligned}
 \operatorname{Var}(X_t\mid X_0)
-&=\sigma^2\int_0^t e^{-2\kappa(t-s)}ds\\
-&=\sigma^2\left[\frac{e^{-2\kappa(t-s)}}{2\kappa}\right]_{s=0}^{s=t}\\
+&=\sigma^2\int_0^t e^{-2\kappa(t-s)}ds\
+&=\sigma^2\left[\frac{e^{-2\kappa(t-s)}}{2\kappa}\right]_{s=0}^{s=t}\
 &=\frac{\sigma^2}{2\kappa}\left(1-e^{-2\kappa t}\right).
 \end{aligned}
 $$
@@ -110,82 +110,85 @@ and random seed.
 
 Uhlenbeck, G., and Ornstein, L. (1930). On the theory of the Brownian motion.
 *Physical Review*, 36(5), 823–841.
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **Ornstein–Uhlenbeck dynamics** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `03-stochastic-calculus`.
+## Beginner bridge for Ornstein–Uhlenbeck dynamics
 
-### Intuition and scope
+The lesson on ornstein uhlenbeck dynamics asks which observable or state variable is being measured.
+For ornstein uhlenbeck dynamics, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of ornstein uhlenbeck dynamics should be conceptual rather than formula-first.
 
-The quantity `slope` represents secant approximation [lesson 03-stochastic-calculus]. The example uses synthetic inputs and is not a claim about observed prices for `03-stochastic-calculus`.
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `03-stochastic-calculus`.
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `03-stochastic-calculus`.
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `03-stochastic-calculus`.
-2. Substitute into the definition: `slope = (4.0 - 1.0) / (2.0 - 0.0)` (lesson `03-stochastic-calculus`).
-3. Evaluate the numerator and denominator separately when division is present for `03-stochastic-calculus`.
-4. The resulting value is `1.5`.
-5. Compare the sign with the economic interpretation and record the units for `03-stochastic-calculus`.
-
-In mathematical notation, the same operation is
-
-$$
-slope = (4.0 - 1.0) / (2.0 - 0.0) = 1.5 (lesson `03-stochastic-calculus`) (lesson `03-stochastic-calculus`) (lesson `03-stochastic-calculus`) (lesson `lectures-03-stochastic-calculus-notes-02-ornstein-uhlenbeck`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `03-stochastic-calculus`.
-It should be rerun after changing a parameter, because a stale output is not evidence for `03-stochastic-calculus`.
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `03-stochastic-calculus`.
-For this lesson, the relevant audit index is `3` (lesson `03-stochastic-calculus`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `03-stochastic-calculus`.
-For this lesson, the relevant audit index is `4` (lesson `03-stochastic-calculus`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `03-stochastic-calculus`.
-For this lesson, the relevant audit index is `5` (lesson `03-stochastic-calculus`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `03-stochastic-calculus`.
-For this lesson, the relevant audit index is `6` (lesson `03-stochastic-calculus`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `03-stochastic-calculus`.
-For this lesson, the relevant audit index is `7` (lesson `03-stochastic-calculus`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `03-stochastic-calculus`.
-For this lesson, the relevant audit index is `8` (lesson `03-stochastic-calculus`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `03-stochastic-calculus`.
-For this lesson, the relevant audit index is `9` (lesson `03-stochastic-calculus`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `03-stochastic-calculus`.
-For this lesson, the relevant audit index is `10` (lesson `03-stochastic-calculus`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `03-stochastic-calculus`.
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `03-stochastic-calculus`.
-If observations overlap across train and test sets, the apparent precision may be leakage for `03-stochastic-calculus`.
-If a model is calibrated on synthetic data only, external validity remains untested for `03-stochastic-calculus`.
-
-### Python parity check
-
-```python
-slope = (4.0 - 1.0) / (2.0 - 0.0) (lesson `03-stochastic-calculus`) (lesson `03-stochastic-calculus`) (lesson `03-stochastic-calculus`) (lesson `lectures-03-stochastic-calculus-notes-02-ornstein-uhlenbeck`).
-expected = 1.5
-assert abs(slope - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for ornstein uhlenbeck dynamics] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `03-stochastic-calculus`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `03-stochastic-calculus`).
+For ornstein uhlenbeck dynamics, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for ornstein uhlenbeck dynamics connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `slope` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `03-stochastic-calculus`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `03-stochastic-calculus`).
+For ornstein uhlenbeck dynamics, use a reference input of 4 units and a perturbed input of 5 units.
+The absolute change for ornstein uhlenbeck dynamics is one unit, while the relative change is $1/4=0.2500$.
+For ornstein uhlenbeck dynamics, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
+For ornstein uhlenbeck dynamics, the hand calculation is
 
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `03-stochastic-calculus`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `03-stochastic-calculus`).
+$$
+\Delta x=(5)-4=1.
+$$
+
+For ornstein uhlenbeck dynamics, the limiting case is obtained by setting the perturbation to zero.
+The expected output for ornstein uhlenbeck dynamics is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
+
+### Assumption ledger
+
+For ornstein uhlenbeck dynamics, record the sampling frequency and timezone before calculating.
+For ornstein uhlenbeck dynamics, record whether observations are synthetic, historical, or live.
+For ornstein uhlenbeck dynamics, state whether parameters are known, estimated, or calibrated.
+For ornstein uhlenbeck dynamics, state which data were available at the decision timestamp.
+For ornstein uhlenbeck dynamics, declare the currency, unit scale, and annualization convention.
+For ornstein uhlenbeck dynamics, distinguish a conditional model statement from an empirical claim.
+For ornstein uhlenbeck dynamics, write the boundary case that should be true at zero exposure.
+For ornstein uhlenbeck dynamics, write the perturbation whose direction has a known interpretation.
+For ornstein uhlenbeck dynamics, store the configuration and random seed when randomness is used.
+For ornstein uhlenbeck dynamics, state the condition under which the calculation must be rejected.
+
+### Diagnostic table
+
+| Diagnostic | Question for ornstein uhlenbeck dynamics | Failure signal | ornstein uhlenbeck dynamics |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | ornstein uhlenbeck dynamics |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | ornstein uhlenbeck dynamics |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | ornstein uhlenbeck dynamics |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | ornstein uhlenbeck dynamics |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | ornstein uhlenbeck dynamics |
+
+### Implementation bridge
+
+For ornstein uhlenbeck dynamics, connect the equation to the matching function under `src/quantxyz/`.
+For ornstein uhlenbeck dynamics, test one analytical value and one invalid input. For ornstein uhlenbeck dynamics, compare
+the library output with an independently written reference, not a copied expression.
+For ornstein uhlenbeck dynamics, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
+
+### Falsification and limitations
+
+For ornstein uhlenbeck dynamics, a plausible result can still fail because the sample was revised after
+the decision time. For ornstein uhlenbeck dynamics, dependence can invalidate an independent-error
+formula. For ornstein uhlenbeck dynamics, omitted fees or constraints can reverse an economic conclusion.
+For ornstein uhlenbeck dynamics, a calibrated parameter can fit the sample while failing out of sample.
+For ornstein uhlenbeck dynamics, synthetic data can verify a code path but cannot prove a market edge.
+For ornstein uhlenbeck dynamics, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For ornstein uhlenbeck dynamics, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
+
+### Practice
+
+For ornstein uhlenbeck dynamics, recompute the example after increasing the reference input by 10%.
+For ornstein uhlenbeck dynamics, explain whether the absolute and relative conclusions agree. For
+ornstein uhlenbeck dynamics, add a test for the zero-input boundary and one test for a non-finite value.
+For ornstein uhlenbeck dynamics, finish with one sentence describing what this note does not prove.

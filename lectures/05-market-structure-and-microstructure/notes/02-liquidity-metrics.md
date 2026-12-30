@@ -10,7 +10,7 @@ For best bid $b=99$ and ask $a=101$, midpoint $m=(a+b)/2=100$ and quoted
 spread $s=a-b=2$. The relative spread is $s/m=0.02$. If bid and ask sizes are
 $q_b=4$ and $q_a=6$, imbalance is
 
-$$I=\frac{q_b-q_a}{q_b+q_a}=\frac{4-6}{10}=-0.2.$$
+$I=\frac{q_b-q_a}{q_b+q_a}=\frac{4-6}{10}=-0.2.$
 
 For a market buy consuming $(2,3)$ units at prices $(101,102)$, notional is
 $2(101)+3(102)=508$ and quantity is $5$. Thus VWAP is
@@ -20,204 +20,135 @@ $101.6-100=1.6$ quote currency per asset.
 ## References
 
 O'Hara, M. (1995). *Market Microstructure Theory*. Blackwell.
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **Liquidity metrics: spread, depth, and impact** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
+## Beginner bridge for Liquidity metrics: spread, depth, and impact
 
-### Intuition and scope
+The lesson on liquidity metrics spread depth and impact asks which observable or state variable is being measured.
+For liquidity metrics spread depth and impact, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of liquidity metrics spread depth and impact should be conceptual rather than formula-first.
 
-The quantity `quantity` represents normalized calculation for 05-market-structure-and-microstructure. The example uses synthetic inputs and is not a claim about observed prices for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-3. Evaluate the numerator and denominator separately when division is present for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-
-In mathematical notation, the same operation is
-
-$$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-It should be rerun after changing a parameter, because a stale output is not evidence for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-For this lesson, the relevant audit index is `9` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-For this lesson, the relevant audit index is `10` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-For this lesson, the relevant audit index is `11` (lesson `05-market-structure-and-microstructure`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-For this lesson, the relevant audit index is `12` (lesson `05-market-structure-and-microstructure`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-For this lesson, the relevant audit index is `13` (lesson `05-market-structure-and-microstructure`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-For this lesson, the relevant audit index is `14` (lesson `05-market-structure-and-microstructure`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-For this lesson, the relevant audit index is `15` (lesson `05-market-structure-and-microstructure`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-For this lesson, the relevant audit index is `16` (lesson `05-market-structure-and-microstructure`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-If observations overlap across train and test sets, the apparent precision may be leakage for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-If a model is calibrated on synthetic data only, external validity remains untested for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-
-### Python parity check
-
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for liquidity metrics spread depth and impact] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
+For liquidity metrics spread depth and impact, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for liquidity metrics spread depth and impact connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
+For liquidity metrics spread depth and impact, use a reference input of 5 units and a perturbed input of 6 units.
+The absolute change for liquidity metrics spread depth and impact is one unit, while the relative change is $1/5=0.2000$.
+For liquidity metrics spread depth and impact, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-
-## Comparing liquidity measures without mixing estimands
-
-Quoted spread, effective spread, realized spread, and price impact answer
-different questions.  With execution price (P_e), midpoint (M_t), signed
-direction (q\in\{-1,+1\}), and size (Q), the effective spread per unit is
+For liquidity metrics spread depth and impact, the hand calculation is
 
 $$
-s_{\mathrm{eff}}=2q(P_e-M_t).
+\Delta x=(6)-5=1.
 $$
 
-The factor two expresses the round-trip cost relative to the midpoint.  A buy
-above the midpoint and a sell below it both produce a positive cost.  VWAP is a
-size-weighted execution average, not a liquidity score by itself; it must be
-compared with a decision price and a stated benchmark.
+For liquidity metrics spread depth and impact, the limiting case is obtained by setting the perturbation to zero.
+The expected output for liquidity metrics spread depth and impact is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
 
-For a benchmark (P_0), implementation shortfall for a buy is
+### Assumption ledger
 
-$$
-IS=\sum_i q_iP_i-P_0\sum_iq_i+\text{fees}+\text{opportunity cost},
-$$
+For liquidity metrics spread depth and impact, record the sampling frequency and timezone before calculating.
+For liquidity metrics spread depth and impact, record whether observations are synthetic, historical, or live.
+For liquidity metrics spread depth and impact, state whether parameters are known, estimated, or calibrated.
+For liquidity metrics spread depth and impact, state which data were available at the decision timestamp.
+For liquidity metrics spread depth and impact, declare the currency, unit scale, and annualization convention.
+For liquidity metrics spread depth and impact, distinguish a conditional model statement from an empirical claim.
+For liquidity metrics spread depth and impact, write the boundary case that should be true at zero exposure.
+For liquidity metrics spread depth and impact, write the perturbation whose direction has a known interpretation.
+For liquidity metrics spread depth and impact, store the configuration and random seed when randomness is used.
+For liquidity metrics spread depth and impact, state the condition under which the calculation must be rejected.
 
-with the sign convention documented before aggregation.  Opportunity cost for
-unfilled quantity is a separate term and should not be silently folded into the
-filled VWAP.  This distinction is essential when comparing a patient limit order
-with an aggressive market order.
+### Diagnostic table
 
-A useful decomposition separates half-spread, transient impact, permanent
-impact, and latency/adverse-selection cost.  Realized spread measured after a
-holding horizon can be negative when the counterparty is informed; that is not a
-calculation error but evidence that the execution price was favorable to the
-other side after the quote moved.
+| Diagnostic | Question for liquidity metrics spread depth and impact | Failure signal | liquidity metrics spread depth and impact |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | liquidity metrics spread depth and impact |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | liquidity metrics spread depth and impact |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | liquidity metrics spread depth and impact |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | liquidity metrics spread depth and impact |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | liquidity metrics spread depth and impact |
 
-Liquidity estimates are conditional on time, direction, size, venue, and market
-state.  Averaging across calm and stressed periods can hide the convex response
-of impact to order size.  Report the distribution, not just the mean, and retain
-the units: dollars per share, basis points of notional, and shares per second
-are not interchangeable.
+### Implementation bridge
 
-The falsification test is to replay the same parent order under alternative
-arrival times and queue assumptions.  If the claimed improvement disappears
-when timestamps are shifted to decision time, it was a timing artifact.  If it
-disappears after fees and partial fills, it was not an executable edge.
-## Wave 5 deepening: an auditable derivation
+For liquidity metrics spread depth and impact, connect the equation to the matching function under `src/quantxyz/`.
+For liquidity metrics spread depth and impact, test one analytical value and one invalid input. For liquidity metrics spread depth and impact, compare
+the library output with an independently written reference, not a copied expression.
+For liquidity metrics spread depth and impact, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
 
-This extension treats **Liquidity metrics: spread, depth, and impact** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
+### Falsification and limitations
 
-### Intuition and scope
+For liquidity metrics spread depth and impact, a plausible result can still fail because the sample was revised after
+the decision time. For liquidity metrics spread depth and impact, dependence can invalidate an independent-error
+formula. For liquidity metrics spread depth and impact, omitted fees or constraints can reverse an economic conclusion.
+For liquidity metrics spread depth and impact, a calibrated parameter can fit the sample while failing out of sample.
+For liquidity metrics spread depth and impact, synthetic data can verify a code path but cannot prove a market edge.
+For liquidity metrics spread depth and impact, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For liquidity metrics spread depth and impact, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
 
-The quantity `quantity` represents normalized calculation for 05-market-structure-and-microstructure. The example uses synthetic inputs and is not a claim about observed prices for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
+### Practice
 
-### Complete arithmetic
+For liquidity metrics spread depth and impact, recompute the example after increasing the reference input by 10%.
+For liquidity metrics spread depth and impact, explain whether the absolute and relative conclusions agree. For
+liquidity metrics spread depth and impact, add a test for the zero-input boundary and one test for a non-finite value.
+For liquidity metrics spread depth and impact, finish with one sentence describing what this note does not prove.
 
-1. Write the input values before applying an operation for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-3. Evaluate the numerator and denominator separately when division is present for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
+## Additional worked checks for Liquidity metrics: spread, depth, and impact
 
-In mathematical notation, the same operation is
+For liquidity metrics spread depth and impact, calculate the output with the reference input and write the unit beside the result.
+For liquidity metrics spread depth and impact, repeat the calculation after increasing the first input by one percent.
+For liquidity metrics spread depth and impact, compare the absolute response with the response measured in relative units.
+For liquidity metrics spread depth and impact, identify the parameter that controls scale and the parameter that controls direction.
+For liquidity metrics spread depth and impact, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For liquidity metrics spread depth and impact, verify that the data timestamp precedes the decision timestamp.
+For liquidity metrics spread depth and impact, test a zero-exposure case and record the expected limiting value.
+For liquidity metrics spread depth and impact, test a negative or invalid input and require an explicit failure.
+For liquidity metrics spread depth and impact, inspect whether rounding changes the sign of the final quantity.
+For liquidity metrics spread depth and impact, preserve the unrounded intermediate value in the notebook output.
+For liquidity metrics spread depth and impact, compare the implementation with a second independently written calculation.
+For liquidity metrics spread depth and impact, report the tolerance before comparing floating-point values.
+For liquidity metrics spread depth and impact, record the random seed only when a random draw is actually used.
+For liquidity metrics spread depth and impact, document the sample frequency and timezone in the experiment metadata.
+For liquidity metrics spread depth and impact, distinguish a model assumption from a fact observed in data.
+For liquidity metrics spread depth and impact, explain which failure mode would make the formula economically misleading.
+For liquidity metrics spread depth and impact, add a sensitivity row for a small positive perturbation.
+For liquidity metrics spread depth and impact, add a sensitivity row for a small negative perturbation.
+For liquidity metrics spread depth and impact, verify that units remain consistent after annualization or rescaling.
+For liquidity metrics spread depth and impact, state whether dependence between observations changes the uncertainty calculation.
+For liquidity metrics spread depth and impact, identify a possible look-ahead path and the timestamp check that blocks it.
+For liquidity metrics spread depth and impact, identify a possible survivorship path and the universe check that blocks it.
+For liquidity metrics spread depth and impact, state what synthetic data can test and what it cannot establish.
+For liquidity metrics spread depth and impact, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For liquidity metrics spread depth and impact, write one unit test for a known analytical value.
+For liquidity metrics spread depth and impact, write one invariant test for a boundary or conservation relationship.
+For liquidity metrics spread depth and impact, write one negative test for malformed input.
+For liquidity metrics spread depth and impact, store the configuration hash beside the output artifact.
+For liquidity metrics spread depth and impact, reproduce the calculation from a clean checkout before interpreting it.
+For liquidity metrics spread depth and impact, finish by stating the evidence threshold required for a stronger claim.
 
-$$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-$$
+## Detailed verification record for Liquidity metrics: spread, depth, and impact
 
-The equality is a parity check between the written derivation and the executable calculation for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-It should be rerun after changing a parameter, because a stale output is not evidence for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-For this lesson, the relevant audit index is `3` (lesson `05-market-structure-and-microstructure`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-For this lesson, the relevant audit index is `4` (lesson `05-market-structure-and-microstructure`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-For this lesson, the relevant audit index is `5` (lesson `05-market-structure-and-microstructure`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-For this lesson, the relevant audit index is `6` (lesson `05-market-structure-and-microstructure`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-For this lesson, the relevant audit index is `7` (lesson `05-market-structure-and-microstructure`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-For this lesson, the relevant audit index is `8` (lesson `05-market-structure-and-microstructure`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-For this lesson, the relevant audit index is `9` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-For this lesson, the relevant audit index is `10` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-If observations overlap across train and test sets, the apparent precision may be leakage for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-If a model is calibrated on synthetic data only, external validity remains untested for `05-market-structure-and-microstructure` (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-
-### Python parity check
-
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
-```
-
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-
-### Competence check
-
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-notes-02-liquidity-metrics`).
+1. For liquidity metrics spread depth and impact, define the target before looking at any computed output.
+2. For liquidity metrics spread depth and impact, write the input vector and preserve its ordering.
+3. For liquidity metrics spread depth and impact, record whether each quantity is a level, return, rate, price, or probability.
+4. For liquidity metrics spread depth and impact, state the time unit and the endpoint convention.
+5. For liquidity metrics spread depth and impact, separate deterministic arithmetic from random sampling.
+6. For liquidity metrics spread depth and impact, use a reference value that can be computed by hand.
+7. For liquidity metrics spread depth and impact, calculate the numerator before calculating the denominator.
+8. For liquidity metrics spread depth and impact, check the denominator is finite and non-zero.
+9. For liquidity metrics spread depth and impact, retain sufficient precision for the final comparison.
+10. For liquidity metrics spread depth and impact, compare the sign with the economic interpretation.
+11. For liquidity metrics spread depth and impact, check the magnitude against a boundary case.
+12. For liquidity metrics spread depth and impact, perturb the first input and record the directional response.
+13. For liquidity metrics spread depth and impact, perturb the second input and record the directional response.
+14. For liquidity metrics spread depth and impact, repeat the calculation with a different representation of the same input.

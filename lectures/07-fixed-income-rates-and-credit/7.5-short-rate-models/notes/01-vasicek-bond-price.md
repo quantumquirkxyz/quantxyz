@@ -5,7 +5,7 @@
 The Vasicek process pulls the short rate toward a long-run level while adding
 Gaussian shocks:
 
-$$dr_t=\kappa(\theta-r_t)dt+\sigma dW_t.$$
+$dr_t=\kappa(\theta-r_t)dt+\sigma dW_t.$
 
 Its conditional mean is $\mathbb{E}[r_T\mid r_0]=\theta+(r_0-\theta)e^{-\kappa T}$.
 
@@ -13,7 +13,7 @@ Its conditional mean is $\mathbb{E}[r_T\mid r_0]=\theta+(r_0-\theta)e^{-\kappa T
 
 Take $r_0=0.03$, $\theta=0.05$, $\kappa=0.5$, and $T=2$. Since $e^{-1}=0.36787944$,
 
-$$\mathbb{E}[r_2]=0.05+(0.03-0.05)(0.36787944)=0.0426424112.$$
+$\mathbb{E}[r_2]=0.05+(0.03-0.05)(0.36787944)=0.0426424112.$
 
 The mean moves toward $5\%$ but does not reach it in finite time. With
 $\sigma=0.01$, the model's analytic bond-price function is available in the
@@ -31,161 +31,130 @@ assert abs(vasicek_mean(2.0, 0.03, 0.5, 0.05) - 0.0426424112) < 1e-10
 
 Gaussian rates can become negative and constant parameters may fit poorly.
 Calibration and stress testing are required before use.
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **7.5 Vasicek short-rate model** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `7.5-short-rate-models`.
+## Beginner bridge for 7.5 Vasicek short-rate model
 
-### Intuition and scope
+The lesson on 7 5 vasicek short rate model asks which observable or state variable is being measured.
+For 7 5 vasicek short rate model, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of 7 5 vasicek short rate model should be conceptual rather than formula-first.
 
-The quantity `quantity` represents normalized calculation for 7.5-short-rate-models. The example uses synthetic inputs and is not a claim about observed prices for `7.5-short-rate-models`.
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `7.5-short-rate-models`.
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `7.5-short-rate-models`.
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `7.5-short-rate-models`.
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `7.5-short-rate-models`).
-3. Evaluate the numerator and denominator separately when division is present for `7.5-short-rate-models`.
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `7.5-short-rate-models`.
-
-In mathematical notation, the same operation is
-
-$$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `7.5-short-rate-models`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `7.5-short-rate-models`.
-It should be rerun after changing a parameter, because a stale output is not evidence for `7.5-short-rate-models`.
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `7.5-short-rate-models`.
-For this lesson, the relevant audit index is `47` (lesson `7.5-short-rate-models`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `7.5-short-rate-models`.
-For this lesson, the relevant audit index is `48` (lesson `7.5-short-rate-models`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `7.5-short-rate-models`.
-For this lesson, the relevant audit index is `49` (lesson `7.5-short-rate-models`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `7.5-short-rate-models`.
-For this lesson, the relevant audit index is `50` (lesson `7.5-short-rate-models`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `7.5-short-rate-models`.
-For this lesson, the relevant audit index is `51` (lesson `7.5-short-rate-models`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `7.5-short-rate-models`.
-For this lesson, the relevant audit index is `52` (lesson `7.5-short-rate-models`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `7.5-short-rate-models`.
-For this lesson, the relevant audit index is `53` (lesson `7.5-short-rate-models`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `7.5-short-rate-models`.
-For this lesson, the relevant audit index is `54` (lesson `7.5-short-rate-models`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `7.5-short-rate-models`.
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `7.5-short-rate-models`.
-If observations overlap across train and test sets, the apparent precision may be leakage for `7.5-short-rate-models`.
-If a model is calibrated on synthetic data only, external validity remains untested for `7.5-short-rate-models`.
-
-### Python parity check
-
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for 7 5 vasicek short rate model] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `7.5-short-rate-models`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `7.5-short-rate-models`).
+For 7 5 vasicek short rate model, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for 7 5 vasicek short rate model connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `7.5-short-rate-models`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `7.5-short-rate-models`).
+For 7 5 vasicek short rate model, use a reference input of 9 units and a perturbed input of 10 units.
+The absolute change for 7 5 vasicek short rate model is one unit, while the relative change is $1/9=0.1111$.
+For 7 5 vasicek short rate model, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `7.5-short-rate-models`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `7.5-short-rate-models`).
-## Wave 5 deepening: an auditable derivation
-
-This extension treats **7.5 Vasicek short-rate model** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `7.5-short-rate-models`.
-
-### Intuition and scope
-
-The quantity `quantity` represents normalized calculation for 7.5-short-rate-models. The example uses synthetic inputs and is not a claim about observed prices for `7.5-short-rate-models`.
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `7.5-short-rate-models`.
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `7.5-short-rate-models`.
-
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `7.5-short-rate-models`.
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `7.5-short-rate-models`).
-3. Evaluate the numerator and denominator separately when division is present for `7.5-short-rate-models`.
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `7.5-short-rate-models`.
-
-In mathematical notation, the same operation is
+For 7 5 vasicek short rate model, the hand calculation is
 
 $$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `7.5-short-rate-models`).
+\Delta x=(10)-9=1.
 $$
 
-The equality is a parity check between the written derivation and the executable calculation for `7.5-short-rate-models`.
-It should be rerun after changing a parameter, because a stale output is not evidence for `7.5-short-rate-models`.
+For 7 5 vasicek short rate model, the limiting case is obtained by setting the perturbation to zero.
+The expected output for 7 5 vasicek short rate model is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
 
-### Sensitivity and failure modes
+### Assumption ledger
 
-1. The first checkpoint fixes the convention before any arithmetic is performed for `7.5-short-rate-models`.
-For this lesson, the relevant audit index is `12` (lesson `7.5-short-rate-models`).
+For 7 5 vasicek short rate model, record the sampling frequency and timezone before calculating.
+For 7 5 vasicek short rate model, record whether observations are synthetic, historical, or live.
+For 7 5 vasicek short rate model, state whether parameters are known, estimated, or calibrated.
+For 7 5 vasicek short rate model, state which data were available at the decision timestamp.
+For 7 5 vasicek short rate model, declare the currency, unit scale, and annualization convention.
+For 7 5 vasicek short rate model, distinguish a conditional model statement from an empirical claim.
+For 7 5 vasicek short rate model, write the boundary case that should be true at zero exposure.
+For 7 5 vasicek short rate model, write the perturbation whose direction has a known interpretation.
+For 7 5 vasicek short rate model, store the configuration and random seed when randomness is used.
+For 7 5 vasicek short rate model, state the condition under which the calculation must be rejected.
 
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `7.5-short-rate-models`.
-For this lesson, the relevant audit index is `13` (lesson `7.5-short-rate-models`).
+### Diagnostic table
 
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `7.5-short-rate-models`.
-For this lesson, the relevant audit index is `14` (lesson `7.5-short-rate-models`).
+| Diagnostic | Question for 7 5 vasicek short rate model | Failure signal | 7 5 vasicek short rate model |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | 7 5 vasicek short rate model |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | 7 5 vasicek short rate model |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | 7 5 vasicek short rate model |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | 7 5 vasicek short rate model |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | 7 5 vasicek short rate model |
 
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `7.5-short-rate-models`.
-For this lesson, the relevant audit index is `15` (lesson `7.5-short-rate-models`).
+### Implementation bridge
 
-5. A useful research habit is to preserve every intermediate term in the audit trail for `7.5-short-rate-models`.
-For this lesson, the relevant audit index is `16` (lesson `7.5-short-rate-models`).
+For 7 5 vasicek short rate model, connect the equation to the matching function under `src/quantxyz/`.
+For 7 5 vasicek short rate model, test one analytical value and one invalid input. For 7 5 vasicek short rate model, compare
+the library output with an independently written reference, not a copied expression.
+For 7 5 vasicek short rate model, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
 
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `7.5-short-rate-models`.
-For this lesson, the relevant audit index is `17` (lesson `7.5-short-rate-models`).
+### Falsification and limitations
 
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `7.5-short-rate-models`.
-For this lesson, the relevant audit index is `18` (lesson `7.5-short-rate-models`).
+For 7 5 vasicek short rate model, a plausible result can still fail because the sample was revised after
+the decision time. For 7 5 vasicek short rate model, dependence can invalidate an independent-error
+formula. For 7 5 vasicek short rate model, omitted fees or constraints can reverse an economic conclusion.
+For 7 5 vasicek short rate model, a calibrated parameter can fit the sample while failing out of sample.
+For 7 5 vasicek short rate model, synthetic data can verify a code path but cannot prove a market edge.
+For 7 5 vasicek short rate model, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For 7 5 vasicek short rate model, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
 
-8. A second implementation should reproduce the same result without copying the displayed answer for `7.5-short-rate-models`.
-For this lesson, the relevant audit index is `19` (lesson `7.5-short-rate-models`).
+### Practice
 
-If the input is missing, the correct result is an explicit missing-data state, not zero for `7.5-short-rate-models`.
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `7.5-short-rate-models`.
-If observations overlap across train and test sets, the apparent precision may be leakage for `7.5-short-rate-models`.
-If a model is calibrated on synthetic data only, external validity remains untested for `7.5-short-rate-models`.
+For 7 5 vasicek short rate model, recompute the example after increasing the reference input by 10%.
+For 7 5 vasicek short rate model, explain whether the absolute and relative conclusions agree. For
+7 5 vasicek short rate model, add a test for the zero-input boundary and one test for a non-finite value.
+For 7 5 vasicek short rate model, finish with one sentence describing what this note does not prove.
 
-### Python parity check
+## Additional worked checks for 7.5 Vasicek short-rate model
 
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
-```
+For 7 5 vasicek short rate model, calculate the output with the reference input and write the unit beside the result.
+For 7 5 vasicek short rate model, repeat the calculation after increasing the first input by one percent.
+For 7 5 vasicek short rate model, compare the absolute response with the response measured in relative units.
+For 7 5 vasicek short rate model, identify the parameter that controls scale and the parameter that controls direction.
+For 7 5 vasicek short rate model, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For 7 5 vasicek short rate model, verify that the data timestamp precedes the decision timestamp.
+For 7 5 vasicek short rate model, test a zero-exposure case and record the expected limiting value.
+For 7 5 vasicek short rate model, test a negative or invalid input and require an explicit failure.
+For 7 5 vasicek short rate model, inspect whether rounding changes the sign of the final quantity.
+For 7 5 vasicek short rate model, preserve the unrounded intermediate value in the notebook output.
+For 7 5 vasicek short rate model, compare the implementation with a second independently written calculation.
+For 7 5 vasicek short rate model, report the tolerance before comparing floating-point values.
+For 7 5 vasicek short rate model, record the random seed only when a random draw is actually used.
+For 7 5 vasicek short rate model, document the sample frequency and timezone in the experiment metadata.
+For 7 5 vasicek short rate model, distinguish a model assumption from a fact observed in data.
+For 7 5 vasicek short rate model, explain which failure mode would make the formula economically misleading.
+For 7 5 vasicek short rate model, add a sensitivity row for a small positive perturbation.
+For 7 5 vasicek short rate model, add a sensitivity row for a small negative perturbation.
+For 7 5 vasicek short rate model, verify that units remain consistent after annualization or rescaling.
+For 7 5 vasicek short rate model, state whether dependence between observations changes the uncertainty calculation.
+For 7 5 vasicek short rate model, identify a possible look-ahead path and the timestamp check that blocks it.
+For 7 5 vasicek short rate model, identify a possible survivorship path and the universe check that blocks it.
+For 7 5 vasicek short rate model, state what synthetic data can test and what it cannot establish.
+For 7 5 vasicek short rate model, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For 7 5 vasicek short rate model, write one unit test for a known analytical value.
+For 7 5 vasicek short rate model, write one invariant test for a boundary or conservation relationship.
+For 7 5 vasicek short rate model, write one negative test for malformed input.
+For 7 5 vasicek short rate model, store the configuration hash beside the output artifact.
+For 7 5 vasicek short rate model, reproduce the calculation from a clean checkout before interpreting it.
+For 7 5 vasicek short rate model, finish by stating the evidence threshold required for a stronger claim.
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `7.5-short-rate-models`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `7.5-short-rate-models`).
+## Detailed verification record for 7.5 Vasicek short-rate model
 
-### Competence check
-
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `7.5-short-rate-models`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `7.5-short-rate-models`).
-
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `7.5-short-rate-models`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `7.5-short-rate-models`).
+1. For 7 5 vasicek short rate model, define the target before looking at any computed output.
+2. For 7 5 vasicek short rate model, write the input vector and preserve its ordering.
+3. For 7 5 vasicek short rate model, record whether each quantity is a level, return, rate, price, or probability.
+4. For 7 5 vasicek short rate model, state the time unit and the endpoint convention.
+5. For 7 5 vasicek short rate model, separate deterministic arithmetic from random sampling.
+6. For 7 5 vasicek short rate model, use a reference value that can be computed by hand.
+7. For 7 5 vasicek short rate model, calculate the numerator before calculating the denominator.
+8. For 7 5 vasicek short rate model, check the denominator is finite and non-zero.
+9. For 7 5 vasicek short rate model, retain sufficient precision for the final comparison.

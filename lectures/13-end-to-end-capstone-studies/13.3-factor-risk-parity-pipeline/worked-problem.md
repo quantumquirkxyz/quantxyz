@@ -11,6 +11,7 @@ Portfolio volatility is $\sqrt{0.0088889}=0.0942809$.
 
 ```python
 import numpy as np
+
 cov = np.diag([0.01, 0.04])
 w = np.array([2.0 / 3.0, 1.0 / 3.0])
 variance = w @ cov @ w

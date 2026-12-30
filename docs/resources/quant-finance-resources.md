@@ -32,6 +32,24 @@ The following are canonical study references named by the roadmap or widely used
 | Philippe Jorion, *Value at Risk* | 6 | Market-risk measurement, VaR conventions and stress-risk framing. |
 | David G. Luenberger, *Investment Science* | 6 | Portfolio construction, optimization and decision-making foundations. |
 | Ernest P. Chan, *Algorithmic Trading* | 5–7 | Research and execution workflow examples; examples are not proof of live profitability. |
+| Sheldon Ross, *A First Course in Probability* | 01–02 | Accessible probability foundations before measure-theoretic probability. |
+| Paul Wilmott, *Introduces Quantitative Finance* | 03–06 | Intuitive bridge from market questions to stochastic models and derivatives. |
+| Mark Joshi, *The Concepts and Practice of Mathematical Finance* | 03–07 | Practical mathematical-finance derivations and implementation conventions. |
+| Yves Hilpisch, *Python for Finance* | 00, 04, 08–12 | Python-based numerical experiments, data handling, and reproducible finance workflows. |
+| Robert Carver, *Systematic Trading* | 08–10 | Research design, forecasts, position sizing, portfolio construction, and trading costs. |
+| Lech A. Grzelak, *Computational Finance* lecture material | 03–06 | Open computational-finance lectures connecting stochastic models, numerics, and Python. |
+
+## Verified open-access course bridges
+
+| Resource | Stage | Why it is useful | Canonical source |
+|---|---:|---|---|
+| MIT OpenCourseWare, 15.401 Finance Theory I | 05, 07 | Introduces markets, valuation, risk, and corporate-finance intuition before advanced mathematics. | [MIT OCW course page](https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/) |
+| MIT OpenCourseWare, 18.642 Topics in Mathematics with Applications in Finance | 01–06 | Connects mathematical foundations to stochastic processes, pricing, and applications. | [MIT OCW course page](https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2012/) |
+| Stanford EE364A Convex Optimization | 01, 10 | Gives the formal language for convex objectives, constraints, duality, and portfolio optimization. | [Stanford course page](https://web.stanford.edu/class/ee364a/) |
+
+The book entries are bibliographic recommendations; the open-course links are
+official institutional pages. Check the edition and access date before citing
+any resource in a research artifact.
 
 ## Resource-use policy
 

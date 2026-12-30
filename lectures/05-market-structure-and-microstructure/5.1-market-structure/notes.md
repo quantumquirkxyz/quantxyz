@@ -11,7 +11,7 @@ It does not assume that a displayed quote will remain available.
 
 For best bid (b), best ask (a), and midpoint (m),
 
-$$m=\frac{a+b}{2},\qquad s=a-b,\qquad s_{rel}=\frac{s}{m}.$$
+$m=\frac{a+b}{2},\qquad s=a-b,\qquad s_{rel}=\frac{s}{m}.$
 
 If (b=99.0) and (a=101.0), then (m=100.0), (s=2.0), and
 (s_{rel}=0.02=2\%\). A market buy that executes above (m) pays a positive

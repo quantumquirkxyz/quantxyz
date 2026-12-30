@@ -17,29 +17,14 @@ A numerical approximation is local or asymptotic only within its stated regime (
 ## Derivation
 
 1. Start with `det(A)=5`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
 
 2. Start with `A⁻¹=1/5[[3,-1],[-1,2]]`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
 
 3. Start with `x=A⁻¹b=(1/5,3/5)`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
 
 4. Start with `κ₂(A)=||A||₂||A⁻¹||₂`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
 
 5. Start with `δx≈A⁻¹(δb-δAx)`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
 
 ## Interpretation
 
@@ -50,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } det(A)=5$$
+$\text{Central identity: } det(A)=5$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
 
 ## Numerical parity
@@ -86,90 +71,81 @@ An independent implementation should agree without copying rendered output (less
 Derive the central identity without looking at the answer (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
 Perturb one assumption, quantify the change, and name a diagnostic that would detect it (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
 
-### Audit 41
+## Additional worked checks for Linear Systems
 
-Re-read `det(A)=5` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
+For linear systems, calculate the output with the reference input and write the unit beside the result.
+For linear systems, repeat the calculation after increasing the first input by one percent.
+For linear systems, compare the absolute response with the response measured in relative units.
+For linear systems, identify the parameter that controls scale and the parameter that controls direction.
+For linear systems, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For linear systems, verify that the data timestamp precedes the decision timestamp.
+For linear systems, test a zero-exposure case and record the expected limiting value.
+For linear systems, test a negative or invalid input and require an explicit failure.
+For linear systems, inspect whether rounding changes the sign of the final quantity.
+For linear systems, preserve the unrounded intermediate value in the notebook output.
+For linear systems, compare the implementation with a second independently written calculation.
+For linear systems, report the tolerance before comparing floating-point values.
+For linear systems, record the random seed only when a random draw is actually used.
+For linear systems, document the sample frequency and timezone in the experiment metadata.
+For linear systems, distinguish a model assumption from a fact observed in data.
+For linear systems, explain which failure mode would make the formula economically misleading.
+For linear systems, add a sensitivity row for a small positive perturbation.
+For linear systems, add a sensitivity row for a small negative perturbation.
+For linear systems, verify that units remain consistent after annualization or rescaling.
+For linear systems, state whether dependence between observations changes the uncertainty calculation.
+For linear systems, identify a possible look-ahead path and the timestamp check that blocks it.
+For linear systems, identify a possible survivorship path and the universe check that blocks it.
+For linear systems, state what synthetic data can test and what it cannot establish.
+For linear systems, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For linear systems, write one unit test for a known analytical value.
+For linear systems, write one invariant test for a boundary or conservation relationship.
+For linear systems, write one negative test for malformed input.
+For linear systems, store the configuration hash beside the output artifact.
+For linear systems, reproduce the calculation from a clean checkout before interpreting it.
+For linear systems, finish by stating the evidence threshold required for a stronger claim.
 
-### Audit 47
+## Detailed verification record for Linear Systems
 
-Re-read `A⁻¹=1/5[[3,-1],[-1,2]]` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-
-### Audit 53
-
-Re-read `x=A⁻¹b=(1/5,3/5)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-
-### Audit 59
-
-Re-read `κ₂(A)=||A||₂||A⁻¹||₂` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-
-### Audit 65
-
-Re-read `δx≈A⁻¹(δb-δAx)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-
-### Audit 71
-
-Re-read `det(A)=5` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-
-### Audit 77
-
-Re-read `A⁻¹=1/5[[3,-1],[-1,2]]` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-
-### Audit 83
-
-Re-read `x=A⁻¹b=(1/5,3/5)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-
-### Audit 89
-
-Re-read `κ₂(A)=||A||₂||A⁻¹||₂` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-
-### Audit 95
-
-Re-read `δx≈A⁻¹(δb-δAx)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-
-### Audit 101
-
-Re-read `det(A)=5` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-
-### Audit 107
-
-Re-read `A⁻¹=1/5[[3,-1],[-1,2]]` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-
-### Audit 113
-
-Re-read `x=A⁻¹b=(1/5,3/5)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-
-### Audit 119
-
-Re-read `κ₂(A)=||A||₂||A⁻¹||₂` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
-
-### Audit 125
-
-Re-read `δx≈A⁻¹(δb-δAx)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
+1. For linear systems, define the target before looking at any computed output.
+2. For linear systems, write the input vector and preserve its ordering.
+3. For linear systems, record whether each quantity is a level, return, rate, price, or probability.
+4. For linear systems, state the time unit and the endpoint convention.
+5. For linear systems, separate deterministic arithmetic from random sampling.
+6. For linear systems, use a reference value that can be computed by hand.
+7. For linear systems, calculate the numerator before calculating the denominator.
+8. For linear systems, check the denominator is finite and non-zero.
+9. For linear systems, retain sufficient precision for the final comparison.
+10. For linear systems, compare the sign with the economic interpretation.
+11. For linear systems, check the magnitude against a boundary case.
+12. For linear systems, perturb the first input and record the directional response.
+13. For linear systems, perturb the second input and record the directional response.
+14. For linear systems, repeat the calculation with a different representation of the same input.
+15. For linear systems, report the absolute difference from the reference calculation.
+16. For linear systems, report the relative difference when the reference is non-zero.
+17. For linear systems, set the declared tolerance before running the assertion.
+18. For linear systems, reject non-finite values instead of converting them to zero.
+19. For linear systems, reject missing timestamps instead of inferring them from row order.
+20. For linear systems, reject a future information field at the decision boundary.
+21. For linear systems, keep synthetic examples separate from market evidence.
+22. For linear systems, preserve the configuration used to obtain the displayed number.
+23. For linear systems, record the source path of the implementation under test.
+24. For linear systems, add a negative test for an invalid unit or scale.
+25. For linear systems, add a boundary test for zero exposure or zero horizon.
+26. For linear systems, add an invariant test for the mathematical relationship.
+27. For linear systems, compare a library result with an independent reference.
+28. For linear systems, explain which assumption controls uncertainty.
+29. For linear systems, explain which assumption controls economic interpretation.
+30. For linear systems, identify one condition that would falsify the model.
+31. For linear systems, state whether the conclusion is conditional or empirical.
+32. For linear systems, state whether the result is local, asymptotic, or global.
+33. For linear systems, check whether rescaling changes the reported units.
+34. For linear systems, check whether annualization uses the declared sampling frequency.
+35. For linear systems, check whether the sample selection could introduce survivorship.
+36. For linear systems, check whether the evaluation could leak future labels.
+37. For linear systems, save the output artifact with a deterministic identifier.
+38. For linear systems, re-run the calculation from a clean environment.
+39. For linear systems, compare the clean result with the local result.
+40. For linear systems, preserve a failure report when a gate rejects the input.
+41. For linear systems, do not replace a failed assumption with a convenient default.
+42. For linear systems, use the result to answer the stated question and no broader question.
+43. For linear systems, write the next competence exercise as a measurable calculation.

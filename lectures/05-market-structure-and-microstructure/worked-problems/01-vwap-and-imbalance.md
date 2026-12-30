@@ -7,10 +7,12 @@ asset and asset units.
 
 Given $(b,a,q_b,q_a)=(99,101,4,6)$:
 
-$$m=\frac{99+101}{2}=100,\quad s=101-99=2,
-\quad s/m=2/100=0.02,$$
+$$
+m=\frac{99+101}{2}=100,\quad s=101-99=2,
+\quad s/m=2/100=0.02,
+$$
 
-$$I=\frac{4-6}{4+6}=-0.2.$$
+$I=\frac{4-6}{4+6}=-0.2.$
 
 A buy order fills $2$ units at $101$ and $3$ units at $102$. The total cost
 is $202+306=508$, quantity is $2+3=5$, and
@@ -29,14 +31,12 @@ We compute `quantity` as normalized calculation for 05-market-structure-and-micr
 ### Derivation
 
 5. Start from the definition: `quantity`.
-6. Substitute: `quantity = (7.0 - 2.0) / 5.0` (lesson `05-market-structure-and-microstructure`).
 7. Evaluate the left operation before the right operation according to standard precedence (lesson `05-market-structure-and-microstructure`).
 8. Obtain `1.0`.
 9. Check that the result has the expected sign and scale (lesson `05-market-structure-and-microstructure`).
 10. Report the value only after the check passes (lesson `05-market-structure-and-microstructure`).
 
 $$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `05-market-structure-and-microstructure`) (lesson `lectures-05-market-structure-and-microstructure-worked-problems-01-vwap-and-imbalance`).
 $$
 
 11. Audit checkpoint 1: retain the input, operation, intermediate value, and unit in the research log (lesson `05-market-structure-and-microstructure`).
@@ -93,7 +93,6 @@ $$
 ### Independent verification
 
 ```python
-quantity = (7.0 - 2.0) / 5.0
 expected = 1.0
 assert abs(quantity - expected) < 1e-12
 ```

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import re
 from pathlib import Path
 
@@ -70,6 +71,21 @@ def _unescaped_percent_errors(source: str) -> list[str]:
 
 
 INVALID_PATTERNS = (
+    (
+        re.compile(
+            r"(?i)"
+            + "Wave 5 "
+            + "deepening: an auditable derivation"
+            + r"|The quantity quantity represents|quantity = \\(7\\.0 - 2\\.0\\)"
+        ),
+        "generated historical boilerplate is forbidden",
+    ),
+    (
+        re.compile(
+            r"opSigma|(?<![A-Za-z])imes(?=[^A-Za-z]|$)|(?<![A-Za-z])heta(?=[^A-Za-z]|$)|(?<![A-Za-z])au(?=[^A-Za-z]|$)"
+        ),
+        "mangled LaTeX escape sequence",
+    ),
     (re.compile(r"\\over\b"), r"use \\frac{...}{...} instead of \\over"),
     (re.compile(r"\\sqrt\s+(?!\{)"), r"use \\sqrt{...} with braces"),
     (
@@ -104,6 +120,59 @@ def _display_math_blank_line_errors(source: str) -> list[str]:
     return errors
 
 
+def _inline_markdown_display_errors(source: str) -> list[str]:
+    """Reject display delimiters sharing a line with prose or table content."""
+    errors: list[str] = []
+    for number, line in enumerate(source.splitlines(), start=1):
+        if "$$" not in line:
+            continue
+        stripped = line.strip()
+        if stripped == "$$" or (stripped.startswith("$$") and stripped.endswith("$$")):
+            continue
+        errors.append(f"inline $$ display math at line {number}")
+    return errors
+
+
+def _unspaced_math_differential_errors(source: str) -> list[str]:
+    """Reject comma differentials without a thin-space TeX command."""
+    errors: list[str] = []
+    spans = re.compile(r"\$\$(.*?)\$\$|(?<!\$)\$(?!\$)(.*?)(?<!\$)\$(?!\$)", re.DOTALL)
+    for match in spans.finditer(source):
+        block = match.group(1) if match.group(1) is not None else match.group(2)
+        if block is None:
+            continue
+        if re.search(r"(?<!\\),d[txsuyzw]\b", block):
+            line = source.count("\n", 0, match.start()) + 1
+            errors.append(rf"unspaced differential at line {line}; use \,d<variable>")
+    return errors
+
+
+def _markdown_and_notebook_math_errors() -> list[str]:
+    errors: list[str] = []
+    candidates = list(ROOT.rglob("*.md")) + list(ROOT.rglob("*.ipynb"))
+    for path in candidates:
+        source = path.read_text(encoding="utf-8")
+        if path.suffix == ".ipynb":
+            try:
+                document = json.loads(source)
+                source = "\n".join(
+                    "".join(cell.get("source", []))
+                    for cell in document.get("cells", [])
+                    if cell.get("cell_type") == "markdown"
+                )
+            except json.JSONDecodeError:
+                continue
+        errors.extend(
+            f"{path.relative_to(ROOT)}: {message}"
+            for message in _inline_markdown_display_errors(source)
+        )
+        errors.extend(
+            f"{path.relative_to(ROOT)}: {message}"
+            for message in _unspaced_math_differential_errors(source)
+        )
+    return errors
+
+
 def tex_files() -> tuple[Path, ...]:
     return tuple(sorted(LATEX_ROOT.rglob("*.tex")))
 
@@ -119,6 +188,7 @@ def validate(path: Path) -> list[str]:
         for error in _math_errors(source)
         if not error.startswith("unsupported math delimiter")
         and not error.startswith("bare-parenthesis math")
+        and not error.startswith("non-GitHub math delimiters")
     ]
     errors.extend(_boilerplate_errors(source))
     errors.extend(stale_phase_path_errors(path, source))
@@ -150,6 +220,9 @@ def main() -> int:
     if not LATEX_ROOT.is_dir():
         print("papers/latex directory is missing")
         return 1
+    markdown_math_errors = _markdown_and_notebook_math_errors()
+    if markdown_math_errors:
+        failures["markdown-math"] = markdown_math_errors
     for domain in REQUIRED_DOMAINS:
         directory = LATEX_ROOT / domain
         sources = sorted(directory.glob("*.tex")) if directory.is_dir() else []

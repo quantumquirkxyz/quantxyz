@@ -32,21 +32,21 @@ Prices are quote-currency units per base unit; quantities and displayed sizes ar
 
 For a quote with best bid (b), best ask (a), bid depth (q_b), and ask depth (q_a):
 
-\[
+$$
 m = \frac{a+b}{2}, \qquad s = a-b, \qquad s_{rel} = \frac{s}{m}.
-\]
+$$
 
 Top-level order-book imbalance is:
 
-\[
+$$
 I = \frac{q_b-q_a}{q_b+q_a} \in [-1,1].
-\]
+$$
 
 The depth-weighted microprice is:
 
-\[
+$$
 p_\mu = \frac{a q_b + b q_a}{q_b+q_a}.
-\]
+$$
 
 These are descriptive state variables. Predictive or execution claims require a preregistered protocol, point-in-time data, benchmarks, realistic costs, and an untouched test period.
 

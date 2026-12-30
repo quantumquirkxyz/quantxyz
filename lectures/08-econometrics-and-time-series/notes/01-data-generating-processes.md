@@ -76,119 +76,118 @@ A test result is evidence under assumptions, not proof of stationarity.
 ## Exercise
 
 Construct (r_{t+1}) from five prices by hand. Then explain which prices are available at time (t=3), and why (P_5) cannot be used in a feature for a decision at (t=3).
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **Data-generating processes and financial targets** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
+## Beginner bridge for Data-generating processes and financial targets
 
-### Intuition and scope
+The lesson on data generating processes and financial targets asks which observable or state variable is being measured.
+For data generating processes and financial targets, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of data generating processes and financial targets should be conceptual rather than formula-first.
 
-The quantity `quantity` represents normalized calculation for 08-econometrics-and-time-series [lesson 08-econometrics-and-time-series [lesson lectures-08-econometrics-and-time-series-notes-01-data-generating-processes]]. The example uses synthetic inputs and is not a claim about observed prices for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-3. Evaluate the numerator and denominator separately when division is present for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-
-In mathematical notation, the same operation is
-
-$$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-It should be rerun after changing a parameter, because a stale output is not evidence for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-For this lesson, the relevant audit index is `15` (lesson `08-econometrics-and-time-series`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-For this lesson, the relevant audit index is `16` (lesson `08-econometrics-and-time-series`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-For this lesson, the relevant audit index is `17` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-For this lesson, the relevant audit index is `18` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-For this lesson, the relevant audit index is `19` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-For this lesson, the relevant audit index is `20` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-For this lesson, the relevant audit index is `21` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-For this lesson, the relevant audit index is `22` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-If observations overlap across train and test sets, the apparent precision may be leakage for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-If a model is calibrated on synthetic data only, external validity remains untested for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-
-### Python parity check
-
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for data generating processes and financial targets] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
+For data generating processes and financial targets, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for data generating processes and financial targets connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
+For data generating processes and financial targets, use a reference input of 9 units and a perturbed input of 10 units.
+The absolute change for data generating processes and financial targets is one unit, while the relative change is $1/9=0.1111$.
+For data generating processes and financial targets, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-01-data-generating-processes`).
-
-## From a DGP to an estimand
-
-A data-generating process specifies the joint law of observations, not merely a
-regression equation.  For a weakly stationary process ({Y_t}), the mean is
-constant and the autocovariance (gamma(h)=\operatorname{Cov}(Y_t,Y_{t-h}))
-depends on the lag (h), not on calendar time.  These assumptions concern the
-population law; a finite sample can look nonstationary by chance.
-
-Consider (Y_t=\mu+\phi(Y_{t-1}-\mu)+\varepsilon_t), with independent shocks
-having mean zero and variance (sigma^2).  Iterating gives
+For data generating processes and financial targets, the hand calculation is
 
 $$
-Y_t-\mu=\phi^k(Y_{t-k}-\mu)+\sum_{j=0}^{k-1}\phi^j\varepsilon_{t-j}.
+\Delta x=(10)-9=1.
 $$
 
-When (|\phi|<1), the initial condition decays and the unconditional variance
-is (sigma^2/(1-\phi^2)).  When (|\phi|\geq1), that stationary variance is
-not available under the same innovation assumptions, so applying stationary
-standard errors is a model error rather than a small-sample adjustment.
+For data generating processes and financial targets, the limiting case is obtained by setting the perturbation to zero.
+The expected output for data generating processes and financial targets is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
 
-The estimand must be named before estimation.  A conditional mean forecast,
-(\mathbb E[Y_{t+1}\mid\mathcal F_t]), differs from a conditional quantile or
-from a volatility forecast.  The loss function determines which target is being
-estimated: squared loss targets the mean, absolute loss targets a median, and
-pinball loss targets a chosen quantile.
+### Assumption ledger
 
-Identification also requires an information set.  If a macro variable is revised
-after the forecast timestamp, its final-vintage value is not part of
-(\mathcal F_t).  Missing observations, asynchronous timestamps, and corporate
-actions alter the observed DGP and must be represented in the data contract.
+For data generating processes and financial targets, record the sampling frequency and timezone before calculating.
+For data generating processes and financial targets, record whether observations are synthetic, historical, or live.
+For data generating processes and financial targets, state whether parameters are known, estimated, or calibrated.
+For data generating processes and financial targets, state which data were available at the decision timestamp.
+For data generating processes and financial targets, declare the currency, unit scale, and annualization convention.
+For data generating processes and financial targets, distinguish a conditional model statement from an empirical claim.
+For data generating processes and financial targets, write the boundary case that should be true at zero exposure.
+For data generating processes and financial targets, write the perturbation whose direction has a known interpretation.
+For data generating processes and financial targets, store the configuration and random seed when randomness is used.
+For data generating processes and financial targets, state the condition under which the calculation must be rejected.
 
-Useful diagnostics compare residual moments with the implications of the stated
-DGP: mean zero, serial independence where assumed, stable variance where
-assumed, and no unexplained deterministic trend.  Rejection does not prove a
-particular alternative, but it falsifies the unqualified use of the original
-model and motivates a pre-specified robustness branch.
+### Diagnostic table
+
+| Diagnostic | Question for data generating processes and financial targets | Failure signal | data generating processes and financial targets |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | data generating processes and financial targets |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | data generating processes and financial targets |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | data generating processes and financial targets |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | data generating processes and financial targets |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | data generating processes and financial targets |
+
+### Implementation bridge
+
+For data generating processes and financial targets, connect the equation to the matching function under `src/quantxyz/`.
+For data generating processes and financial targets, test one analytical value and one invalid input. For data generating processes and financial targets, compare
+the library output with an independently written reference, not a copied expression.
+For data generating processes and financial targets, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
+
+### Falsification and limitations
+
+For data generating processes and financial targets, a plausible result can still fail because the sample was revised after
+the decision time. For data generating processes and financial targets, dependence can invalidate an independent-error
+formula. For data generating processes and financial targets, omitted fees or constraints can reverse an economic conclusion.
+For data generating processes and financial targets, a calibrated parameter can fit the sample while failing out of sample.
+For data generating processes and financial targets, synthetic data can verify a code path but cannot prove a market edge.
+For data generating processes and financial targets, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For data generating processes and financial targets, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
+
+### Practice
+
+For data generating processes and financial targets, recompute the example after increasing the reference input by 10%.
+For data generating processes and financial targets, explain whether the absolute and relative conclusions agree. For
+data generating processes and financial targets, add a test for the zero-input boundary and one test for a non-finite value.
+For data generating processes and financial targets, finish with one sentence describing what this note does not prove.
+
+## Additional worked checks for Data-generating processes and financial targets
+
+For data generating processes and financial targets, calculate the output with the reference input and write the unit beside the result.
+For data generating processes and financial targets, repeat the calculation after increasing the first input by one percent.
+For data generating processes and financial targets, compare the absolute response with the response measured in relative units.
+For data generating processes and financial targets, identify the parameter that controls scale and the parameter that controls direction.
+For data generating processes and financial targets, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For data generating processes and financial targets, verify that the data timestamp precedes the decision timestamp.
+For data generating processes and financial targets, test a zero-exposure case and record the expected limiting value.
+For data generating processes and financial targets, test a negative or invalid input and require an explicit failure.
+For data generating processes and financial targets, inspect whether rounding changes the sign of the final quantity.
+For data generating processes and financial targets, preserve the unrounded intermediate value in the notebook output.
+For data generating processes and financial targets, compare the implementation with a second independently written calculation.
+For data generating processes and financial targets, report the tolerance before comparing floating-point values.
+For data generating processes and financial targets, record the random seed only when a random draw is actually used.
+For data generating processes and financial targets, document the sample frequency and timezone in the experiment metadata.
+For data generating processes and financial targets, distinguish a model assumption from a fact observed in data.
+For data generating processes and financial targets, explain which failure mode would make the formula economically misleading.
+For data generating processes and financial targets, add a sensitivity row for a small positive perturbation.
+For data generating processes and financial targets, add a sensitivity row for a small negative perturbation.
+For data generating processes and financial targets, verify that units remain consistent after annualization or rescaling.
+For data generating processes and financial targets, state whether dependence between observations changes the uncertainty calculation.
+For data generating processes and financial targets, identify a possible look-ahead path and the timestamp check that blocks it.
+For data generating processes and financial targets, identify a possible survivorship path and the universe check that blocks it.
+For data generating processes and financial targets, state what synthetic data can test and what it cannot establish.
+For data generating processes and financial targets, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For data generating processes and financial targets, write one unit test for a known analytical value.
+For data generating processes and financial targets, write one invariant test for a boundary or conservation relationship.
+For data generating processes and financial targets, write one negative test for malformed input.
+For data generating processes and financial targets, store the configuration hash beside the output artifact.
+For data generating processes and financial targets, reproduce the calculation from a clean checkout before interpreting it.
+For data generating processes and financial targets, finish by stating the evidence threshold required for a stronger claim.

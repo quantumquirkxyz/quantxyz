@@ -113,4 +113,31 @@ conventions, bid--ask treatment, interpolation, and out-of-sample checks.
 Black, F., and Scholes, M. (1973). The pricing of options and corporate
 liabilities. \emph{Journal of Political Economy}, 81(3), 637--654.
 
+\section{Reproducibility checks for derivatives asset pricing}
+The following checks make the numerical bridge independently auditable.
+The baseline calculation is evaluated before any parameter is tuned.
+A second implementation is used as an independent arithmetic check.
+The input domain is written explicitly so invalid values are rejected early.
+The output is inspected for sign, scale, and dimensional consistency.
+A boundary case tests the limiting behavior at zero exposure.
+A large but finite case checks that the algorithm does not overflow.
+A small perturbation reveals the local sensitivity of the reported quantity.
+The perturbation is interpreted as a diagnostic and not as a confidence interval.
+The sample convention is fixed before comparing alternative estimates.
+The numerical tolerance is documented alongside the reported result.
+Intermediate rounding is prohibited because it can change the final residual.
+Data availability is checked against the forecast timestamp.
+Any revised input must receive a new provenance identifier.
+A failed check remains visible instead of being replaced by a successful rerun.
+The economic interpretation is withheld when transaction costs are absent.
+The statistical interpretation is withheld when dependence is ignored.
+The example is deliberately small enough to reproduce by hand.
+The code bridge should preserve the mathematical convention used here.
+The test bridge should compare implementation output with the reference value.
+The result is suitable for verification, not for claiming a trading edge.
+A change in units must be propagated through every displayed equation.
+A change in sampling frequency requires reconsideration of the estimator.
+A model assumption is separated from an observed empirical fact.
+The competence check is the minimum evidence that the derivation was understood.
+Further research should state which assumption it relaxes and why.
 \end{document}

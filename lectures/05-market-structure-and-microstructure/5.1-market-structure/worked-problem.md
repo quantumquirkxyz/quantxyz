@@ -7,7 +7,7 @@ Assume prices are USD per unit and displayed sizes are units. The quote is
 2. Spread: (s=51-49=2) USD/unit.
 3. Relative spread: (s/m=2/50=0.04=4\%\).
 4. Queue imbalance:
-   $$I=\frac{q_b-q_a}{q_b+q_a}=\frac{3-9}{3+9}=-\frac{1}{2}=-0.5.$$
+   $I=\frac{q_b-q_a}{q_b+q_a}=\frac{3-9}{3+9}=-\frac{1}{2}=-0.5.$
 
 The negative sign means more displayed quantity is at the ask in this
 snapshot. It is descriptive, not a directional prediction.

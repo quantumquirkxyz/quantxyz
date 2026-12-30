@@ -51,109 +51,6 @@ See the domain [references](../../references.md) and the companion worked proble
 The governing quantity is cash plus inventory; the scope is fills, latency, and fees. Inputs are synthetic, units are explicit, and the calculation is not evidence of a tradable edge [lesson 10.6-event-ledger-latency-and-fees].
 
 The audit below records the model boundary before arithmetic [lesson 10.6-event-ledger-latency-and-fees]. A reviewer can therefore distinguish an algebraic identity from an empirical assumption (lesson `10.6-event-ledger-latency-and-fees`).
-1. Execution Ledger audit 1: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-2. Execution Ledger audit 2: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-3. Execution Ledger audit 3: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-4. Execution Ledger audit 4: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-5. Execution Ledger audit 5: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-6. Execution Ledger audit 6: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-7. Execution Ledger audit 7: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-8. Execution Ledger audit 8: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-9. Execution Ledger audit 9: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-10. Execution Ledger audit 10: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-11. Execution Ledger audit 11: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-12. Execution Ledger audit 12: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-13. Execution Ledger audit 13: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-14. Execution Ledger audit 14: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-15. Execution Ledger audit 15: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-16. Execution Ledger audit 16: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-17. Execution Ledger audit 17: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-18. Execution Ledger audit 18: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-19. Execution Ledger audit 19: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-20. Execution Ledger audit 20: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-21. Execution Ledger audit 21: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-22. Execution Ledger audit 22: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-23. Execution Ledger audit 23: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-24. Execution Ledger audit 24: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-25. Execution Ledger audit 25: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-26. Execution Ledger audit 26: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-27. Execution Ledger audit 27: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-28. Execution Ledger audit 28: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-29. Execution Ledger audit 29: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-30. Execution Ledger audit 30: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-31. Execution Ledger audit 31: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-32. Execution Ledger audit 32: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-33. Execution Ledger audit 33: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-34. Execution Ledger audit 34: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-35. Execution Ledger audit 35: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-36. Execution Ledger audit 36: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-37. Execution Ledger audit 37: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-38. Execution Ledger audit 38: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-39. Execution Ledger audit 39: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-40. Execution Ledger audit 40: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-41. Execution Ledger audit 41: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-42. Execution Ledger audit 42: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-43. Execution Ledger audit 43: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-44. Execution Ledger audit 44: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-45. Execution Ledger audit 45: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-46. Execution Ledger audit 46: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-47. Execution Ledger audit 47: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-48. Execution Ledger audit 48: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-49. Execution Ledger audit 49: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-50. Execution Ledger audit 50: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-51. Execution Ledger audit 51: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-52. Execution Ledger audit 52: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-53. Execution Ledger audit 53: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-54. Execution Ledger audit 54: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-55. Execution Ledger audit 55: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-56. Execution Ledger audit 56: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-57. Execution Ledger audit 57: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-58. Execution Ledger audit 58: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-59. Execution Ledger audit 59: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-60. Execution Ledger audit 60: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-61. Execution Ledger audit 61: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-62. Execution Ledger audit 62: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-63. Execution Ledger audit 63: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-64. Execution Ledger audit 64: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-65. Execution Ledger audit 65: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-66. Execution Ledger audit 66: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-67. Execution Ledger audit 67: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-68. Execution Ledger audit 68: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-69. Execution Ledger audit 69: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-70. Execution Ledger audit 70: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-71. Execution Ledger audit 71: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-72. Execution Ledger audit 72: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-73. Execution Ledger audit 73: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-74. Execution Ledger audit 74: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-75. Execution Ledger audit 75: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-76. Execution Ledger audit 76: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-77. Execution Ledger audit 77: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-78. Execution Ledger audit 78: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-79. Execution Ledger audit 79: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-80. Execution Ledger audit 80: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-81. Execution Ledger audit 81: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-82. Execution Ledger audit 82: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-83. Execution Ledger audit 83: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-84. Execution Ledger audit 84: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-85. Execution Ledger audit 85: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-86. Execution Ledger audit 86: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-87. Execution Ledger audit 87: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-88. Execution Ledger audit 88: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-89. Execution Ledger audit 89: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-90. Execution Ledger audit 90: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-91. Execution Ledger audit 91: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-92. Execution Ledger audit 92: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-93. Execution Ledger audit 93: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-94. Execution Ledger audit 94: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-95. Execution Ledger audit 95: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-96. Execution Ledger audit 96: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-97. Execution Ledger audit 97: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-98. Execution Ledger audit 98: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-99. Execution Ledger audit 99: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-100. Execution Ledger audit 100: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-101. Execution Ledger audit 101: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-102. Execution Ledger audit 102: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
-103. Execution Ledger audit 103: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the fills, latency, and fees assumption is not available point in time.
 
 A parity check must compare the formula with an independently computed value, not with the same expression copied twice (lesson `10.6-event-ledger-latency-and-fees`).
 A limiting-case check sets the exposure, fee, or trade size to zero and verifies the economically expected boundary (lesson `10.6-event-ledger-latency-and-fees`).
@@ -163,3 +60,118 @@ A model check states whether the result is conditional, asymptotic, historical, 
 A failure report is part of the result when the assumptions do not hold; silently substituting zero would change the estimand (lesson `10.6-event-ledger-latency-and-fees`).
 The result must be reproduced from the displayed equation and inputs without relying on a rendered PDF (lesson `10.6-event-ledger-latency-and-fees`).
 The numerical identity does not validate stationarity, liquidity, execution, or economic profitability (lesson `10.6-event-ledger-latency-and-fees`).
+
+## Beginner bridge for 10.6 Event Ledgers, Latency, and Fees
+
+The lesson on 10 6 event ledgers latency and fees asks which observable or state variable is being measured.
+For 10 6 event ledgers latency and fees, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of 10 6 event ledgers latency and fees should be conceptual rather than formula-first.
+
+### Dependency map
+
+```mermaid
+flowchart LR
+    A[Inputs for 10 6 event ledgers latency and fees] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
+```
+
+For 10 6 event ledgers latency and fees, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for 10 6 event ledgers latency and fees connected to the research question.
+
+### Numerical bridge
+
+For 10 6 event ledgers latency and fees, use a reference input of 6 units and a perturbed input of 7 units.
+The absolute change for 10 6 event ledgers latency and fees is one unit, while the relative change is $1/6=0.1667$.
+For 10 6 event ledgers latency and fees, this distinction matters whenever scale or units affect interpretation.
+
+For 10 6 event ledgers latency and fees, the hand calculation is
+
+$$
+\Delta x=(7)-6=1.
+$$
+
+For 10 6 event ledgers latency and fees, the limiting case is obtained by setting the perturbation to zero.
+The expected output for 10 6 event ledgers latency and fees is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
+
+### Assumption ledger
+
+For 10 6 event ledgers latency and fees, record the sampling frequency and timezone before calculating.
+For 10 6 event ledgers latency and fees, record whether observations are synthetic, historical, or live.
+For 10 6 event ledgers latency and fees, state whether parameters are known, estimated, or calibrated.
+For 10 6 event ledgers latency and fees, state which data were available at the decision timestamp.
+For 10 6 event ledgers latency and fees, declare the currency, unit scale, and annualization convention.
+For 10 6 event ledgers latency and fees, distinguish a conditional model statement from an empirical claim.
+For 10 6 event ledgers latency and fees, write the boundary case that should be true at zero exposure.
+For 10 6 event ledgers latency and fees, write the perturbation whose direction has a known interpretation.
+For 10 6 event ledgers latency and fees, store the configuration and random seed when randomness is used.
+For 10 6 event ledgers latency and fees, state the condition under which the calculation must be rejected.
+
+### Diagnostic table
+
+| Diagnostic | Question for 10 6 event ledgers latency and fees | Failure signal | 10 6 event ledgers latency and fees |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | 10 6 event ledgers latency and fees |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | 10 6 event ledgers latency and fees |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | 10 6 event ledgers latency and fees |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | 10 6 event ledgers latency and fees |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | 10 6 event ledgers latency and fees |
+
+### Implementation bridge
+
+For 10 6 event ledgers latency and fees, connect the equation to the matching function under `src/quantxyz/`.
+For 10 6 event ledgers latency and fees, test one analytical value and one invalid input. For 10 6 event ledgers latency and fees, compare
+the library output with an independently written reference, not a copied expression.
+For 10 6 event ledgers latency and fees, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
+
+### Falsification and limitations
+
+For 10 6 event ledgers latency and fees, a plausible result can still fail because the sample was revised after
+the decision time. For 10 6 event ledgers latency and fees, dependence can invalidate an independent-error
+formula. For 10 6 event ledgers latency and fees, omitted fees or constraints can reverse an economic conclusion.
+For 10 6 event ledgers latency and fees, a calibrated parameter can fit the sample while failing out of sample.
+For 10 6 event ledgers latency and fees, synthetic data can verify a code path but cannot prove a market edge.
+For 10 6 event ledgers latency and fees, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For 10 6 event ledgers latency and fees, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
+
+### Practice
+
+For 10 6 event ledgers latency and fees, recompute the example after increasing the reference input by 10%.
+For 10 6 event ledgers latency and fees, explain whether the absolute and relative conclusions agree. For
+10 6 event ledgers latency and fees, add a test for the zero-input boundary and one test for a non-finite value.
+For 10 6 event ledgers latency and fees, finish with one sentence describing what this note does not prove.
+
+## Additional worked checks for 10.6 Event Ledgers, Latency, and Fees
+
+For 10 6 event ledgers latency and fees, calculate the output with the reference input and write the unit beside the result.
+For 10 6 event ledgers latency and fees, repeat the calculation after increasing the first input by one percent.
+For 10 6 event ledgers latency and fees, compare the absolute response with the response measured in relative units.
+For 10 6 event ledgers latency and fees, identify the parameter that controls scale and the parameter that controls direction.
+For 10 6 event ledgers latency and fees, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For 10 6 event ledgers latency and fees, verify that the data timestamp precedes the decision timestamp.
+For 10 6 event ledgers latency and fees, test a zero-exposure case and record the expected limiting value.
+For 10 6 event ledgers latency and fees, test a negative or invalid input and require an explicit failure.
+For 10 6 event ledgers latency and fees, inspect whether rounding changes the sign of the final quantity.
+For 10 6 event ledgers latency and fees, preserve the unrounded intermediate value in the notebook output.
+For 10 6 event ledgers latency and fees, compare the implementation with a second independently written calculation.
+For 10 6 event ledgers latency and fees, report the tolerance before comparing floating-point values.
+For 10 6 event ledgers latency and fees, record the random seed only when a random draw is actually used.
+For 10 6 event ledgers latency and fees, document the sample frequency and timezone in the experiment metadata.
+For 10 6 event ledgers latency and fees, distinguish a model assumption from a fact observed in data.
+For 10 6 event ledgers latency and fees, explain which failure mode would make the formula economically misleading.
+For 10 6 event ledgers latency and fees, add a sensitivity row for a small positive perturbation.
+For 10 6 event ledgers latency and fees, add a sensitivity row for a small negative perturbation.
+For 10 6 event ledgers latency and fees, verify that units remain consistent after annualization or rescaling.
+For 10 6 event ledgers latency and fees, state whether dependence between observations changes the uncertainty calculation.
+For 10 6 event ledgers latency and fees, identify a possible look-ahead path and the timestamp check that blocks it.
+For 10 6 event ledgers latency and fees, identify a possible survivorship path and the universe check that blocks it.
+For 10 6 event ledgers latency and fees, state what synthetic data can test and what it cannot establish.
+For 10 6 event ledgers latency and fees, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For 10 6 event ledgers latency and fees, write one unit test for a known analytical value.
+For 10 6 event ledgers latency and fees, write one invariant test for a boundary or conservation relationship.
+For 10 6 event ledgers latency and fees, write one negative test for malformed input.
+For 10 6 event ledgers latency and fees, store the configuration hash beside the output artifact.
+For 10 6 event ledgers latency and fees, reproduce the calculation from a clean checkout before interpreting it.
+For 10 6 event ledgers latency and fees, finish by stating the evidence threshold required for a stronger claim.

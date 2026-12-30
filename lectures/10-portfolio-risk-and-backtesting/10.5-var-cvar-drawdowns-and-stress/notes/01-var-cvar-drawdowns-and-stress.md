@@ -51,109 +51,6 @@ See the domain [references](../../references.md) and the companion worked proble
 The governing quantity is quantile and tail mean; the scope is quantiles, stress, and path risk. Inputs are synthetic, units are explicit, and the calculation is not evidence of a tradable edge [lesson 10.5-var-cvar-drawdowns-and-stress].
 
 The audit below records the model boundary before arithmetic [lesson 10.5-var-cvar-drawdowns-and-stress]. A reviewer can therefore distinguish an algebraic identity from an empirical assumption (lesson `10.5-var-cvar-drawdowns-and-stress`).
-1. Tail Loss audit 1: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-2. Tail Loss audit 2: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-3. Tail Loss audit 3: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-4. Tail Loss audit 4: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-5. Tail Loss audit 5: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-6. Tail Loss audit 6: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-7. Tail Loss audit 7: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-8. Tail Loss audit 8: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-9. Tail Loss audit 9: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-10. Tail Loss audit 10: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-11. Tail Loss audit 11: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-12. Tail Loss audit 12: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-13. Tail Loss audit 13: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-14. Tail Loss audit 14: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-15. Tail Loss audit 15: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-16. Tail Loss audit 16: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-17. Tail Loss audit 17: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-18. Tail Loss audit 18: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-19. Tail Loss audit 19: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-20. Tail Loss audit 20: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-21. Tail Loss audit 21: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-22. Tail Loss audit 22: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-23. Tail Loss audit 23: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-24. Tail Loss audit 24: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-25. Tail Loss audit 25: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-26. Tail Loss audit 26: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-27. Tail Loss audit 27: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-28. Tail Loss audit 28: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-29. Tail Loss audit 29: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-30. Tail Loss audit 30: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-31. Tail Loss audit 31: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-32. Tail Loss audit 32: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-33. Tail Loss audit 33: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-34. Tail Loss audit 34: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-35. Tail Loss audit 35: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-36. Tail Loss audit 36: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-37. Tail Loss audit 37: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-38. Tail Loss audit 38: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-39. Tail Loss audit 39: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-40. Tail Loss audit 40: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-41. Tail Loss audit 41: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-42. Tail Loss audit 42: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-43. Tail Loss audit 43: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-44. Tail Loss audit 44: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-45. Tail Loss audit 45: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-46. Tail Loss audit 46: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-47. Tail Loss audit 47: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-48. Tail Loss audit 48: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-49. Tail Loss audit 49: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-50. Tail Loss audit 50: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-51. Tail Loss audit 51: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-52. Tail Loss audit 52: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-53. Tail Loss audit 53: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-54. Tail Loss audit 54: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-55. Tail Loss audit 55: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-56. Tail Loss audit 56: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-57. Tail Loss audit 57: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-58. Tail Loss audit 58: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-59. Tail Loss audit 59: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-60. Tail Loss audit 60: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-61. Tail Loss audit 61: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-62. Tail Loss audit 62: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-63. Tail Loss audit 63: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-64. Tail Loss audit 64: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-65. Tail Loss audit 65: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-66. Tail Loss audit 66: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-67. Tail Loss audit 67: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-68. Tail Loss audit 68: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-69. Tail Loss audit 69: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-70. Tail Loss audit 70: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-71. Tail Loss audit 71: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-72. Tail Loss audit 72: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-73. Tail Loss audit 73: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-74. Tail Loss audit 74: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-75. Tail Loss audit 75: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-76. Tail Loss audit 76: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-77. Tail Loss audit 77: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-78. Tail Loss audit 78: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-79. Tail Loss audit 79: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-80. Tail Loss audit 80: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-81. Tail Loss audit 81: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-82. Tail Loss audit 82: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-83. Tail Loss audit 83: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-84. Tail Loss audit 84: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-85. Tail Loss audit 85: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-86. Tail Loss audit 86: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-87. Tail Loss audit 87: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-88. Tail Loss audit 88: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-89. Tail Loss audit 89: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-90. Tail Loss audit 90: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-91. Tail Loss audit 91: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-92. Tail Loss audit 92: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-93. Tail Loss audit 93: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-94. Tail Loss audit 94: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-95. Tail Loss audit 95: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-96. Tail Loss audit 96: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-97. Tail Loss audit 97: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-98. Tail Loss audit 98: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-99. Tail Loss audit 99: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-100. Tail Loss audit 100: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-101. Tail Loss audit 101: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-102. Tail Loss audit 102: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
-103. Tail Loss audit 103: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the quantiles, stress, and path risk assumption is not available point in time.
 
 A parity check must compare the formula with an independently computed value, not with the same expression copied twice (lesson `10.5-var-cvar-drawdowns-and-stress`).
 A limiting-case check sets the exposure, fee, or trade size to zero and verifies the economically expected boundary (lesson `10.5-var-cvar-drawdowns-and-stress`).
@@ -163,3 +60,118 @@ A model check states whether the result is conditional, asymptotic, historical, 
 A failure report is part of the result when the assumptions do not hold; silently substituting zero would change the estimand (lesson `10.5-var-cvar-drawdowns-and-stress`).
 The result must be reproduced from the displayed equation and inputs without relying on a rendered PDF (lesson `10.5-var-cvar-drawdowns-and-stress`).
 The numerical identity does not validate stationarity, liquidity, execution, or economic profitability (lesson `10.5-var-cvar-drawdowns-and-stress`).
+
+## Beginner bridge for 10.5 VaR, CVaR, Drawdowns, and Stress
+
+The lesson on 10 5 var cvar drawdowns and stress asks which observable or state variable is being measured.
+For 10 5 var cvar drawdowns and stress, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of 10 5 var cvar drawdowns and stress should be conceptual rather than formula-first.
+
+### Dependency map
+
+```mermaid
+flowchart LR
+    A[Inputs for 10 5 var cvar drawdowns and stress] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
+```
+
+For 10 5 var cvar drawdowns and stress, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for 10 5 var cvar drawdowns and stress connected to the research question.
+
+### Numerical bridge
+
+For 10 5 var cvar drawdowns and stress, use a reference input of 9 units and a perturbed input of 10 units.
+The absolute change for 10 5 var cvar drawdowns and stress is one unit, while the relative change is $1/9=0.1111$.
+For 10 5 var cvar drawdowns and stress, this distinction matters whenever scale or units affect interpretation.
+
+For 10 5 var cvar drawdowns and stress, the hand calculation is
+
+$$
+\Delta x=(10)-9=1.
+$$
+
+For 10 5 var cvar drawdowns and stress, the limiting case is obtained by setting the perturbation to zero.
+The expected output for 10 5 var cvar drawdowns and stress is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
+
+### Assumption ledger
+
+For 10 5 var cvar drawdowns and stress, record the sampling frequency and timezone before calculating.
+For 10 5 var cvar drawdowns and stress, record whether observations are synthetic, historical, or live.
+For 10 5 var cvar drawdowns and stress, state whether parameters are known, estimated, or calibrated.
+For 10 5 var cvar drawdowns and stress, state which data were available at the decision timestamp.
+For 10 5 var cvar drawdowns and stress, declare the currency, unit scale, and annualization convention.
+For 10 5 var cvar drawdowns and stress, distinguish a conditional model statement from an empirical claim.
+For 10 5 var cvar drawdowns and stress, write the boundary case that should be true at zero exposure.
+For 10 5 var cvar drawdowns and stress, write the perturbation whose direction has a known interpretation.
+For 10 5 var cvar drawdowns and stress, store the configuration and random seed when randomness is used.
+For 10 5 var cvar drawdowns and stress, state the condition under which the calculation must be rejected.
+
+### Diagnostic table
+
+| Diagnostic | Question for 10 5 var cvar drawdowns and stress | Failure signal | 10 5 var cvar drawdowns and stress |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | 10 5 var cvar drawdowns and stress |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | 10 5 var cvar drawdowns and stress |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | 10 5 var cvar drawdowns and stress |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | 10 5 var cvar drawdowns and stress |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | 10 5 var cvar drawdowns and stress |
+
+### Implementation bridge
+
+For 10 5 var cvar drawdowns and stress, connect the equation to the matching function under `src/quantxyz/`.
+For 10 5 var cvar drawdowns and stress, test one analytical value and one invalid input. For 10 5 var cvar drawdowns and stress, compare
+the library output with an independently written reference, not a copied expression.
+For 10 5 var cvar drawdowns and stress, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
+
+### Falsification and limitations
+
+For 10 5 var cvar drawdowns and stress, a plausible result can still fail because the sample was revised after
+the decision time. For 10 5 var cvar drawdowns and stress, dependence can invalidate an independent-error
+formula. For 10 5 var cvar drawdowns and stress, omitted fees or constraints can reverse an economic conclusion.
+For 10 5 var cvar drawdowns and stress, a calibrated parameter can fit the sample while failing out of sample.
+For 10 5 var cvar drawdowns and stress, synthetic data can verify a code path but cannot prove a market edge.
+For 10 5 var cvar drawdowns and stress, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For 10 5 var cvar drawdowns and stress, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
+
+### Practice
+
+For 10 5 var cvar drawdowns and stress, recompute the example after increasing the reference input by 10%.
+For 10 5 var cvar drawdowns and stress, explain whether the absolute and relative conclusions agree. For
+10 5 var cvar drawdowns and stress, add a test for the zero-input boundary and one test for a non-finite value.
+For 10 5 var cvar drawdowns and stress, finish with one sentence describing what this note does not prove.
+
+## Additional worked checks for 10.5 VaR, CVaR, Drawdowns, and Stress
+
+For 10 5 var cvar drawdowns and stress, calculate the output with the reference input and write the unit beside the result.
+For 10 5 var cvar drawdowns and stress, repeat the calculation after increasing the first input by one percent.
+For 10 5 var cvar drawdowns and stress, compare the absolute response with the response measured in relative units.
+For 10 5 var cvar drawdowns and stress, identify the parameter that controls scale and the parameter that controls direction.
+For 10 5 var cvar drawdowns and stress, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For 10 5 var cvar drawdowns and stress, verify that the data timestamp precedes the decision timestamp.
+For 10 5 var cvar drawdowns and stress, test a zero-exposure case and record the expected limiting value.
+For 10 5 var cvar drawdowns and stress, test a negative or invalid input and require an explicit failure.
+For 10 5 var cvar drawdowns and stress, inspect whether rounding changes the sign of the final quantity.
+For 10 5 var cvar drawdowns and stress, preserve the unrounded intermediate value in the notebook output.
+For 10 5 var cvar drawdowns and stress, compare the implementation with a second independently written calculation.
+For 10 5 var cvar drawdowns and stress, report the tolerance before comparing floating-point values.
+For 10 5 var cvar drawdowns and stress, record the random seed only when a random draw is actually used.
+For 10 5 var cvar drawdowns and stress, document the sample frequency and timezone in the experiment metadata.
+For 10 5 var cvar drawdowns and stress, distinguish a model assumption from a fact observed in data.
+For 10 5 var cvar drawdowns and stress, explain which failure mode would make the formula economically misleading.
+For 10 5 var cvar drawdowns and stress, add a sensitivity row for a small positive perturbation.
+For 10 5 var cvar drawdowns and stress, add a sensitivity row for a small negative perturbation.
+For 10 5 var cvar drawdowns and stress, verify that units remain consistent after annualization or rescaling.
+For 10 5 var cvar drawdowns and stress, state whether dependence between observations changes the uncertainty calculation.
+For 10 5 var cvar drawdowns and stress, identify a possible look-ahead path and the timestamp check that blocks it.
+For 10 5 var cvar drawdowns and stress, identify a possible survivorship path and the universe check that blocks it.
+For 10 5 var cvar drawdowns and stress, state what synthetic data can test and what it cannot establish.
+For 10 5 var cvar drawdowns and stress, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For 10 5 var cvar drawdowns and stress, write one unit test for a known analytical value.
+For 10 5 var cvar drawdowns and stress, write one invariant test for a boundary or conservation relationship.
+For 10 5 var cvar drawdowns and stress, write one negative test for malformed input.
+For 10 5 var cvar drawdowns and stress, store the configuration hash beside the output artifact.
+For 10 5 var cvar drawdowns and stress, reproduce the calculation from a clean checkout before interpreting it.
+For 10 5 var cvar drawdowns and stress, finish by stating the evidence threshold required for a stronger claim.

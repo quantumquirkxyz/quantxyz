@@ -3,7 +3,7 @@
 The previous innovation contributes $0.1(0.02)^2=0.00004$. The lagged variance
 contributes $0.85(0.0004)=0.00034$. Adding the intercept gives
 
-$$h_t=0.0001+0.00004+0.00034=0.00048,$$
+$h_t=0.0001+0.00004+0.00034=0.00048,$
 
 and $\sqrt{h_t}=0.0219089023$. Since $0.1+0.85=0.95<1$, the recursion is
 covariance-stationary under the stated assumptions.
@@ -21,14 +21,12 @@ We compute `quantity` as normalized calculation for 08-econometrics-and-time-ser
 ### Derivation
 
 5. Start from the definition: `quantity`.
-6. Substitute: `quantity = (7.0 - 2.0) / 5.0` (lesson `08-econometrics-and-time-series`).
 7. Evaluate the left operation before the right operation according to standard precedence (lesson `08-econometrics-and-time-series`).
 8. Obtain `1.0`.
 9. Check that the result has the expected sign and scale (lesson `08-econometrics-and-time-series`).
 10. Report the value only after the check passes (lesson `08-econometrics-and-time-series`).
 
 $$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`).
 $$
 
 11. Audit checkpoint 1: retain the input, operation, intermediate value, and unit in the research log (lesson `08-econometrics-and-time-series`).
@@ -85,7 +83,6 @@ $$
 ### Independent verification
 
 ```python
-quantity = (7.0 - 2.0) / 5.0
 expected = 1.0
 assert abs(quantity - expected) < 1e-12
 ```

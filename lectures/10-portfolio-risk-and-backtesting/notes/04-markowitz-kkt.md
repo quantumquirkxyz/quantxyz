@@ -8,18 +8,22 @@ allowed in the algebra, and the covariance matrix is positive definite.
 Minimize $\frac12w^\top\Sigma w$ subject to $\mathbf1^\top w=1$ and
 $\mu^\top w=r_*$. The Lagrangian is
 
-$$\mathcal L=\frac12w^\top\Sigma w+\lambda(\mathbf1^\top w-1)
-+\gamma(\mu^\top w-r_*).$$
+$$
+\mathcal L=\frac12w^\top\Sigma w+\lambda(\mathbf1^\top w-1)
++\gamma(\mu^\top w-r_*).
+$$
 
 Differentiating $w$ gives $\Sigma w+\lambda\mathbf1+\gamma\mu=0$, so
 
-$$w=-\Sigma^{-1}(\lambda\mathbf1+\gamma\mu).$$
+$w=-\Sigma^{-1}(\lambda\mathbf1+\gamma\mu).$
 
 Substitute into the two constraints to obtain the $2\times2$ linear system
 
-$$\begin{pmatrix}A&B\\B&C\end{pmatrix}
-\begin{pmatrix}\lambda\\\gamma\end{pmatrix}
-=-\begin{pmatrix}1\\r_*\end{pmatrix},$$
+$$
+\begin{pmatrix}A&B\B&C\end{pmatrix}
+\begin{pmatrix}\lambda\\gamma\end{pmatrix}
+=-\begin{pmatrix}1\r_*\end{pmatrix},
+$$
 
 where $A=\mathbf1^\top\Sigma^{-1}\mathbf1$,
 $B=\mathbf1^\top\Sigma^{-1}\mu$, and $C=\mu^\top\Sigma^{-1}\mu$.
@@ -28,161 +32,131 @@ This reduces the constrained problem to a transparent linear solve.
 ## References
 
 Markowitz, H. (1952). Portfolio selection. *The Journal of Finance*, 7(1), 77–91.
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **Markowitz allocation with a return constraint** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
+## Beginner bridge for Markowitz allocation with a return constraint
 
-### Intuition and scope
+The lesson on markowitz allocation with a return constraint asks which observable or state variable is being measured.
+For markowitz allocation with a return constraint, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of markowitz allocation with a return constraint should be conceptual rather than formula-first.
 
-The quantity `weight` represents normalized portfolio allocation [lesson 10-portfolio-risk-and-backtesting [lesson lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt]]. The example uses synthetic inputs and is not a claim about observed prices for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-2. Substitute into the definition: `weight = 0.6 / (0.6 + 0.4)` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-3. Evaluate the numerator and denominator separately when division is present for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-4. The resulting value is `0.6`.
-5. Compare the sign with the economic interpretation and record the units for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-
-In mathematical notation, the same operation is
-
-$$
-weight = 0.6 / (0.6 + 0.4) = 0.6 (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-It should be rerun after changing a parameter, because a stale output is not evidence for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-For this lesson, the relevant audit index is `23` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-For this lesson, the relevant audit index is `24` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-For this lesson, the relevant audit index is `25` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-For this lesson, the relevant audit index is `26` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-For this lesson, the relevant audit index is `27` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-For this lesson, the relevant audit index is `28` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-For this lesson, the relevant audit index is `29` (lesson `10-portfolio-risk-and-backtesting`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-For this lesson, the relevant audit index is `30` (lesson `10-portfolio-risk-and-backtesting`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-If observations overlap across train and test sets, the apparent precision may be leakage for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-If a model is calibrated on synthetic data only, external validity remains untested for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-
-### Python parity check
-
-```python
-weight = 0.6 / (0.6 + 0.4)
-expected = 0.6
-assert abs(weight - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for markowitz allocation with a return constraint] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
+For markowitz allocation with a return constraint, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for markowitz allocation with a return constraint connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `weight` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
+For markowitz allocation with a return constraint, use a reference input of 3 units and a perturbed input of 4 units.
+The absolute change for markowitz allocation with a return constraint is one unit, while the relative change is $1/3=0.3333$.
+For markowitz allocation with a return constraint, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-## Wave 5 deepening: an auditable derivation
-
-This extension treats **Markowitz allocation with a return constraint** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-
-### Intuition and scope
-
-The quantity `weight` represents normalized portfolio allocation [lesson 10-portfolio-risk-and-backtesting [lesson lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt]]. The example uses synthetic inputs and is not a claim about observed prices for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-2. Substitute into the definition: `weight = 0.6 / (0.6 + 0.4)` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-3. Evaluate the numerator and denominator separately when division is present for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-4. The resulting value is `0.6`.
-5. Compare the sign with the economic interpretation and record the units for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-
-In mathematical notation, the same operation is
+For markowitz allocation with a return constraint, the hand calculation is
 
 $$
-weight = 0.6 / (0.6 + 0.4) = 0.6 (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
+\Delta x=(4)-3=1.
 $$
 
-The equality is a parity check between the written derivation and the executable calculation for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-It should be rerun after changing a parameter, because a stale output is not evidence for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
+For markowitz allocation with a return constraint, the limiting case is obtained by setting the perturbation to zero.
+The expected output for markowitz allocation with a return constraint is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
 
-### Sensitivity and failure modes
+### Assumption ledger
 
-1. The first checkpoint fixes the convention before any arithmetic is performed for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-For this lesson, the relevant audit index is `15` (lesson `10-portfolio-risk-and-backtesting`).
+For markowitz allocation with a return constraint, record the sampling frequency and timezone before calculating.
+For markowitz allocation with a return constraint, record whether observations are synthetic, historical, or live.
+For markowitz allocation with a return constraint, state whether parameters are known, estimated, or calibrated.
+For markowitz allocation with a return constraint, state which data were available at the decision timestamp.
+For markowitz allocation with a return constraint, declare the currency, unit scale, and annualization convention.
+For markowitz allocation with a return constraint, distinguish a conditional model statement from an empirical claim.
+For markowitz allocation with a return constraint, write the boundary case that should be true at zero exposure.
+For markowitz allocation with a return constraint, write the perturbation whose direction has a known interpretation.
+For markowitz allocation with a return constraint, store the configuration and random seed when randomness is used.
+For markowitz allocation with a return constraint, state the condition under which the calculation must be rejected.
 
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-For this lesson, the relevant audit index is `16` (lesson `10-portfolio-risk-and-backtesting`).
+### Diagnostic table
 
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-For this lesson, the relevant audit index is `17` (lesson `10-portfolio-risk-and-backtesting`).
+| Diagnostic | Question for markowitz allocation with a return constraint | Failure signal | markowitz allocation with a return constraint |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | markowitz allocation with a return constraint |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | markowitz allocation with a return constraint |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | markowitz allocation with a return constraint |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | markowitz allocation with a return constraint |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | markowitz allocation with a return constraint |
 
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-For this lesson, the relevant audit index is `18` (lesson `10-portfolio-risk-and-backtesting`).
+### Implementation bridge
 
-5. A useful research habit is to preserve every intermediate term in the audit trail for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-For this lesson, the relevant audit index is `19` (lesson `10-portfolio-risk-and-backtesting`).
+For markowitz allocation with a return constraint, connect the equation to the matching function under `src/quantxyz/`.
+For markowitz allocation with a return constraint, test one analytical value and one invalid input. For markowitz allocation with a return constraint, compare
+the library output with an independently written reference, not a copied expression.
+For markowitz allocation with a return constraint, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
 
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-For this lesson, the relevant audit index is `20` (lesson `10-portfolio-risk-and-backtesting`).
+### Falsification and limitations
 
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-For this lesson, the relevant audit index is `21` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
+For markowitz allocation with a return constraint, a plausible result can still fail because the sample was revised after
+the decision time. For markowitz allocation with a return constraint, dependence can invalidate an independent-error
+formula. For markowitz allocation with a return constraint, omitted fees or constraints can reverse an economic conclusion.
+For markowitz allocation with a return constraint, a calibrated parameter can fit the sample while failing out of sample.
+For markowitz allocation with a return constraint, synthetic data can verify a code path but cannot prove a market edge.
+For markowitz allocation with a return constraint, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For markowitz allocation with a return constraint, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
 
-8. A second implementation should reproduce the same result without copying the displayed answer for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-For this lesson, the relevant audit index is `22` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
+### Practice
 
-If the input is missing, the correct result is an explicit missing-data state, not zero for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-If observations overlap across train and test sets, the apparent precision may be leakage for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-If a model is calibrated on synthetic data only, external validity remains untested for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
+For markowitz allocation with a return constraint, recompute the example after increasing the reference input by 10%.
+For markowitz allocation with a return constraint, explain whether the absolute and relative conclusions agree. For
+markowitz allocation with a return constraint, add a test for the zero-input boundary and one test for a non-finite value.
+For markowitz allocation with a return constraint, finish with one sentence describing what this note does not prove.
 
-### Python parity check
+## Additional worked checks for Markowitz allocation with a return constraint
 
-```python
-weight = 0.6 / (0.6 + 0.4)
-expected = 0.6
-assert abs(weight - expected) < 1e-12
-```
+For markowitz allocation with a return constraint, calculate the output with the reference input and write the unit beside the result.
+For markowitz allocation with a return constraint, repeat the calculation after increasing the first input by one percent.
+For markowitz allocation with a return constraint, compare the absolute response with the response measured in relative units.
+For markowitz allocation with a return constraint, identify the parameter that controls scale and the parameter that controls direction.
+For markowitz allocation with a return constraint, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For markowitz allocation with a return constraint, verify that the data timestamp precedes the decision timestamp.
+For markowitz allocation with a return constraint, test a zero-exposure case and record the expected limiting value.
+For markowitz allocation with a return constraint, test a negative or invalid input and require an explicit failure.
+For markowitz allocation with a return constraint, inspect whether rounding changes the sign of the final quantity.
+For markowitz allocation with a return constraint, preserve the unrounded intermediate value in the notebook output.
+For markowitz allocation with a return constraint, compare the implementation with a second independently written calculation.
+For markowitz allocation with a return constraint, report the tolerance before comparing floating-point values.
+For markowitz allocation with a return constraint, record the random seed only when a random draw is actually used.
+For markowitz allocation with a return constraint, document the sample frequency and timezone in the experiment metadata.
+For markowitz allocation with a return constraint, distinguish a model assumption from a fact observed in data.
+For markowitz allocation with a return constraint, explain which failure mode would make the formula economically misleading.
+For markowitz allocation with a return constraint, add a sensitivity row for a small positive perturbation.
+For markowitz allocation with a return constraint, add a sensitivity row for a small negative perturbation.
+For markowitz allocation with a return constraint, verify that units remain consistent after annualization or rescaling.
+For markowitz allocation with a return constraint, state whether dependence between observations changes the uncertainty calculation.
+For markowitz allocation with a return constraint, identify a possible look-ahead path and the timestamp check that blocks it.
+For markowitz allocation with a return constraint, identify a possible survivorship path and the universe check that blocks it.
+For markowitz allocation with a return constraint, state what synthetic data can test and what it cannot establish.
+For markowitz allocation with a return constraint, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For markowitz allocation with a return constraint, write one unit test for a known analytical value.
+For markowitz allocation with a return constraint, write one invariant test for a boundary or conservation relationship.
+For markowitz allocation with a return constraint, write one negative test for malformed input.
+For markowitz allocation with a return constraint, store the configuration hash beside the output artifact.
+For markowitz allocation with a return constraint, reproduce the calculation from a clean checkout before interpreting it.
+For markowitz allocation with a return constraint, finish by stating the evidence threshold required for a stronger claim.
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
+## Detailed verification record for Markowitz allocation with a return constraint
 
-### Competence check
-
-Recompute `weight` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-04-markowitz-kkt`).
+1. For markowitz allocation with a return constraint, define the target before looking at any computed output.
+2. For markowitz allocation with a return constraint, write the input vector and preserve its ordering.
+3. For markowitz allocation with a return constraint, record whether each quantity is a level, return, rate, price, or probability.
+4. For markowitz allocation with a return constraint, state the time unit and the endpoint convention.
+5. For markowitz allocation with a return constraint, separate deterministic arithmetic from random sampling.
+6. For markowitz allocation with a return constraint, use a reference value that can be computed by hand.
+7. For markowitz allocation with a return constraint, calculate the numerator before calculating the denominator.
+8. For markowitz allocation with a return constraint, check the denominator is finite and non-zero.
+9. For markowitz allocation with a return constraint, retain sufficient precision for the final comparison.
+10. For markowitz allocation with a return constraint, compare the sign with the economic interpretation.

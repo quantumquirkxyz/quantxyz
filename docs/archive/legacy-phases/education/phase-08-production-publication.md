@@ -5,7 +5,7 @@
 A publishable result should identify:
 
 [
-(	ext{code revision},	ext{data manifest},	ext{configuration},	ext{environment},	ext{random seed},	ext{outputs}).
+(\text{code revision},\text{data manifest},\text{configuration},\text{environment},\text{random seed},\text{outputs}).
 ]
 
 A configuration hash is useful only if the serialized configuration is canonical and the referenced data/code are immutable or otherwise versioned.

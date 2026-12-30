@@ -7,7 +7,7 @@ An order is an intent; a fill is an execution event. A ledger must preserve IDs,
 Signed cash flow for a fill is
 
 [
-Delta cash=-s,q,p-	ext{fees},
+Delta cash=-s,q,p-\text{fees},
 ]
 
 where (s=+1) for buy and (s=-1) for sell under this convention. The sign convention must remain consistent with positions and P&L.

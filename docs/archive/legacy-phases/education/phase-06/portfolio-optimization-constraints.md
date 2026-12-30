@@ -8,19 +8,19 @@ Portfolio construction converts forecasts into positions subject to explicit ris
 
 For (n) assets, let (w\in\mathbb R^n) be portfolio weights, (\mu) expected arithmetic returns over the decision horizon, and (\Sigma) the covariance matrix for the same horizon. A common quadratic program is
 
-\[
+$$
 \min_w \frac{\gamma}{2}w^\top\Sigma w-\mu^\top w
-\]
+$$
 
 subject to
 
-\[
+$$
 \mathbf1^\top w=1,
 \qquad
 l_i\leq w_i\leq u_i,
 \qquad
 A w\leq b.
-\]
+$$
 
 Here (\gamma>0) is risk aversion. The covariance term has units of return squared; the return term has units of return. The numerical scale of (\gamma) is meaningful only relative to the return and covariance horizon.
 
@@ -30,36 +30,36 @@ Possible constraints include long-only weights (w_i\geq0), position caps, sector
 
 Ignore expected returns and minimize variance for two assets:
 
-\[
-\Sigma=\begin{bmatrix}0.04&0.01\\0.01&0.09\end{bmatrix},
+$$
+\Sigma=\begin{bmatrix}0.04&0.01\0.01&0.09\end{bmatrix},
 \qquad w_1+w_2=1.
-\]
+$$
 
 Let (w_2=1-w_1). Then
 
-\[
+$$
 \begin{aligned}
 \sigma_p^2(w_1)
-&=0.04w_1^2+2(0.01)w_1(1-w_1)+0.09(1-w_1)^2\\
+&=0.04w_1^2+2(0.01)w_1(1-w_1)+0.09(1-w_1)^2\
 &=0.11w_1^2-0.16w_1+0.09.
 \end{aligned}
-\]
+$$
 
 Differentiate and set the derivative to zero:
 
-\[
+$$
 \frac{d\sigma_p^2}{dw_1}=0.22w_1-0.16=0
 \quad\Rightarrow\quad
 w_1=0.72727,\; w_2=0.27273.
-\]
+$$
 
 Substitution gives
 
-\[
+$$
 \sigma_p^2\approx0.031818,
 \qquad
 \sigma_p\approx\sqrt{0.031818}=0.17838.
-\]
+$$
 
 The square root is the standard deviation in the same return horizon as the covariance inputs. Annualizing it would require a stated frequency assumption; it must not be multiplied by an arbitrary constant.
 
@@ -67,10 +67,10 @@ The square root is the standard deviation in the same return horizon as the cova
 
 Suppose governance imposes (w_1\leq0.60). The unconstrained solution violates the cap, so the constrained optimum for this convex two-asset problem lies at (w_1=0.60,w_2=0.40). Its variance is
 
-\[
+$$
 0.04(0.60)^2+2(0.01)(0.60)(0.40)+0.09(0.40)^2
 =0.0336,
-\]
+$$
 
 and its standard deviation is (\sqrt{0.0336}\approx0.18330). The constraint raises model-implied variance in this example, but may still be correct because concentration, liquidity, or mandate risk is not captured by the covariance objective.
 
@@ -87,15 +87,15 @@ Before solving, verify:
 
 A turnover constraint can be written as
 
-\[
+$$
 \|w-w^{\text{old}}\|_1\leq\tau.
-\]
+$$
 
 If (w^{\text{old}}=(0.50,0.50)) and the candidate is ((0.60,0.40)), turnover is 
 
-\[
+$$
 |0.60-0.50|+|0.40-0.50|=0.20.
-\]
+$$
 
 Whether that means 20% one-way turnover or 10% traded notional depends on the repository convention; the convention must be declared rather than inferred.
 

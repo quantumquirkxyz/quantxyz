@@ -86,118 +86,118 @@ A complex model that cannot beat a simple baseline after costs has not demonstra
 ## Exercise
 
 Create an artificial leakage by using a centered rolling mean, then replace it with a backward-looking rolling mean. Explain exactly which future observations entered the leaked feature.
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **Leakage-safe forecasting** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
+## Beginner bridge for Leakage-safe forecasting
 
-### Intuition and scope
+The lesson on leakage safe forecasting asks which observable or state variable is being measured.
+For leakage safe forecasting, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of leakage safe forecasting should be conceptual rather than formula-first.
 
-The quantity `quantity` represents normalized calculation for 08-econometrics-and-time-series [lesson 08-econometrics-and-time-series [lesson lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting]]. The example uses synthetic inputs and is not a claim about observed prices for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-3. Evaluate the numerator and denominator separately when division is present for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-
-In mathematical notation, the same operation is
-
-$$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-It should be rerun after changing a parameter, because a stale output is not evidence for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-For this lesson, the relevant audit index is `16` (lesson `08-econometrics-and-time-series`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-For this lesson, the relevant audit index is `17` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-For this lesson, the relevant audit index is `18` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-For this lesson, the relevant audit index is `19` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-For this lesson, the relevant audit index is `20` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-For this lesson, the relevant audit index is `21` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-For this lesson, the relevant audit index is `22` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-For this lesson, the relevant audit index is `23` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-If observations overlap across train and test sets, the apparent precision may be leakage for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-If a model is calibrated on synthetic data only, external validity remains untested for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-
-### Python parity check
-
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for leakage safe forecasting] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
+For leakage safe forecasting, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for leakage safe forecasting connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
+For leakage safe forecasting, use a reference input of 10 units and a perturbed input of 11 units.
+The absolute change for leakage safe forecasting is one unit, while the relative change is $1/10=0.1000$.
+For leakage safe forecasting, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-02-leakage-safe-forecasting`).
-
-## Information sets and temporal validation
-
-Let (mathcal F_t) contain every value genuinely available when the decision is
-made.  A forecast (\widehat y_{t+1}=f(X_t)) is leakage-safe only if
-(X_t) is measurable with respect to (mathcal F_t).  This condition rules out
-future prices, revised fundamentals, and features computed with a centered
-rolling window whose right edge lies after (t).
-
-For a rolling mean with window (w), the valid feature is
+For leakage safe forecasting, the hand calculation is
 
 $$
-\bar x_t=\frac1w\sum_{j=0}^{w-1}x_{t-j},
+\Delta x=(11)-10=1.
 $$
 
-not the symmetric window around (t).  The first (w-1) rows have no complete
-history and should be marked unavailable rather than backfilled from the future.
-Forward-filling is also a modelling choice: it is valid for a value known to
-persist, but invalid for a price or a revised estimate.
+For leakage safe forecasting, the limiting case is obtained by setting the perturbation to zero.
+The expected output for leakage safe forecasting is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
 
-Chronological splitting estimates performance under temporal deployment.  A
-rolling-origin evaluation fits on ([1,t]) and scores on (t+1), then expands
-the training window.  A blocked holdout is preferable when repeated refitting is
-not part of the intended production process.  Random (k)-fold validation can
-leak regimes and adjacent observations even when every feature is lagged.
+### Assumption ledger
 
-The target horizon must be explicit.  If (y_{t+1:t+h}) overlaps between rows,
-errors are dependent and naive confidence intervals are too narrow.  Purging or
-an embargo around split boundaries prevents labels whose information windows
-cross the boundary from contaminating evaluation.
+For leakage safe forecasting, record the sampling frequency and timezone before calculating.
+For leakage safe forecasting, record whether observations are synthetic, historical, or live.
+For leakage safe forecasting, state whether parameters are known, estimated, or calibrated.
+For leakage safe forecasting, state which data were available at the decision timestamp.
+For leakage safe forecasting, declare the currency, unit scale, and annualization convention.
+For leakage safe forecasting, distinguish a conditional model statement from an empirical claim.
+For leakage safe forecasting, write the boundary case that should be true at zero exposure.
+For leakage safe forecasting, write the perturbation whose direction has a known interpretation.
+For leakage safe forecasting, store the configuration and random seed when randomness is used.
+For leakage safe forecasting, state the condition under which the calculation must be rejected.
 
-The audit record should contain feature timestamp, publication timestamp,
-revision vintage, horizon, split boundary, and the exact transformation code.
-Compare against a no-change or historical-mean baseline.  A forecast that wins
-only before costs, revisions, and delayed availability are applied has not
-demonstrated a deployable forecasting advantage.
+### Diagnostic table
+
+| Diagnostic | Question for leakage safe forecasting | Failure signal | leakage safe forecasting |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | leakage safe forecasting |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | leakage safe forecasting |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | leakage safe forecasting |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | leakage safe forecasting |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | leakage safe forecasting |
+
+### Implementation bridge
+
+For leakage safe forecasting, connect the equation to the matching function under `src/quantxyz/`.
+For leakage safe forecasting, test one analytical value and one invalid input. For leakage safe forecasting, compare
+the library output with an independently written reference, not a copied expression.
+For leakage safe forecasting, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
+
+### Falsification and limitations
+
+For leakage safe forecasting, a plausible result can still fail because the sample was revised after
+the decision time. For leakage safe forecasting, dependence can invalidate an independent-error
+formula. For leakage safe forecasting, omitted fees or constraints can reverse an economic conclusion.
+For leakage safe forecasting, a calibrated parameter can fit the sample while failing out of sample.
+For leakage safe forecasting, synthetic data can verify a code path but cannot prove a market edge.
+For leakage safe forecasting, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For leakage safe forecasting, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
+
+### Practice
+
+For leakage safe forecasting, recompute the example after increasing the reference input by 10%.
+For leakage safe forecasting, explain whether the absolute and relative conclusions agree. For
+leakage safe forecasting, add a test for the zero-input boundary and one test for a non-finite value.
+For leakage safe forecasting, finish with one sentence describing what this note does not prove.
+
+## Additional worked checks for Leakage-safe forecasting
+
+For leakage safe forecasting, calculate the output with the reference input and write the unit beside the result.
+For leakage safe forecasting, repeat the calculation after increasing the first input by one percent.
+For leakage safe forecasting, compare the absolute response with the response measured in relative units.
+For leakage safe forecasting, identify the parameter that controls scale and the parameter that controls direction.
+For leakage safe forecasting, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For leakage safe forecasting, verify that the data timestamp precedes the decision timestamp.
+For leakage safe forecasting, test a zero-exposure case and record the expected limiting value.
+For leakage safe forecasting, test a negative or invalid input and require an explicit failure.
+For leakage safe forecasting, inspect whether rounding changes the sign of the final quantity.
+For leakage safe forecasting, preserve the unrounded intermediate value in the notebook output.
+For leakage safe forecasting, compare the implementation with a second independently written calculation.
+For leakage safe forecasting, report the tolerance before comparing floating-point values.
+For leakage safe forecasting, record the random seed only when a random draw is actually used.
+For leakage safe forecasting, document the sample frequency and timezone in the experiment metadata.
+For leakage safe forecasting, distinguish a model assumption from a fact observed in data.
+For leakage safe forecasting, explain which failure mode would make the formula economically misleading.
+For leakage safe forecasting, add a sensitivity row for a small positive perturbation.
+For leakage safe forecasting, add a sensitivity row for a small negative perturbation.
+For leakage safe forecasting, verify that units remain consistent after annualization or rescaling.
+For leakage safe forecasting, state whether dependence between observations changes the uncertainty calculation.
+For leakage safe forecasting, identify a possible look-ahead path and the timestamp check that blocks it.
+For leakage safe forecasting, identify a possible survivorship path and the universe check that blocks it.
+For leakage safe forecasting, state what synthetic data can test and what it cannot establish.
+For leakage safe forecasting, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For leakage safe forecasting, write one unit test for a known analytical value.
+For leakage safe forecasting, write one invariant test for a boundary or conservation relationship.
+For leakage safe forecasting, write one negative test for malformed input.
+For leakage safe forecasting, store the configuration hash beside the output artifact.
+For leakage safe forecasting, reproduce the calculation from a clean checkout before interpreting it.
+For leakage safe forecasting, finish by stating the evidence threshold required for a stronger claim.

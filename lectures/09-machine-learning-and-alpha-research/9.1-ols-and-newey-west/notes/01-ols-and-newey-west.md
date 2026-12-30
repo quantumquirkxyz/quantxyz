@@ -6,44 +6,45 @@ OLS estimates a linear conditional mean. In a trading study, the coefficient is 
 
 ## Definition and assumptions
 
-For observations \\(x_i,y_i\\), the model is
-$$y_i = \\beta_0 + \\beta_1x_i + \\varepsilon_i.$$
-OLS chooses \\(\\hat\\beta\\) to minimize \\(\\sum_i(y_i-x_i^\\top\\beta)^2\\). The Gauss–Markov result requires a correctly specified linear conditional mean, finite second moments, full column rank, and zero conditional mean errors. Homoskedasticity is not needed for unbiasedness, but it is needed for the textbook variance formula.
+For observations $x_i,y_i$, the model is
+$y_i = \beta_0 + \beta_1x_i + \varepsilon_i.$
+OLS chooses $\hat\beta$ to minimize $\sum_i(y_i-x_i^\top\beta)^2$. The Gauss–Markov result requires a correctly specified linear conditional mean, finite second moments, full column rank, and zero conditional mean errors. Homoskedasticity is not needed for unbiasedness, but it is needed for the textbook variance formula.
 
 ## Full derivation
 
-Use \\(x=(1,2,3)\\) and \\(y=(2,4,5)\\), with an intercept. Then
+Use $x=(1,2,3)$ and $y=(2,4,5)$, with an intercept. Then
 $$
-X=\\begin{bmatrix}1&1\\1&2\\1&3\\end{bmatrix},
-\\quad
-X^\\top X=\\begin{bmatrix}3&6\\6&14\\end{bmatrix},
-\\quad
-X^\\top y=\\begin{bmatrix}11\\25\\end{bmatrix}.
+X=\begin{bmatrix}1&1\1&2\1&3\end{bmatrix},
+\quad
+X^\top X=\begin{bmatrix}3&6\6&14\end{bmatrix},
+\quad
+X^\top y=\begin{bmatrix}11\25\end{bmatrix}.
 $$
-The determinant is \\(3\\cdot14-6\\cdot6=6\\), so
-$$(X^\\top X)^{-1}=\\frac{1}{6}\\begin{bmatrix}14&-6\\-6&3\\end{bmatrix}.$$
+The determinant is $3\cdot14-6\cdot6=6$, so
+$(X^\top X)^{-1}=\frac{1}{6}\begin{bmatrix}14&-6\-6&3\end{bmatrix}.$
 Therefore
 $$
-\\hat\\beta=(X^\\top X)^{-1}X^\\top y
-=\\frac{1}{6}\\begin{bmatrix}14(11)-6(25)\\-6(11)+3(25)\\end{bmatrix}
-=\\begin{bmatrix} -\\frac{1}{3}\\ \\frac{3}{2}\\end{bmatrix}.
+\hat\beta=(X^\top X)^{-1}X^\top y
+=\frac{1}{6}\begin{bmatrix}14(11)-6(25)\-6(11)+3(25)\end{bmatrix}
+=\begin{bmatrix} -\frac{1}{3}\ \frac{3}{2}\end{bmatrix}.
 $$
-The fitted values are \\(7/6,,8/3,,25/6\\), and the residuals are \\(5/6,,4/3,,-5/6\\).
+The fitted values are $7/6,,8/3,,25/6$, and the residuals are $5/6,,4/3,,-5/6$.
 
 Newey–West replaces the iid covariance estimate with a weighted sum of lagged residual products:
 $$
-\\widehat{\\Omega}
-=\\Gamma_0+\\sum_{\\ell=1}^{L}
-\\left(1-\\frac{\\ell}{L+1}\\right)(\\Gamma_\\ell+\\Gamma_\\ell^\\top).
+\widehat{\Omega}
+=\Gamma_0+\sum_{\ell=1}^{L}
+\left(1-\frac{\ell}{L+1}\right)(\Gamma_\ell+\Gamma_\ell^\top).
 $$
-The Bartlett weight at \\(L=2\\) is \\(1-1/3=2/3\\) for lag one and \\(1-2/3=1/3\\) for lag two.
+The Bartlett weight at $L=2$ is $1-1/3=2/3$ for lag one and $1-2/3=1/3$ for lag two.
 
 ## Python parity check
 
 ~~~python
 import numpy as np
-X = np.array([[1., 1.], [1., 2.], [1., 3.]])
-y = np.array([2., 4., 5.])
+
+X = np.array([[1.0, 1.0], [1.0, 2.0], [1.0, 3.0]])
+y = np.array([2.0, 4.0, 5.0])
 beta = np.linalg.solve(X.T @ X, X.T @ y)
 np.testing.assert_allclose(beta, [-1 / 3, 3 / 2])
 ~~~
@@ -54,83 +55,119 @@ A low residual sum of squares does not establish an out-of-sample relation. Sele
 
 ## Competence check
 
-Derive the two-by-two inverse above by multiplying it by \\(X^\\top X\\), then explain why a Newey–West standard error can exceed the iid standard error.
-## Wave 5 deepening: an auditable derivation
+Derive the two-by-two inverse above by multiplying it by $X^\top X$, then explain why a Newey–West standard error can exceed the iid standard error.
 
-This extension treats **9.1 OLS, Gauss–Markov, and Newey–West** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `9.1-ols-and-newey-west`.
+## Beginner bridge for 9.1 OLS, Gauss–Markov, and Newey–West
 
-### Intuition and scope
+The lesson on 9 1 ols gauss markov and newey west asks which observable or state variable is being measured.
+For 9 1 ols gauss markov and newey west, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of 9 1 ols gauss markov and newey west should be conceptual rather than formula-first.
 
-The quantity `quantity` represents normalized calculation for 9.1-ols-and-newey-west. The example uses synthetic inputs and is not a claim about observed prices for `9.1-ols-and-newey-west`.
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `9.1-ols-and-newey-west`.
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `9.1-ols-and-newey-west`.
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `9.1-ols-and-newey-west`.
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `9.1-ols-and-newey-west`).
-3. Evaluate the numerator and denominator separately when division is present for `9.1-ols-and-newey-west`.
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `9.1-ols-and-newey-west`.
-
-In mathematical notation, the same operation is
-
-$$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `9.1-ols-and-newey-west`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `9.1-ols-and-newey-west`.
-It should be rerun after changing a parameter, because a stale output is not evidence for `9.1-ols-and-newey-west`.
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `9.1-ols-and-newey-west`.
-For this lesson, the relevant audit index is `6` (lesson `9.1-ols-and-newey-west`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `9.1-ols-and-newey-west`.
-For this lesson, the relevant audit index is `7` (lesson `9.1-ols-and-newey-west`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `9.1-ols-and-newey-west`.
-For this lesson, the relevant audit index is `8` (lesson `9.1-ols-and-newey-west`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `9.1-ols-and-newey-west`.
-For this lesson, the relevant audit index is `9` (lesson `9.1-ols-and-newey-west`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `9.1-ols-and-newey-west`.
-For this lesson, the relevant audit index is `10` (lesson `9.1-ols-and-newey-west`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `9.1-ols-and-newey-west`.
-For this lesson, the relevant audit index is `11` (lesson `9.1-ols-and-newey-west`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `9.1-ols-and-newey-west`.
-For this lesson, the relevant audit index is `12` (lesson `9.1-ols-and-newey-west`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `9.1-ols-and-newey-west`.
-For this lesson, the relevant audit index is `13` (lesson `9.1-ols-and-newey-west`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `9.1-ols-and-newey-west`.
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `9.1-ols-and-newey-west`.
-If observations overlap across train and test sets, the apparent precision may be leakage for `9.1-ols-and-newey-west`.
-If a model is calibrated on synthetic data only, external validity remains untested for `9.1-ols-and-newey-west`.
-
-### Python parity check
-
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for 9 1 ols gauss markov and newey west] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `9.1-ols-and-newey-west`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `9.1-ols-and-newey-west`).
+For 9 1 ols gauss markov and newey west, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for 9 1 ols gauss markov and newey west connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `9.1-ols-and-newey-west`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `9.1-ols-and-newey-west`).
+For 9 1 ols gauss markov and newey west, use a reference input of 2 units and a perturbed input of 3 units.
+The absolute change for 9 1 ols gauss markov and newey west is one unit, while the relative change is $1/2=0.5000$.
+For 9 1 ols gauss markov and newey west, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
+For 9 1 ols gauss markov and newey west, the hand calculation is
 
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `9.1-ols-and-newey-west`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `9.1-ols-and-newey-west`).
+$$
+\Delta x=(3)-2=1.
+$$
+
+For 9 1 ols gauss markov and newey west, the limiting case is obtained by setting the perturbation to zero.
+The expected output for 9 1 ols gauss markov and newey west is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
+
+### Assumption ledger
+
+For 9 1 ols gauss markov and newey west, record the sampling frequency and timezone before calculating.
+For 9 1 ols gauss markov and newey west, record whether observations are synthetic, historical, or live.
+For 9 1 ols gauss markov and newey west, state whether parameters are known, estimated, or calibrated.
+For 9 1 ols gauss markov and newey west, state which data were available at the decision timestamp.
+For 9 1 ols gauss markov and newey west, declare the currency, unit scale, and annualization convention.
+For 9 1 ols gauss markov and newey west, distinguish a conditional model statement from an empirical claim.
+For 9 1 ols gauss markov and newey west, write the boundary case that should be true at zero exposure.
+For 9 1 ols gauss markov and newey west, write the perturbation whose direction has a known interpretation.
+For 9 1 ols gauss markov and newey west, store the configuration and random seed when randomness is used.
+For 9 1 ols gauss markov and newey west, state the condition under which the calculation must be rejected.
+
+### Diagnostic table
+
+| Diagnostic | Question for 9 1 ols gauss markov and newey west | Failure signal | 9 1 ols gauss markov and newey west |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | 9 1 ols gauss markov and newey west |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | 9 1 ols gauss markov and newey west |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | 9 1 ols gauss markov and newey west |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | 9 1 ols gauss markov and newey west |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | 9 1 ols gauss markov and newey west |
+
+### Implementation bridge
+
+For 9 1 ols gauss markov and newey west, connect the equation to the matching function under `src/quantxyz/`.
+For 9 1 ols gauss markov and newey west, test one analytical value and one invalid input. For 9 1 ols gauss markov and newey west, compare
+the library output with an independently written reference, not a copied expression.
+For 9 1 ols gauss markov and newey west, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
+
+### Falsification and limitations
+
+For 9 1 ols gauss markov and newey west, a plausible result can still fail because the sample was revised after
+the decision time. For 9 1 ols gauss markov and newey west, dependence can invalidate an independent-error
+formula. For 9 1 ols gauss markov and newey west, omitted fees or constraints can reverse an economic conclusion.
+For 9 1 ols gauss markov and newey west, a calibrated parameter can fit the sample while failing out of sample.
+For 9 1 ols gauss markov and newey west, synthetic data can verify a code path but cannot prove a market edge.
+For 9 1 ols gauss markov and newey west, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For 9 1 ols gauss markov and newey west, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
+
+### Practice
+
+For 9 1 ols gauss markov and newey west, recompute the example after increasing the reference input by 10%.
+For 9 1 ols gauss markov and newey west, explain whether the absolute and relative conclusions agree. For
+9 1 ols gauss markov and newey west, add a test for the zero-input boundary and one test for a non-finite value.
+For 9 1 ols gauss markov and newey west, finish with one sentence describing what this note does not prove.
+
+## Additional worked checks for 9.1 OLS, Gauss–Markov, and Newey–West
+
+For 9 1 ols gauss markov and newey west, calculate the output with the reference input and write the unit beside the result.
+For 9 1 ols gauss markov and newey west, repeat the calculation after increasing the first input by one percent.
+For 9 1 ols gauss markov and newey west, compare the absolute response with the response measured in relative units.
+For 9 1 ols gauss markov and newey west, identify the parameter that controls scale and the parameter that controls direction.
+For 9 1 ols gauss markov and newey west, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For 9 1 ols gauss markov and newey west, verify that the data timestamp precedes the decision timestamp.
+For 9 1 ols gauss markov and newey west, test a zero-exposure case and record the expected limiting value.
+For 9 1 ols gauss markov and newey west, test a negative or invalid input and require an explicit failure.
+For 9 1 ols gauss markov and newey west, inspect whether rounding changes the sign of the final quantity.
+For 9 1 ols gauss markov and newey west, preserve the unrounded intermediate value in the notebook output.
+For 9 1 ols gauss markov and newey west, compare the implementation with a second independently written calculation.
+For 9 1 ols gauss markov and newey west, report the tolerance before comparing floating-point values.
+For 9 1 ols gauss markov and newey west, record the random seed only when a random draw is actually used.
+For 9 1 ols gauss markov and newey west, document the sample frequency and timezone in the experiment metadata.
+For 9 1 ols gauss markov and newey west, distinguish a model assumption from a fact observed in data.
+For 9 1 ols gauss markov and newey west, explain which failure mode would make the formula economically misleading.
+For 9 1 ols gauss markov and newey west, add a sensitivity row for a small positive perturbation.
+For 9 1 ols gauss markov and newey west, add a sensitivity row for a small negative perturbation.
+For 9 1 ols gauss markov and newey west, verify that units remain consistent after annualization or rescaling.
+For 9 1 ols gauss markov and newey west, state whether dependence between observations changes the uncertainty calculation.
+For 9 1 ols gauss markov and newey west, identify a possible look-ahead path and the timestamp check that blocks it.
+For 9 1 ols gauss markov and newey west, identify a possible survivorship path and the universe check that blocks it.
+For 9 1 ols gauss markov and newey west, state what synthetic data can test and what it cannot establish.
+For 9 1 ols gauss markov and newey west, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For 9 1 ols gauss markov and newey west, write one unit test for a known analytical value.
+For 9 1 ols gauss markov and newey west, write one invariant test for a boundary or conservation relationship.
+For 9 1 ols gauss markov and newey west, write one negative test for malformed input.
+For 9 1 ols gauss markov and newey west, store the configuration hash beside the output artifact.
+For 9 1 ols gauss markov and newey west, reproduce the calculation from a clean checkout before interpreting it.
+For 9 1 ols gauss markov and newey west, finish by stating the evidence threshold required for a stronger claim.

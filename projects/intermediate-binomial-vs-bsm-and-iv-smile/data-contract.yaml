@@ -1,0 +1,6 @@
+name: deterministic-synthetic
+version: 1
+seed: 20261230
+units: explicit
+point_in_time: true
+missing_values: reject

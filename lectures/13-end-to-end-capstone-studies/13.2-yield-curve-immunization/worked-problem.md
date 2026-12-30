@@ -16,6 +16,7 @@ is $-0.15+0.35=0.20$; duration matching does not remove this shape risk.
 
 ```python
 import numpy as np
+
 w = np.linalg.solve([[100.0, 100.0], [300.0, 700.0]], [100.0, 500.0])
 assert np.allclose(w, [0.5, 0.5])
 assert np.isclose(w @ np.array([100.0, 100.0]), 100.0)

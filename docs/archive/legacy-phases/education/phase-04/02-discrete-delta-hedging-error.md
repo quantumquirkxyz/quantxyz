@@ -11,22 +11,22 @@ early exercise, and no rebalancing between (t_0) and (t_1).
 
 The initial cash account is
 
-\[
+$$
 B_0=\Delta_0S_0-V_0.
-\]
+$$
 
 At (t_1), the portfolio value after closing the option and stock hedge is
 
-\[
+$$
 \Pi_1=V_1-\Delta_0S_1+B_0e^{r\Delta t}.
-\]
+$$
 
 With a per-share cash dividend (D) paid during the interval, the short stock
 position owes (Delta_0D), so
 
-\[
+$$
 \Pi_1=V_1-\Delta_0S_1+(Δ_0S_0-V_0)e^{r\Delta t}-Delta_0D.
-\]
+$$
 
 This is the discrete hedging residual used by
 `quantxyz.pricing.one_step_delta_hedge_pnl`. It is not automatically a P&L
@@ -39,27 +39,27 @@ Take (V_0=8.00), (S_0=100.00), (Delta_0=0.55), (r=0.05),
 
 1. Initial cash:
 
-   \[
+   $$
    B_0=0.55(100)-8=55-8=47.
-   \]
+   $$
 
 2. Accumulated cash:
 
-   \[
+   $$
    B_1=47e^{0.05(0.25)}=47e^{0.0125}\approx47.5915.
-   \]
+   $$
 
 3. Stock-hedge value:
 
-   \[
+   $$
    -\Delta_0S_1=-0.55(103)=-56.65.
-   \]
+   $$
 
 4. Terminal residual:
 
-   \[
+   $$
    \Pi_1=10.20-56.65+47.5915\approx1.1415.
-   \]
+   $$
 
 The sign depends on the convention and position. Here positive means the
 long-option-plus-short-delta portfolio has positive terminal residual under the
@@ -74,10 +74,10 @@ model volatility and financing assumptions. With one hedge interval, the delta
 is frozen at (Delta_0), so the option's nonlinear exposure is not fully
 offset. A second-order local approximation makes this visible:
 
-\[
+$$
 V_1\approx V_0+\Delta_0\Delta S
  +\frac12\Gamma_0(\Delta S)^2+Theta_0\Delta t,
-\]
+$$
 
 where (Delta S=S_1-S_0). The first-order spot term is offset by the stock
 hedge, while gamma and theta terms remain, together with financing and model

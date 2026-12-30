@@ -5,7 +5,7 @@
 For weights (w) and covariance matrix (Sigma),
 
 [
-sigma_p^2=w^	opSigma w.
+sigma_p^2=w^	\top\Sigma w.
 ]
 
 The calculation is only as meaningful as the estimator, horizon, units and treatment of missing or asynchronous returns. A covariance matrix estimated from a short sample may be ill-conditioned and should not be presented as precise.

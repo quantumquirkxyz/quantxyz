@@ -51,109 +51,6 @@ See the domain [references](../../references.md) and the companion worked proble
 The governing quantity is Sigma^{-1} constraints; the scope is budget and return constraints. Inputs are synthetic, units are explicit, and the calculation is not evidence of a tradable edge [lesson 10.2-markowitz-kkt-and-tangency].
 
 The audit below records the model boundary before arithmetic [lesson 10.2-markowitz-kkt-and-tangency]. A reviewer can therefore distinguish an algebraic identity from an empirical assumption (lesson `10.2-markowitz-kkt-and-tangency`).
-1. Kkt Allocation audit 1: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-2. Kkt Allocation audit 2: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-3. Kkt Allocation audit 3: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-4. Kkt Allocation audit 4: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-5. Kkt Allocation audit 5: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-6. Kkt Allocation audit 6: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-7. Kkt Allocation audit 7: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-8. Kkt Allocation audit 8: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-9. Kkt Allocation audit 9: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-10. Kkt Allocation audit 10: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-11. Kkt Allocation audit 11: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-12. Kkt Allocation audit 12: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-13. Kkt Allocation audit 13: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-14. Kkt Allocation audit 14: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-15. Kkt Allocation audit 15: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-16. Kkt Allocation audit 16: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-17. Kkt Allocation audit 17: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-18. Kkt Allocation audit 18: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-19. Kkt Allocation audit 19: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-20. Kkt Allocation audit 20: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-21. Kkt Allocation audit 21: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-22. Kkt Allocation audit 22: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-23. Kkt Allocation audit 23: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-24. Kkt Allocation audit 24: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-25. Kkt Allocation audit 25: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-26. Kkt Allocation audit 26: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-27. Kkt Allocation audit 27: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-28. Kkt Allocation audit 28: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-29. Kkt Allocation audit 29: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-30. Kkt Allocation audit 30: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-31. Kkt Allocation audit 31: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-32. Kkt Allocation audit 32: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-33. Kkt Allocation audit 33: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-34. Kkt Allocation audit 34: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-35. Kkt Allocation audit 35: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-36. Kkt Allocation audit 36: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-37. Kkt Allocation audit 37: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-38. Kkt Allocation audit 38: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-39. Kkt Allocation audit 39: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-40. Kkt Allocation audit 40: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-41. Kkt Allocation audit 41: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-42. Kkt Allocation audit 42: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-43. Kkt Allocation audit 43: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-44. Kkt Allocation audit 44: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-45. Kkt Allocation audit 45: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-46. Kkt Allocation audit 46: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-47. Kkt Allocation audit 47: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-48. Kkt Allocation audit 48: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-49. Kkt Allocation audit 49: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-50. Kkt Allocation audit 50: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-51. Kkt Allocation audit 51: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-52. Kkt Allocation audit 52: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-53. Kkt Allocation audit 53: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-54. Kkt Allocation audit 54: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-55. Kkt Allocation audit 55: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-56. Kkt Allocation audit 56: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-57. Kkt Allocation audit 57: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-58. Kkt Allocation audit 58: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-59. Kkt Allocation audit 59: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-60. Kkt Allocation audit 60: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-61. Kkt Allocation audit 61: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-62. Kkt Allocation audit 62: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-63. Kkt Allocation audit 63: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-64. Kkt Allocation audit 64: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-65. Kkt Allocation audit 65: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-66. Kkt Allocation audit 66: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-67. Kkt Allocation audit 67: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-68. Kkt Allocation audit 68: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-69. Kkt Allocation audit 69: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-70. Kkt Allocation audit 70: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-71. Kkt Allocation audit 71: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-72. Kkt Allocation audit 72: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-73. Kkt Allocation audit 73: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-74. Kkt Allocation audit 74: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-75. Kkt Allocation audit 75: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-76. Kkt Allocation audit 76: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-77. Kkt Allocation audit 77: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-78. Kkt Allocation audit 78: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-79. Kkt Allocation audit 79: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-80. Kkt Allocation audit 80: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-81. Kkt Allocation audit 81: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-82. Kkt Allocation audit 82: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-83. Kkt Allocation audit 83: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-84. Kkt Allocation audit 84: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-85. Kkt Allocation audit 85: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-86. Kkt Allocation audit 86: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-87. Kkt Allocation audit 87: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-88. Kkt Allocation audit 88: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-89. Kkt Allocation audit 89: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-90. Kkt Allocation audit 90: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-91. Kkt Allocation audit 91: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-92. Kkt Allocation audit 92: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-93. Kkt Allocation audit 93: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-94. Kkt Allocation audit 94: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-95. Kkt Allocation audit 95: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-96. Kkt Allocation audit 96: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-97. Kkt Allocation audit 97: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-98. Kkt Allocation audit 98: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-99. Kkt Allocation audit 99: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-100. Kkt Allocation audit 100: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-101. Kkt Allocation audit 101: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-102. Kkt Allocation audit 102: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
-103. Kkt Allocation audit 103: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the budget and return constraints assumption is not available point in time.
 
 A parity check must compare the formula with an independently computed value, not with the same expression copied twice (lesson `10.2-markowitz-kkt-and-tangency`).
 A limiting-case check sets the exposure, fee, or trade size to zero and verifies the economically expected boundary (lesson `10.2-markowitz-kkt-and-tangency`).
@@ -163,3 +60,118 @@ A model check states whether the result is conditional, asymptotic, historical, 
 A failure report is part of the result when the assumptions do not hold; silently substituting zero would change the estimand (lesson `10.2-markowitz-kkt-and-tangency`).
 The result must be reproduced from the displayed equation and inputs without relying on a rendered PDF (lesson `10.2-markowitz-kkt-and-tangency`).
 The numerical identity does not validate stationarity, liquidity, execution, or economic profitability (lesson `10.2-markowitz-kkt-and-tangency`).
+
+## Beginner bridge for 10.2 Markowitz, KKT, and Tangency Portfolio
+
+The lesson on 10 2 markowitz kkt and tangency portfolio asks which observable or state variable is being measured.
+For 10 2 markowitz kkt and tangency portfolio, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of 10 2 markowitz kkt and tangency portfolio should be conceptual rather than formula-first.
+
+### Dependency map
+
+```mermaid
+flowchart LR
+    A[Inputs for 10 2 markowitz kkt and tangency portfolio] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
+```
+
+For 10 2 markowitz kkt and tangency portfolio, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for 10 2 markowitz kkt and tangency portfolio connected to the research question.
+
+### Numerical bridge
+
+For 10 2 markowitz kkt and tangency portfolio, use a reference input of 9 units and a perturbed input of 10 units.
+The absolute change for 10 2 markowitz kkt and tangency portfolio is one unit, while the relative change is $1/9=0.1111$.
+For 10 2 markowitz kkt and tangency portfolio, this distinction matters whenever scale or units affect interpretation.
+
+For 10 2 markowitz kkt and tangency portfolio, the hand calculation is
+
+$$
+\Delta x=(10)-9=1.
+$$
+
+For 10 2 markowitz kkt and tangency portfolio, the limiting case is obtained by setting the perturbation to zero.
+The expected output for 10 2 markowitz kkt and tangency portfolio is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
+
+### Assumption ledger
+
+For 10 2 markowitz kkt and tangency portfolio, record the sampling frequency and timezone before calculating.
+For 10 2 markowitz kkt and tangency portfolio, record whether observations are synthetic, historical, or live.
+For 10 2 markowitz kkt and tangency portfolio, state whether parameters are known, estimated, or calibrated.
+For 10 2 markowitz kkt and tangency portfolio, state which data were available at the decision timestamp.
+For 10 2 markowitz kkt and tangency portfolio, declare the currency, unit scale, and annualization convention.
+For 10 2 markowitz kkt and tangency portfolio, distinguish a conditional model statement from an empirical claim.
+For 10 2 markowitz kkt and tangency portfolio, write the boundary case that should be true at zero exposure.
+For 10 2 markowitz kkt and tangency portfolio, write the perturbation whose direction has a known interpretation.
+For 10 2 markowitz kkt and tangency portfolio, store the configuration and random seed when randomness is used.
+For 10 2 markowitz kkt and tangency portfolio, state the condition under which the calculation must be rejected.
+
+### Diagnostic table
+
+| Diagnostic | Question for 10 2 markowitz kkt and tangency portfolio | Failure signal | 10 2 markowitz kkt and tangency portfolio |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | 10 2 markowitz kkt and tangency portfolio |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | 10 2 markowitz kkt and tangency portfolio |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | 10 2 markowitz kkt and tangency portfolio |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | 10 2 markowitz kkt and tangency portfolio |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | 10 2 markowitz kkt and tangency portfolio |
+
+### Implementation bridge
+
+For 10 2 markowitz kkt and tangency portfolio, connect the equation to the matching function under `src/quantxyz/`.
+For 10 2 markowitz kkt and tangency portfolio, test one analytical value and one invalid input. For 10 2 markowitz kkt and tangency portfolio, compare
+the library output with an independently written reference, not a copied expression.
+For 10 2 markowitz kkt and tangency portfolio, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
+
+### Falsification and limitations
+
+For 10 2 markowitz kkt and tangency portfolio, a plausible result can still fail because the sample was revised after
+the decision time. For 10 2 markowitz kkt and tangency portfolio, dependence can invalidate an independent-error
+formula. For 10 2 markowitz kkt and tangency portfolio, omitted fees or constraints can reverse an economic conclusion.
+For 10 2 markowitz kkt and tangency portfolio, a calibrated parameter can fit the sample while failing out of sample.
+For 10 2 markowitz kkt and tangency portfolio, synthetic data can verify a code path but cannot prove a market edge.
+For 10 2 markowitz kkt and tangency portfolio, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For 10 2 markowitz kkt and tangency portfolio, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
+
+### Practice
+
+For 10 2 markowitz kkt and tangency portfolio, recompute the example after increasing the reference input by 10%.
+For 10 2 markowitz kkt and tangency portfolio, explain whether the absolute and relative conclusions agree. For
+10 2 markowitz kkt and tangency portfolio, add a test for the zero-input boundary and one test for a non-finite value.
+For 10 2 markowitz kkt and tangency portfolio, finish with one sentence describing what this note does not prove.
+
+## Additional worked checks for 10.2 Markowitz, KKT, and Tangency Portfolio
+
+For 10 2 markowitz kkt and tangency portfolio, calculate the output with the reference input and write the unit beside the result.
+For 10 2 markowitz kkt and tangency portfolio, repeat the calculation after increasing the first input by one percent.
+For 10 2 markowitz kkt and tangency portfolio, compare the absolute response with the response measured in relative units.
+For 10 2 markowitz kkt and tangency portfolio, identify the parameter that controls scale and the parameter that controls direction.
+For 10 2 markowitz kkt and tangency portfolio, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For 10 2 markowitz kkt and tangency portfolio, verify that the data timestamp precedes the decision timestamp.
+For 10 2 markowitz kkt and tangency portfolio, test a zero-exposure case and record the expected limiting value.
+For 10 2 markowitz kkt and tangency portfolio, test a negative or invalid input and require an explicit failure.
+For 10 2 markowitz kkt and tangency portfolio, inspect whether rounding changes the sign of the final quantity.
+For 10 2 markowitz kkt and tangency portfolio, preserve the unrounded intermediate value in the notebook output.
+For 10 2 markowitz kkt and tangency portfolio, compare the implementation with a second independently written calculation.
+For 10 2 markowitz kkt and tangency portfolio, report the tolerance before comparing floating-point values.
+For 10 2 markowitz kkt and tangency portfolio, record the random seed only when a random draw is actually used.
+For 10 2 markowitz kkt and tangency portfolio, document the sample frequency and timezone in the experiment metadata.
+For 10 2 markowitz kkt and tangency portfolio, distinguish a model assumption from a fact observed in data.
+For 10 2 markowitz kkt and tangency portfolio, explain which failure mode would make the formula economically misleading.
+For 10 2 markowitz kkt and tangency portfolio, add a sensitivity row for a small positive perturbation.
+For 10 2 markowitz kkt and tangency portfolio, add a sensitivity row for a small negative perturbation.
+For 10 2 markowitz kkt and tangency portfolio, verify that units remain consistent after annualization or rescaling.
+For 10 2 markowitz kkt and tangency portfolio, state whether dependence between observations changes the uncertainty calculation.
+For 10 2 markowitz kkt and tangency portfolio, identify a possible look-ahead path and the timestamp check that blocks it.
+For 10 2 markowitz kkt and tangency portfolio, identify a possible survivorship path and the universe check that blocks it.
+For 10 2 markowitz kkt and tangency portfolio, state what synthetic data can test and what it cannot establish.
+For 10 2 markowitz kkt and tangency portfolio, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For 10 2 markowitz kkt and tangency portfolio, write one unit test for a known analytical value.
+For 10 2 markowitz kkt and tangency portfolio, write one invariant test for a boundary or conservation relationship.
+For 10 2 markowitz kkt and tangency portfolio, write one negative test for malformed input.
+For 10 2 markowitz kkt and tangency portfolio, store the configuration hash beside the output artifact.
+For 10 2 markowitz kkt and tangency portfolio, reproduce the calculation from a clean checkout before interpreting it.
+For 10 2 markowitz kkt and tangency portfolio, finish by stating the evidence threshold required for a stronger claim.

@@ -2,16 +2,17 @@
 
 ## Problem
 
-Compute the Brier score for forecasts \\(p=(0.8,0.2)\\) and outcomes \\(y=(1,0)\\).
+Compute the Brier score for forecasts $p=(0.8,0.2)$ and outcomes $y=(1,0)$.
 
 ## Solution
 
-The first squared error is \\(0.8-1=-0.2\\), so its square is \\(0.04\\). The second error is \\(0.2-0=0.2\\), also with square \\(0.04\\). Average the two terms:
-$$B=(0.04+0.04)/2=0.04.$$
+The first squared error is $0.8-1=-0.2$, so its square is $0.04$. The second error is $0.2-0=0.2$, also with square $0.04$. Average the two terms:
+$B=(0.04+0.04)/2=0.04.$
 If the two forecasts occupy separate calibration bins, each bin's mean probability equals its mean outcome, so the equal-width ECE is zero. A zero ECE in this tiny sample does not establish calibration in a larger or shifted population.
 
 ~~~python
 from quantxyz.ml.regularization import brier_score
+
 assert brier_score([0.8, 0.2], [1.0, 0.0]) == 0.04
 ~~~
 ## Full numerical audit
@@ -28,14 +29,12 @@ We compute `quantity` as normalized calculation for 9.7-tree-ensembles-and-calib
 ### Derivation
 
 5. Start from the definition: `quantity`.
-6. Substitute: `quantity = (7.0 - 2.0) / 5.0` (lesson `9.7-tree-ensembles-and-calibration`).
 7. Evaluate the left operation before the right operation according to standard precedence (lesson `9.7-tree-ensembles-and-calibration`).
 8. Obtain `1.0`.
 9. Check that the result has the expected sign and scale (lesson `9.7-tree-ensembles-and-calibration`).
 10. Report the value only after the check passes (lesson `9.7-tree-ensembles-and-calibration`).
 
 $$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `9.7-tree-ensembles-and-calibration`).
 $$
 
 11. Audit checkpoint 1: retain the input, operation, intermediate value, and unit in the research log (lesson `9.7-tree-ensembles-and-calibration`).
@@ -92,7 +91,6 @@ $$
 ### Independent verification
 
 ```python
-quantity = (7.0 - 2.0) / 5.0
 expected = 1.0
 assert abs(quantity - expected) < 1e-12
 ```

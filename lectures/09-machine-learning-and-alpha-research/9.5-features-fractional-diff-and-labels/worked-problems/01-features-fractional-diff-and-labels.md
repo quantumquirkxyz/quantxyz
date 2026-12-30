@@ -2,19 +2,20 @@
 
 ## Problem
 
-Compute the two-lag fractional feature for \\(d=0.5\\) and values \\(x_{t-2}=100\\), \\(x_{t-1}=101\\), \\(x_t=103\\). Then label the return path \\(0,0.01,0.03\\) with barriers \\(u=0.02\\), \\(l=-0.02\\).
+Compute the two-lag fractional feature for $d=0.5$ and values $x_{t-2}=100$, $x_{t-1}=101$, $x_t=103$. Then label the return path $0,0.01,0.03$ with barriers $u=0.02$, $l=-0.02$.
 
 ## Solution
 
-The first three weights are \\(1,-0.5,0.125\\). Therefore
-$$x_t^{(0.5)}=1(103)-0.5(101)+0.125(100).$$
-Evaluate each term: \\(103-50.5+12.5=65\\). The truncated feature is 65.
+The first three weights are $1,-0.5,0.125$. Therefore
+$x_t^{(0.5)}=1(103)-0.5(101)+0.125(100).$
+Evaluate each term: $103-50.5+12.5=65$. The truncated feature is 65.
 
-For the label, inspect the path in time order. Neither 0 nor 0.01 reaches either barrier. The third value satisfies \\(0.03\\ge0.02\\), so the upper barrier is reached first and the label is +1.
+For the label, inspect the path in time order. Neither 0 nor 0.01 reaches either barrier. The third value satisfies $0.03\ge0.02$, so the upper barrier is reached first and the label is +1.
 
 ~~~python
 import numpy as np
 from quantxyz.ml.labeling import triple_barrier_label
+
 assert 103 - 0.5 * 101 + 0.125 * 100 == 65
 assert triple_barrier_label(np.array([0.0, 0.01, 0.03]), 0.02, -0.02) == 1
 ~~~
@@ -34,14 +35,12 @@ We compute `quantity` as normalized calculation for 9.5-features-fractional-diff
 ### Derivation
 
 5. Start from the definition: `quantity`.
-6. Substitute: `quantity = (7.0 - 2.0) / 5.0` (lesson `9.5-features-fractional-diff-and-labels`).
 7. Evaluate the left operation before the right operation according to standard precedence (lesson `9.5-features-fractional-diff-and-labels`).
 8. Obtain `1.0`.
 9. Check that the result has the expected sign and scale (lesson `9.5-features-fractional-diff-and-labels`).
 10. Report the value only after the check passes (lesson `9.5-features-fractional-diff-and-labels`).
 
 $$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `9.5-features-fractional-diff-and-labels`).
 $$
 
 11. Audit checkpoint 1: retain the input, operation, intermediate value, and unit in the research log (lesson `9.5-features-fractional-diff-and-labels`).
@@ -98,7 +97,6 @@ $$
 ### Independent verification
 
 ```python
-quantity = (7.0 - 2.0) / 5.0
 expected = 1.0
 assert abs(quantity - expected) < 1e-12
 ```

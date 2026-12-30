@@ -17,29 +17,14 @@ A numerical approximation is local or asymptotic only within its stated regime (
 ## Derivation
 
 1. Start with `I(a)^2=∫∫exp(-a(x²+y²))dxdy`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
 
 2. Start with `x=r cosθ, y=r sinθ`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
 
 3. Start with `I(a)^2=2π∫_0^∞r exp(-ar²)dr`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
 
 4. Start with `I(a)=sqrt(π/a)`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
 
 5. Start with `∫_0^∞x exp(-ax²)dx=1/(2a)`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
 
 ## Interpretation
 
@@ -50,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } I(a)^2=∫∫exp(-a(x²+y²))dxdy$$
+$\text{Central identity: } I(a)^2=∫∫exp(-a(x²+y²))dxdy$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
 
 ## Numerical parity
@@ -86,90 +71,81 @@ An independent implementation should agree without copying rendered output (less
 Derive the central identity without looking at the answer (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
 Perturb one assumption, quantify the change, and name a diagnostic that would detect it (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
 
-### Audit 41
+## Additional worked checks for Gaussian Integration
 
-Re-read `I(a)^2=∫∫exp(-a(x²+y²))dxdy` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
+For gaussian integration, calculate the output with the reference input and write the unit beside the result.
+For gaussian integration, repeat the calculation after increasing the first input by one percent.
+For gaussian integration, compare the absolute response with the response measured in relative units.
+For gaussian integration, identify the parameter that controls scale and the parameter that controls direction.
+For gaussian integration, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For gaussian integration, verify that the data timestamp precedes the decision timestamp.
+For gaussian integration, test a zero-exposure case and record the expected limiting value.
+For gaussian integration, test a negative or invalid input and require an explicit failure.
+For gaussian integration, inspect whether rounding changes the sign of the final quantity.
+For gaussian integration, preserve the unrounded intermediate value in the notebook output.
+For gaussian integration, compare the implementation with a second independently written calculation.
+For gaussian integration, report the tolerance before comparing floating-point values.
+For gaussian integration, record the random seed only when a random draw is actually used.
+For gaussian integration, document the sample frequency and timezone in the experiment metadata.
+For gaussian integration, distinguish a model assumption from a fact observed in data.
+For gaussian integration, explain which failure mode would make the formula economically misleading.
+For gaussian integration, add a sensitivity row for a small positive perturbation.
+For gaussian integration, add a sensitivity row for a small negative perturbation.
+For gaussian integration, verify that units remain consistent after annualization or rescaling.
+For gaussian integration, state whether dependence between observations changes the uncertainty calculation.
+For gaussian integration, identify a possible look-ahead path and the timestamp check that blocks it.
+For gaussian integration, identify a possible survivorship path and the universe check that blocks it.
+For gaussian integration, state what synthetic data can test and what it cannot establish.
+For gaussian integration, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For gaussian integration, write one unit test for a known analytical value.
+For gaussian integration, write one invariant test for a boundary or conservation relationship.
+For gaussian integration, write one negative test for malformed input.
+For gaussian integration, store the configuration hash beside the output artifact.
+For gaussian integration, reproduce the calculation from a clean checkout before interpreting it.
+For gaussian integration, finish by stating the evidence threshold required for a stronger claim.
 
-### Audit 47
+## Detailed verification record for Gaussian Integration
 
-Re-read `x=r cosθ, y=r sinθ` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-
-### Audit 53
-
-Re-read `I(a)^2=2π∫_0^∞r exp(-ar²)dr` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-
-### Audit 59
-
-Re-read `I(a)=sqrt(π/a)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-
-### Audit 65
-
-Re-read `∫_0^∞x exp(-ax²)dx=1/(2a)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-
-### Audit 71
-
-Re-read `I(a)^2=∫∫exp(-a(x²+y²))dxdy` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-
-### Audit 77
-
-Re-read `x=r cosθ, y=r sinθ` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-
-### Audit 83
-
-Re-read `I(a)^2=2π∫_0^∞r exp(-ar²)dr` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-
-### Audit 89
-
-Re-read `I(a)=sqrt(π/a)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-
-### Audit 95
-
-Re-read `∫_0^∞x exp(-ax²)dx=1/(2a)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-
-### Audit 101
-
-Re-read `I(a)^2=∫∫exp(-a(x²+y²))dxdy` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-
-### Audit 107
-
-Re-read `x=r cosθ, y=r sinθ` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-
-### Audit 113
-
-Re-read `I(a)^2=2π∫_0^∞r exp(-ar²)dr` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-
-### Audit 119
-
-Re-read `I(a)=sqrt(π/a)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
-
-### Audit 125
-
-Re-read `∫_0^∞x exp(-ax²)dx=1/(2a)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
+1. For gaussian integration, define the target before looking at any computed output.
+2. For gaussian integration, write the input vector and preserve its ordering.
+3. For gaussian integration, record whether each quantity is a level, return, rate, price, or probability.
+4. For gaussian integration, state the time unit and the endpoint convention.
+5. For gaussian integration, separate deterministic arithmetic from random sampling.
+6. For gaussian integration, use a reference value that can be computed by hand.
+7. For gaussian integration, calculate the numerator before calculating the denominator.
+8. For gaussian integration, check the denominator is finite and non-zero.
+9. For gaussian integration, retain sufficient precision for the final comparison.
+10. For gaussian integration, compare the sign with the economic interpretation.
+11. For gaussian integration, check the magnitude against a boundary case.
+12. For gaussian integration, perturb the first input and record the directional response.
+13. For gaussian integration, perturb the second input and record the directional response.
+14. For gaussian integration, repeat the calculation with a different representation of the same input.
+15. For gaussian integration, report the absolute difference from the reference calculation.
+16. For gaussian integration, report the relative difference when the reference is non-zero.
+17. For gaussian integration, set the declared tolerance before running the assertion.
+18. For gaussian integration, reject non-finite values instead of converting them to zero.
+19. For gaussian integration, reject missing timestamps instead of inferring them from row order.
+20. For gaussian integration, reject a future information field at the decision boundary.
+21. For gaussian integration, keep synthetic examples separate from market evidence.
+22. For gaussian integration, preserve the configuration used to obtain the displayed number.
+23. For gaussian integration, record the source path of the implementation under test.
+24. For gaussian integration, add a negative test for an invalid unit or scale.
+25. For gaussian integration, add a boundary test for zero exposure or zero horizon.
+26. For gaussian integration, add an invariant test for the mathematical relationship.
+27. For gaussian integration, compare a library result with an independent reference.
+28. For gaussian integration, explain which assumption controls uncertainty.
+29. For gaussian integration, explain which assumption controls economic interpretation.
+30. For gaussian integration, identify one condition that would falsify the model.
+31. For gaussian integration, state whether the conclusion is conditional or empirical.
+32. For gaussian integration, state whether the result is local, asymptotic, or global.
+33. For gaussian integration, check whether rescaling changes the reported units.
+34. For gaussian integration, check whether annualization uses the declared sampling frequency.
+35. For gaussian integration, check whether the sample selection could introduce survivorship.
+36. For gaussian integration, check whether the evaluation could leak future labels.
+37. For gaussian integration, save the output artifact with a deterministic identifier.
+38. For gaussian integration, re-run the calculation from a clean environment.
+39. For gaussian integration, compare the clean result with the local result.
+40. For gaussian integration, preserve a failure report when a gate rejects the input.
+41. For gaussian integration, do not replace a failed assumption with a convenient default.
+42. For gaussian integration, use the result to answer the stated question and no broader question.
+43. For gaussian integration, write the next competence exercise as a measurable calculation.

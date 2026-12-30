@@ -2,17 +2,17 @@
 
 ## Problem
 
-With \\(r_f=0.02\\), \\(\\beta=1.2\\), and market premium \\(0.05\\), compute expected return. Then attribute an observed asset return of \\(0.075\\) when the observed market excess return is \\(0.04\\).
+With $r_f=0.02$, $\beta=1.2$, and market premium $0.05$, compute expected return. Then attribute an observed asset return of $0.075$ when the observed market excess return is $0.04$.
 
 ## Solution
 
 Expected return:
-$$\\beta\\pi_m=1.2(0.05)=0.06,$$
-$$\\mathbb E[R]=r_f+\\beta\\pi_m=0.02+0.06=0.08.$$
+$\beta\pi_m=1.2(0.05)=0.06,$
+$\mathbb E[R]=r_f+\beta\pi_m=0.02+0.06=0.08.$
 For realized attribution, use the realized market excess return:
-$$R_{model}=0.02+1.2(0.04)=0.02+0.048=0.068.$$
+$R_{model}=0.02+1.2(0.04)=0.02+0.048=0.068.$
 The residual is
-$$R_{asset}-R_{model}=0.075-0.068=0.007.$$
+$R_{asset}-R_{model}=0.075-0.068=0.007.$
 
 ~~~python
 rf, beta, premium = 0.02, 1.2, 0.05
@@ -35,14 +35,12 @@ We compute `quantity` as normalized calculation for 9.3-factor-models-and-attrib
 ### Derivation
 
 5. Start from the definition: `quantity`.
-6. Substitute: `quantity = (7.0 - 2.0) / 5.0` (lesson `9.3-factor-models-and-attribution`).
 7. Evaluate the left operation before the right operation according to standard precedence (lesson `9.3-factor-models-and-attribution`).
 8. Obtain `1.0`.
 9. Check that the result has the expected sign and scale (lesson `9.3-factor-models-and-attribution`).
 10. Report the value only after the check passes (lesson `9.3-factor-models-and-attribution`).
 
 $$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `9.3-factor-models-and-attribution`).
 $$
 
 11. Audit checkpoint 1: retain the input, operation, intermediate value, and unit in the research log (lesson `9.3-factor-models-and-attribution`).
@@ -99,7 +97,6 @@ $$
 ### Independent verification
 
 ```python
-quantity = (7.0 - 2.0) / 5.0
 expected = 1.0
 assert abs(quantity - expected) < 1e-12
 ```

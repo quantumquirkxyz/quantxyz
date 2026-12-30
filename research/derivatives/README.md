@@ -32,11 +32,11 @@ risk accuracy.
 For a price function (V(S, \sigma, T, r)), the central-difference estimates
 are
 
-\[
+$$
 \Delta \approx \frac{V(S+h)-V(S-h)}{2h},\qquad
 \Gamma \approx \frac{V(S+h)-2V(S)+V(S-h)}{h^2}.
-\]
+$$
 
-The implementation defines theta as \(\partial V/\partial T\), with increasing
-time-to-maturity. A desk reporting convention often uses \(-\partial V/\partial
-T\); the sign must therefore be converted explicitly before comparison.
+The implementation defines theta as $\partial V/\partial T$, with increasing
+time-to-maturity. A desk reporting convention often uses $-\partial V/\partial
+T$; the sign must therefore be converted explicitly before comparison.

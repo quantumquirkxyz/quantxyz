@@ -41,174 +41,118 @@ price of $1$. This is price impact, not a guaranteed loss or profit.
 Real pools include fees, discrete ticks, oracle risk, gas, MEV, and smart-
 contract risk. The notebook plots the invariant curve and checks the invariant
 after several synthetic swaps.
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **11.3 Constant-product automated market maker** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `11-digital-assets-and-defi-quant`.
+## Beginner bridge for 11.3 Constant-product automated market maker
 
-### Intuition and scope
+The lesson on 11 3 constant product automated market maker asks which observable or state variable is being measured.
+For 11 3 constant product automated market maker, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of 11 3 constant product automated market maker should be conceptual rather than formula-first.
 
-The quantity `quantity` represents normalized calculation for 11-digital-assets-and-defi-quant. The example uses synthetic inputs and is not a claim about observed prices for `11-digital-assets-and-defi-quant`.
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `11-digital-assets-and-defi-quant`.
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `11-digital-assets-and-defi-quant`.
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `11-digital-assets-and-defi-quant`.
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `11-digital-assets-and-defi-quant`).
-3. Evaluate the numerator and denominator separately when division is present for `11-digital-assets-and-defi-quant`.
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `11-digital-assets-and-defi-quant`.
-
-In mathematical notation, the same operation is
-
-$$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `11-digital-assets-and-defi-quant`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `11-digital-assets-and-defi-quant`.
-It should be rerun after changing a parameter, because a stale output is not evidence for `11-digital-assets-and-defi-quant`.
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `11-digital-assets-and-defi-quant`.
-For this lesson, the relevant audit index is `24` (lesson `11-digital-assets-and-defi-quant`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `11-digital-assets-and-defi-quant`.
-For this lesson, the relevant audit index is `25` (lesson `11-digital-assets-and-defi-quant`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `11-digital-assets-and-defi-quant`.
-For this lesson, the relevant audit index is `26` (lesson `11-digital-assets-and-defi-quant`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `11-digital-assets-and-defi-quant`.
-For this lesson, the relevant audit index is `27` (lesson `11-digital-assets-and-defi-quant`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `11-digital-assets-and-defi-quant`.
-For this lesson, the relevant audit index is `28` (lesson `11-digital-assets-and-defi-quant`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `11-digital-assets-and-defi-quant`.
-For this lesson, the relevant audit index is `29` (lesson `11-digital-assets-and-defi-quant`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `11-digital-assets-and-defi-quant`.
-For this lesson, the relevant audit index is `30` (lesson `11-digital-assets-and-defi-quant`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `11-digital-assets-and-defi-quant`.
-For this lesson, the relevant audit index is `31` (lesson `11-digital-assets-and-defi-quant`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `11-digital-assets-and-defi-quant`.
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `11-digital-assets-and-defi-quant`.
-If observations overlap across train and test sets, the apparent precision may be leakage for `11-digital-assets-and-defi-quant`.
-If a model is calibrated on synthetic data only, external validity remains untested for `11-digital-assets-and-defi-quant`.
-
-### Python parity check
-
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for 11 3 constant product automated market maker] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `11-digital-assets-and-defi-quant`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `11-digital-assets-and-defi-quant`).
+For 11 3 constant product automated market maker, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for 11 3 constant product automated market maker connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `11-digital-assets-and-defi-quant`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `11-digital-assets-and-defi-quant`).
+For 11 3 constant product automated market maker, use a reference input of 9 units and a perturbed input of 10 units.
+The absolute change for 11 3 constant product automated market maker is one unit, while the relative change is $1/9=0.1111$.
+For 11 3 constant product automated market maker, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `11-digital-assets-and-defi-quant`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `11-digital-assets-and-defi-quant`).
-
-## Applied derivation for constant-product AMM
-
-The governing quantity is x y = k; the scope is invariant, fee, and price impact. Inputs are synthetic, units are explicit, and the calculation is not evidence of a tradable edge [lesson 11-digital-assets-and-defi-quant].
-
-The audit below records the model boundary before arithmetic [lesson 11-digital-assets-and-defi-quant]. A reviewer can therefore distinguish an algebraic identity from an empirical assumption (lesson `11-digital-assets-and-defi-quant`).
-1. Constant-Product Amm audit 1: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-2. Constant-Product Amm audit 2: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-3. Constant-Product Amm audit 3: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-4. Constant-Product Amm audit 4: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-5. Constant-Product Amm audit 5: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-6. Constant-Product Amm audit 6: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-7. Constant-Product Amm audit 7: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-8. Constant-Product Amm audit 8: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-9. Constant-Product Amm audit 9: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-10. Constant-Product Amm audit 10: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-11. Constant-Product Amm audit 11: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-12. Constant-Product Amm audit 12: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-13. Constant-Product Amm audit 13: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-14. Constant-Product Amm audit 14: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-15. Constant-Product Amm audit 15: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-16. Constant-Product Amm audit 16: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-17. Constant-Product Amm audit 17: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-18. Constant-Product Amm audit 18: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-19. Constant-Product Amm audit 19: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-20. Constant-Product Amm audit 20: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-21. Constant-Product Amm audit 21: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-22. Constant-Product Amm audit 22: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-23. Constant-Product Amm audit 23: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-24. Constant-Product Amm audit 24: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-25. Constant-Product Amm audit 25: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-26. Constant-Product Amm audit 26: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-27. Constant-Product Amm audit 27: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-28. Constant-Product Amm audit 28: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-29. Constant-Product Amm audit 29: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-30. Constant-Product Amm audit 30: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-31. Constant-Product Amm audit 31: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-32. Constant-Product Amm audit 32: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-33. Constant-Product Amm audit 33: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-34. Constant-Product Amm audit 34: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-35. Constant-Product Amm audit 35: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-36. Constant-Product Amm audit 36: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-37. Constant-Product Amm audit 37: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-38. Constant-Product Amm audit 38: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-39. Constant-Product Amm audit 39: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-40. Constant-Product Amm audit 40: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-41. Constant-Product Amm audit 41: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-42. Constant-Product Amm audit 42: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-43. Constant-Product Amm audit 43: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-44. Constant-Product Amm audit 44: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-45. Constant-Product Amm audit 45: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-46. Constant-Product Amm audit 46: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-
-A parity check must compare the formula with an independently computed value, not with the same expression copied twice (lesson `11-digital-assets-and-defi-quant`).
-A limiting-case check sets the exposure, fee, or trade size to zero and verifies the economically expected boundary (lesson `11-digital-assets-and-defi-quant`).
-A perturbation check changes one input and records the direction and magnitude of the response (lesson `11-digital-assets-and-defi-quant`).
-A data check records source, block or bar timestamp, units, and missing-value policy before estimation (lesson `11-digital-assets-and-defi-quant`).
-A model check states whether the result is conditional, asymptotic, historical, or a synthetic illustration (lesson `11-digital-assets-and-defi-quant`).
-A failure report is part of the result when the assumptions do not hold; silently substituting zero would change the estimand (lesson `11-digital-assets-and-defi-quant`).
-The result must be reproduced from the displayed equation and inputs without relying on a rendered PDF (lesson `11-digital-assets-and-defi-quant`).
-The numerical identity does not validate stationarity, liquidity, execution, or economic profitability (lesson `11-digital-assets-and-defi-quant`).
-
-## Fee-adjusted invariant derivation
-
-Let the pre-swap reserves be (x>0) and (y>0), and let the trader submit (Delta x>0). With fee (phiin[0,1)), only (u=(1-phi)Delta x) moves the pricing curve, while the full input increases the stored reserve to (x+Delta x). The output is obtained from
+For 11 3 constant product automated market maker, the hand calculation is
 
 $$
-(x+u)(y-Delta y)=xy,
+\Delta x=(10)-9=1.
 $$
 
-so
+For 11 3 constant product automated market maker, the limiting case is obtained by setting the perturbation to zero.
+The expected output for 11 3 constant product automated market maker is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
 
-$$
-Delta y=
-rac{yu}{x+u}.
-$$
+### Assumption ledger
 
-The trader's average price is (Delta y/Delta x), whereas the pre-trade marginal price is (y/x). Their ratio is
+For 11 3 constant product automated market maker, record the sampling frequency and timezone before calculating.
+For 11 3 constant product automated market maker, record whether observations are synthetic, historical, or live.
+For 11 3 constant product automated market maker, state whether parameters are known, estimated, or calibrated.
+For 11 3 constant product automated market maker, state which data were available at the decision timestamp.
+For 11 3 constant product automated market maker, declare the currency, unit scale, and annualization convention.
+For 11 3 constant product automated market maker, distinguish a conditional model statement from an empirical claim.
+For 11 3 constant product automated market maker, write the boundary case that should be true at zero exposure.
+For 11 3 constant product automated market maker, write the perturbation whose direction has a known interpretation.
+For 11 3 constant product automated market maker, store the configuration and random seed when randomness is used.
+For 11 3 constant product automated market maker, state the condition under which the calculation must be rejected.
 
-$$
+### Diagnostic table
 
-rac{Delta y/Delta x}{y/x}=
-rac{x(1-phi)}{x+(1-phi)Delta x},
-$$
+| Diagnostic | Question for 11 3 constant product automated market maker | Failure signal | 11 3 constant product automated market maker |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | 11 3 constant product automated market maker |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | 11 3 constant product automated market maker |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | 11 3 constant product automated market maker |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | 11 3 constant product automated market maker |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | 11 3 constant product automated market maker |
 
-which is below one for a positive fee or positive trade. This separates fee drag from curvature: setting (phi=0) removes the fee but not price impact.
+### Implementation bridge
 
-For (x=y=1000), (Delta x=100), and (phi=0.003), (u=99.7), the output is (90.661089) and the post-trade reserves are (1100) and (909.338911). The stored-product check is (1100(909.338911)approx1{,}000{,}272.8), which exceeds the old invariant because the fee remains in the pool.
+For 11 3 constant product automated market maker, connect the equation to the matching function under `src/quantxyz/`.
+For 11 3 constant product automated market maker, test one analytical value and one invalid input. For 11 3 constant product automated market maker, compare
+the library output with an independently written reference, not a copied expression.
+For 11 3 constant product automated market maker, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
 
-The following independent checks are meaningful: zero input gives zero output; increasing the input increases output sublinearly; and the output is less than the zero-fee output for the same submitted amount. A parity failure indicates a unit, fee-placement, or reserve-update error.
+### Falsification and limitations
 
-The derivation assumes one atomic swap, no hooks, continuous arithmetic, and no reordering. Gas, MEV, oracle dependence, concentrated liquidity, integer rounding, and adverse price movement are separate P&L terms.
+For 11 3 constant product automated market maker, a plausible result can still fail because the sample was revised after
+the decision time. For 11 3 constant product automated market maker, dependence can invalidate an independent-error
+formula. For 11 3 constant product automated market maker, omitted fees or constraints can reverse an economic conclusion.
+For 11 3 constant product automated market maker, a calibrated parameter can fit the sample while failing out of sample.
+For 11 3 constant product automated market maker, synthetic data can verify a code path but cannot prove a market edge.
+For 11 3 constant product automated market maker, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For 11 3 constant product automated market maker, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
+
+### Practice
+
+For 11 3 constant product automated market maker, recompute the example after increasing the reference input by 10%.
+For 11 3 constant product automated market maker, explain whether the absolute and relative conclusions agree. For
+11 3 constant product automated market maker, add a test for the zero-input boundary and one test for a non-finite value.
+For 11 3 constant product automated market maker, finish with one sentence describing what this note does not prove.
+
+## Additional worked checks for 11.3 Constant-product automated market maker
+
+For 11 3 constant product automated market maker, calculate the output with the reference input and write the unit beside the result.
+For 11 3 constant product automated market maker, repeat the calculation after increasing the first input by one percent.
+For 11 3 constant product automated market maker, compare the absolute response with the response measured in relative units.
+For 11 3 constant product automated market maker, identify the parameter that controls scale and the parameter that controls direction.
+For 11 3 constant product automated market maker, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For 11 3 constant product automated market maker, verify that the data timestamp precedes the decision timestamp.
+For 11 3 constant product automated market maker, test a zero-exposure case and record the expected limiting value.
+For 11 3 constant product automated market maker, test a negative or invalid input and require an explicit failure.
+For 11 3 constant product automated market maker, inspect whether rounding changes the sign of the final quantity.
+For 11 3 constant product automated market maker, preserve the unrounded intermediate value in the notebook output.
+For 11 3 constant product automated market maker, compare the implementation with a second independently written calculation.
+For 11 3 constant product automated market maker, report the tolerance before comparing floating-point values.
+For 11 3 constant product automated market maker, record the random seed only when a random draw is actually used.
+For 11 3 constant product automated market maker, document the sample frequency and timezone in the experiment metadata.
+For 11 3 constant product automated market maker, distinguish a model assumption from a fact observed in data.
+For 11 3 constant product automated market maker, explain which failure mode would make the formula economically misleading.
+For 11 3 constant product automated market maker, add a sensitivity row for a small positive perturbation.
+For 11 3 constant product automated market maker, add a sensitivity row for a small negative perturbation.
+For 11 3 constant product automated market maker, verify that units remain consistent after annualization or rescaling.
+For 11 3 constant product automated market maker, state whether dependence between observations changes the uncertainty calculation.
+For 11 3 constant product automated market maker, identify a possible look-ahead path and the timestamp check that blocks it.
+For 11 3 constant product automated market maker, identify a possible survivorship path and the universe check that blocks it.
+For 11 3 constant product automated market maker, state what synthetic data can test and what it cannot establish.
+For 11 3 constant product automated market maker, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For 11 3 constant product automated market maker, write one unit test for a known analytical value.
+For 11 3 constant product automated market maker, write one invariant test for a boundary or conservation relationship.
+For 11 3 constant product automated market maker, write one negative test for malformed input.
+For 11 3 constant product automated market maker, store the configuration hash beside the output artifact.
+For 11 3 constant product automated market maker, reproduce the calculation from a clean checkout before interpreting it.
+For 11 3 constant product automated market maker, finish by stating the evidence threshold required for a stronger claim.

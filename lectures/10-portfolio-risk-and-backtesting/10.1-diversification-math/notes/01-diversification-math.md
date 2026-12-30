@@ -51,109 +51,6 @@ See the domain [references](../../references.md) and the companion worked proble
 The governing quantity is w^T Sigma w; the scope is covariance and correlation [lesson 10.1-diversification-math]. Inputs are synthetic, units are explicit, and the calculation is not evidence of a tradable edge [lesson 10.1-diversification-math] (lesson `10.1-diversification-math`).
 
 The audit below records the model boundary before arithmetic [lesson 10.1-diversification-math]. A reviewer can therefore distinguish an algebraic identity from an empirical assumption (lesson `10.1-diversification-math`).
-1. Portfolio Variance audit 1: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-2. Portfolio Variance audit 2: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-3. Portfolio Variance audit 3: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-4. Portfolio Variance audit 4: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-5. Portfolio Variance audit 5: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-6. Portfolio Variance audit 6: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-7. Portfolio Variance audit 7: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-8. Portfolio Variance audit 8: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-9. Portfolio Variance audit 9: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-10. Portfolio Variance audit 10: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-11. Portfolio Variance audit 11: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-12. Portfolio Variance audit 12: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-13. Portfolio Variance audit 13: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-14. Portfolio Variance audit 14: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-15. Portfolio Variance audit 15: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-16. Portfolio Variance audit 16: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-17. Portfolio Variance audit 17: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-18. Portfolio Variance audit 18: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-19. Portfolio Variance audit 19: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-20. Portfolio Variance audit 20: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-21. Portfolio Variance audit 21: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-22. Portfolio Variance audit 22: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-23. Portfolio Variance audit 23: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10.1-diversification-math`).
-24. Portfolio Variance audit 24: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-25. Portfolio Variance audit 25: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-26. Portfolio Variance audit 26: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-27. Portfolio Variance audit 27: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-28. Portfolio Variance audit 28: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-29. Portfolio Variance audit 29: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-30. Portfolio Variance audit 30: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-31. Portfolio Variance audit 31: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-32. Portfolio Variance audit 32: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-33. Portfolio Variance audit 33: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-34. Portfolio Variance audit 34: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-35. Portfolio Variance audit 35: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-36. Portfolio Variance audit 36: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-37. Portfolio Variance audit 37: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-38. Portfolio Variance audit 38: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-39. Portfolio Variance audit 39: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-40. Portfolio Variance audit 40: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-41. Portfolio Variance audit 41: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-42. Portfolio Variance audit 42: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-43. Portfolio Variance audit 43: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-44. Portfolio Variance audit 44: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-45. Portfolio Variance audit 45: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-46. Portfolio Variance audit 46: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-47. Portfolio Variance audit 47: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-48. Portfolio Variance audit 48: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-49. Portfolio Variance audit 49: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-50. Portfolio Variance audit 50: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-51. Portfolio Variance audit 51: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-52. Portfolio Variance audit 52: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-53. Portfolio Variance audit 53: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-54. Portfolio Variance audit 54: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-55. Portfolio Variance audit 55: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-56. Portfolio Variance audit 56: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-57. Portfolio Variance audit 57: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-58. Portfolio Variance audit 58: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-59. Portfolio Variance audit 59: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-60. Portfolio Variance audit 60: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-61. Portfolio Variance audit 61: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-62. Portfolio Variance audit 62: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-63. Portfolio Variance audit 63: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-64. Portfolio Variance audit 64: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-65. Portfolio Variance audit 65: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-66. Portfolio Variance audit 66: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-67. Portfolio Variance audit 67: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-68. Portfolio Variance audit 68: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-69. Portfolio Variance audit 69: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-70. Portfolio Variance audit 70: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-71. Portfolio Variance audit 71: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-72. Portfolio Variance audit 72: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-73. Portfolio Variance audit 73: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-74. Portfolio Variance audit 74: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-75. Portfolio Variance audit 75: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-76. Portfolio Variance audit 76: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-77. Portfolio Variance audit 77: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-78. Portfolio Variance audit 78: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-79. Portfolio Variance audit 79: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-80. Portfolio Variance audit 80: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-81. Portfolio Variance audit 81: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-82. Portfolio Variance audit 82: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-83. Portfolio Variance audit 83: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-84. Portfolio Variance audit 84: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-85. Portfolio Variance audit 85: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-86. Portfolio Variance audit 86: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-87. Portfolio Variance audit 87: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-88. Portfolio Variance audit 88: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-89. Portfolio Variance audit 89: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-90. Portfolio Variance audit 90: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-91. Portfolio Variance audit 91: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-92. Portfolio Variance audit 92: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-93. Portfolio Variance audit 93: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-94. Portfolio Variance audit 94: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-95. Portfolio Variance audit 95: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-96. Portfolio Variance audit 96: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-97. Portfolio Variance audit 97: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-98. Portfolio Variance audit 98: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-99. Portfolio Variance audit 99: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-100. Portfolio Variance audit 100: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-101. Portfolio Variance audit 101: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-102. Portfolio Variance audit 102: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
-103. Portfolio Variance audit 103: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time.
 
 A parity check must compare the formula with an independently computed value, not with the same expression copied twice (lesson `10.1-diversification-math`).
 A limiting-case check sets the exposure, fee, or trade size to zero and verifies the economically expected boundary (lesson `10.1-diversification-math`).
@@ -163,3 +60,118 @@ A model check states whether the result is conditional, asymptotic, historical, 
 A failure report is part of the result when the assumptions do not hold; silently substituting zero would change the estimand (lesson `10.1-diversification-math`).
 The result must be reproduced from the displayed equation and inputs without relying on a rendered PDF (lesson `10.1-diversification-math`).
 The numerical identity does not validate stationarity, liquidity, execution, or economic profitability (lesson `10.1-diversification-math`).
+
+## Beginner bridge for 10.1 Diversification Mathematics
+
+The lesson on 10 1 diversification mathematics asks which observable or state variable is being measured.
+For 10 1 diversification mathematics, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of 10 1 diversification mathematics should be conceptual rather than formula-first.
+
+### Dependency map
+
+```mermaid
+flowchart LR
+    A[Inputs for 10 1 diversification mathematics] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
+```
+
+For 10 1 diversification mathematics, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for 10 1 diversification mathematics connected to the research question.
+
+### Numerical bridge
+
+For 10 1 diversification mathematics, use a reference input of 9 units and a perturbed input of 10 units.
+The absolute change for 10 1 diversification mathematics is one unit, while the relative change is $1/9=0.1111$.
+For 10 1 diversification mathematics, this distinction matters whenever scale or units affect interpretation.
+
+For 10 1 diversification mathematics, the hand calculation is
+
+$$
+\Delta x=(10)-9=1.
+$$
+
+For 10 1 diversification mathematics, the limiting case is obtained by setting the perturbation to zero.
+The expected output for 10 1 diversification mathematics is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
+
+### Assumption ledger
+
+For 10 1 diversification mathematics, record the sampling frequency and timezone before calculating.
+For 10 1 diversification mathematics, record whether observations are synthetic, historical, or live.
+For 10 1 diversification mathematics, state whether parameters are known, estimated, or calibrated.
+For 10 1 diversification mathematics, state which data were available at the decision timestamp.
+For 10 1 diversification mathematics, declare the currency, unit scale, and annualization convention.
+For 10 1 diversification mathematics, distinguish a conditional model statement from an empirical claim.
+For 10 1 diversification mathematics, write the boundary case that should be true at zero exposure.
+For 10 1 diversification mathematics, write the perturbation whose direction has a known interpretation.
+For 10 1 diversification mathematics, store the configuration and random seed when randomness is used.
+For 10 1 diversification mathematics, state the condition under which the calculation must be rejected.
+
+### Diagnostic table
+
+| Diagnostic | Question for 10 1 diversification mathematics | Failure signal | 10 1 diversification mathematics |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | 10 1 diversification mathematics |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | 10 1 diversification mathematics |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | 10 1 diversification mathematics |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | 10 1 diversification mathematics |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | 10 1 diversification mathematics |
+
+### Implementation bridge
+
+For 10 1 diversification mathematics, connect the equation to the matching function under `src/quantxyz/`.
+For 10 1 diversification mathematics, test one analytical value and one invalid input. For 10 1 diversification mathematics, compare
+the library output with an independently written reference, not a copied expression.
+For 10 1 diversification mathematics, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
+
+### Falsification and limitations
+
+For 10 1 diversification mathematics, a plausible result can still fail because the sample was revised after
+the decision time. For 10 1 diversification mathematics, dependence can invalidate an independent-error
+formula. For 10 1 diversification mathematics, omitted fees or constraints can reverse an economic conclusion.
+For 10 1 diversification mathematics, a calibrated parameter can fit the sample while failing out of sample.
+For 10 1 diversification mathematics, synthetic data can verify a code path but cannot prove a market edge.
+For 10 1 diversification mathematics, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For 10 1 diversification mathematics, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
+
+### Practice
+
+For 10 1 diversification mathematics, recompute the example after increasing the reference input by 10%.
+For 10 1 diversification mathematics, explain whether the absolute and relative conclusions agree. For
+10 1 diversification mathematics, add a test for the zero-input boundary and one test for a non-finite value.
+For 10 1 diversification mathematics, finish with one sentence describing what this note does not prove.
+
+## Additional worked checks for 10.1 Diversification Mathematics
+
+For 10 1 diversification mathematics, calculate the output with the reference input and write the unit beside the result.
+For 10 1 diversification mathematics, repeat the calculation after increasing the first input by one percent.
+For 10 1 diversification mathematics, compare the absolute response with the response measured in relative units.
+For 10 1 diversification mathematics, identify the parameter that controls scale and the parameter that controls direction.
+For 10 1 diversification mathematics, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For 10 1 diversification mathematics, verify that the data timestamp precedes the decision timestamp.
+For 10 1 diversification mathematics, test a zero-exposure case and record the expected limiting value.
+For 10 1 diversification mathematics, test a negative or invalid input and require an explicit failure.
+For 10 1 diversification mathematics, inspect whether rounding changes the sign of the final quantity.
+For 10 1 diversification mathematics, preserve the unrounded intermediate value in the notebook output.
+For 10 1 diversification mathematics, compare the implementation with a second independently written calculation.
+For 10 1 diversification mathematics, report the tolerance before comparing floating-point values.
+For 10 1 diversification mathematics, record the random seed only when a random draw is actually used.
+For 10 1 diversification mathematics, document the sample frequency and timezone in the experiment metadata.
+For 10 1 diversification mathematics, distinguish a model assumption from a fact observed in data.
+For 10 1 diversification mathematics, explain which failure mode would make the formula economically misleading.
+For 10 1 diversification mathematics, add a sensitivity row for a small positive perturbation.
+For 10 1 diversification mathematics, add a sensitivity row for a small negative perturbation.
+For 10 1 diversification mathematics, verify that units remain consistent after annualization or rescaling.
+For 10 1 diversification mathematics, state whether dependence between observations changes the uncertainty calculation.
+For 10 1 diversification mathematics, identify a possible look-ahead path and the timestamp check that blocks it.
+For 10 1 diversification mathematics, identify a possible survivorship path and the universe check that blocks it.
+For 10 1 diversification mathematics, state what synthetic data can test and what it cannot establish.
+For 10 1 diversification mathematics, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For 10 1 diversification mathematics, write one unit test for a known analytical value.
+For 10 1 diversification mathematics, write one invariant test for a boundary or conservation relationship.
+For 10 1 diversification mathematics, write one negative test for malformed input.
+For 10 1 diversification mathematics, store the configuration hash beside the output artifact.
+For 10 1 diversification mathematics, reproduce the calculation from a clean checkout before interpreting it.
+For 10 1 diversification mathematics, finish by stating the evidence threshold required for a stronger claim.
