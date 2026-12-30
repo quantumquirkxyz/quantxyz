@@ -28,9 +28,12 @@ flowchart LR
 6. Merge the PR with a standard merge commit. Never pass a delete-branch flag.
 7. Verify that both remote refs still exist after the merge.
 
-## Governance note
+## Semantic governance
 
-The Wave 6 tracking issue is [#2](https://github.com/quantumquirkxyz/quantxyz/issues/2).
+Issue titles follow `[Area] Concrete verifiable goal`; PR titles follow
+`<type>(<scope>): <imperative summary>`. Every PR body includes
+`Closes #<issue-number>` and names its validation evidence.
+
 Repository maintainers must check the GitHub repository setting for automatic
 head-branch deletion before each merge. The working branch is part of the
 repository's operating model, not a disposable feature branch.
