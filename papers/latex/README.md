@@ -26,5 +26,9 @@ These notes contain derivations and assumptions, not fabricated numerical
 outputs. Generated results must be linked to their experiment configuration,
 seed, data provenance, and validation record.
 
+Wave 9 adds companion derivations for Fourier pricing, jumps, Hawkes processes,
+Kalman filtering, XVA, copulas, rough-volatility primitives, and risk-aware
+prediction under the research-engineering domain.
+
 The LaTeX layer complements—not replaces—the tested Python implementation,
 notebooks, research protocols, and domain readiness evidence.
