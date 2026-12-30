@@ -24,7 +24,7 @@ turns translation and convolution in one domain into multiplication in the
 other:
 
 $$
-\mathcal F[f*g](\omega)=\mathcal F[f](\omega)\mathcal F[g](\omega).
+\mathcal F(f*g)(\omega)=\mathcal F(f)(\omega)\mathcal F(g)(\omega).
 $$
 
 For a standard normal variable, the characteristic function is
