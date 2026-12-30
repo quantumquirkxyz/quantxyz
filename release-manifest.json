@@ -1,6 +1,16 @@
 {
-  "file_count": 914,
+  "file_count": 916,
   "files": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/quant_update.md",
+      "sha256": "a3926206545c5d5e428ac4ce5887007c40d05e5f9891a5e39e1fcb85c489f99f",
+      "size_bytes": 632
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "sha256": "71007faf2d99007a4fe5a53945cf7a5438ba68435c011b91b8557e696118569b",
+      "size_bytes": 545
+    },
     {
       "path": ".github/workflows/quality.yml",
       "sha256": "ed4f96d6d994b0f40d05a08623d61d9e6236b6df021699b51919211d752fa3a3",
@@ -28,8 +38,8 @@
     },
     {
       "path": "CONTRIBUTING.md",
-      "sha256": "590aed7d72277b3316e98c1095228899da1528a4da81c39900bc695397569284",
-      "size_bytes": 2294
+      "sha256": "12d71700675590c9f4526904625b098faf89d3074ea9185549ef088b52c19179",
+      "size_bytes": 2459
     },
     {
       "path": "LICENSE",
@@ -643,8 +653,8 @@
     },
     {
       "path": "governance/branch-workflow.md",
-      "sha256": "d308400a82f68da355552821344d8fd97c6c9d8a8671a233722bf977b49cc422",
-      "size_bytes": 1440
+      "sha256": "bae6d6e40fd05d76fcaa0bff89f72b7b1e4fc2323f6b44785cac2e70f00d216e",
+      "size_bytes": 1552
     },
     {
       "path": "governance/curriculum-gates.yaml",
@@ -2323,8 +2333,8 @@
     },
     {
       "path": "lectures/09-machine-learning-and-alpha-research/9.6-purged-validation-and-meta-labeling/notes/01-purged-validation-and-meta-labeling.md",
-      "sha256": "32dc94d4af66cb80fa62d0680e440451db7ffa9de5e197fe2e04fa4682d86d17",
-      "size_bytes": 5956
+      "sha256": "c8c74d12a1b0f133b5bfdc04e0d3e29fba2edc11006677233b67fc4c7d849e18",
+      "size_bytes": 6081
     },
     {
       "path": "lectures/09-machine-learning-and-alpha-research/9.6-purged-validation-and-meta-labeling/worked-problems/01-purged-validation-and-meta-labeling.md",
@@ -4488,8 +4498,8 @@
     },
     {
       "path": "tests/test_validation_tools.py",
-      "sha256": "3afabc94c116c826e20cac12fe7f36612796297a2cc217c3b07dbaed2f968dc6",
-      "size_bytes": 3546
+      "sha256": "f45463399fb5cbfc4313b5110f24ee2ee756e8378670fd9e8b2a85ff5247a28c",
+      "size_bytes": 3860
     },
     {
       "path": "tests/test_wave4_scoped.py",
@@ -4543,8 +4553,8 @@
     },
     {
       "path": "tools/validate_latex.py",
-      "sha256": "639c5946adfc00ccf2b00c57d68529653266b061549051782a48869bc0635ea1",
-      "size_bytes": 9784
+      "sha256": "b8c005a0e30dd337044d7467205a9741cb10eb11e08fa25565cd3ca42d58f504",
+      "size_bytes": 9880
     },
     {
       "path": "tools/validate_lectures.py",
@@ -4573,5 +4583,5 @@
     }
   ],
   "schema": "quantxyz.release-manifest.v1",
-  "source_revision": "f14c8ba7540f623e4d3ac23de02c5f80214a9ebe"
+  "source_revision": "624e2e2092b86237d75da2ca835b7e090a78b4c4"
 }
