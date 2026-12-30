@@ -37,11 +37,10 @@ def monte_carlo_pi(*, samples: int, seed: int) -> dict[str, float]:
     def indicator(points: np.ndarray) -> np.ndarray:
         return (np.sum(points**2, axis=1) <= 1.0).astype(float)
 
-    return monte_carlo_expectation(sampler, indicator, samples=samples, seed=seed) | {
-        "estimate": monte_carlo_expectation(sampler, indicator, samples=samples, seed=seed)[
-            "estimate"
-        ]
-        * 4.0
+    result = monte_carlo_expectation(sampler, indicator, samples=samples, seed=seed)
+    return result | {
+        "estimate": result["estimate"] * 4.0,
+        "standard_error": result["standard_error"] * 4.0,
     }
 
 

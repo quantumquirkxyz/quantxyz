@@ -1,0 +1,50 @@
+version: "1.0"
+policy:
+  promotion_requires:
+    - code
+    - tests
+    - educational_artifact
+    - research_artifact
+    - provenance
+    - independent_reproduction
+    - decision_log_entry
+  research_only_until_all_gates_pass: true
+
+# These are dependency gates, not learner-facing phases. The learner-facing
+# structure is defined by lectures/learning-graph.yaml.
+gates:
+  C0:
+    status: promoted
+    evidence: [pyproject.toml, Makefile, .github/workflows/quality.yml]
+  C1:
+    status: validated_slice
+    evidence: [projects/foundations-study/run_experiment.py, projects/foundations-study/results/phase01-study.json]
+    blockers: [independent_external_reproduction]
+  C2:
+    status: validated_slice
+    evidence: [src/quantxyz/pde, src/quantxyz/variance_reduction, src/quantxyz/calibration]
+    blockers: [market_data_calibration]
+  C3:
+    status: validated_slice
+    evidence: [src/quantxyz/microstructure/order_book.py, src/quantxyz/microstructure/replay.py]
+    blockers: [licensed_venue_data]
+  C4:
+    status: validated_slice
+    evidence: [src/quantxyz/instruments, src/quantxyz/curves, src/quantxyz/volatility_surfaces, src/quantxyz/greeks]
+    blockers: [market_calibration_data]
+  C5:
+    status: validated_slice
+    evidence: [src/quantxyz/features, src/quantxyz/forecasting, research/forecasting]
+    blockers: [point_in_time_market_dataset]
+  C6:
+    status: validated_slice
+    evidence: [src/quantxyz/portfolio, research/portfolio]
+    blockers: [universe_specific_liquidity_and_factor_data]
+  C7:
+    status: validated_slice
+    evidence: [src/quantxyz/backtesting, research/backtests]
+    blockers: [historical_order_fill_data]
+  C8:
+    status: validated_slice
+    evidence: [scripts, release-manifest.json, research/releases]
+    blockers: [independent_external_reproduction]

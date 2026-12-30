@@ -2,14 +2,17 @@
 
 ## Purpose
 
-This document converts the quantitative-finance roadmap into an executable repository program. Each phase must produce:
+This document converts the quantitative-finance roadmap into an executable repository program. Each curriculum gate must produce:
 
 1. mathematical understanding;
 2. tested reusable software;
 3. an educational artifact;
 4. a research artifact with explicit limitations.
 
-The phases are dependency ordered. Later phases may use only capabilities that have passed the preceding phase gate.
+The curriculum gates are dependency ordered. Later work may use only capabilities
+that have passed the preceding gate. They are governance controls, not the
+learner-facing structure; learners should use `lectures/learning-graph.yaml`
+and the conceptual Lecture Notes.
 
 ## Operating principles
 
@@ -23,21 +26,21 @@ The phases are dependency ordered. Later phases may use only capabilities that h
 - Agents work in bounded scopes and do not self-approve their own artifacts.
 - Live trading is out of scope until the production and risk gates are explicitly passed.
 
-## Phase map
+## Curriculum-gate map
 
-| Phase | Name | Depends on | Primary output |
+| Gate | Name | Depends on | Primary output |
 |---|---|---|---|
-| 0 | Repository foundation | None | Reproducible engineering and research operating system |
-| 1 | Mathematics, probability, statistics, and numerics | Phase 0 | Tested mathematical primitives and numerical error report |
-| 2 | Stochastic processes and computational finance | Phase 1 | SDE simulators, Monte Carlo, PDE methods, calibration study |
-| 3 | Markets and microstructure | Phases 1–2 | Event-time market-data contracts and execution-cost model |
-| 4 | Derivatives and asset pricing | Phases 2–3 | Pricing, Greeks, curves, volatility surface, hedging project |
-| 5 | Econometrics, time series, and ML | Phases 1–3 | Leakage-aware forecasting research project |
-| 6 | Risk and portfolio construction | Phases 4–5 | Constrained portfolio, stress, and model-risk report |
-| 7 | Research, backtesting, execution, crypto, and DeFi | Phases 3–6 | Cost-aware walk-forward research system |
-| 8 | Production and professional practice | Phases 1–7 | Reproducible monitored decision system and publication release |
+| C0 | Repository foundation | None | Reproducible engineering and research operating system |
+| C1 | Mathematics, probability, statistics, and numerics | C0 | Tested mathematical primitives and numerical error report |
+| C2 | Stochastic processes and computational finance | C1 | SDE simulators, Monte Carlo, PDE methods, calibration study |
+| C3 | Markets and microstructure | C1–C2 | Event-time market-data contracts and execution-cost model |
+| C4 | Derivatives and asset pricing | C2–C3 | Pricing, Greeks, curves, volatility surface, hedging project |
+| C5 | Econometrics, time series, and ML | C1–C3 | Leakage-aware forecasting research project |
+| C6 | Risk and portfolio construction | C4–C5 | Constrained portfolio, stress, and model-risk report |
+| C7 | Research, backtesting, execution, crypto, and DeFi | C3–C6 | Cost-aware walk-forward research system |
+| C8 | Production and professional practice | C1–C7 | Reproducible monitored decision system and publication release |
 
-## Phase 0 — Repository foundation
+## Curriculum gate C0 — Repository foundation
 
 ### Scope
 
@@ -55,7 +58,7 @@ Establish the structure, tooling, governance, data contracts, research templates
 
 Clean installation, linting, type checking, and tests pass. No credentials or generated datasets are tracked. At least one mathematical implementation has invariant tests.
 
-## Phase 1 — Mathematics, probability, statistics, and numerics
+## Curriculum gate C1 — Mathematics, probability, statistics, and numerics
 
 ### Prerequisites
 
@@ -85,7 +88,7 @@ A data-free numerical study separating estimator error, Monte Carlo error, boots
 
 Tests cover reconstruction, invariants, limiting cases, reproducibility, confidence-interval coverage, convergence rates, and constraint satisfaction.
 
-## Phase 2 — Stochastic processes and computational finance
+## Curriculum gate C2 — Stochastic processes and computational finance
 
 ### Prerequisites
 
@@ -107,7 +110,7 @@ A numerical-methods report separating statistical, discretization, calibration, 
 
 Results reproduce analytical or trusted reference values within declared tolerances across multiple seeds and parameter regimes.
 
-## Phase 3 — Markets and microstructure
+## Curriculum gate C3 — Markets and microstructure
 
 ### Prerequisites
 
@@ -129,7 +132,7 @@ A venue-specific microstructure study with data manifest, event-time rules, cost
 
 Market-data results pass timestamp, sequence, duplicate, stale-data, crossed-book, and licensing checks.
 
-## Phase 4 — Derivatives and asset pricing
+## Curriculum gate C4 — Derivatives and asset pricing
 
 ### Prerequisites
 
@@ -151,7 +154,7 @@ A volatility or hedging study with model comparison, calibration uncertainty, tr
 
 Prices, Greeks, and arbitrage relationships satisfy invariant and regression tests, with assumptions and failure regimes documented.
 
-## Phase 5 — Econometrics, time series, and machine learning
+## Curriculum gate C5 — Econometrics, time series, and machine learning
 
 ### Prerequisites
 
@@ -173,7 +176,7 @@ A preregistered forecasting study with untouched test data, competing benchmarks
 
 No model is promoted based on in-sample performance or random cross-validation alone.
 
-## Phase 6 — Risk and portfolio construction
+## Curriculum gate C6 — Risk and portfolio construction
 
 ### Prerequisites
 
@@ -195,7 +198,7 @@ A portfolio study reporting gross and net risk, constraints, turnover, capacity,
 
 A portfolio requires explicit constraints, stress tests, risk limits, and uncertainty around estimated inputs.
 
-## Phase 7 — Research, backtesting, execution, crypto, and DeFi
+## Curriculum gate C7 — Research, backtesting, execution, crypto, and DeFi
 
 ### Prerequisites
 
@@ -217,7 +220,7 @@ A complete research package classified as unsupported, research-only, paper-trad
 
 No live credentials, live orders, or performance claims without risk review, reproducibility review, and deployment approval.
 
-## Phase 8 — Production and professional practice
+## Curriculum gate C8 — Production and professional practice
 
 ### Prerequisites
 

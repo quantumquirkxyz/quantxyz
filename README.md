@@ -67,9 +67,10 @@ tracks, not a sequence of artificial phase folders:
 - [Legacy phase migration map](docs/migration/legacy-phase-map.md) — historical traceability only
 
 The [canonical roadmap](docs/quant-finance-roadmap.md) and [implementation
-plan](docs/implementation-plan.md) remain useful governance references. New
-learning material should follow the conceptual track names defined in the
-learning graph.
+plan](docs/implementation-plan.md) are dependency and governance references,
+not learner-facing phase folders. New learning material must follow the
+conceptual track names defined in the learning graph. Promotion evidence is
+recorded through the [curriculum gates](governance/curriculum-gates.yaml).
 
 ## Repository map
 
@@ -128,7 +129,7 @@ make quality
 Run the deterministic foundations demonstration:
 
 ```bash
-python projects/phase-01-foundations/notebooks/monte_carlo_convergence.py
+python projects/foundations-study/notebooks/monte_carlo_convergence.py
 ```
 
 The quality gate runs linting, static typing, and tests:
@@ -177,7 +178,7 @@ Before any paper-trading or live-trading proposal, the project requires licensed
 
 ## Where to go next
 
-- Learn the foundations: [curriculum/README.md](curriculum/README.md)
+- Learn the foundations: [Lecture Notes](lectures/README.md)
 - Read the operating design: [docs/architecture.md](docs/architecture.md)
 - Inspect the study protocol matrix: [research/protocols/phase-study-matrix.md](research/protocols/phase-study-matrix.md)
 - Start with the foundations track: [lectures/01-mathematical-foundations](lectures/01-mathematical-foundations/README.md)
@@ -195,7 +196,10 @@ The canonical learner-facing curriculum is now organized by conceptual lecture t
 - [Notebook collection](notebooks/README.md)
 - [Mathematical derivations](papers/latex/README.md)
 
-The legacy [phase roadmap](curriculum/roadmap.md) remains the dependency and project-governance map. Lecture notes explain the theory; notebooks perform the calculations and visualizations; research protocols define what can count as evidence.
+The [curriculum roadmap](docs/quant-finance-roadmap.md) remains the dependency
+and project-governance map. Lecture notes explain theory; notebooks perform
+calculations and visualizations; research protocols define what can count as
+evidence.
 
 ## License
 

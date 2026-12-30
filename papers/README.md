@@ -16,8 +16,11 @@ Use the templates in papers/templates/ and link each paper to the project and ex
 ## Mathematical source layer
 
 - [LaTeX derivation index](latex/README.md)
-- [Phase 1 foundations derivations](latex/phase-01/phase-01-foundations.tex)
-- [Phase 2 stochastic-computation derivations](latex/phase-02/phase-02-stochastic-computation.tex)
+- [Mathematical foundations monograph](latex/01-mathematical-foundations/mathematical-foundations.tex)
+- [Stochastic calculus and numerics monograph](latex/03-stochastic-computation/stochastic-calculus-and-numerics.tex)
+
+Historical phase manuscripts are retained only in
+`docs/archive/legacy-phases/latex/` and are not part of the active curriculum.
 
 Validate source structure with:
 

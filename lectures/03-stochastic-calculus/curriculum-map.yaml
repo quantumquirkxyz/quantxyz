@@ -1,0 +1,68 @@
+domain: 03-stochastic-calculus
+title: Stochastic Calculus
+status: canonical
+subtracks:
+  - id: 3.1
+    title: Discrete stochastic processes, random walks, and Markov chains
+    difficulty: Foundational
+    prerequisites: [2.2]
+    mastery: Compute transition probabilities and distinguish state dependence from independent increments.
+    artifacts:
+      notes: [3.1-discrete-processes/notes/01-random-walks-and-markov-chains.md]
+      worked_problems: [3.1-discrete-processes/worked-problems/01-random-walk-moments.md]
+  - id: 3.2
+    title: Discrete martingales, stopping times, and optional stopping
+    difficulty: Intermediate
+    prerequisites: [3.1]
+    mastery: Test the martingale property and state the conditions behind optional stopping.
+  - id: 3.3
+    title: Brownian motion, scaling, reflection, and quadratic variation
+    difficulty: Intermediate
+    prerequisites: [3.1]
+    mastery: Simulate Brownian increments and verify their variance scaling.
+    artifacts:
+      notes: [3.3-brownian-motion/notes/01-brownian-scaling-and-quadratic-variation.md]
+      worked_problems: [3.3-brownian-motion/worked-problems/01-brownian-increment.md]
+  - id: 3.4
+    title: Itô integral and Itô isometry
+    difficulty: Advanced
+    prerequisites: [3.3]
+    mastery: Explain why an Itô integral is defined by adapted step-process limits.
+    artifacts:
+      notes: [3.4-ito-integral/notes/01-ito-isometry.md]
+      worked_problems: [3.4-ito-integral/worked-problems/01-step-integral.md]
+  - id: 3.5
+    title: Itô lemma in one and several dimensions
+    difficulty: Advanced
+    prerequisites: [3.4]
+    mastery: Apply the quadratic-variation term without dropping second derivatives.
+    artifacts:
+      notes: [3.5-ito-lemma/notes/01-log-transform.md]
+      worked_problems: [3.5-ito-lemma/worked-problems/01-ito-log-step.md]
+  - id: 3.6
+    title: GBM, Ornstein–Uhlenbeck, CIR, and Vasicek SDEs
+    difficulty: Advanced
+    prerequisites: [3.5]
+    mastery: Derive and numerically compare an exact transition with Euler and Milstein.
+    artifacts:
+      notes: [notes/01-gbm-euler-milstein.md, notes/02-ornstein-uhlenbeck.md]
+      worked_problems: [worked-problems/01-gbm-discretization-error.md, worked-problems/01-ou-moments.md]
+      notebooks: [notebooks/01-gbm-euler-milstein.ipynb]
+  - id: 3.7
+    title: Girsanov and equivalent martingale measures
+    difficulty: Advanced
+    prerequisites: [3.6]
+    mastery: State the density process and explain the change from physical to pricing measure.
+    artifacts:
+      notes: [3.7-girsanov/notes/01-density-process.md]
+      worked_problems: [3.7-girsanov/worked-problems/01-market-price-of-risk.md]
+  - id: 3.8
+    title: Fokker–Planck, Kolmogorov backward equations, and Feynman–Kac
+    difficulty: Research
+    prerequisites: [3.6, 3.7]
+    mastery: Connect an SDE generator to a PDE and a conditional-expectation representation.
+    artifacts:
+      notes: [3.8-feynman-kac/notes/01-generator-and-pde.md]
+      worked_problems: [3.8-feynman-kac/worked-problems/01-generator.md]
+references: references.md
+assets: assets/README.md

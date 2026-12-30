@@ -1,9 +1,12 @@
 """Market-microstructure records, ordering checks, reconstruction, and metrics."""
 
 from .metrics import (
+    depth_weighted_vwap,
+    effective_spread,
     microprice,
     mid_price,
     order_book_imbalance,
+    realized_spread,
     relative_spread,
     signed_trade_value,
     spread,
@@ -25,9 +28,12 @@ __all__ = [
     "ReplayReport",
     "Side",
     "Trade",
+    "depth_weighted_vwap",
+    "effective_spread",
     "microprice",
     "mid_price",
     "order_book_imbalance",
+    "realized_spread",
     "relative_spread",
     "replay",
     "signed_trade_value",

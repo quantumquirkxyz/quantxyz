@@ -76,5 +76,18 @@ def test_stale_phase_paths_are_allowed_only_in_migration_or_archive() -> None:
     assert not validate_lectures.stale_phase_path_errors(Path("archive/index.md"), stale)
 
 
+def test_removed_learner_phase_path_families_are_rejected(tmp_path: Path) -> None:
+    path = tmp_path / "README.md"
+    path.write_text(
+        "See docs/education/phase-01-foundations.md and governance/phase-gates.yaml.",
+        encoding="utf-8",
+    )
+    matches = validate_lectures.LEGACY_ACTIVE_PATH_RE.findall(path.read_text(encoding="utf-8"))
+    assert matches == [
+        "docs/education/phase-01-foundations.md",
+        "governance/phase-gates.yaml",
+    ]
+
+
 def test_canonical_black_scholes_example_has_parity_with_quantxyz() -> None:
     assert verify_black_scholes_example() == []

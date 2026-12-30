@@ -1,0 +1,6 @@
+domain: 13-end-to-end-capstone-studies
+title: End-to-End Capstone Studies
+subtracks:
+  - {id: 13.1, title: Synthetic execution benchmark, difficulty: Research, prerequisites: [5.6, 10.6, 12.3], mastery_check: Reproduce the cost comparison from a clean environment.}
+  - {id: 13.2, title: Volatility surface audit, difficulty: Research, prerequisites: [6.8, 4.9, 12.6], mastery_check: Publish surface parameters, arbitrage checks, and residuals.}
+  - {id: 13.3, title: DeFi liquidity-risk study, difficulty: Research, prerequisites: [11.3, 11.4, 10.5], mastery_check: Distinguish fee revenue from inventory and protocol risk.}

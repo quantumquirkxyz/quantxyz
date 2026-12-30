@@ -1,0 +1,37 @@
+\documentclass{article}
+\usepackage{amsmath}
+\title{Market Structure and Microstructure}
+\author{Quantitative Finance Research Lab}
+\begin{document}
+\maketitle
+\section{Scope and notation}
+This note formalizes the seven microstructure subtracks using a deterministic
+displayed limit-order book. Prices are quote currency per base unit and sizes
+are base units. The examples are synthetic and make no venue or profitability
+claim.
+\section{Spread and imbalance}
+Suppose the best bid is $99$ with size $4$ and the best ask is $101$ with size $6$.
+The quoted spread is $101-99=2$ and the midpoint is $(99+101)/2=100$.
+The proportional spread is $2/100=0.02=2\%$. The queue imbalance is
+$I=(4-6)/(4+6)=-2/10=-0.2$, indicating greater displayed ask size.
+\section{Depth-weighted execution}
+For ask levels $(p_i,q_i)$ and a buy quantity $Q$, let
+\[
+x_i=\min\left(q_i,Q-\sum_{j<i}x_j\right),\qquad
+\operatorname{VWAP}=\frac{\sum_i p_i x_i}{\sum_i x_i}.
+\]
+For levels $(101,2),(102,4)$ and $Q=5$, the fills are $x_1=2,x_2=3$,
+notional is $202+306=508$, and VWAP is $508/5=101.6$.
+\section{Order flow and liquidity}
+Signed volume is $V^s=\sum_j s_jq_j$ with $s_j\in\{-1,+1\}$. Its normalized
+imbalance is $V^s/\sum_jq_j$. For a trade at $P_T$ and midpoint $M_T$,
+the effective spread is $2|P_T-M_T|$. A later midpoint $M_{T+h}$ gives the
+buy-side realized-spread convention $2(P_T-M_{T+h})$.
+\section{Execution and replay}
+TWAP uses $q_k=Q/K$. A participation schedule uses
+$q_t=\min(Q_{remaining},\rho v_t)$. Replay accepts a delta only when its
+sequence is contiguous; a gap requires an authoritative snapshot before
+further deltas. This preserves deterministic provenance.
+\section*{References}
+O'Hara, M. (1995). \emph{Market Microstructure Theory}. Blackwell.
+\end{document}

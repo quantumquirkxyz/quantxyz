@@ -1,0 +1,49 @@
+track: T06
+title: Derivatives and Volatility
+status: canonical
+prerequisites:
+  - T03
+  - T05
+sequence:
+  - id: 6.1
+    title: Payoffs, discounting, parity, and no-arbitrage bounds
+    difficulty: Foundational
+    path: 6.1-payoffs-and-bounds
+  - id: 6.2
+    title: Binomial trees and risk-neutral pricing
+    difficulty: Intermediate
+    path: 6.2-binomial-trees
+  - id: 6.3
+    title: BSM PDE with and without dividend yield
+    difficulty: Advanced
+    path: 6.3-bsm-pde
+  - id: 6.4
+    title: Risk-neutral expectation and heat-equation intuition
+    difficulty: Advanced
+    path: 6.4-risk-neutral-expectation
+  - id: 6.5
+    title: Greeks and hedging intuition
+    difficulty: Advanced
+    path: 6.5-greeks-and-hedging
+  - id: 6.6
+    title: Discrete delta hedging error
+    difficulty: Advanced
+    path: 6.6-discrete-hedging
+  - id: 6.7
+    title: Implied-volatility inversion
+    difficulty: Advanced
+    path: 6.7-implied-volatility
+  - id: 6.8
+    title: Volatility surfaces, SVI, and diagnostics
+    difficulty: Research
+    path: 6.8-volatility-surfaces
+  - id: 6.9
+    title: Path-dependent and American options
+    difficulty: Research
+    path: 6.9-exotic-and-american
+  - id: 6.10
+    title: Stochastic volatility and jumps
+    difficulty: Research
+    path: 6.10-stochastic-volatility-and-jumps
+references: references.md
+assets: assets/README.md

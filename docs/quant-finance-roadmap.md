@@ -4,7 +4,12 @@
 
 The user already has the strongest non-finance starting point: computer science, programming, mathematics, physics, data engineering, machine learning, and systems thinking. The shortest rigorous path is therefore not a second general programming curriculum. It is a dependency-ordered bridge from mathematical foundations to financial models, then from models to statistically defensible research, and finally from research to production execution and professional judgment.
 
-The recommended sequence is:
+The recommended dependency sequence is expressed below as numbered learning
+strands for navigation. These labels are not repository folders or learner
+phases; the active learner interface is the conceptual Lecture Notes and their
+learning graph.
+
+The sequence is:
 
 1. **Mathematical and probabilistic maturity**: measure-theoretic probability, real analysis, linear algebra, numerical linear algebra, statistics, and optimization.
 2. **Stochastic modelling and computation**: Brownian motion, martingales, stochastic differential equations, Monte Carlo, finite differences, calibration, and numerical error analysis.
@@ -43,7 +48,7 @@ flowchart TD
     J --> H
 ```
 
-### Phase 1 — Mathematical and probabilistic maturity
+### Learning strand 1 — Mathematical and probabilistic maturity
 
 ```mermaid
 flowchart LR
@@ -55,7 +60,7 @@ flowchart LR
     O --> B
 ```
 
-### Phase 2 — Stochastic modelling and numerical computation
+### Learning strand 2 — Stochastic modelling and numerical computation
 
 ```mermaid
 flowchart LR
@@ -68,7 +73,7 @@ flowchart LR
     CAL --> ERR[Validation and numerical error analysis]
 ```
 
-### Phase 3 — Markets and microstructure
+### Learning strand 3 — Markets and microstructure
 
 ```mermaid
 flowchart LR
@@ -79,7 +84,7 @@ flowchart LR
     D --> E
 ```
 
-### Phase 4 — Derivatives and asset pricing
+### Learning strand 4 — Derivatives and asset pricing
 
 ```mermaid
 flowchart LR
@@ -94,7 +99,7 @@ flowchart LR
     CR --> H
 ```
 
-### Phase 5 — Econometrics, time series, and machine learning
+### Learning strand 5 — Econometrics, time series, and machine learning
 
 ```mermaid
 flowchart LR
@@ -107,7 +112,7 @@ flowchart LR
     CV --> DEC[Decision and position sizing]
 ```
 
-### Phase 6 — Risk and portfolio construction
+### Learning strand 6 — Risk and portfolio construction
 
 ```mermaid
 flowchart LR
@@ -119,7 +124,7 @@ flowchart LR
     LIMIT --> ALLOC[Capital allocation]
 ```
 
-### Phase 7 — Research, backtesting, execution, and crypto/DeFi
+### Learning strand 7 — Research, backtesting, execution, and crypto/DeFi
 
 ```mermaid
 flowchart LR
@@ -132,7 +137,7 @@ flowchart LR
     ON --> EX
 ```
 
-### Phase 8 — Production and professional practice
+### Learning strand 8 — Production and professional practice
 
 ```mermaid
 flowchart LR

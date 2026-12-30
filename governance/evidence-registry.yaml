@@ -1,29 +1,29 @@
 version: "1.0"
 records:
-  - phase: P0
+  - curriculum_gate: C0
     status: promoted
     artifacts: [pyproject.toml, Makefile, .github/workflows/quality.yml]
-  - phase: P1
+  - curriculum_gate: C1
     status: validated_slice
-    artifacts: [src/quantxyz/experiments/phase01.py, projects/phase-01-foundations/results/phase01-study.json]
-  - phase: P2
+    artifacts: [src/quantxyz/experiments/phase01.py, projects/foundations-study/results/phase01-study.json]
+  - curriculum_gate: C2
     status: validated_slice
     artifacts: [src/quantxyz/pde/black_scholes.py, src/quantxyz/variance_reduction/estimators.py, src/quantxyz/calibration/diagnostics.py]
-  - phase: P3
+  - curriculum_gate: C3
     status: validated_slice
     artifacts: [src/quantxyz/microstructure/order_book.py, src/quantxyz/microstructure/replay.py, data/manifests/venue-template.yaml]
-  - phase: P4
+  - curriculum_gate: C4
     status: validated_slice
     artifacts: [src/quantxyz/instruments, src/quantxyz/curves, src/quantxyz/volatility_surfaces, src/quantxyz/greeks]
-  - phase: P5
+  - curriculum_gate: C5
     status: validated_slice
     artifacts: [src/quantxyz/features, src/quantxyz/forecasting, research/forecasting]
-  - phase: P6
+  - curriculum_gate: C6
     status: validated_slice
     artifacts: [src/quantxyz/portfolio, research/portfolio]
-  - phase: P7
+  - curriculum_gate: C7
     status: validated_slice
     artifacts: [src/quantxyz/backtesting, research/backtests]
-  - phase: P8
+  - curriculum_gate: C8
     status: validated_slice
     artifacts: [scripts/build_release_manifest.py, scripts/reproduce_run.py, release-manifest.json]

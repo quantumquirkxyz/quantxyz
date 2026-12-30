@@ -1,0 +1,32 @@
+track: T05
+title: Markets and Market Microstructure
+status: canonical
+prerequisites:
+  - T01
+  - T02
+sequence:
+  - id: 5.1-market-structure
+    note: 5.1-market-structure/notes.md
+  - id: 5.2-limit-order-books
+    note: 5.2-limit-order-books/notes.md
+  - id: 5.3-order-flow
+    note: 5.3-order-flow/notes.md
+  - id: 5.4-liquidity-measurement
+    note: 5.4-liquidity-measurement/notes.md
+  - id: 5.5-price-impact
+    note: 5.5-price-impact/notes.md
+  - id: 5.6-execution-algorithms
+    note: 5.6-execution-algorithms/notes.md
+  - id: 5.7-market-data-replay
+    note: 5.7-market-data-replay/notes.md
+notebook: notebooks/microstructure-lab.ipynb
+worked_problems:
+  - 5.1-market-structure/worked-problem.md
+  - 5.2-limit-order-books/worked-problem.md
+  - 5.3-order-flow/worked-problem.md
+  - 5.4-liquidity-measurement/worked-problem.md
+  - 5.5-price-impact/worked-problem.md
+  - 5.6-execution-algorithms/worked-problem.md
+  - 5.7-market-data-replay/worked-problem.md
+references: references.md
+assets: assets/README.md

@@ -1,0 +1,20 @@
+\documentclass{article}
+\usepackage{amsmath}
+\title{Machine Learning and Alpha Research: Leakage-Safe Evaluation}
+\author{quantxyz research lab}
+\begin{document}
+\maketitle
+\section{Information sets}
+Let $\mathcal{F}_t$ contain information available at timestamp $t$. A valid
+forecast has the form $\widehat{y}_{t+1}=f_t(\mathcal{F}_t)$; using $y_{t+1}$
+or a future-fitted transformation violates the information constraint.
+\section{Evaluation}
+For a test set of size $m$, mean squared error is
+\begin{equation}
+\operatorname{MSE}=\frac{1}{m}\sum_{i=1}^{m}(y_i-\widehat{y}_i)^2.
+\end{equation}
+Time ordering, purging, and embargo are required when labels overlap in time.
+\section*{References}
+Hastie, Tibshirani, and Friedman, \emph{The Elements of Statistical Learning};
+White, ``A Reality Check for Data Snooping.''
+\end{document}

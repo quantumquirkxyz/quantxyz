@@ -29,19 +29,19 @@ workstreams:
   stochastic_numerics:
     owner: physicist
     status: VERIFIED_PASS
-    scope: [lectures/03-stochastic-computation, src/quantxyz/stochastic, src/quantxyz/numerics, src/quantxyz/pde]
+    scope: [lectures/03-stochastic-calculus, lectures/04-numerical-methods-and-simulation, papers/latex/03-stochastic-calculus, papers/latex/04-numerical-methods-and-simulation, src/quantxyz/stochastic, src/quantxyz/numerics, src/quantxyz/pde, tests/test_stochastic_processes.py, tests/test_discretization.py, tests/test_monte_carlo.py, tests/test_numerical_methods_hierarchy.py]
   derivatives_pricing:
     owner: quant
     status: VERIFIED_PASS
-    scope: [lectures/05-derivatives-asset-pricing, src/quantxyz/pricing, src/quantxyz/greeks, src/quantxyz/curves, src/quantxyz/volatility_surfaces, src/quantxyz/calibration]
+    scope: [lectures/06-derivatives-and-volatility, src/quantxyz/pricing, src/quantxyz/greeks, src/quantxyz/curves, src/quantxyz/volatility_surfaces, src/quantxyz/calibration]
   microstructure_reproducibility:
     owner: computer-science
     status: VERIFIED_PASS
-    scope: [lectures/04-markets-microstructure, lectures/08-research-engineering-publication, src/quantxyz/microstructure, src/quantxyz/core, src/quantxyz/experiments]
+    scope: [lectures/05-market-structure-and-microstructure, lectures/12-data-and-research-engineering, src/quantxyz/microstructure, src/quantxyz/core, src/quantxyz/experiments]
   econometrics_risk_assets:
     owner: data-scientist
     status: VERIFIED_PASS
-    scope: [lectures/06-econometrics-machine-learning, lectures/07-risk-portfolios-execution-digital-assets, src/quantxyz/features, src/quantxyz/forecasting, src/quantxyz/statistics, src/quantxyz/portfolio, src/quantxyz/backtesting, src/quantxyz/crypto]
+    scope: [lectures/08-econometrics-and-time-series, lectures/10-portfolio-risk-and-backtesting, src/quantxyz/features, src/quantxyz/forecasting, src/quantxyz/statistics, src/quantxyz/portfolio, src/quantxyz/backtesting, src/quantxyz/crypto]
   qa_audit:
     owner: qa-auditor
     status: VERIFIED_PASS

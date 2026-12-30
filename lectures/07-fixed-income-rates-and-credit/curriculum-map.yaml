@@ -1,0 +1,9 @@
+domain: 07-fixed-income-rates-and-credit
+title: Fixed Income, Rates, and Credit
+subtracks:
+  - {id: 7.1, title: Time value of money and bonds, difficulty: Foundational, prerequisites: [0.2], mastery_check: Price coupon cash flows by discounting each payment.}
+  - {id: 7.2, title: Duration, convexity, DV01, and key-rate duration, difficulty: Intermediate, prerequisites: [7.1, 1.3], mastery_check: Approximate a bond price change and compare it with repricing.}
+  - {id: 7.3, title: Yield-curve bootstrapping, difficulty: Intermediate, prerequisites: [7.1], mastery_check: Bootstrap a spot curve and reproduce par prices.}
+  - {id: 7.4, title: Nelson-Siegel curves and swaps, difficulty: Advanced, prerequisites: [7.3], mastery_check: Fit a curve and report residuals and parameter restrictions.}
+  - {id: 7.5, title: Short-rate models, difficulty: Advanced, prerequisites: [3.6, 7.3], mastery_check: Derive an affine bond price for a calibrated model.}
+  - {id: 7.6, title: Credit risk, hazard rates, CDS, and Merton, difficulty: Research, prerequisites: [2.4, 7.3], mastery_check: Convert a hazard rate into a survival probability and spread approximation.}

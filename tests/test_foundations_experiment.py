@@ -47,7 +47,7 @@ def test_conditioning_diagnostics_and_optimization_residuals_are_present() -> No
 
 
 def test_committed_artifact_is_valid_json_when_present() -> None:
-    path = Path("projects/phase-01-foundations/results/phase01-study.json")
+    path = Path("projects/foundations-study/results/phase01-study.json")
     if path.exists():
         artifact = json.loads(path.read_text(encoding="utf-8"))
         assert artifact["artifact"] == "QF-P01-EXP-001"

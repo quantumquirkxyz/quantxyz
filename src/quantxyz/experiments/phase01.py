@@ -186,7 +186,7 @@ def run_phase01(config: Phase01Config | None = None) -> dict[str, Any]:
     config_dict = asdict(selected)
     return {
         "artifact": "QF-P01-EXP-001",
-        "protocol": "projects/phase-01-foundations/protocol.md",
+        "protocol": "projects/foundations-study/protocol.md",
         "synthetic_only": True,
         "configuration": config_dict,
         "configuration_hash": configuration_hash(config_dict),

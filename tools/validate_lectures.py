@@ -15,15 +15,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 LECTURES = ROOT / "lectures"
-REQUIRED_TRACKS = (
-    "01-mathematical-foundations",
-    "02-probability-statistics",
-    "03-stochastic-computation",
-    "04-markets-microstructure",
-    "05-derivatives-asset-pricing",
-    "06-econometrics-machine-learning",
-    "07-risk-portfolios-execution-digital-assets",
-    "08-research-engineering-publication",
+REQUIRED_TRACKS = tuple(
+    sorted(
+        path.name
+        for path in LECTURES.iterdir()
+        if path.is_dir() and re.match(r"^\d{2}-", path.name)
+    )
 )
 MATH_DELIMITER_RE = re.compile(r"\$\$|(?<!\$)\$(?!\$)|\\\(|\\\[")
 UNSUPPORTED_MATH_DELIMITER_RE = re.compile(
@@ -37,6 +34,12 @@ BOILERPLATE_RE = re.compile(
 STALE_PHASE_PATH_RE = re.compile(
     r"(?:\.\.?/|[A-Za-z0-9_.-]+/)(?:[A-Za-z0-9_.-]+/)*"
     r"phase[-_]\d{1,2}(?:[-_/][A-Za-z0-9_.-]+)*"
+)
+LEGACY_ACTIVE_PATH_RE = re.compile(
+    r"(?:docs/(?:education|phases)/phase[-_]\d{1,2}(?:[-_/][A-Za-z0-9_.-]+)*"
+    r"|docs/phase[-_]\d{1,2}(?:[-_/][A-Za-z0-9_.-]+)*"
+    r"|curriculum/education/phase[-_]\d{1,2}(?:[-_/][A-Za-z0-9_.-]+)*"
+    r"|governance/phase-gates\.yaml)"
 )
 FORBIDDEN_MATH_PATTERNS = (
     (re.compile(r"\\over\b"), "use \\frac{...}{...} instead of \\over"),
@@ -133,6 +136,39 @@ def stale_phase_path_errors(path: Path, text: str) -> list[str]:
     return ["stale phase path outside migration/archive: " + ", ".join(matches)]
 
 
+def validate_active_repository_paths() -> list[str]:
+    """Reject references to removed learner-facing phase paths.
+
+    Operational compatibility paths remain valid when they exist. Historical
+    references are allowed only in the archive and migration records, where
+    they are part of the documented provenance map.
+    """
+
+    roots = (ROOT / "README.md", ROOT / "docs", ROOT / "curriculum", ROOT / "governance")
+    suffixes = {".md", ".yaml", ".yml", ".json", ".py", ".tex"}
+    failures: list[str] = []
+    paths: list[Path] = []
+    for root in roots:
+        if root.is_file():
+            paths.append(root)
+        elif root.is_dir():
+            paths.extend(
+                path
+                for path in root.rglob("*")
+                if path.is_file() and path.suffix in suffixes
+            )
+    for path in paths:
+        if any(part.lower() in {"migration", "archive"} for part in path.parts):
+            continue
+        matches = sorted(set(LEGACY_ACTIVE_PATH_RE.findall(path.read_text(encoding="utf-8"))))
+        if matches:
+            failures.append(
+                f"{path.relative_to(ROOT)}: removed learner-facing phase path: "
+                + ", ".join(matches)
+            )
+    return failures
+
+
 def validate_theory(path: Path) -> list[str]:
     text = path.read_text(encoding="utf-8")
     errors = _math_errors(text) + _boilerplate_errors(text) + stale_phase_path_errors(path, text)
@@ -141,7 +177,7 @@ def validate_theory(path: Path) -> list[str]:
     lowered = text.lower()
     if "assumption" not in lowered and "assume" not in lowered:
         errors.append("theory note must state assumptions")
-    if "05-derivatives-asset-pricing" in path.parts:
+    if "06-derivatives-and-volatility" in path.parts:
         required_values = ("0.636831", "0.559618", "10.450584", "5.573526")
         missing = [value for value in required_values if value not in text]
         if missing:
@@ -223,6 +259,9 @@ def validate_notebook(path: Path) -> list[str]:
 
 def main() -> int:
     failures: dict[str, list[str]] = {}
+    repository_path_errors = validate_active_repository_paths()
+    if repository_path_errors:
+        failures["repository-paths"] = repository_path_errors
     for track in REQUIRED_TRACKS:
         directory = LECTURES / track
         if not directory.is_dir():
@@ -232,9 +271,10 @@ def main() -> int:
         for required in ("README.md", "references.md"):
             if not (directory / required).is_file():
                 errors.append(f"{required} is missing")
-        theory = [
-            p for p in directory.rglob("*.md") if p.name not in {"README.md", "references.md"}
-        ]
+        theory = sorted(directory.glob("notes/**/*.md"))
+        root_theory = directory / "theory.md"
+        if root_theory.is_file():
+            theory.append(root_theory)
         notebooks = sorted(directory.rglob("*.ipynb"))
         if not theory:
             errors.append("no theory Markdown file found")

@@ -54,6 +54,24 @@ def test_geometric_brownian_motion_seed_replays_identically() -> None:
     assert np.all(first[1] > 0.0)
 
 
+def test_gbm_exact_transition_matches_the_worked_decimal_example() -> None:
+    times, paths = geometric_brownian_motion(
+        initial_value=100.0,
+        drift=0.05,
+        volatility=0.20,
+        n_steps=1,
+        horizon=0.25,
+        n_paths=1,
+        rng=np.random.default_rng(0),
+    )
+    # The implementation consumes a standard-normal draw; use the closed form
+    # independently to verify the transition contract rather than copying code.
+    z = np.random.default_rng(0).standard_normal()
+    expected = 100.0 * np.exp((0.05 - 0.5 * 0.20**2) * 0.25 + 0.20 * np.sqrt(0.25) * z)
+    assert times[-1] == pytest.approx(0.25)
+    assert paths[-1, 0] == pytest.approx(expected)
+
+
 def test_geometric_brownian_moment_sanity() -> None:
     initial_value = 100.0
     drift = 0.05

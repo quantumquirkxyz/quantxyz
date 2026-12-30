@@ -10,7 +10,7 @@ lifecycle_states:
 work_items:
   - id: QF-P0-FOUNDATION
     title: "Repository foundation and engineering controls"
-    phase: P0
+    curriculum_gate: C0
     status: validated
     owner_role: architect
     evidence:
@@ -26,24 +26,24 @@ work_items:
 
   - id: QF-P1-STUDY
     title: "Foundations numerical reliability study"
-    phase: P1
+    curriculum_gate: C1
     status: validated
     owner_role: numerical-researcher
     evidence:
       - src/quantxyz/experiments/phase01.py
-      - projects/phase-01-foundations/run_experiment.py
-      - projects/phase-01-foundations/results/phase01-study.json
-      - projects/phase-01-foundations/reports/phase01-study-report.md
-      - tests/test_phase01_experiment.py
+      - projects/foundations-study/run_experiment.py
+      - projects/foundations-study/results/phase01-study.json
+      - projects/foundations-study/reports/phase01-study-report.md
+      - tests/test_foundations_experiment.py
     validation:
-      - "pytest tests/test_phase01_experiment.py"
+      - "pytest tests/test_foundations_experiment.py"
       - "deterministic artifact comparison"
     blockers:
       - "independent external reproduction"
 
   - id: QF-P2-COMPUTATIONAL
     title: "Stochastic computation and numerical finance"
-    phase: P2
+    curriculum_gate: C2
     status: validated
     owner_role: computational-finance-engineer
     evidence:
@@ -51,7 +51,7 @@ work_items:
       - src/quantxyz/pde/
       - src/quantxyz/variance_reduction/
       - src/quantxyz/calibration/
-      - tests/test_phase2_numerics.py
+      - tests/test_stochastic_numerics.py
     validation:
       - "ruff check ."
       - "mypy src"
@@ -61,7 +61,7 @@ work_items:
 
   - id: QF-P3-MICROSTRUCTURE
     title: "Market-data contracts and order-book reconstruction"
-    phase: P3
+    curriculum_gate: C3
     status: validated
     owner_role: market-data-engineer
     evidence:
@@ -77,7 +77,7 @@ work_items:
 
   - id: QF-P4-DERIVATIVES
     title: "Derivatives instruments, curves, surfaces, and Greeks"
-    phase: P4
+    curriculum_gate: C4
     status: validated
     owner_role: derivatives-engineer
     evidence:
@@ -86,32 +86,32 @@ work_items:
       - src/quantxyz/volatility_surfaces/
       - src/quantxyz/greeks/
       - research/derivatives/README.md
-      - tests/test_phase4_derivatives.py
+      - tests/test_derivatives.py
     validation:
-      - "pytest tests/test_phase4_derivatives.py"
+      - "pytest tests/test_derivatives.py"
       - "analytical-versus-finite-difference checks"
     blockers:
       - "market calibration data"
 
   - id: QF-P5-FORECASTING
     title: "Leakage-safe forecasting foundations"
-    phase: P5
+    curriculum_gate: C5
     status: validated
     owner_role: econometrics-lead
     evidence:
       - src/quantxyz/features/
       - src/quantxyz/forecasting/
       - research/forecasting/
-      - tests/test_forecasting_phase5.py
+      - tests/test_econometrics_forecasting.py
     validation:
-      - "pytest tests/test_forecasting_phase5.py"
+      - "pytest tests/test_econometrics_forecasting.py"
       - "timestamp and leakage checks"
     blockers:
       - "point-in-time market dataset"
 
   - id: QF-P6-RISK
     title: "Covariance, factor risk, attribution, capacity, and stress"
-    phase: P6
+    curriculum_gate: C6
     status: validated
     owner_role: risk-engineer
     evidence:
@@ -126,7 +126,7 @@ work_items:
 
   - id: QF-P7-BACKTESTING
     title: "Event-driven research backtesting and execution accounting"
-    phase: P7
+    curriculum_gate: C7
     status: validated
     owner_role: execution-engineer
     evidence:
@@ -142,7 +142,7 @@ work_items:
 
   - id: QF-P8-REPRODUCIBILITY
     title: "Release manifests and clean-environment reproduction"
-    phase: P8
+    curriculum_gate: C8
     status: validated
     owner_role: reproducibility-engineer
     evidence:
@@ -151,23 +151,23 @@ work_items:
       - release-manifest.json
       - .github/workflows/reproducibility.yml
       - research/releases/README.md
-      - tests/test_phase8_reproducibility.py
+      - tests/test_research_reproducibility.py
     validation:
-      - "pytest tests/test_phase8_reproducibility.py"
+      - "pytest tests/test_research_reproducibility.py"
       - "manifest verification"
       - "clean-environment replay"
     blockers:
       - "independent external reproduction"
 
-  - id: QF-PHASE-GATES
-    title: "Formal phase promotion decisions"
-    phase: P0-P8
+  - id: QF-CURRICULUM-GATES
+    title: "Formal curriculum-gate promotion decisions"
+    curriculum_gate: C0-C8
     status: in_progress
     owner_role: integration-reviewer
     evidence:
-      - governance/phase-gates.yaml
+      - governance/curriculum-gates.yaml
       - governance/evidence-registry.yaml
-      - docs/phase-completion-matrix.md
+      - docs/domain-readiness-matrix.md
     validation:
       - "review evidence registry"
       - "record decision-log entry"

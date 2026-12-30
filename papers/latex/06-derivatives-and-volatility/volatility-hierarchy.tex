@@ -1,0 +1,40 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,booktabs,geometry}
+\geometry{margin=1in}
+\title{A Derivatives and Volatility Learning Hierarchy}
+\author{Quantitative Finance Research Lab}
+\date{}
+\begin{document}
+\maketitle
+
+\section{Replication and the BSM equations}
+For a European call and put, $C_T=(S_T-K)^+$ and $P_T=(K-S_T)^+$.
+Put--call parity follows from the terminal identity $C_T+K=S_T+P_T$:
+\begin{equation}
+ C_0-P_0=S_0e^{-qT}-Ke^{-rT}.
+\end{equation}
+Under the usual frictionless diffusion assumptions, delta hedging gives the
+non-dividend equation
+\begin{equation}
+ V_t+\frac{1}{2}\sigma^2S^2V_{SS}+rSV_S-rV=0,
+\end{equation}
+and a continuous dividend yield changes the drift term to $(r-q)SV_S$.
+
+\section{Numerical inversion and surfaces}
+Implied volatility solves $f(\sigma)=V_{\mathrm{BS}}(\sigma)-V_{\mathrm{mkt}}=0$.
+Newton's method is
+\begin{equation}
+ \sigma_{n+1}=\sigma_n-\frac{f(\sigma_n)}{\mathrm{Vega}(\sigma_n)}.
+\end{equation}
+For a log-moneyness $k=\log(K/F)$, a raw SVI slice is
+\begin{equation}
+ w(k)=a+b\left[\rho(k-m)+\sqrt{(k-m)^2+\sigma^2}\right].
+\end{equation}
+The fitted slice must still be checked for calendar and butterfly conditions;
+parameter fitting alone is not a proof of global no-arbitrage.
+
+\section*{References}
+Hull, J. C. (2022). \emph{Options, Futures, and Other Derivatives} (11th ed.).
+Gatheral, J. (2006). \emph{The Volatility Surface}. Wiley.
+
+\end{document}

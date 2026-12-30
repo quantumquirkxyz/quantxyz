@@ -1,0 +1,25 @@
+\documentclass{article}
+\usepackage{amsmath}
+\title{Fixed Income, Rates, and Credit: Core Quantitative Identities}
+\author{quantxyz research lab}
+\begin{document}
+\maketitle
+\section{Bond valuation}
+For cash flows $CF_i$ paid at times $t_i$ and a continuously compounded yield
+$y$, the price is
+\begin{equation}
+P(y)=\sum_{i=1}^{n}CF_i e^{-yt_i}.
+\end{equation}
+Differentiating gives $P'(y)=-\sum_i t_iCF_ie^{-yt_i}$, so the first-order
+price change is $\Delta P\approx-PD_M\Delta y$ with
+$D_M=P^{-1}\sum_i t_iCF_ie^{-yt_i}$.
+\section{Credit survival}
+Under a constant hazard rate $\lambda$, survival to time $t$ is
+\begin{equation}
+S(t)=\exp(-\lambda t),
+\end{equation}
+subject to the stated intensity and recovery assumptions.
+\section*{References}
+Brigo and Mercurio, \emph{Interest Rate Models}; Tuckman and Serrat,
+\emph{Fixed Income Securities}; Lando, \emph{Credit Risk Modeling}.
+\end{document}

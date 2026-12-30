@@ -1,0 +1,51 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb}
+\title{Stochastic Processes, Itô Calculus, and Measure Change}
+\author{Quantitative Finance Research Lab}
+\begin{document}
+\maketitle
+
+\section{Brownian scaling}
+Standard Brownian motion satisfies $W_t-W_s\sim N(0,t-s)$ for $s<t$. For a
+uniform partition of $[0,T]$, $\Delta t=T/n$ and
+\begin{equation}
+\mathbb{E}\left[\sum_{i=1}^{n}(\Delta W_i)^2\right]
+=\sum_{i=1}^{n}\mathbb{E}[(\Delta W_i)^2]
+=n\Delta t=T.
+\end{equation}
+This is the finite-partition calculation behind quadratic variation.
+
+\section{Itô isometry}
+For a predictable step process $H_t=H_i$ on $(t_i,t_{i+1}]$,
+\begin{equation}
+\mathbb{E}\left[\left(\int_0^T H_t\,dW_t\right)^2\right]
+=\mathbb{E}\left[\int_0^T H_t^2\,dt\right].
+\end{equation}
+The cross terms vanish because each coefficient is determined before the new
+Brownian increment.
+
+\section{Itô's lemma and GBM}
+For $dS_t=\mu S_tdt+\sigma S_tdW_t$ and $f(s)=\ln s$,
+\begin{equation}
+d\ln(S_t)=\left(\mu-\frac{1}{2}\sigma^2\right)dt+\sigma dW_t.
+\end{equation}
+Consequently,
+\begin{equation}
+S_t=S_0\exp\left(\left(\mu-\frac{1}{2}\sigma^2\right)t+\sigma W_t\right).
+\end{equation}
+
+\section{Girsanov transformation}
+For constant $\lambda$, define
+\begin{equation}
+Z_T=\exp\left(-\lambda W_T-\frac{1}{2}\lambda^2T\right).
+\end{equation}
+If $Z_t$ is a true martingale and $dQ=Z_TdP$, then $W_t^Q=W_t+\lambda t$ is
+Brownian under $Q$. An asset with physical drift $\mu$ and volatility $\sigma$
+has drift $\mu-\sigma\lambda$ under $Q$.
+
+\section*{References}
+\begin{itemize}
+\item Karatzas, I., and Shreve, S. (1991). \emph{Brownian Motion and Stochastic Calculus}. Springer.
+\item Björk, T. (2009). \emph{Arbitrage Theory in Continuous Time}. Oxford University Press.
+\end{itemize}
+\end{document}

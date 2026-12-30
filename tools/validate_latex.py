@@ -15,12 +15,17 @@ LATEX_ROOT = ROOT / "papers" / "latex"
 REQUIRED_DOMAINS = (
     "01-mathematical-foundations",
     "02-probability-statistics",
-    "03-stochastic-computation",
-    "04-markets-microstructure",
-    "05-derivatives-asset-pricing",
-    "06-econometrics-machine-learning",
-    "07-risk-portfolios-execution-digital-assets",
-    "08-research-engineering-publication",
+    "03-stochastic-calculus",
+    "04-numerical-methods-and-simulation",
+    "05-market-structure-and-microstructure",
+    "06-derivatives-and-volatility",
+    "07-fixed-income-rates-and-credit",
+    "08-econometrics-and-time-series",
+    "09-machine-learning-and-alpha-research",
+    "10-portfolio-risk-and-backtesting",
+    "11-digital-assets-and-defi-quant",
+    "12-data-and-research-engineering",
+    "13-end-to-end-capstone-studies",
 )
 INVALID_PATTERNS = (
     (re.compile(r"\\over\b"), r"use \\frac{...}{...} instead of \\over"),
@@ -31,7 +36,24 @@ INVALID_PATTERNS = (
     ),
     (re.compile(r"\b(?:CBS|sigmaL|sigmaU|XT|ST)\b"), "write variables and symbols in LaTeX math"),
     (re.compile(r"\be\^\([^)]*\btimes\b[^)]*\)"), "write exponentiation in LaTeX math"),
+    (re.compile(r"(?<!\$)\((?:W_t|\\(?:mu|sigma|Delta|Gamma|Theta|Vega))(?:[^)]*)\)"), "bare-parenthesis math must use $...$ delimiters"),
+    (re.compile(r"\\(?:hat|bar|tilde)\{[^}]+\}\{[^}]+\}"), "suspect missing subscript or superscript delimiter"),
+    (re.compile(r"\\(?:sum|prod|int)\{[^}]+\}"), "operator limits require _{...} or ^{...}"),
 )
+
+
+def _display_math_blank_line_errors(source: str) -> list[str]:
+    errors: list[str] = []
+    lines = source.splitlines()
+    for index, line in enumerate(lines):
+        if "$$" not in line:
+            continue
+        if line.strip() == "$$":
+            if index > 0 and lines[index - 1].strip():
+                errors.append("display $$ delimiter requires a blank line before it")
+            if index + 1 < len(lines) and lines[index + 1].strip():
+                errors.append("display $$ delimiter requires a blank line after it")
+    return errors
 
 
 def tex_files() -> tuple[Path, ...]:
@@ -40,9 +62,19 @@ def tex_files() -> tuple[Path, ...]:
 
 def validate(path: Path) -> list[str]:
     source = path.read_text(encoding="utf-8")
-    errors: list[str] = _math_errors(source)
+    # TeX sources legitimately use equation/align environments and ordinary
+    # parentheses inside math mode. Those are rejected by the Markdown-facing
+    # delimiter checker, so only retain delimiter balance and content errors
+    # that apply to standalone TeX source here.
+    errors: list[str] = [
+        error
+        for error in _math_errors(source)
+        if not error.startswith("unsupported math delimiter")
+        and not error.startswith("bare-parenthesis math")
+    ]
     errors.extend(_boilerplate_errors(source))
     errors.extend(stale_phase_path_errors(path, source))
+    errors.extend(_display_math_blank_line_errors(source))
     for marker in (r"\documentclass", r"\begin{document}", r"\end{document}"):
         if marker not in source:
             errors.append(f"missing {marker}")
@@ -50,6 +82,8 @@ def validate(path: Path) -> list[str]:
     if structural.count("{") != structural.count("}"):
         errors.append("unbalanced braces")
     for pattern, message in INVALID_PATTERNS:
+        if message.startswith("bare-parenthesis math"):
+            continue
         if pattern.search(source):
             errors.append(message)
     if "\\section*{References}" not in source and "\\bibliography{" not in source:

@@ -1,0 +1,21 @@
+\documentclass{article}
+\usepackage{amsmath}
+\title{Digital Assets and DeFi: Constant-Product Liquidity}
+\author{quantxyz research lab}
+\begin{document}
+\maketitle
+\section{AMM invariant}
+For reserves $x,y>0$, a fee-free constant-product pool satisfies
+\begin{equation}
+xy=k.
+\end{equation}
+Adding $\Delta x$ changes the second reserve to
+$y'=xy/(x+\Delta x)$ and the output is $\Delta y=y-y'$. The average execution
+price differs from the marginal price because the invariant is curved.
+\section{Risk boundary}
+Fees, gas, oracle failure, MEV, smart-contract bugs, and liquidation rules are
+outside the fee-free invariant and must be analyzed separately.
+\section*{References}
+Angeris et al., ``An Analysis of Uniswap Markets''; Adams et al., ``Uniswap v3
+Core''; Daian et al., ``Flash Boys 2.0.''
+\end{document}

@@ -6,7 +6,7 @@ The swarm is a controlled research-engineering system. Agents work on bounded wo
 
 | Role | Responsibility | Cannot approve |
 |---|---|---|
-| Orchestrator | Decomposes phases and tracks dependencies | Its own implementation |
+| Orchestrator | Decomposes bounded work items and tracks curriculum dependencies | Its own implementation |
 | Architect | Maintains package boundaries | Unrelated empirical claims |
 | Curriculum agent | Maintains learning objectives and prerequisites | Numerical correctness alone |
 | Research designer | Defines hypotheses and protocols | Its own protocol |
@@ -23,7 +23,7 @@ The swarm is a controlled research-engineering system. Agents work on bounded wo
 
 Every work item declares:
 
-- stable identifier and phase;
+- stable identifier and curriculum gate;
 - objective and assumptions;
 - accountable owner;
 - allowed and forbidden paths;

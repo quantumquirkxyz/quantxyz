@@ -18,12 +18,12 @@ These are the primary practical materials. Each track pairs Markdown theory with
 
 - [Mathematical foundations](../lectures/01-mathematical-foundations/README.md)
 - [Probability and statistics](../lectures/02-probability-statistics/README.md)
-- [Stochastic computation](../lectures/03-stochastic-computation/README.md)
-- [Markets and microstructure](../lectures/04-markets-microstructure/README.md)
-- [Derivatives and asset pricing](../lectures/05-derivatives-asset-pricing/README.md)
-- [Econometrics and machine learning](../lectures/06-econometrics-machine-learning/README.md)
-- [Risk, portfolios, execution, and digital assets](../lectures/07-risk-portfolios-execution-digital-assets/README.md)
-- [Research engineering and publication](../lectures/08-research-engineering-publication/README.md)
+- [Stochastic computation](../lectures/03-stochastic-calculus/README.md)
+- [Markets and microstructure](../lectures/05-market-structure-and-microstructure/README.md)
+- [Derivatives and asset pricing](../lectures/06-derivatives-and-volatility/README.md)
+- [Econometrics and machine learning](../lectures/08-econometrics-and-time-series/README.md)
+- [Risk, portfolios, execution, and digital assets](../lectures/10-portfolio-risk-and-backtesting/README.md)
+- [Research engineering and publication](../lectures/12-data-and-research-engineering/README.md)
 
 ## Historical phase references
 

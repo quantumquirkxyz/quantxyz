@@ -1,0 +1,21 @@
+\documentclass{article}
+\usepackage{amsmath}
+\title{Quant Research Capstone Protocol}
+\author{quantxyz research lab}
+\begin{document}
+\maketitle
+\section{Research record}
+A capstone pre-registers its estimand, data manifest, information set, model,
+costs, risk limits, and falsification rule. A reproducible run identifier can
+be represented as
+\begin{equation}
+R=H(\text{revision}\,\|\,\text{manifest}\,\|\,\text{configuration}),
+\end{equation}
+where $H$ is a cryptographic hash and $\|$ denotes concatenation.
+\section{Interpretation}
+Reproducing a synthetic result verifies an implementation under assumptions; it
+does not establish a live trading edge or eliminate model risk.
+\section*{References}
+National Academies, \emph{Reproducibility and Replicability in Science};
+Wilkinson et al., ``The FAIR Guiding Principles.''
+\end{document}
