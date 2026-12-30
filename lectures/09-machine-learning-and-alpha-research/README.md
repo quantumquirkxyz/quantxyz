@@ -7,6 +7,9 @@ Canonical notebook discovery: [notebooks/README.md](notebooks/README.md).
 
 ## Ordered sub-track map
 
+Wave 9 extends this domain with conformal intervals, fractional-process
+features, and a reproducible companion notebook in `notebooks/wave9`.
+
 GitHub displays directory names lexicographically. Use this numerical order for study:
 
 - [9.1 — ols and newey west](9.1-ols-and-newey-west/)
