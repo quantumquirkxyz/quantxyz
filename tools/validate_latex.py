@@ -143,9 +143,7 @@ def _unspaced_math_differential_errors(source: str) -> list[str]:
             continue
         if re.search(r"(?<!\\),d[txsuyzw]\b", block):
             line = source.count("\n", 0, match.start()) + 1
-            errors.append(
-                rf"unspaced differential at line {line}; use \,d<variable>"
-            )
+            errors.append(rf"unspaced differential at line {line}; use \,d<variable>")
     return errors
 
 
