@@ -8,7 +8,7 @@ loop:
   max_retries_per_ticket: 3
   termination: "All acceptance criteria are VERIFIED_PASS or explicitly environment-blocked with evidence."
 baseline:
-  head: 1c162d9ee8b183b888e269b83f34500a51c56c5a
+  head: 3549f384785922e746506d3291574b8eeadc98c1
   working_tree: clean
   structural_validators:
     lectures: pass

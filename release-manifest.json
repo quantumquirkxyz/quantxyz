@@ -353,7 +353,7 @@
     },
     {
       "path": "governance/swarm-completion-ledger.yaml",
-      "sha256": "cdc26cb8d2dd6e7d110bc7adcdc777996e8dbeda0a6bc2ce3e8c3afde3269662",
+      "sha256": "4afb9fe21eea6dff9f631791e13bad78a75560429b7e0897849afd9fd2a6b296",
       "size_bytes": 5936
     },
     {
@@ -3778,5 +3778,5 @@
     }
   ],
   "schema": "quantxyz.release-manifest.v1",
-  "source_revision": "cc73e11044f1e7fd2e4e9493ff9edbe1a8d9b908"
+  "source_revision": "3549f384785922e746506d3291574b8eeadc98c1"
 }
