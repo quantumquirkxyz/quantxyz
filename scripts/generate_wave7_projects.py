@@ -75,9 +75,15 @@ def make_notebook(title: str, plot_code: str) -> dict[str, object]:
     markdown = (
         "# " + title + "\n\n"
         "## Objective\nConnect a mathematical contract to a reproducible Python experiment.\n\n"
-        "The observations are deterministic synthetic data generated with seed 20261230.\n"
-        "The displayed contract uses $x$ as a state variable and reports units.\n\n"
-        "## Limitations\nThis lab omits live data, market impact, and any claim of profitability.\n"
+        "The "
+        + title
+        + " observations are deterministic synthetic data generated with seed 20261230.\n"
+        + "The "
+        + title
+        + " contract uses $x$ as a state variable and reports units.\n\n"
+        + "## Limitations\nThe "
+        + title
+        + " lab omits live data, market impact, and any claim of profitability.\n"
     )
     code = (
         "import matplotlib.pyplot as plt\nimport numpy as np\n"
