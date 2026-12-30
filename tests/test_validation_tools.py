@@ -98,3 +98,7 @@ def test_markdown_math_validator_rejects_inline_display_and_unspaced_differentia
     source = r"The rule $$u_i=\int_a^b f(t),dt$$ is malformed."
     assert validate_latex._inline_markdown_display_errors(source)
     assert validate_latex._unspaced_math_differential_errors(source)
+    assert "line 1" in validate_latex._unspaced_math_differential_errors(source)[0]
+    assert validate_latex._unspaced_math_differential_errors(r"$g(x),dy$")
+    assert validate_latex._unspaced_math_differential_errors(r"$g(x),dz$")
+    assert not validate_latex._unspaced_math_differential_errors(r"$g(x)\,dy$")
