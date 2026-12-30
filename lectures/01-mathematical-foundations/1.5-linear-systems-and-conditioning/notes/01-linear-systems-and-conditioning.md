@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } det(A)=5$$
+$\text{Central identity: } det(A)=5$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-notes-01-linear-systems-and-conditioning`).
 
 ## Numerical parity

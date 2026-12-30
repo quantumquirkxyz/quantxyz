@@ -23,19 +23,19 @@ $q$ is paid on the stock.
 
 Itô gives
 
-$$dV=(V_t+\mu SV_S+\tfrac12\sigma^2S^2V_{SS})dt+\sigma SV_SdW_t.$$
+$dV=(V_t+\mu SV_S+\tfrac12\sigma^2S^2V_{SS})dt+\sigma SV_SdW_t.$
 
 For $\Pi=-V+V_SS$, the diffusion cancels. Without dividends,
 $d\Pi=(-V_t-\tfrac12\sigma^2S^2V_{SS})dt$ and $d\Pi=r(-V+SV_S)dt$.
 Rearranging gives
 
-$$V_t+\tfrac12\sigma^2S^2V_{SS}+rSV_S-rV=0.$$
+$V_t+\tfrac12\sigma^2S^2V_{SS}+rSV_S-rV=0.$
 
 With stock income $qSdt$, the hedged portfolio
 $d\Pi=-dV+V_SdS$ receives the additional drift term $+qSV_Sdt$ before the
 terms are rearranged to the left-hand side, so the equation becomes
 
-$$V_t+\tfrac12\sigma^2S^2V_{SS}+(r-q)SV_S-rV=0.$$
+$V_t+\tfrac12\sigma^2S^2V_{SS}+(r-q)SV_S-rV=0.$
 
 ## Worked numbers
 

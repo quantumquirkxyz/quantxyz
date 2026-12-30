@@ -23,7 +23,7 @@ $\partial V/\partial t=-\partial V/\partial T$.
 
 The second-order spot expansion is
 
-$$V(S+\Delta S)-V(S)\approx\Delta\Delta S+\tfrac12\Gamma(\Delta S)^2.$$
+$V(S+\Delta S)-V(S)\approx\Delta\Delta S+\tfrac12\Gamma(\Delta S)^2.$
 
 The linear hedge removes the first term. Gamma remains, so discrete hedging
 cannot eliminate all P&L when spot moves between rebalances.

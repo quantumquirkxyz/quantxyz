@@ -40,16 +40,16 @@ If $p$ assets and $n$ observations produce ratio $q=p/n$, the Marchenko–Pastur
 $$
 [\lambda_-,\lambda_+]=[(1-\sqrt q)^2,(1+\sqrt q)^2], \quad 0<q\le1.
 $$
-With $q=0.25$, the interval is $$0.25,2.25$$. Eigenvalues inside this band are not automatically signal; the diagnostic assumes an iid reference model.
+With $q=0.25$, the interval is $0.25,2.25$. Eigenvalues inside this band are not automatically signal; the diagnostic assumes an iid reference model.
 
 ## Python parity check
 
 ~~~python
 import numpy as np
 from quantxyz.ml.shrinkage import diagonal_shrinkage
+
 cov = np.array([[0.04, 0.018], [0.018, 0.09]])
-np.testing.assert_allclose(diagonal_shrinkage(cov, 0.25),
-                           [[0.04, 0.0135], [0.0135, 0.09]])
+np.testing.assert_allclose(diagonal_shrinkage(cov, 0.25), [[0.04, 0.0135], [0.0135, 0.09]])
 ~~~
 
 ## Competence check

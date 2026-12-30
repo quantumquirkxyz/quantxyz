@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } P(∅)=0$$
+$\text{Central identity: } P(∅)=0$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-02-probability-statistics-2.6-measure-theoretic-probability-notes-01-measure-theoretic-probability`).
 
 ## Numerical parity

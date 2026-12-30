@@ -27,12 +27,16 @@ def main() -> None:
             source = "".join(cell.get("source", []))
             updated = source
             for pattern in patterns:
-                updated = pattern.sub(lambda match, slug=slug: match.group(0) + f" [lesson {slug}]", updated)
+                updated = pattern.sub(
+                    lambda match, slug=slug: match.group(0) + f" [lesson {slug}]", updated
+                )
             if updated != source:
                 cell["source"] = updated.splitlines(keepends=True)
                 touched = True
         if touched:
-            path.write_text(json.dumps(document, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+            path.write_text(
+                json.dumps(document, indent=1, ensure_ascii=False) + "\n", encoding="utf-8"
+            )
             changed += 1
     print(f"updated {changed} notebook documents")
 

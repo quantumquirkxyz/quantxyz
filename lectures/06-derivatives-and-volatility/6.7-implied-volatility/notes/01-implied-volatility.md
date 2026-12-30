@@ -22,8 +22,10 @@ model bounds and $T>0$, BSM price is increasing in $\sigma$ and vega is positive
 Bisection maintains $f(\sigma_L)\le0\le f(\sigma_U)$ and sets
 $\sigma_M=(\sigma_L+\sigma_U)/2$. Newton follows from
 
-$$\sigma_{n+1}=\sigma_n-\frac{f(\sigma_n)}{f'(\sigma_n)},
-\qquad f'(\sigma)=\mathrm{Vega}(\sigma).$$
+$$
+\sigma_{n+1}=\sigma_n-\frac{f(\sigma_n)}{f'(\sigma_n)},
+\qquad f'(\sigma)=\mathrm{Vega}(\sigma).
+$$
 
 The implementation uses Newton when the candidate remains inside the bracket;
 otherwise it takes the bracket midpoint.

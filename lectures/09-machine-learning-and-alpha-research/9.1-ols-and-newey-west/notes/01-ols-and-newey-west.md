@@ -7,7 +7,7 @@ OLS estimates a linear conditional mean. In a trading study, the coefficient is 
 ## Definition and assumptions
 
 For observations $x_i,y_i$, the model is
-$$y_i = \beta_0 + \beta_1x_i + \varepsilon_i.$$
+$y_i = \beta_0 + \beta_1x_i + \varepsilon_i.$
 OLS chooses $\hat\beta$ to minimize $\sum_i(y_i-x_i^\top\beta)^2$. The Gauss–Markov result requires a correctly specified linear conditional mean, finite second moments, full column rank, and zero conditional mean errors. Homoskedasticity is not needed for unbiasedness, but it is needed for the textbook variance formula.
 
 ## Full derivation
@@ -21,7 +21,7 @@ X^\top X=\begin{bmatrix}3&6\6&14\end{bmatrix},
 X^\top y=\begin{bmatrix}11\25\end{bmatrix}.
 $$
 The determinant is $3\cdot14-6\cdot6=6$, so
-$$(X^\top X)^{-1}=\frac{1}{6}\begin{bmatrix}14&-6\-6&3\end{bmatrix}.$$
+$(X^\top X)^{-1}=\frac{1}{6}\begin{bmatrix}14&-6\-6&3\end{bmatrix}.$
 Therefore
 $$
 \hat\beta=(X^\top X)^{-1}X^\top y
@@ -42,8 +42,9 @@ The Bartlett weight at $L=2$ is $1-1/3=2/3$ for lag one and $1-2/3=1/3$ for lag 
 
 ~~~python
 import numpy as np
-X = np.array([[1., 1.], [1., 2.], [1., 3.]])
-y = np.array([2., 4., 5.])
+
+X = np.array([[1.0, 1.0], [1.0, 2.0], [1.0, 3.0]])
+y = np.array([2.0, 4.0, 5.0])
 beta = np.linalg.solve(X.T @ X, X.T @ y)
 np.testing.assert_allclose(beta, [-1 / 3, 3 / 2])
 ~~~

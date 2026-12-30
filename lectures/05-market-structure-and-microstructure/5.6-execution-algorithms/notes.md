@@ -10,7 +10,7 @@ TWAP is simple but ignores volume curves and queue conditions.
 
 With participation rate ρ and observed market volume (v_t), a child order is
 
-$$q_t=\min(Q_{remaining},\rho v_t).$$
+$q_t=\min(Q_{remaining},\rho v_t).$
 
 The schedule may finish early if market volume is high or fail to complete if
 volume is low. Both outcomes must be reported.

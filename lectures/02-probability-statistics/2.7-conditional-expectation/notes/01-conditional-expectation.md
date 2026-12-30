@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } ∫_G E[X|G]dP=∫_GXdP$$
+$\text{Central identity: } ∫_G E[X|G]dP=∫_GXdP$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-02-probability-statistics-2.7-conditional-expectation-notes-01-conditional-expectation`).
 
 ## Numerical parity

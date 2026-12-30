@@ -5,14 +5,14 @@
 An AMM with reserves $x,y$ preserves $xy=k$ after the fee-adjusted trade.
 For effective input $\Delta x'=(1-\phi)\Delta x$,
 
-$$\Delta y=\frac{y\Delta x'}{x+\Delta x'}.$$
+$\Delta y=\frac{y\Delta x'}{x+\Delta x'}.$
 
 ## Complete numbers
 
 Let $x=y=1{,}000$, input $\Delta x=100$, and fee $\phi=0.003$. The fee is
 $0.3$, effective input is $99.7$, and output is
 
-$$\Delta y=\frac{1000(99.7)}{1000+99.7}=90.661089.$$
+$\Delta y=\frac{1000(99.7)}{1000+99.7}=90.661089.$
 
 The reserve-in after the trade is $1{,}100$ and reserve-out is
 $909.338911$. Their product is approximately $1{,}000{,}272.8$, larger than

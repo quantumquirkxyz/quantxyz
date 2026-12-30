@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } f'(x)=1/(1+x)$$
+$\text{Central identity: } f'(x)=1/(1+x)$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-01-mathematical-foundations-1.3-taylor-series-notes-01-taylor-series`).
 
 ## Numerical parity

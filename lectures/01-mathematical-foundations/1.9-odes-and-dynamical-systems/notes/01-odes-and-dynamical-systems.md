@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } x(t)=x₀exp(-κt)$$
+$\text{Central identity: } x(t)=x₀exp(-κt)$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-01-mathematical-foundations-1.9-odes-and-dynamical-systems-notes-01-odes-and-dynamical-systems`).
 
 ## Numerical parity

@@ -5,13 +5,13 @@
 For a 50/50 constant-product pool and price ratio $p$, pool value relative to
 holding both assets is $2\sqrt{p}/(1+p)$. Impermanent loss is therefore
 
-$$IL(p)=\frac{2\sqrt{p}}{1+p}-1.$$
+$IL(p)=\frac{2\sqrt{p}}{1+p}-1.$
 
 ## Complete numbers
 
 If price doubles, $p=2$, $\sqrt{2}=1.41421356$, and
 
-$$IL(2)=\frac{2(1.41421356)}{3}-1=-0.05719096.$$
+$IL(2)=\frac{2(1.41421356)}{3}-1=-0.05719096.$
 
 The pool is $5.719096\%$ below passive holding before fees. This is an
 opportunity-cost comparison, not necessarily a realized cash loss.

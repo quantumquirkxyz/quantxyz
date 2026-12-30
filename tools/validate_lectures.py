@@ -14,6 +14,7 @@ import re
 import subprocess
 from collections import defaultdict
 from pathlib import Path
+from urllib.parse import unquote, urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 LECTURES = ROOT / "lectures"
@@ -58,12 +59,21 @@ FORBIDDEN_MATH_PATTERNS = (
 
 # Wave 6 rejects generated audit prose and damaged tab-escape sequences.
 FORBIDDEN_MATH_PATTERNS += (
-    (re.compile(
-        r"(?i)"
-        + "Wave 5 " + "deepening: an auditable derivation"
-        + r"|The quantity quantity represents|quantity = \\(7\\.0 - 2\\.0\\)"
-    ), "generated historical boilerplate is not allowed"),
-    (re.compile(r"(?i)opSigma|(?<![A-Za-z])imes(?=[^A-Za-z]|$)|(?<![A-Za-z])heta(?=[^A-Za-z]|$)|(?<![A-Za-z])au(?=[^A-Za-z]|$)"), "mangled LaTeX escape sequence"),
+    (
+        re.compile(
+            r"(?i)"
+            + "Wave 5 "
+            + "deepening: an auditable derivation"
+            + r"|The quantity quantity represents|quantity = \\(7\\.0 - 2\\.0\\)"
+        ),
+        "generated historical boilerplate is not allowed",
+    ),
+    (
+        re.compile(
+            r"(?i)opSigma|(?<![A-Za-z])imes(?=[^A-Za-z]|$)|(?<![A-Za-z])heta(?=[^A-Za-z]|$)|(?<![A-Za-z])au(?=[^A-Za-z]|$)"
+        ),
+        "mangled LaTeX escape sequence",
+    ),
 )
 
 # These strings are assembled so the validator does not trigger its own
@@ -88,14 +98,14 @@ NOOP_LINE_RE = re.compile(
 )
 DEPTH_FLOORS = {"note": 120, "worked-problem": 50, "latex": 100}
 CONTENT_SUFFIXES = {".md", ".ipynb", ".py", ".tex"}
+IMAGE_LINK_RE = re.compile(r"!\[[^\]]*\]\(([^)\s]+)")
+MERMAID_FENCE_RE = re.compile(r"^\s*(```|~~~)mermaid\s*$", re.MULTILINE)
 
 
 def tracked_repository_files() -> tuple[Path, ...]:
     """Return existing tracked text candidates, excluding generated caches."""
     try:
-        output = subprocess.check_output(
-            ["git", "-C", str(ROOT), "ls-files", "-z"], text=False
-        )
+        output = subprocess.check_output(["git", "-C", str(ROOT), "ls-files", "-z"], text=False)
         names = output.decode("utf-8").split("\0")
     except (OSError, subprocess.CalledProcessError):
         names = [str(path.relative_to(ROOT)) for path in ROOT.rglob("*") if path.is_file()]
@@ -109,8 +119,7 @@ def tracked_repository_files() -> tuple[Path, ...]:
 def substantive_line_count(text: str) -> int:
     """Count content lines while ignoring blank lines and fenced delimiters."""
     return sum(
-        bool(line.strip()) and not line.strip().startswith("```")
-        for line in text.splitlines()
+        bool(line.strip()) and not line.strip().startswith("```") for line in text.splitlines()
     )
 
 
@@ -162,15 +171,18 @@ def _ast_integrity_errors(source: str, path: Path) -> list[str]:
                     errors.append(
                         f"{path}: self-comparison through pytest.approx at line {node.lineno}"
                     )
-        if isinstance(node, ast.Assign) and any(
-                isinstance(target, ast.Name)
-                and target.id in {"value", "result", "output"}
-                for target in node.targets
-            ) and isinstance(node.value, ast.Constant) and node.value.value == 0.0:
-            errors.append(f"{path}: placeholder zero assignment at line {node.lineno}")
         if (
-            isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef))
-            and node.name.startswith("test_")
+            isinstance(node, ast.Assign)
+            and any(
+                isinstance(target, ast.Name) and target.id in {"value", "result", "output"}
+                for target in node.targets
+            )
+            and isinstance(node.value, ast.Constant)
+            and node.value.value == 0.0
+        ):
+            errors.append(f"{path}: placeholder zero assignment at line {node.lineno}")
+        if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)) and node.name.startswith(
+            "test_"
         ):
             meaningful = [
                 item
@@ -228,9 +240,7 @@ def repository_integrity_report() -> dict[str, object]:
                 if len(normalized.split()) >= 8:
                     sentence_files[normalized].add(str(path.relative_to(ROOT)))
     repeated = {
-        sentence: sorted(paths)
-        for sentence, paths in sentence_files.items()
-        if len(paths) >= 3
+        sentence: sorted(paths) for sentence, paths in sentence_files.items() if len(paths) >= 3
     }
     return {
         "files_scanned": len(files),
@@ -293,6 +303,26 @@ def _math_errors(text: str) -> list[str]:
     single_dollars = re.sub(r"(?<!\\)\$\$", "", text)
     if len(re.findall(r"(?<!\\)\$", single_dollars)) % 2:
         errors.append("unbalanced $ ... $ math delimiters")
+    return errors
+
+
+def inline_display_math_errors(text: str) -> list[str]:
+    """Reject display delimiters embedded in prose or table cells.
+
+    GitHub renders ``$$`` as a display block only when the delimiters occupy
+    their own lines.  A single-line block is accepted when the entire line is
+    the display expression; prose must use single-dollar inline math instead.
+    """
+    errors: list[str] = []
+    for number, line in enumerate(text.splitlines(), start=1):
+        if "$$" not in line:
+            continue
+        stripped = line.strip()
+        if stripped == "$$":
+            continue
+        if stripped.startswith("$$") and stripped.endswith("$$"):
+            continue
+        errors.append(f"inline $$ display math in prose at line {number}")
     return errors
 
 
@@ -395,6 +425,54 @@ def validate_active_repository_paths() -> list[str]:
     return failures
 
 
+def validate_markdown_images() -> list[str]:
+    """Ensure local Markdown image references resolve to non-empty artifacts."""
+    failures: list[str] = []
+    for path in ROOT.rglob("*.md"):
+        text = path.read_text(encoding="utf-8")
+        for raw_target in IMAGE_LINK_RE.findall(text):
+            target = unquote(raw_target.strip("<>"))
+            parsed = urlparse(target)
+            if parsed.scheme or parsed.netloc or target.startswith("#"):
+                continue
+            candidate = (path.parent / parsed.path).resolve()
+            if not candidate.is_file():
+                failures.append(f"{path.relative_to(ROOT)}: missing image {target}")
+            elif candidate.stat().st_size == 0:
+                failures.append(f"{path.relative_to(ROOT)}: empty image {target}")
+    return failures
+
+
+def validate_mermaid_blocks() -> list[str]:
+    """Check Mermaid fence pairing and the required diagram declaration line."""
+    failures: list[str] = []
+    for path in ROOT.rglob("*.md"):
+        lines = path.read_text(encoding="utf-8").splitlines()
+        index = 0
+        while index < len(lines):
+            if not re.match(r"^\s*(?:```|~~~)mermaid\s*$", lines[index]):
+                index += 1
+                continue
+            opener = lines[index].strip()[:3]
+            index += 1
+            body: list[str] = []
+            while index < len(lines) and lines[index].strip() != opener:
+                body.append(lines[index])
+                index += 1
+            if index == len(lines):
+                failures.append(f"{path.relative_to(ROOT)}: unclosed Mermaid fence")
+                break
+            declaration = next((line.strip() for line in body if line.strip()), "")
+            if not re.match(
+                r"^(flowchart|graph|sequenceDiagram|stateDiagram|classDiagram)\b", declaration
+            ):
+                failures.append(
+                    f"{path.relative_to(ROOT)}: Mermaid block has no diagram declaration"
+                )
+            index += 1
+    return failures
+
+
 def validate_decimal_structure() -> list[str]:
     """Ensure every decimal sub-track prefix has exactly one directory."""
     failures: list[str] = []
@@ -442,7 +520,12 @@ def validate_decimal_structure() -> list[str]:
 
 def validate_theory(path: Path) -> list[str]:
     text = path.read_text(encoding="utf-8")
-    errors = _math_errors(text) + _boilerplate_errors(text) + stale_phase_path_errors(path, text)
+    errors = (
+        _math_errors(text)
+        + inline_display_math_errors(text)
+        + _boilerplate_errors(text)
+        + stale_phase_path_errors(path, text)
+    )
     if path.parent.name == "notes":
         depth_error = _depth_error(path, "note")
         if depth_error:
@@ -487,6 +570,7 @@ def validate_notebook(path: Path) -> list[str]:
         if isinstance(cell, dict) and cell.get("cell_type") == "markdown"
     )
     errors.extend(_math_errors(markdown))
+    errors.extend(inline_display_math_errors(markdown))
     errors.extend(_boilerplate_errors(markdown))
     errors.extend(stale_phase_path_errors(path, markdown))
     code_cells = [
@@ -543,6 +627,12 @@ def main() -> int:
     structure_errors = validate_decimal_structure()
     if structure_errors:
         failures["decimal-structure"] = structure_errors
+    image_errors = validate_markdown_images()
+    if image_errors:
+        failures["markdown-images"] = image_errors
+    mermaid_errors = validate_mermaid_blocks()
+    if mermaid_errors:
+        failures["mermaid"] = mermaid_errors
     for track in REQUIRED_TRACKS:
         directory = LECTURES / track
         if not directory.is_dir():

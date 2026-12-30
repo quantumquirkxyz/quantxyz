@@ -35,6 +35,7 @@ For predictions $0.8,0.2$ in separate bins with outcomes $1,0$, each bin has zer
 
 ~~~python
 from quantxyz.ml.regularization import brier_score
+
 assert brier_score([0.8, 0.2], [1.0, 0.0]) == 0.04
 ~~~
 

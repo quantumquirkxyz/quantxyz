@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } E[X^p]<∞ iff p<α$$
+$\text{Central identity: } E[X^p]<∞ iff p<α$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-02-probability-statistics-2.8-heavy-tails-evt-and-copulas-notes-01-heavy-tails-evt-and-copulas`).
 
 ## Numerical parity

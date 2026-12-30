@@ -5,7 +5,7 @@
 Duration is the first derivative of price with respect to yield; convexity is
 the second derivative. For continuously compounded yield $y$,
 
-$$D_M=-\frac{1}{P}\frac{dP}{dy},\qquad K=\frac{1}{P}\frac{d^2P}{dy^2}.$$
+$D_M=-\frac{1}{P}\frac{dP}{dy},\qquad K=\frac{1}{P}\frac{d^2P}{dy^2}.$
 
 The money sensitivity for a one-basis-point move is
 $DV01=-dP/dy\times0.0001$.
@@ -20,7 +20,7 @@ $D_M=198.658381/101.731164=1.952778$.
 The convexity numerator is $5e^{-0.04}+4(105e^{-0.08})=392.512815$, so
 $K=392.512815/101.731164=3.858989$. For $\Delta y=0.001$,
 
-$$\Delta P\approx-101.731164(1.952778)(0.001)+\tfrac12(101.731164)(3.858989)(0.001)^2=-0.196324.$$
+$\Delta P\approx-101.731164(1.952778)(0.001)+\tfrac12(101.731164)(3.858989)(0.001)^2=-0.196324.$
 
 ## Python parity check
 

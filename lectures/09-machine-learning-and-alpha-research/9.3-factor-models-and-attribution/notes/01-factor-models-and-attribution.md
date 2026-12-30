@@ -7,9 +7,9 @@ A factor model separates an asset return into exposures to common systematic ret
 ## Definition
 
 The single-factor model is
-$$R_i-r_f=\alpha_i+\beta_i(R_m-r_f)+\varepsilon_i.$$
+$R_i-r_f=\alpha_i+\beta_i(R_m-r_f)+\varepsilon_i.$
 Under CAPM, the conditional expected excess return is $\beta_i\mathbb E[R_m-r_f]$, so
-$$\mathbb E[R_i]=r_f+\beta_i\pi_m.$$
+$\mathbb E[R_i]=r_f+\beta_i\pi_m.$
 
 ## Full derivation
 
@@ -28,7 +28,7 @@ For realized attribution, suppose the observed market excess return is $0.04$ an
 ## Multi-factor extension
 
 For factors $f_t$,
-$$r_{i,t}-r_{f,t}=\alpha_i+\boldsymbol{\beta}_i^\top\mathbf f_t+\varepsilon_{i,t}.$$
+$r_{i,t}-r_{f,t}=\alpha_i+\boldsymbol{\beta}_i^\top\mathbf f_t+\varepsilon_{i,t}.$
 With $\beta=(0.8,-0.3)$ and $f=(0.05,0.02)$, the factor contribution is $0.8(0.05)-0.3(0.02)=0.034$. Attribution must keep signs and units explicit.
 
 ## Python parity check

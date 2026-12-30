@@ -6,7 +6,7 @@ A label beginning at $t_0$ can consume information until $t_1$. Row order alone 
 
 ## Formal rule
 
-Represent every event as a half-open interval $$t_{0i},t_{1i})$$. For a test set $T$, define
+Represent every event as a half-open interval $t_{0i},t_{1i})$. For a test set $T$, define
 $$
 t_0^T=\min_{j\in T}t_{0j},
 \qquad
@@ -25,18 +25,18 @@ $$
 
 ## Complete overlap table
 
-Take test row 2 with interval $$4,5)$$, embargo $h=1$, and events:
+Take test row 2 with interval $4,5)$, embargo $h=1$, and events:
 
-| row | interval | overlaps test? | starts in embargo $$5,6)$$? | training decision |
+| row | interval | overlaps test? | starts in embargo $5,6)$? | training decision |
 |---:|:---:|:---:|:---:|:---:|
-| 0 | $$0,2)$$ | no | no | keep |
-| 1 | $$2,6)$$ | yes, because $2<5$ and $6>4$ | no | purge |
-| 2 | $$4,5)$$ | test row | no | test only |
-| 3 | $$5,9)$$ | no under half-open overlap | yes | embargo |
-| 4 | $$8,11)$$ | no | no | keep |
-| 5 | $$10,13)$$ | no | no | keep |
+| 0 | $0,2)$ | no | no | keep |
+| 1 | $2,6)$ | yes, because $2<5$ and $6>4$ | no | purge |
+| 2 | $4,5)$ | test row | no | test only |
+| 3 | $5,9)$ | no under half-open overlap | yes | embargo |
+| 4 | $8,11)$ | no | no | keep |
+| 5 | $10,13)$ | no | no | keep |
 
-The resulting training rows are $$0,4,5$$. This table shows why removing only rows adjacent to the test fold is insufficient.
+The resulting training rows are $0,4,5$. This table shows why removing only rows adjacent to the test fold is insufficient.
 
 ## Uniqueness weights
 
@@ -45,11 +45,11 @@ $$
 u_i=\frac{1}{t_{1i}-t_{0i}}
 \int_{t_{0i}}^{t_{1i}}\frac{1}{c(t)}\,dt.
 $$
-For events $$0,3),[1,4),[3,5)$$, event 0 has concurrency 1 on $$0,1)$$ and 2 on $$1,3)$$:
+For events $0,3),[1,4),[3,5)$, event 0 has concurrency 1 on $0,1)$ and 2 on $1,3)$:
 $$
 u_0=\frac{1(1)+2(1/2)}{3}=\frac23.
 $$
-Event 2 has concurrency 2 on $$3,4)$$ and 1 on $$4,5)$$:
+Event 2 has concurrency 2 on $3,4)$ and 1 on $4,5)$:
 $$
 u_2=\frac{1(1/2)+1(1)}{2}=\frac34.
 $$
@@ -62,14 +62,14 @@ A primary model proposes a side $s_i\in\{-1,+1\}$. A secondary model estimates $
 
 ~~~python
 from quantxyz.ml.purged_cv import purged_train_indices, uniqueness_weights
-assert purged_train_indices([0, 2, 4, 5, 8, 10],
-                            [2, 6, 5, 9, 11, 13], [2], 1) == [0, 4, 5]
+
+assert purged_train_indices([0, 2, 4, 5, 8, 10], [2, 6, 5, 9, 11, 13], [2], 1) == [0, 4, 5]
 assert uniqueness_weights([0, 1, 3], [3, 4, 5])[0] == 2 / 3
 ~~~
 
 ## Competence check
 
-Change the test interval to $$4,7)$$ and redraw the table. Which events are removed by overlap and which only by embargo?
+Change the test interval to $4,7)$ and redraw the table. Which events are removed by overlap and which only by embargo?
 
 ## Worked meta-labeling example
 

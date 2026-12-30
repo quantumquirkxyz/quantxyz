@@ -5,7 +5,7 @@
 Execution research compares a schedule against a benchmark while accounting for
 spread, fees, and impact. Implementation shortfall is
 
-$$IS=\text{actual cost}-\text{decision price cost}.$$
+$IS=\text{actual cost}-\text{decision price cost}.$
 
 For a buy order of $q$ units, decision price $p_0$, and fills $(q_i,p_i)$,
 $IS=\sum_iq_ip_i-qp_0+\text{fees}$.

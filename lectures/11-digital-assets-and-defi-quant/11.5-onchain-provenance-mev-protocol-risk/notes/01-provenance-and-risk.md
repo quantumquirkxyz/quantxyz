@@ -11,7 +11,7 @@ oracle, bridge, smart-contract, and finality dependencies.
 
 For the byte string `quantxyz`, SHA-256 is computed as
 
-$$H=\operatorname{SHA256}(\texttt{quantxyz}).$$
+$H=\operatorname{SHA256}(\texttt{quantxyz}).$
 
 The digest is a 64-character hexadecimal string. Any one-byte change produces
 a different digest with overwhelming probability; it does not prove the data

@@ -17,7 +17,7 @@ flowchart LR
 
 For spot $S_T$ and strike $K$, a call payoff is
 
-$$C_T=(S_T-K)^+,$$
+$C_T=(S_T-K)^+,$
 
 and a put payoff is $P_T=(K-S_T)^+$. With continuously compounded rate $r$,
 the discount factor is $D(0,T)=e^{-rT}$. Assume European exercise, no
@@ -27,11 +27,11 @@ transaction costs, and the ability to borrow and lend at $r$.
 
 In every terminal state,
 
-$$C_T+K=S_T+P_T.$$
+$C_T+K=S_T+P_T.$
 
 Multiplying by $e^{-rT}$ and pricing identical cash flows gives
 
-$$C_0+Ke^{-rT}=S_0+P_0,$$
+$C_0+Ke^{-rT}=S_0+P_0,$
 
 or $C_0-P_0=S_0-Ke^{-rT}$. Since a call payoff is non-negative and no larger
 than $S_T$, its price satisfies $0\le C_0\le S_0$. The put satisfies

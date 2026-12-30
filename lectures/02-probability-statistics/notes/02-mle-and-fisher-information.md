@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } ℓ=-n/2log(2πσ²)-Σ(x_i-μ)²/(2σ²)$$
+$\text{Central identity: } ℓ=-n/2log(2πσ²)-Σ(x_i-μ)²/(2σ²)$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-02-probability-statistics-notes-02-mle-and-fisher-information`).
 
 ## Numerical parity

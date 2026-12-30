@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } M_X(t)=E[e^{tX}]$$
+$\text{Central identity: } M_X(t)=E[e^{tX}]$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-02-probability-statistics-2.5-mgf-cf-and-clt-notes-01-mgf-cf-and-clt`).
 
 ## Numerical parity

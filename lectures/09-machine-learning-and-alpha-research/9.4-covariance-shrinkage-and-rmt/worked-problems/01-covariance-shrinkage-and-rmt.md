@@ -3,23 +3,24 @@
 ## Problem
 
 Shrink
-$$S=\begin{bmatrix}0.04&0.018\0.018&0.09\end{bmatrix}$$
+$S=\begin{bmatrix}0.04&0.018\0.018&0.09\end{bmatrix}$
 toward its diagonal target with $\alpha=0.25$.
 
 ## Solution
 
 The target is
-$$F=\begin{bmatrix}0.04&0\0&0.09\end{bmatrix}.$$
+$F=\begin{bmatrix}0.04&0\0&0.09\end{bmatrix}.$
 Compute the sample contribution:
-$$0.75S=\begin{bmatrix}0.03&0.0135\0.0135&0.0675\end{bmatrix}.$$
+$0.75S=\begin{bmatrix}0.03&0.0135\0.0135&0.0675\end{bmatrix}.$
 Compute the target contribution:
-$$0.25F=\begin{bmatrix}0.01&0\0&0.0225\end{bmatrix}.$$
+$0.25F=\begin{bmatrix}0.01&0\0&0.0225\end{bmatrix}.$
 Add element by element:
-$$\widehat\Sigma=\begin{bmatrix}0.04&0.0135\0.0135&0.09\end{bmatrix}.$$
+$\widehat\Sigma=\begin{bmatrix}0.04&0.0135\0.0135&0.09\end{bmatrix}.$
 
 ~~~python
 import numpy as np
 from quantxyz.ml.shrinkage import diagonal_shrinkage
+
 S = np.array([[0.04, 0.018], [0.018, 0.09]])
 np.testing.assert_allclose(diagonal_shrinkage(S, 0.25), [[0.04, 0.0135], [0.0135, 0.09]])
 ~~~

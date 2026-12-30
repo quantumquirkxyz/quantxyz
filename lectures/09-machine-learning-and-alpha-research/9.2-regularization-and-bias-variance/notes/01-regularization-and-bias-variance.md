@@ -39,6 +39,7 @@ This identity does not say that more regularization is always better; it says wh
 
 ~~~python
 from quantxyz.ml.regularization import ridge_scalar
+
 estimate = ridge_scalar(2.0, 4.0, 1.0)
 assert estimate == 1.6
 ~~~

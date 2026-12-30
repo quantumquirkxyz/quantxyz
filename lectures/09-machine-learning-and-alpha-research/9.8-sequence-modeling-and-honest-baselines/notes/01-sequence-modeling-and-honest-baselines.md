@@ -28,7 +28,7 @@ $$
 ## Sequence models
 
 A lag-one linear model uses
-$$y_t=\alpha+\phi y_{t-1}+\varepsilon_t.$$
+$y_t=\alpha+\phi y_{t-1}+\varepsilon_t.$
 An RNN or temporal convolution can represent richer dependencies, but the model still requires a time-ordered split, a declared forecast horizon, and an evaluation metric defined before fitting. Shuffling overlapping windows can leak the same underlying event into train and test.
 
 ## Honest comparison
@@ -39,6 +39,7 @@ Report the baseline, model, forecast horizon, loss, number of effective observat
 
 ~~~python
 import numpy as np
+
 y = np.array([1.0, 2.0, 4.0])
 baseline = np.full(y.size, y.mean())
 np.testing.assert_allclose(np.mean((y - baseline) ** 2), 14 / 9)

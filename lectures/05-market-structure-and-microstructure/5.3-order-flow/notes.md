@@ -6,8 +6,10 @@ For trades (j=1,\ldots,n), define (s_j=+1) for buyer-initiated and
 (s_j=-1) for seller-initiated flow. Signed volume and normalized imbalance
 are
 
-$$V^{signed}=\sum_j s_jq_j,\qquad
-I_V=\frac{V^{signed}}{\sum_jq_j}.$$
+$$
+V^{signed}=\sum_j s_jq_j,\qquad
+I_V=\frac{V^{signed}}{\sum_jq_j}.
+$$
 
 With buys of (2) and (1) units and a sell of (3), signed volume is
 (2+1-3=0), total volume is (6), and (I_V=0/6=0).

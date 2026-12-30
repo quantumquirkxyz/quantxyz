@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } I(a)^2=∫∫exp(-a(x²+y²))dxdy$$
+$\text{Central identity: } I(a)^2=∫∫exp(-a(x²+y²))dxdy$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-01-mathematical-foundations-1.2-integration-and-gaussian-integrals-notes-01-integration-and-gaussian-integrals`).
 
 ## Numerical parity

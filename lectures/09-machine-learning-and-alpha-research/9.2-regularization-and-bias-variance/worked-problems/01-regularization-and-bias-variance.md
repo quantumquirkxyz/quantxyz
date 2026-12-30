@@ -7,15 +7,16 @@ Solve the ridge objective for $x=2$, $y=4$, and $\lambda=1$, and compare it with
 ## Solution
 
 Start with
-$$f(b)=(y-xb)^2+\lambda b^2=(4-2b)^2+b^2.$$
+$f(b)=(y-xb)^2+\lambda b^2=(4-2b)^2+b^2.$
 Expand:
-$$f(b)=16-16b+4b^2+b^2=16-16b+5b^2.$$
+$f(b)=16-16b+4b^2+b^2=16-16b+5b^2.$
 Differentiate and set the derivative to zero:
-$$f'(b)=-16+10b=0\Longrightarrow b=16/10=1.6.$$
+$f'(b)=-16+10b=0\Longrightarrow b=16/10=1.6.$
 The second derivative is $f''(b)=10>0$, so this stationary point is the unique minimum. OLS has $b=y/x=2$. The penalty changes the estimate by $2-1.6=0.4$.
 
 ~~~python
 from quantxyz.ml.regularization import ridge_scalar
+
 assert ridge_scalar(2.0, 4.0, 1.0) == 1.6
 ~~~
 

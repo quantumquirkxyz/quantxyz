@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } P(+)=.02(.90)+.98(.10)=.116$$
+$\text{Central identity: } P(+)=.02(.90)+.98(.10)=.116$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-notes-01-counting-and-bayes`).
 
 ## Numerical parity

@@ -10,7 +10,7 @@ convexity measures the leading curvature correction.
 
 For cash flow $CF_t$ at time $t$ and continuously compounded yield $y$,
 
-$$P(y)=\sum_{t=1}^{n}CF_t e^{-yt}.$$
+$P(y)=\sum_{t=1}^{n}CF_t e^{-yt}.$
 
 We assume annual periods, no default, no tax, and a flat continuously
 compounded curve.
@@ -25,7 +25,8 @@ $$
 
 Divide by $P$ and define Macaulay duration
 
-$$D_M=\frac{\sum_t tCF_te^{-yt}}{P}.
+$$
+D_M=\frac{\sum_t tCF_te^{-yt}}{P}.
 $$
 
 Then $dP/dy=-PD_M$. The second derivative is

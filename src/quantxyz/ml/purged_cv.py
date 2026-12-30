@@ -91,9 +91,7 @@ def purged_train_indices(
     return np.flatnonzero(~excluded).astype(int).tolist()
 
 
-def uniqueness_weights(
-    event_starts: Sequence[object], event_ends: Sequence[object]
-) -> np.ndarray:
+def uniqueness_weights(event_starts: Sequence[object], event_ends: Sequence[object]) -> np.ndarray:
     """Return average inverse-concurrency weights for each event.
 
     If ``c(t)`` is the number of active events, the weight is

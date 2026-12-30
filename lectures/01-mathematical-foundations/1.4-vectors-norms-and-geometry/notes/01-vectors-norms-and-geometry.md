@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } x·y=-1$$
+$\text{Central identity: } x·y=-1$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-01-mathematical-foundations-1.4-vectors-norms-and-geometry-notes-01-vectors-norms-and-geometry`).
 
 ## Numerical parity

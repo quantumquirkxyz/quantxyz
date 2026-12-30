@@ -4,7 +4,7 @@
 
 Simple annualized basis for spot $S$, futures price $F$, and days $d$ is
 
-$$b=\left(\frac{F}{S}-1\right)\frac{365}{d}.$$
+$b=\left(\frac{F}{S}-1\right)\frac{365}{d}.$
 
 For isolated leverage $L$ and maintenance margin $m$, a simplified long
 liquidation estimate is $P_{liq}=P_0[1-(1/L-m)]$.

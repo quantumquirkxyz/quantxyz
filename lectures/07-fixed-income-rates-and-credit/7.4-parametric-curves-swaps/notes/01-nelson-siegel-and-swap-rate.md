@@ -4,7 +4,7 @@
 
 The Nelson–Siegel zero-yield curve is
 
-$$y(\tau)=\beta_0+\beta_1\frac{1-e^{-\tau/\lambda}}{\tau/\lambda}+\beta_2\left(\frac{1-e^{-\tau/\lambda}}{\tau/\lambda}-e^{-\tau/\lambda}\right).$$
+$y(\tau)=\beta_0+\beta_1\frac{1-e^{-\tau/\lambda}}{\tau/\lambda}+\beta_2\left(\frac{1-e^{-\tau/\lambda}}{\tau/\lambda}-e^{-\tau/\lambda}\right).$
 
 $\beta_0$ controls long-run level, $\beta_1$ slope, $\beta_2$ curvature,
 and $\lambda$ the location of the curvature hump.
@@ -16,7 +16,7 @@ $\tau=2$. Then $e^{-1}=0.36787944$ and
 $A=(1-e^{-1})/1=0.63212056$. The curvature factor is
 $A-e^{-1}=0.26424112$. Therefore
 
-$$y(2)=0.04-0.01(0.63212056)+0.02(0.26424112)=0.0389636168.$$
+$y(2)=0.04-0.01(0.63212056)+0.02(0.26424112)=0.0389636168.$
 
 More exactly, $0.04-0.0063212056+0.0052848224=0.0389636168$.
 

@@ -10,7 +10,7 @@ For best bid $b=99$ and ask $a=101$, midpoint $m=(a+b)/2=100$ and quoted
 spread $s=a-b=2$. The relative spread is $s/m=0.02$. If bid and ask sizes are
 $q_b=4$ and $q_a=6$, imbalance is
 
-$$I=\frac{q_b-q_a}{q_b+q_a}=\frac{4-6}{10}=-0.2.$$
+$I=\frac{q_b-q_a}{q_b+q_a}=\frac{4-6}{10}=-0.2.$
 
 For a market buy consuming $(2,3)$ units at prices $(101,102)$, notional is
 $2(101)+3(102)=508$ and quantity is $5$. Thus VWAP is

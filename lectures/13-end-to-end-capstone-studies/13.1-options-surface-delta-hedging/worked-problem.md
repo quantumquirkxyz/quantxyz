@@ -15,6 +15,7 @@ Replay checks the errors and cost independently:
 
 ```python
 import numpy as np
+
 errors = np.array([-2.0, 1.0, 4.0])
 turnover = np.array([0.10, 0.20, 0.15])
 assert np.isclose(errors.mean(), 1.0)

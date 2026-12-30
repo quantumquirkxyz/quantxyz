@@ -6,7 +6,7 @@ A label created at event time $t_{0i}$ may use prices until $t_{1i}$. If a train
 
 ## Formal setup
 
-Use half-open event intervals $$t_{0i},t_{1i})$$. For test rows $T$, define
+Use half-open event intervals $t_{0i},t_{1i})$. For test rows $T$, define
 $$
 t_0^T=\min_{j\in T}t_{0j},
 \qquad
@@ -19,20 +19,20 @@ t_{0i}<t_1^T
 t_{1i}>t_0^T.
 $$
 With embargo width $h$, also remove events with
-$$t_1^T\le t_{0i}<t_1^T+h.$$
+$t_1^T\le t_{0i}<t_1^T+h.$
 
 ## Worked table
 
-For test interval $$4,5)$$ and $h=1$:
+For test interval $4,5)$ and $h=1$:
 
-| row | event | overlap with test | embargo $$5,6)$$ | result |
+| row | event | overlap with test | embargo $5,6)$ | result |
 |---:|:---:|:---:|:---:|:---:|
-| 0 | $$0,2)$$ | no | no | train |
-| 1 | $$2,6)$$ | yes | no | purge |
-| 2 | $$4,5)$$ | test | no | test |
-| 3 | $$5,9)$$ | no | yes | embargo |
-| 4 | $$8,11)$$ | no | no | train |
-| 5 | $$10,13)$$ | no | no | train |
+| 0 | $0,2)$ | no | no | train |
+| 1 | $2,6)$ | yes | no | purge |
+| 2 | $4,5)$ | test | no | test |
+| 3 | $5,9)$ | no | yes | embargo |
+| 4 | $8,11)$ | no | no | train |
+| 5 | $10,13)$ | no | no | train |
 
 The safe training rows are $0,4,5$. A model fitted on these rows cannot use a label interval overlapping the test window under the stated convention.
 
@@ -43,8 +43,8 @@ $$
 u_i=\frac{1}{t_{1i}-t_{0i}}
 \int_{t_{0i}}^{t_{1i}}\frac{1}{c(t)}\,dt.
 $$
-For $$0,3),[1,4),[3,5)$$, event 0 has concurrency one for one unit and two for two units:
-$$u_0=\frac{1+2/2}{3}=\frac23.$$
+For $0,3),[1,4),[3,5)$, event 0 has concurrency one for one unit and two for two units:
+$u_0=\frac{1+2/2}{3}=\frac23.$
 The implementation evaluates this integral exactly between sorted event boundaries.
 
 ## Feature and preprocessing discipline
@@ -68,7 +68,7 @@ assert uniqueness_weights([0, 1, 3], [3, 4, 5])[0] == 2 / 3
 
 ## Competence check
 
-Change the test event to $$4,7)$$. Identify each row removed by overlap, each removed only by embargo, and the resulting train set. Then explain why a random shuffle can still leak overlapping labels.
+Change the test event to $4,7)$. Identify each row removed by overlap, each removed only by embargo, and the resulting train set. Then explain why a random shuffle can still leak overlapping labels.
 
 ## Beginner bridge for 9.6 Leakage-safe validation
 

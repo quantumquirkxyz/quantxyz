@@ -7,11 +7,12 @@ Compute the Brier score for forecasts $p=(0.8,0.2)$ and outcomes $y=(1,0)$.
 ## Solution
 
 The first squared error is $0.8-1=-0.2$, so its square is $0.04$. The second error is $0.2-0=0.2$, also with square $0.04$. Average the two terms:
-$$B=(0.04+0.04)/2=0.04.$$
+$B=(0.04+0.04)/2=0.04.$
 If the two forecasts occupy separate calibration bins, each bin's mean probability equals its mean outcome, so the equal-width ECE is zero. A zero ECE in this tiny sample does not establish calibration in a larger or shifted population.
 
 ~~~python
 from quantxyz.ml.regularization import brier_score
+
 assert brier_score([0.8, 0.2], [1.0, 0.0]) == 0.04
 ~~~
 ## Full numerical audit

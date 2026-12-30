@@ -20,7 +20,7 @@ assumptions, data timestamp, costs, validation method, and limitations.
 |---:|---|---|
 | 1 | [00 — Orientation](lectures/00-orientation-and-scientific-computing/) | Python, data, compounding, plots, and reproducible experiments |
 | 2 | [01 — Mathematical foundations](lectures/01-mathematical-foundations/) and [02 — Probability and statistics](lectures/02-probability-statistics/) | Algebra, calculus, linear algebra, probability, inference, and uncertainty |
-| 3 | [05.1 — Market mechanics](lectures/05-market-structure-and-microstructure/5.1-market-microstructure/) | Orders, quotes, spreads, liquidity, and how prices are formed |
+| 3 | [05.1 — Market mechanics](lectures/05-market-structure-and-microstructure/5.1-market-structure/) | Orders, quotes, spreads, liquidity, and how prices are formed |
 | 4 | [07.1 — Cash flows](lectures/07-fixed-income-rates-and-credit/7.1-time-value-cashflows/) and [06.1–06.2 — Payoffs and trees](lectures/06-derivatives-and-volatility/) | Bonds, discounting, option payoffs, and no-arbitrage intuition |
 | 5 | [03 — Stochastic calculus](lectures/03-stochastic-calculus/) and [04 — Numerical methods](lectures/04-numerical-methods-and-simulation/) | Random processes, Itô calculus, simulation, PDEs, and calibration |
 | 6 | [06.3–06.10 — Derivatives](lectures/06-derivatives-and-volatility/) and [07.2–07.6 — Rates and credit](lectures/07-fixed-income-rates-and-credit/) | Black–Scholes, Greeks, volatility surfaces, curves, and credit risk |
@@ -47,6 +47,15 @@ jupyter lab lectures/00-orientation-and-scientific-computing/
 Open the first notebook in `0.1` or `0.2`. Run one cell at a time, write down
 the units of every quantity, and compare the result with the worked problem.
 Synthetic examples teach mechanics; they are not evidence of profitability.
+
+## Build while you learn
+
+Use the [Python for quants series](docs/python-for-quants/README.md),
+[math and LaTeX guide](docs/guides/quant-math-symbols-and-latex-guide.md),
+[quant glossary](docs/guides/quant-glossary.md), and
+[CI/CD guide](docs/guides/devops-cicd-for-quants.md) alongside the lectures.
+Then complete the [guided projects hub](projects/README.md) and choose a
+challenge from the [project ideas catalog](projects/project-ideas-catalog.md).
 
 ### For contributors
 

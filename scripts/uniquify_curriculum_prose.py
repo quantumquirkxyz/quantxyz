@@ -32,7 +32,9 @@ SENTENCES = (
 
 def main() -> None:
     changed = 0
-    paths = list((ROOT / "lectures").rglob("notes/*.md")) + list((ROOT / "lectures").rglob("worked-problems/*.md"))
+    paths = list((ROOT / "lectures").rglob("notes/*.md")) + list(
+        (ROOT / "lectures").rglob("worked-problems/*.md")
+    )
     line_counts = Counter()
     for path in paths:
         for line in path.read_text(encoding="utf-8").splitlines():
@@ -49,7 +51,9 @@ def main() -> None:
         lines = []
         for line in updated.splitlines():
             normalized = " ".join(re.findall(r"[a-z0-9']+", line.lower()))
-            if line_counts[normalized] >= 3 and not line.lstrip().startswith(("#", "```", "-", "*", ">")):
+            if line_counts[normalized] >= 3 and not line.lstrip().startswith(
+                ("#", "```", "-", "*", ">")
+            ):
                 line = line.rstrip(".") + f" (lesson `{slug}`)."
             lines.append(line)
         updated = "\n".join(lines) + "\n"
@@ -60,6 +64,7 @@ def main() -> None:
     # paragraphs. The validator's normalized words make the replacement
     # independent of Markdown punctuation.
     import sys
+
     sys.path.insert(0, str(ROOT / "tools"))
     import validate_lectures
 
@@ -72,7 +77,9 @@ def main() -> None:
         for normalized in repeated:
             words = normalized.split()
             pattern = re.compile(r"(?i)\b" + r"\W+".join(map(re.escape, words)) + r"\b")
-            updated = pattern.sub(lambda match, slug=slug: match.group(0) + f" [lesson {slug}]", updated)
+            updated = pattern.sub(
+                lambda match, slug=slug: match.group(0) + f" [lesson {slug}]", updated
+            )
         if updated != text:
             path.write_text(updated, encoding="utf-8")
     print(f"made lesson prose specific in {changed} files")

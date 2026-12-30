@@ -19,6 +19,7 @@ try:
         _executed_cell_output_error,
         _math_errors,
         _unused_quantxyz_imports,
+        inline_display_math_errors,
         repository_integrity_errors,
         stale_phase_path_errors,
     )
@@ -29,6 +30,7 @@ except ImportError:  # pragma: no cover - supports ``python -m tools.validate_no
         _executed_cell_output_error,
         _math_errors,
         _unused_quantxyz_imports,
+        inline_display_math_errors,
         repository_integrity_errors,
         stale_phase_path_errors,
     )
@@ -39,7 +41,11 @@ REQUIRED_MARKERS = ("objective", "limitations", "seed", "synthetic")
 
 
 def notebook_paths() -> tuple[Path, ...]:
-    paths = set(ROOT.glob("lectures/**/*.ipynb")) | set(ROOT.glob("notebooks/**/*.ipynb"))
+    paths = (
+        set(ROOT.glob("lectures/**/*.ipynb"))
+        | set(ROOT.glob("notebooks/**/*.ipynb"))
+        | set(ROOT.glob("projects/**/*.ipynb"))
+    )
     return tuple(sorted(p for p in paths if ".ipynb_checkpoints" not in p.parts))
 
 
@@ -49,9 +55,7 @@ def source(cell: dict[str, object]) -> str:
 
 
 def _has_latex(text: str) -> bool:
-    return any(token in text for token in ("$$",)) or bool(
-        re.search(r"(?<!\$)\$(?!\$)", text)
-    )
+    return any(token in text for token in ("$$",)) or bool(re.search(r"(?<!\$)\$(?!\$)", text))
 
 
 def validate_notebook(path: Path, *, require_executed: bool = True) -> list[str]:
@@ -74,6 +78,7 @@ def validate_notebook(path: Path, *, require_executed: bool = True) -> list[str]
             errors.append(f"missing required marker: {marker}")
     markdown = "\n".join(source(cell) for cell in cells if cell.get("cell_type") == "markdown")
     errors.extend(_math_errors(markdown))
+    errors.extend(inline_display_math_errors(markdown))
     errors.extend(_boilerplate_errors(markdown))
     errors.extend(stale_phase_path_errors(path, markdown))
     if not _has_latex(markdown):

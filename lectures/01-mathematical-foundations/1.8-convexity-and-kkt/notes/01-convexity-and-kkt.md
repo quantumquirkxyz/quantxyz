@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } L=(x-2)²+λ(1-x)$$
+$\text{Central identity: } L=(x-2)²+λ(1-x)$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-notes-01-convexity-and-kkt`).
 
 ## Numerical parity

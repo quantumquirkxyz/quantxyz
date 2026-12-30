@@ -32,6 +32,7 @@ For path returns $0,0.01,0.03$, upper barrier $u=0.02$, lower barrier $l=-0.02$:
 ~~~python
 import numpy as np
 from quantxyz.ml.labeling import triple_barrier_label
+
 assert triple_barrier_label(np.array([0.0, 0.01, 0.03]), 0.02, -0.02) == 1
 ~~~
 

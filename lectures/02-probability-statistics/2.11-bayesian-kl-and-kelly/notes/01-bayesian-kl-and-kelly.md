@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } posterior∝likelihood×prior$$
+$\text{Central identity: } posterior∝likelihood×prior$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-02-probability-statistics-2.11-bayesian-kl-and-kelly-notes-01-bayesian-kl-and-kelly`).
 
 ## Numerical parity

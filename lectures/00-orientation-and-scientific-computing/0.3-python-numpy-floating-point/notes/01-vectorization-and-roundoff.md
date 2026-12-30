@@ -14,11 +14,11 @@ the same formula. The log-return identity is $r_t=\log(P_t)-\log(P_{t-1})$.
 
 Take prices $(100, 101, 100.50)$. First return:
 
-$$R_1=101/100-1=0.01.$$
+$R_1=101/100-1=0.01.$
 
 Second return:
 
-$$R_2=100.50/101-1=-0.00495049505.$$
+$R_2=100.50/101-1=-0.00495049505.$
 
 The wealth check is $100(1+R_1)(1+R_2)=100.50$, while the sum of simple
 returns is $0.00504950495$ and is not the compounded result.

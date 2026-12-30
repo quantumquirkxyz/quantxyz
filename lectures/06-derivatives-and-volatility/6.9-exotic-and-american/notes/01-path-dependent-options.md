@@ -21,7 +21,7 @@ flowchart LR
 A down-and-out call with barrier $H$ pays $(S_T-K)^+$ only if
 $\min_{0\le t\le T}S_t>H$. An American value satisfies
 
-$$V(t,S)=\max\{\text{exercise payoff},\text{continuation value}\}.$$
+$V(t,S)=\max\{\text{exercise payoff},\text{continuation value}\}.$
 
 ## Derivation
 

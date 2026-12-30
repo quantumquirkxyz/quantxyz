@@ -25,10 +25,7 @@ from quantxyz.math.calculus import central_derivative, trapezoid
 
 @pytest.mark.parametrize(
     ("reserve_in", "reserve_out", "amount_in", "fee"),
-    [
-        (100.0 + i * 17.0, 200.0 + i * 11.0, 0.1 + i * 0.7, i / 1000.0)
-        for i in range(1, 36)
-    ],
+    [(100.0 + i * 17.0, 200.0 + i * 11.0, 0.1 + i * 0.7, i / 1000.0) for i in range(1, 36)],
 )
 def test_amm_swap_preserves_or_increases_invariant(
     reserve_in: float, reserve_out: float, amount_in: float, fee: float
@@ -72,10 +69,7 @@ def test_forecast_metrics_match_direct_definitions(
 
 @pytest.mark.parametrize(
     ("notional", "commission", "spread", "slippage"),
-    [
-        (np.array([10.0 + i, 20.0 + 2.0 * i]), i, i / 2.0, i / 4.0)
-        for i in range(1, 31)
-    ],
+    [(np.array([10.0 + i, 20.0 + 2.0 * i]), i, i / 2.0, i / 4.0) for i in range(1, 31)],
 )
 def test_transaction_cost_is_linear_in_notional_and_bps(
     notional: np.ndarray, commission: float, spread: float, slippage: float

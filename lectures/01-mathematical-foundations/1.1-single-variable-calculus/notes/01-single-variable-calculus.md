@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } f'(x)=lim_{h→0}((x+h)^2-x^2)/h=2x$$
+$\text{Central identity: } f'(x)=lim_{h→0}((x+h)^2-x^2)/h=2x$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-notes-01-single-variable-calculus`).
 
 ## Numerical parity

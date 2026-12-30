@@ -23,7 +23,7 @@ portfolio is marked against the new option value.
 
 If $C_0$ is the option value and $B_0=C_0-\Delta_0S_0$, then the hedge P&L is
 
-$$\Pi_{\Delta t}=B_0e^{r\Delta t}+\Delta_0S_{\Delta t}-C_{\Delta t}.$$
+$\Pi_{\Delta t}=B_0e^{r\Delta t}+\Delta_0S_{\Delta t}-C_{\Delta t}.$
 
 Taylor expansion leaves approximately
 $-\tfrac12\Gamma[(\Delta S)^2-\sigma^2S^2\Delta t]$ after the model's theta

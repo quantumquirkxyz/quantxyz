@@ -4,7 +4,7 @@
 
 With a constant hazard rate $h$, survival to time $t$ is
 
-$$S(t)=\Pr(\tau>t)=e^{-ht}.$$
+$S(t)=\Pr(\tau>t)=e^{-ht}.$
 
 The default probability over $[0,t]$ is $1-S(t)$. A reduced-form model does
 not explain why the issuer defaults; it models the arrival intensity.

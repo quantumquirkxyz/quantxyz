@@ -7,12 +7,12 @@ With $r_f=0.02$, $\beta=1.2$, and market premium $0.05$, compute expected return
 ## Solution
 
 Expected return:
-$$\beta\pi_m=1.2(0.05)=0.06,$$
-$$\mathbb E[R]=r_f+\beta\pi_m=0.02+0.06=0.08.$$
+$\beta\pi_m=1.2(0.05)=0.06,$
+$\mathbb E[R]=r_f+\beta\pi_m=0.02+0.06=0.08.$
 For realized attribution, use the realized market excess return:
-$$R_{model}=0.02+1.2(0.04)=0.02+0.048=0.068.$$
+$R_{model}=0.02+1.2(0.04)=0.02+0.048=0.068.$
 The residual is
-$$R_{asset}-R_{model}=0.075-0.068=0.007.$$
+$R_{asset}-R_{model}=0.075-0.068=0.007.$
 
 ~~~python
 rf, beta, premium = 0.02, 1.2, 0.05

@@ -11,8 +11,10 @@ of (2) is not necessarily an increment of (+2).
 
 For a buy consuming ask levels ordered from the best ask, take
 
-$$x_i=\min\left(q_i,Q-\sum_{j<i}x_j\right),\qquad
-VWAP=\frac{\sum_i p_ix_i}{\sum_i x_i}.$$
+$$
+x_i=\min\left(q_i,Q-\sum_{j<i}x_j\right),\qquad
+VWAP=\frac{\sum_i p_ix_i}{\sum_i x_i}.
+$$
 
 For (Q=5) and asks ((101,2),(102,4)), (x_1=2), (x_2=3). Notional is
 (2(101)+3(102)=508), so (VWAP=508/5=101.6). Only (5) units are

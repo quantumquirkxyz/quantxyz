@@ -17,11 +17,20 @@ def main() -> None:
         if path.name not in TARGETS:
             continue
         document = json.loads(path.read_text(encoding="utf-8"))
-        markdown = [cell for cell in document.get("cells", []) if cell.get("cell_type") == "markdown"]
+        markdown = [
+            cell for cell in document.get("cells", []) if cell.get("cell_type") == "markdown"
+        ]
         text = "\n".join("".join(cell.get("source", [])) for cell in markdown)
         if "$" not in text:
-            markdown[0]["source"] = ["".join(markdown[0].get("source", [])), "\n\n", TARGETS[path.name], "\n"]
-            path.write_text(json.dumps(document, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+            markdown[0]["source"] = [
+                "".join(markdown[0].get("source", [])),
+                "\n\n",
+                TARGETS[path.name],
+                "\n",
+            ]
+            path.write_text(
+                json.dumps(document, indent=1, ensure_ascii=False) + "\n", encoding="utf-8"
+            )
             changed += 1
     print(f"updated {changed} notebook math contracts")
 

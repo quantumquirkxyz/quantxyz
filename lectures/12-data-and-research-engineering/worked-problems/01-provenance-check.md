@@ -11,8 +11,10 @@ hash it with SHA-256, and record the resulting digest. Repeat the operation
 without changing any byte. The two digests must be identical. Append one byte
 to the data identifier and repeat; the digest must differ. The invariant is
 
-$$h(\text{same bytes})=\text{same digest},\qquad
-h(\text{changed bytes})\ne\text{previous digest}.$$
+$$
+h(\text{same bytes})=\text{same digest},\qquad
+h(\text{changed bytes})\ne\text{previous digest}.
+$$
 
 This proves byte-level provenance, not scientific correctness.
 ## Full numerical audit

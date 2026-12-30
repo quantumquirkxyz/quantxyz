@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } Σw=(.028,.042)$$
+$\text{Central identity: } Σw=(.028,.042)$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
 ## Numerical parity

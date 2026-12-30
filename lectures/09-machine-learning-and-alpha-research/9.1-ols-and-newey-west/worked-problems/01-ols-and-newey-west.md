@@ -7,11 +7,11 @@ Estimate the intercept and slope for $x=(1,2,3)$, $y=(2,4,5)$, then compute fitt
 ## Solution
 
 The design matrix and target vector are
-$$X=\begin{bmatrix}1&1\1&2\1&3\end{bmatrix},\quad y=\begin{bmatrix}2\4\5\end{bmatrix}.$$
+$X=\begin{bmatrix}1&1\1&2\1&3\end{bmatrix},\quad y=\begin{bmatrix}2\4\5\end{bmatrix}.$
 Calculate
-$$X^\top X=\begin{bmatrix}3&6\6&14\end{bmatrix},\quad X^\top y=\begin{bmatrix}11\25\end{bmatrix}.$$
+$X^\top X=\begin{bmatrix}3&6\6&14\end{bmatrix},\quad X^\top y=\begin{bmatrix}11\25\end{bmatrix}.$
 The determinant is $6$, so
-$$(X^\top X)^{-1}=\frac16\begin{bmatrix}14&-6\-6&3\end{bmatrix}.$$
+$(X^\top X)^{-1}=\frac16\begin{bmatrix}14&-6\-6&3\end{bmatrix}.$
 Multiplication gives
 $$
 \hat\beta_0=\frac{154-150}{6}=\frac23,
@@ -20,12 +20,13 @@ $$
 $$
 Thus predictions are $13/6,,10/3,,31/6$, and residuals are
 $-1/6,2/3,-1/6$. The residual sum of squares is
-$$1/36+4/9+1/36=\frac12.$$
+$1/36+4/9+1/36=\frac12.$
 
 ~~~python
 import numpy as np
-X = np.array([[1., 1.], [1., 2.], [1., 3.]])
-y = np.array([2., 4., 5.])
+
+X = np.array([[1.0, 1.0], [1.0, 2.0], [1.0, 3.0]])
+y = np.array([2.0, 4.0, 5.0])
 np.testing.assert_allclose(np.linalg.solve(X.T @ X, X.T @ y), [2 / 3, 3 / 2])
 ~~~
 

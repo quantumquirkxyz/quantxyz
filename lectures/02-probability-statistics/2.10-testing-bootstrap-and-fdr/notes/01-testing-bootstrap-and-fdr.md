@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } t=x̄/(s/sqrt(n))$$
+$\text{Central identity: } t=x̄/(s/sqrt(n))$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-notes-01-testing-bootstrap-and-fdr`).
 
 ## Numerical parity

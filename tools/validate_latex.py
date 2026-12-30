@@ -70,12 +70,21 @@ def _unescaped_percent_errors(source: str) -> list[str]:
 
 
 INVALID_PATTERNS = (
-    (re.compile(
-        r"(?i)"
-        + "Wave 5 " + "deepening: an auditable derivation"
-        + r"|The quantity quantity represents|quantity = \\(7\\.0 - 2\\.0\\)"
-    ), "generated historical boilerplate is forbidden"),
-    (re.compile(r"opSigma|(?<![A-Za-z])imes(?=[^A-Za-z]|$)|(?<![A-Za-z])heta(?=[^A-Za-z]|$)|(?<![A-Za-z])au(?=[^A-Za-z]|$)"), "mangled LaTeX escape sequence"),
+    (
+        re.compile(
+            r"(?i)"
+            + "Wave 5 "
+            + "deepening: an auditable derivation"
+            + r"|The quantity quantity represents|quantity = \\(7\\.0 - 2\\.0\\)"
+        ),
+        "generated historical boilerplate is forbidden",
+    ),
+    (
+        re.compile(
+            r"opSigma|(?<![A-Za-z])imes(?=[^A-Za-z]|$)|(?<![A-Za-z])heta(?=[^A-Za-z]|$)|(?<![A-Za-z])au(?=[^A-Za-z]|$)"
+        ),
+        "mangled LaTeX escape sequence",
+    ),
     (re.compile(r"\\over\b"), r"use \\frac{...}{...} instead of \\over"),
     (re.compile(r"\\sqrt\s+(?!\{)"), r"use \\sqrt{...} with braces"),
     (

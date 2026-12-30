@@ -18,7 +18,7 @@ flowchart TD
 
 With log-moneyness $k=\ln(K/F)$, raw SVI is
 
-$$w(k)=a+b[\rho(k-m)+\sqrt{(k-m)^2+\sigma^2}].$$
+$w(k)=a+b[\rho(k-m)+\sqrt{(k-m)^2+\sigma^2}].$
 
 Here $w$ is total variance. A useful fit must also be tested for non-negative
 variance, calendar monotonicity, and call-price convexity on the finite grid.
@@ -27,7 +27,7 @@ variance, calendar monotonicity, and call-price convexity on the finite grid.
 
 For observations $(k_i,w_i)$, least squares minimises
 
-$$\min_{a,b,\rho,m,\sigma}\sum_i[w(k_i)-w_i]^2,$$
+$\min_{a,b,\rho,m,\sigma}\sum_i[w(k_i)-w_i]^2,$
 
 subject to $b\ge0$, $-1<\rho<1$, and $\sigma>0$. These constraints make the
 parameterisation well-defined but do not by themselves guarantee global

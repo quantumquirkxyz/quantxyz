@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } E[X]=Σ_i i p_X(i)$$
+$\text{Central identity: } E[X]=Σ_i i p_X(i)$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-02-probability-statistics-2.4-joint-laws-and-covariance-notes-01-joint-laws-and-covariance`).
 
 ## Numerical parity

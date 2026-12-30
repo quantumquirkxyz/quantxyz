@@ -7,16 +7,17 @@ Compute the in-sample MSE of the constant forecast for $y=(1,2,4)$.
 ## Solution
 
 The mean is
-$$\bar y=(1+2+4)/3=7/3.$$
+$\bar y=(1+2+4)/3=7/3.$
 The errors are
-$$1-7/3=-4/3,\quad 2-7/3=-1/3,\quad 4-7/3=5/3.$$
+$1-7/3=-4/3,\quad 2-7/3=-1/3,\quad 4-7/3=5/3.$
 Their squares are $16/9,1/9,25/9$. The squared-error sum is
-$$16/9+1/9+25/9=42/9=14/3.$$
+$16/9+1/9+25/9=42/9=14/3.$
 Divide by three observations:
-$$MSE=(14/3)/3=14/9\approx1.5555556.$$
+$MSE=(14/3)/3=14/9\approx1.5555556.$
 
 ~~~python
 import numpy as np
+
 y = np.array([1.0, 2.0, 4.0])
 assert np.mean((y - y.mean()) ** 2) == 14 / 9
 ~~~

@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } x̄=7/3$$
+$\text{Central identity: } x̄=7/3$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
 
 ## Numerical parity

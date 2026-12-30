@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } log a_n=n log(1+1/n)$$
+$\text{Central identity: } log a_n=n log(1+1/n)$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-notes-01-real-analysis-essentials`).
 
 ## Numerical parity

@@ -10,7 +10,7 @@ seed, and plotting code must be recoverable.
 
 For observations $x_1,\ldots,x_n$, the arithmetic mean is
 
-$$\bar{x}=\frac{1}{n}\sum_{i=1}^{n}x_i.$$
+$\bar{x}=\frac{1}{n}\sum_{i=1}^{n}x_i.$
 
 For $x=(2,4,6)$, the numerator is $2+4+6=12$, the count is $n=3$, and
 $\bar{x}=12/3=4$.

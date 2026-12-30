@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } ∂ₓg=2xy+y cos(xy)$$
+$\text{Central identity: } ∂ₓg=2xy+y cos(xy)$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-01-mathematical-foundations-1.7-multivariable-and-matrix-calculus-notes-01-multivariable-and-matrix-calculus`).
 
 ## Numerical parity

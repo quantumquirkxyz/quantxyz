@@ -18,13 +18,13 @@ flowchart TD
 Under $\mathbb Q$, $dS_t=(r-q)S_tdt+\sigma S_tdW_t^{\mathbb Q}$. For an integrable
 European payoff $H(S_T)$,
 
-$$V_0=e^{-rT}\mathbb E^{\mathbb Q}[H(S_T)].$$
+$V_0=e^{-rT}\mathbb E^{\mathbb Q}[H(S_T)].$
 
 ## Derivation
 
 Integrating the SDE gives
 
-$$S_T=S_0\exp((r-q-\tfrac12\sigma^2)T+\sigma\sqrt{T}Z),\quad Z\sim N(0,1).$$
+$S_T=S_0\exp((r-q-\tfrac12\sigma^2)T+\sigma\sqrt{T}Z),\quad Z\sim N(0,1).$
 
 Substituting this random variable into $H$ and integrating against the normal
 density produces the price. The BSM formula is the closed-form evaluation for

@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } F_Y(y)=P(X≤sqrt(y))=sqrt(y)$$
+$\text{Central identity: } F_Y(y)=P(X≤sqrt(y))=sqrt(y)$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-02-probability-statistics-2.2-random-variables-notes-01-random-variables`).
 
 ## Numerical parity

@@ -8,14 +8,14 @@ factor, then uses it to solve the next.
 
 For annual coupon $c$ and par price $1$ at maturity $n$,
 
-$$1=\sum_{j=1}^{n-1}\frac{c}{(1+z_j)^j}+\frac{1+c}{(1+z_n)^n}.$$
+$1=\sum_{j=1}^{n-1}\frac{c}{(1+z_j)^j}+\frac{1+c}{(1+z_n)^n}.$
 
 ## Complete numbers
 
 Let $c=0.05$ and par rates be $(0.05,0.055)$. At one year,
 $1=(1.05)/(1+z_1)$, hence $z_1=0.05$. At two years,
 
-$$1=\frac{0.05}{1.05}+\frac{1.05}{(1+z_2)^2}.$$
+$1=\frac{0.05}{1.05}+\frac{1.05}{(1+z_2)^2}.$
 
 The first term is $0.04761905$; the remaining discount factor is
 $0.95238095/1.05=0.90607710$; therefore

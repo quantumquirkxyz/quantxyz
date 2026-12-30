@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } f(x)=exp(-(x-μ)²/(2σ²))/(σsqrt(2π))$$
+$\text{Central identity: } f(x)=exp(-(x-μ)²/(2σ²))/(σsqrt(2π))$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
 
 ## Numerical parity

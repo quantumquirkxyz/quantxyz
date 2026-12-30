@@ -35,7 +35,7 @@ If the limit or integral fails under the assumptions, the conclusion must be wea
 
 ## Delimited mathematical form
 
-$$\text{Central identity: } XᵀX=diag(4,1)$$
+$\text{Central identity: } XᵀX=diag(4,1)$
 The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-notes-01-eigenvalues-svd-and-pca`).
 
 ## Numerical parity
