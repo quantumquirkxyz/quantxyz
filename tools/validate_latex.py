@@ -141,8 +141,11 @@ def _unspaced_math_differential_errors(source: str) -> list[str]:
         block = match.group(1) if match.group(1) is not None else match.group(2)
         if block is None:
             continue
-        if re.search(r"(?<!\\),d[txsu]\b", block):
-            errors.append(r"unspaced differential; use \,dt, \,dx, \,ds, or \,du")
+        if re.search(r"(?<!\\),d[txsuyzw]\b", block):
+            line = source.count("\n", 0, match.start()) + 1
+            errors.append(
+                f"unspaced differential at line {line}; use \,d<variable>"
+            )
     return errors
 
 
