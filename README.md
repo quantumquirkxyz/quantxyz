@@ -56,6 +56,7 @@ Use the [Python for quants series](docs/python-for-quants/README.md),
 [CI/CD guide](docs/guides/devops-cicd-for-quants.md) alongside the lectures.
 Then complete the [guided projects hub](projects/README.md) and choose a
 challenge from the [project ideas catalog](projects/project-ideas-catalog.md).
+For the graduate extension, use the [advanced quant physics and MFE bridge](docs/guides/advanced-quant-physics-and-mfe.md).
 
 ### For contributors
 
