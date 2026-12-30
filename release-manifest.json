@@ -1,5 +1,5 @@
 {
-  "file_count": 860,
+  "file_count": 914,
   "files": [
     {
       "path": ".github/workflows/quality.yml",
@@ -170,6 +170,61 @@
       "path": "assets/figures/svd-ellipse.svg",
       "sha256": "1282624227b852a84a348a589cb49d70e724f224c25230392015cbd1672447d7",
       "size_bytes": 44103
+    },
+    {
+      "path": "assets/figures/wave9-brownian-bridge.svg",
+      "sha256": "8a8028be49c2ff4014e0b537788bab7ab14dfe928ad15efd56bdeb5dfe57129d",
+      "size_bytes": 542
+    },
+    {
+      "path": "assets/figures/wave9-credit-copula.svg",
+      "sha256": "21c11bb6f054101b207f45a7595b5728ee740419e312f26926a947f2db7a09ff",
+      "size_bytes": 540
+    },
+    {
+      "path": "assets/figures/wave9-fourier.svg",
+      "sha256": "236b0dde40c3c9c513b7cd9984bd771fe0909ae2b9696838eda89606cfc707f3",
+      "size_bytes": 534
+    },
+    {
+      "path": "assets/figures/wave9-fx.svg",
+      "sha256": "dbaa20a1553ff81025f655402cfa4a89308c5c017ad893d378ccaff11996ecfc",
+      "size_bytes": 529
+    },
+    {
+      "path": "assets/figures/wave9-hawkes.svg",
+      "sha256": "03c922154fb1a652fd17f71381da89492120c56fd73ff40aa0c057fd15eb1dc1",
+      "size_bytes": 533
+    },
+    {
+      "path": "assets/figures/wave9-jumps.svg",
+      "sha256": "6f7c9fa1eacf2e5f1fb97e62837810fe7c34c888b143302412f0d6fe81bc08a0",
+      "size_bytes": 532
+    },
+    {
+      "path": "assets/figures/wave9-kalman.svg",
+      "sha256": "cafd221f198769a9ad8876a2b3f97b9789ff3d1ed75745666907ed48b084e0de",
+      "size_bytes": 533
+    },
+    {
+      "path": "assets/figures/wave9-merton-control.svg",
+      "sha256": "91342c0bc273bcfa625866a39c8978c1688a55a872e15679fe39c0ed42eeb794",
+      "size_bytes": 541
+    },
+    {
+      "path": "assets/figures/wave9-pathwise-lrm.svg",
+      "sha256": "7813d6f6d920fff194f0ae273b5b93115b187bdf811b19b2dd850f6d31a3986b",
+      "size_bytes": 539
+    },
+    {
+      "path": "assets/figures/wave9-transforms.svg",
+      "sha256": "42d8271b2aa51b56ef22dc167dd43cc7b1f26cc141980b4965ea28df423a3cb3",
+      "size_bytes": 537
+    },
+    {
+      "path": "assets/figures/wave9-xva.svg",
+      "sha256": "1b0fd2279e66fa43f030911886e08f03fcb41c688f791af2780d6928eb092022",
+      "size_bytes": 530
     },
     {
       "path": "assets/figures/yield-curve-shifts.png",
@@ -418,8 +473,8 @@
     },
     {
       "path": "docs/guides/quant-glossary.md",
-      "sha256": "eb27be0e9bec69c83da44938cffe4a775b2e2154615e8663e276988c8b9b3418",
-      "size_bytes": 10667
+      "sha256": "ec5c99868a1745bcc85f4ecb1ee74f1dbff9f109a86be160ccdffebac1463c38",
+      "size_bytes": 11263
     },
     {
       "path": "docs/guides/quant-math-symbols-and-latex-guide.md",
@@ -500,6 +555,86 @@
       "path": "docs/roadmap-implementation-assessment.md",
       "sha256": "68f460db141f24f47087ec562167c023f4213741962701a28ca8b951bb9433f3",
       "size_bytes": 6368
+    },
+    {
+      "path": "docs/tech-stack/01-polars-duckdb-arrow-parquet.md",
+      "sha256": "08fd12bccd05ee148a68c2424ab7ea787d7846b954ab084e120ba41c4dd7b662",
+      "size_bytes": 1359
+    },
+    {
+      "path": "docs/tech-stack/02-high-performance-compute-numba-rust-cpp-jax.md",
+      "sha256": "f6c19fc9bc179da17ed963d70e74d2957e1d2c24ca5aca8c9dd7c3492419e415",
+      "size_bytes": 1500
+    },
+    {
+      "path": "docs/tech-stack/03-time-series-storage-and-tick-data.md",
+      "sha256": "dc138186364c5859b5ccf1d6d66f83e0cacbb9ddae799c6b020815bad1eddb18",
+      "size_bytes": 1287
+    },
+    {
+      "path": "docs/tech-stack/04-reproducible-environments-uv-conda-docker.md",
+      "sha256": "d4d36375d62818d7701771e704529fe4a38b749725893be1c6cb297c2adf6cba",
+      "size_bytes": 1090
+    },
+    {
+      "path": "docs/tech-stack/README.md",
+      "sha256": "e731f1793f6b07af63a864b124711b534b836ce2ba7cc3dff7f649056b274939",
+      "size_bytes": 1087
+    },
+    {
+      "path": "docs/wave9/brownian-bridge.md",
+      "sha256": "c44b2958c1643cfd88c5715d5d8abd1d15dca3f5f649e2e4dc391fec724c372d",
+      "size_bytes": 793
+    },
+    {
+      "path": "docs/wave9/credit-copula.md",
+      "sha256": "6db3613043fc40d315499edd35b8bbcda0fc0b680a09f58c9abb0b7744202503",
+      "size_bytes": 762
+    },
+    {
+      "path": "docs/wave9/fourier.md",
+      "sha256": "cebbef0aded1b8136243fd94dd0e6af790f1b8c800fddeb5b02d97637548fe13",
+      "size_bytes": 776
+    },
+    {
+      "path": "docs/wave9/fx.md",
+      "sha256": "611d8fff6a7370ed19cc5761ccf83efbf5ebbb26c90bffbea7f415241474b32d",
+      "size_bytes": 760
+    },
+    {
+      "path": "docs/wave9/hawkes.md",
+      "sha256": "67db4d7df93f7b872148bb9111cdfb51555a6f1a181047e4c1cefc9e51b491ba",
+      "size_bytes": 781
+    },
+    {
+      "path": "docs/wave9/jumps.md",
+      "sha256": "b15d0c973010f3c45f2d417908545e89bc894761b8dbcb357b0da3524708fb1d",
+      "size_bytes": 770
+    },
+    {
+      "path": "docs/wave9/kalman.md",
+      "sha256": "e54a0014312fac381a1a9e9a805eb822a61d3195dccb88d967aa29d129154d8d",
+      "size_bytes": 738
+    },
+    {
+      "path": "docs/wave9/merton-control.md",
+      "sha256": "bf67a545d9c67f17fffba2e0b0d7472284483a10ae0edde5737d3ad3cc40a05b",
+      "size_bytes": 754
+    },
+    {
+      "path": "docs/wave9/pathwise-lrm.md",
+      "sha256": "9788936ef3469bc06a5301518207ad5fca25bb1f8a18bcc1a4877706eadfb8fe",
+      "size_bytes": 778
+    },
+    {
+      "path": "docs/wave9/transforms.md",
+      "sha256": "295a14e5463ad1107c49ff5e2c3d3725e17e4946b07cde40a4e4202b224159bd",
+      "size_bytes": 772
+    },
+    {
+      "path": "docs/wave9/xva.md",
+      "sha256": "158a6105b21d8853695070f1b24f170d7e930d87b8b185880bbaa5d24e96c341",
+      "size_bytes": 760
     },
     {
       "path": "governance/README.md",
@@ -2228,8 +2363,8 @@
     },
     {
       "path": "lectures/09-machine-learning-and-alpha-research/README.md",
-      "sha256": "022818df07135030aebe9f9d3c29ede3364216933dc93e972a752b27212fcce6",
-      "size_bytes": 2306
+      "sha256": "21b09337b961b1df4c83640a4a8f0d198ecc951307c6791fda32cb228e30b229",
+      "size_bytes": 2449
     },
     {
       "path": "lectures/09-machine-learning-and-alpha-research/assets/README.md",
@@ -2818,13 +2953,68 @@
     },
     {
       "path": "lectures/learning-graph.yaml",
-      "sha256": "d3398325a943b98f6e24e5ca1e46297bfe2892baebc429801638adbe308bc359",
-      "size_bytes": 7585
+      "sha256": "e8460bae5014edb5a9db300cb23e3407115662fe24e758a33e803237272dd0f3",
+      "size_bytes": 7751
     },
     {
       "path": "notebooks/README.md",
       "sha256": "018d72e883828002c450bfebcf9a6911346c95c22493dabe1702547faf0fd71f",
       "size_bytes": 2233
+    },
+    {
+      "path": "notebooks/wave9/brownian-bridge.ipynb",
+      "sha256": "c4fbcdfd402a53706b473c5e34175a0ae0e45ace664021f296859bbc5e5155bd",
+      "size_bytes": 1168
+    },
+    {
+      "path": "notebooks/wave9/credit-copula.ipynb",
+      "sha256": "4c7e3d58a542a014096687f45d788aee57f1e6762899342a5ea6b0085131d8f9",
+      "size_bytes": 1083
+    },
+    {
+      "path": "notebooks/wave9/fourier.ipynb",
+      "sha256": "9c84c245c2d62efbd59285b70b7910a7bbb2a2028d480644cd32f30ef482b935",
+      "size_bytes": 1101
+    },
+    {
+      "path": "notebooks/wave9/fx.ipynb",
+      "sha256": "aa17453cbcf81d75268a6e983626f99130d75bbb46345265012e88fe98f2cf49",
+      "size_bytes": 1083
+    },
+    {
+      "path": "notebooks/wave9/hawkes.ipynb",
+      "sha256": "8f3c4663faadd797d9fec3a38e7531db842730ccc459c6f4c8f5ac05d8584c2e",
+      "size_bytes": 1101
+    },
+    {
+      "path": "notebooks/wave9/jumps.ipynb",
+      "sha256": "47b09e3377e7c48d4f9b772433a2ee817dfe464fd01c41ce3654fd57bdd4fced",
+      "size_bytes": 1117
+    },
+    {
+      "path": "notebooks/wave9/kalman.ipynb",
+      "sha256": "f3b342f689771d3f9b5c10b5c3b4a11d62cbfc433c6f64bdc33a7aa8e8bdcb33",
+      "size_bytes": 1082
+    },
+    {
+      "path": "notebooks/wave9/merton-control.ipynb",
+      "sha256": "eb86b506666885f69dbaf934272dfb1b7cf8af11d5f8a6733c7a95736e53839c",
+      "size_bytes": 1119
+    },
+    {
+      "path": "notebooks/wave9/pathwise-lrm.ipynb",
+      "sha256": "c599eacb305e904fc4265d5d9adfd4ec3c38526eda24a1223de81b8d0bd50c4d",
+      "size_bytes": 1102
+    },
+    {
+      "path": "notebooks/wave9/transforms.ipynb",
+      "sha256": "ae98bf3444bd17c9b668f4d6e28d7ff38492f1bbbdbdf82cbd2e2386e092da99",
+      "size_bytes": 1103
+    },
+    {
+      "path": "notebooks/wave9/xva.ipynb",
+      "sha256": "aa5bf9247ad91e71cd5e3a87911f0d00a94a21c46bb880925a045b63f7f42b71",
+      "size_bytes": 1081
     },
     {
       "path": "papers/README.md",
@@ -2967,14 +3157,69 @@
       "size_bytes": 6479
     },
     {
+      "path": "papers/latex/12-data-and-research-engineering/brownian-bridge-wave9.tex",
+      "sha256": "83c3e2d4f9ee403af89e9c657531621bbca75dc5a785420b999ff80fcd754a11",
+      "size_bytes": 4707
+    },
+    {
+      "path": "papers/latex/12-data-and-research-engineering/credit-copula-wave9.tex",
+      "sha256": "3551946318ba025d73dd933f7ee8747ba34b7d233c81483a8e210110cfbad299",
+      "size_bytes": 4676
+    },
+    {
       "path": "papers/latex/12-data-and-research-engineering/decimal-subtracks.tex",
       "sha256": "9435b3a718ed4e5218e2d131161df13c9dce06766a9f359b667b9a61c9fdabdd",
       "size_bytes": 6988
     },
     {
+      "path": "papers/latex/12-data-and-research-engineering/fourier-wave9.tex",
+      "sha256": "80ca302c797d4dd997d31e57a777e16f0854446d60e2a4ab8b77175203c0de8a",
+      "size_bytes": 4691
+    },
+    {
+      "path": "papers/latex/12-data-and-research-engineering/fx-wave9.tex",
+      "sha256": "ea6bd19349f4b19ea226723596135dab5adf0eaf9c9d61a9d736d6fcbd5bf041",
+      "size_bytes": 4675
+    },
+    {
+      "path": "papers/latex/12-data-and-research-engineering/hawkes-wave9.tex",
+      "sha256": "a36b816d9cf7f48d9559fe865fa3db7e88dda1143039e6bad1559184fa3761a1",
+      "size_bytes": 4695
+    },
+    {
+      "path": "papers/latex/12-data-and-research-engineering/jumps-wave9.tex",
+      "sha256": "ca67e3e302c161dfebdb86087ddf506cfffa824b7208199bbbccf39f8c542530",
+      "size_bytes": 4684
+    },
+    {
+      "path": "papers/latex/12-data-and-research-engineering/kalman-wave9.tex",
+      "sha256": "684e3a19e2ba9336b8b5b6b0e409ba00c77525c8d43c5dd8d2a63874a82366b0",
+      "size_bytes": 4652
+    },
+    {
+      "path": "papers/latex/12-data-and-research-engineering/merton-control-wave9.tex",
+      "sha256": "1c32db9cee178ca4fd56140a6b1d008abb0c9669f27082aeb7704cd60a1aafb8",
+      "size_bytes": 4668
+    },
+    {
+      "path": "papers/latex/12-data-and-research-engineering/pathwise-lrm-wave9.tex",
+      "sha256": "9e7bcf33949f236918f4f392ea5713fb29caa273280a46100b1c4e2826e45333",
+      "size_bytes": 4692
+    },
+    {
       "path": "papers/latex/12-data-and-research-engineering/research-engineering-and-reproducibility.tex",
       "sha256": "394bebf909b5bd5a56c5bf64e5c6c2fb1640b18e4e0c1cfc81a712c4b8971fec",
       "size_bytes": 7008
+    },
+    {
+      "path": "papers/latex/12-data-and-research-engineering/transforms-wave9.tex",
+      "sha256": "f02cc1ec5fe15e1d27d21916647d625bc7d923fc99e5c7b9bbefa2067291f6b9",
+      "size_bytes": 4686
+    },
+    {
+      "path": "papers/latex/12-data-and-research-engineering/xva-wave9.tex",
+      "sha256": "66948c6fd0bd289d7a0fcdd7530aa443ff0963ca88861574a4935fefffeaa175",
+      "size_bytes": 4674
     },
     {
       "path": "papers/latex/13-end-to-end-capstone-studies/capstone-protocol.tex",
@@ -2988,8 +3233,8 @@
     },
     {
       "path": "papers/latex/README.md",
-      "sha256": "da0ace9b70e328702e9a4326715b892b725b078be3b405f4b98372a0d0ba6ff3",
-      "size_bytes": 2773
+      "sha256": "8de8a55ef5ce1e9d14e68fe598c96f4e8f51a62ce64b2351acd07f5eba9fd337",
+      "size_bytes": 2980
     },
     {
       "path": "papers/templates/paper-outline.md",
@@ -3717,6 +3962,16 @@
       "size_bytes": 2270
     },
     {
+      "path": "src/quantxyz/hedging/__init__.py",
+      "sha256": "4ab116e9f524ee99e5cd21618b47fff25417ac209f22d7fcb5623d7c0ac69cf0",
+      "size_bytes": 208
+    },
+    {
+      "path": "src/quantxyz/hedging/risk_hedging.py",
+      "sha256": "38c51701f49c293922a32be02fcd0c7a975466248f1ae0249f359460fab677bc",
+      "size_bytes": 2253
+    },
+    {
       "path": "src/quantxyz/instruments/__init__.py",
       "sha256": "8d574364ff40328e58678e0b6dd5ca048008b2293580376851473504f9be589a",
       "size_bytes": 171
@@ -3813,13 +4068,18 @@
     },
     {
       "path": "src/quantxyz/ml/__init__.py",
-      "sha256": "a7d97b2dab13ce59813d375507f3c1c80b04a3c52fe2d865e5a4cb4af071063b",
-      "size_bytes": 419
+      "sha256": "c9afa9276fba1f8aae7b764359cc58ae8f2ee37330d90cca3f4fca1fcb71d729",
+      "size_bytes": 581
     },
     {
       "path": "src/quantxyz/ml/calibration.py",
       "sha256": "64ea8d9b24d5671729c35f0708036a43cf5e0d5640f84c5ef614f0ba7be354ef",
       "size_bytes": 1391
+    },
+    {
+      "path": "src/quantxyz/ml/conformal.py",
+      "sha256": "98e367fcf4deb7f7750b57ce215824d25fc1304965f4ca34972821bb229fa465",
+      "size_bytes": 2100
     },
     {
       "path": "src/quantxyz/ml/labeling.py",
@@ -4023,13 +4283,18 @@
     },
     {
       "path": "src/quantxyz/stochastic/__init__.py",
-      "sha256": "5a3e5fe293bc6ba547ca75994750bdbd85c6e7de15e3abb557efaa02b1192085",
-      "size_bytes": 520
+      "sha256": "8ddf16ecf02ade2adb365a15c70b677542f450f746ba43990f90c6479643059b",
+      "size_bytes": 685
     },
     {
       "path": "src/quantxyz/stochastic/discretization.py",
       "sha256": "5baad19d9cc3c3bc1b4511b1eeb08bd924fec99341599c55d876cac8a9a7fa3c",
       "size_bytes": 1719
+    },
+    {
+      "path": "src/quantxyz/stochastic/fractional.py",
+      "sha256": "87801067dd9b85d5a98db1b7f728811f708ea71cce4c63fcd0ce103dcb4abede",
+      "size_bytes": 2466
     },
     {
       "path": "src/quantxyz/stochastic/hawkes.py",
@@ -4223,8 +4488,8 @@
     },
     {
       "path": "tests/test_validation_tools.py",
-      "sha256": "6c127ffbf04495a75ac3a21102687a60cd581d9d28c264bdb11aef39d928fe33",
-      "size_bytes": 3230
+      "sha256": "3afabc94c116c826e20cac12fe7f36612796297a2cc217c3b07dbaed2f968dc6",
+      "size_bytes": 3546
     },
     {
       "path": "tests/test_wave4_scoped.py",
@@ -4252,6 +4517,11 @@
       "size_bytes": 6466
     },
     {
+      "path": "tests/test_wave9_frontier_primitives.py",
+      "sha256": "f03b1074f8945c7426e519a626241298e6a9b4cddffec9842fa6220b71310d70",
+      "size_bytes": 1479
+    },
+    {
       "path": "tools/check_markdown_links.py",
       "sha256": "3f4c02688d2e87529abf6b59b5d52430b58a9b3f1495bbcb54135f35482cf7ad",
       "size_bytes": 1203
@@ -4273,8 +4543,8 @@
     },
     {
       "path": "tools/validate_latex.py",
-      "sha256": "9bd4fc524801767e107e100b658be19d462b67814f3891bbcd787e4bc11e7284",
-      "size_bytes": 9055
+      "sha256": "639c5946adfc00ccf2b00c57d68529653266b061549051782a48869bc0635ea1",
+      "size_bytes": 9784
     },
     {
       "path": "tools/validate_lectures.py",
@@ -4303,5 +4573,5 @@
     }
   ],
   "schema": "quantxyz.release-manifest.v1",
-  "source_revision": "9e1ef64b776c80e0b1bec6b76d7b62d1f003f477"
+  "source_revision": "f14c8ba7540f623e4d3ac23de02c5f80214a9ebe"
 }
