@@ -8,14 +8,14 @@ from .processes import brownian_motion, geometric_brownian_motion
 
 __all__ = [
     "brownian_motion",
+    "constant_density",
     "estimate_hurst",
     "fbm_covariance",
-    "constant_density",
     "geometric_brownian_motion",
     "market_price_of_risk",
     "ou_sample",
     "ou_transition",
+    "simulate_fractional_brownian",
     "simulate_gbm_euler",
     "simulate_gbm_milstein",
-    "simulate_fractional_brownian",
 ]
