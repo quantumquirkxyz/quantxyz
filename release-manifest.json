@@ -638,7 +638,7 @@
     },
     {
       "path": "docs/wave9/transforms.md",
-      "sha256": "295a14e5463ad1107c49ff5e2c3d3725e17e4946b07cde40a4e4202b224159bd",
+      "sha256": "812636f8a79d23bb939d1b2a1fda1f3ff9407e355e98e2df5388d35eef54dd6a",
       "size_bytes": 772
     },
     {
@@ -3978,8 +3978,8 @@
     },
     {
       "path": "src/quantxyz/hedging/risk_hedging.py",
-      "sha256": "38c51701f49c293922a32be02fcd0c7a975466248f1ae0249f359460fab677bc",
-      "size_bytes": 2253
+      "sha256": "cd916489993ab53ff4395515ebca0c1855dcc1553ed95935199a4334db7160a4",
+      "size_bytes": 2259
     },
     {
       "path": "src/quantxyz/instruments/__init__.py",
@@ -4078,7 +4078,7 @@
     },
     {
       "path": "src/quantxyz/ml/__init__.py",
-      "sha256": "c9afa9276fba1f8aae7b764359cc58ae8f2ee37330d90cca3f4fca1fcb71d729",
+      "sha256": "295345c645c9e5a9d308d94f52d94cfdfafb5a48ab5421a78183cd20f563b06a",
       "size_bytes": 581
     },
     {
@@ -4293,7 +4293,7 @@
     },
     {
       "path": "src/quantxyz/stochastic/__init__.py",
-      "sha256": "8ddf16ecf02ade2adb365a15c70b677542f450f746ba43990f90c6479643059b",
+      "sha256": "a9ae8fe6e385b0820bad594d87b5ee197f57c2a7d324e839e9a0f6e0d4e91d53",
       "size_bytes": 685
     },
     {
@@ -4498,7 +4498,7 @@
     },
     {
       "path": "tests/test_validation_tools.py",
-      "sha256": "f45463399fb5cbfc4313b5110f24ee2ee756e8378670fd9e8b2a85ff5247a28c",
+      "sha256": "d1475719167c76d51ab0d1d724d2ec5160c47c88a5d54de27adc1eb88e0df4f9",
       "size_bytes": 3860
     },
     {
@@ -4553,8 +4553,8 @@
     },
     {
       "path": "tools/validate_latex.py",
-      "sha256": "ceaefb86f34fcf22e411e94a52095f70af16000d48e3b8c90506a9f27327e302",
-      "size_bytes": 9881
+      "sha256": "2dd3c64f3fedf024dbfe5145a263be33eec4323493968760d4203f37cb10bbbd",
+      "size_bytes": 9851
     },
     {
       "path": "tools/validate_lectures.py",
@@ -4583,5 +4583,5 @@
     }
   ],
   "schema": "quantxyz.release-manifest.v1",
-  "source_revision": "9ebd7e07af57a747efc534b0922479bcfaafd738"
+  "source_revision": "66bc4a2df3ea6d3bb819e5d13ef4b92507b92519"
 }
