@@ -13,3 +13,5 @@ model card, independent replay, and a LaTeX manuscript.
    arbitrage, and compare local-vol interpolation choices.
 3. **DeFi liquidity-risk study** — separate fee income, inventory exposure, and
    loss-versus-rebalancing on a pinned synthetic pool path.
+
+Canonical notebook discovery: [notebooks/README.md](notebooks/README.md).

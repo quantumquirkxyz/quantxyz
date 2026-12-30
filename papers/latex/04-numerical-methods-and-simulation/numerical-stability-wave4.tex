@@ -1,0 +1,20 @@
+\documentclass{article}
+\usepackage{amsmath}
+\title{Numerical Stability in Quantitative Models}
+\author{Quantitative Finance Research Lab}
+\begin{document}
+\maketitle
+\section{Scope}
+Floating-point error, discretization error, and sampling error are separate
+quantities and require separate diagnostics.
+\section{Root finding}
+Newton's method uses
+\[
+x_{k+1}=x_k-\frac{f(x_k)}{f'(x_k)}.
+\]
+Convergence requires a sufficiently regular function and a suitable initial
+point; a failed iteration is evidence about the numerical method, not about
+the financial hypothesis.
+\section*{References}
+See the numerical-methods lecture-domain references.
+\end{document}

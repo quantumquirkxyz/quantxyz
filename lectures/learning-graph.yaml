@@ -1,10 +1,19 @@
-version: "1.0"
+version: "1.1"
 canonical_root: lectures
 tracks:
+  - id: T00
+    path: 00-orientation-and-scientific-computing
+    title: Orientation and Scientific Computing
+    prerequisites: []
+    core_concepts: [finance_vocabulary, compounding, python, reproducibility]
+    outputs: [compounding_notebook]
+    verification_tests: [lecture_validator, notebook_validator]
+    mastery_criteria: "Convert simple returns to log returns and reproduce the calculation in a seeded notebook."
+    legacy_phases: []
   - id: T01
     path: 01-mathematical-foundations
     title: Mathematical Foundations
-    prerequisites: []
+    prerequisites: [T00]
     core_concepts: [linear_algebra, multivariable_calculus, real_analysis, convexity, conditioning]
     outputs: [conditioning_analysis, convex_optimization_experiment]
     verification_tests: [lecture_validator, notebook_validator, linear_algebra_tests]
@@ -21,9 +30,9 @@ tracks:
     legacy_phases: [P1, P5, P6]
   - id: T03
     path: 03-stochastic-calculus
-    title: Stochastic Calculus and Numerics
+    title: Stochastic Processes and Calculus
     prerequisites: [T01, T02]
-    core_concepts: [brownian_motion, ito_calculus, sdes, euler_maruyama, milstein, monte_carlo]
+    core_concepts: [brownian_motion, martingales, ito_calculus, sdes, euler_maruyama, milstein]
     outputs: [sde_discretization_comparison, convergence_diagnostic]
     verification_tests: [lecture_validator, notebook_validator, stochastic_tests]
     mastery_criteria: "Implement and diagnose an SDE discretization without confusing a numerical approximation with the exact process."
@@ -32,7 +41,7 @@ tracks:
     path: 04-numerical-methods-and-simulation
     title: Numerical Methods and Simulation
     prerequisites: [T01, T02]
-    core_concepts: [floating_point, root_finding, quadrature, sde_discretization, monte_carlo, pde_solvers]
+    core_concepts: [floating_point, root_finding, quadrature, monte_carlo, variance_reduction, pde_solvers]
     outputs: [convergence_report, numerical_error_report, calibration_diagnostic]
     verification_tests: [lecture_validator, notebook_validator, numerical_methods_tests]
     mastery_criteria: "Select, implement, and validate a numerical method while reporting stability, error, and assumptions."
@@ -48,72 +57,67 @@ tracks:
     legacy_phases: [P3]
   - id: T06
     path: 06-derivatives-and-volatility
-    title: Derivatives and Asset Pricing
+    title: Derivatives and Volatility
     prerequisites: [T02, T03, T04, T05]
     core_concepts: [no_arbitrage, risk_neutral_pricing, black_scholes, greeks, implied_volatility]
     outputs: [pricing_report, parity_check, sensitivity_report]
     verification_tests: [lecture_validator, notebook_validator, pricing_tests]
     mastery_criteria: "Derive, calculate, and cross-check a vanilla option price and its sensitivities under stated assumptions."
     legacy_phases: [P4]
-  - id: T08
-    path: 08-econometrics-and-time-series
-    title: Econometrics and Machine Learning
-    prerequisites: [T02, T04, T06]
-    core_concepts: [stationarity, leakage, forecasting, covariance_estimation, walk_forward_validation]
-    outputs: [baseline_forecast, leakage_audit, evaluation_report]
-    verification_tests: [lecture_validator, notebook_validator, forecasting_tests]
-    mastery_criteria: "Build a leakage-safe baseline and distinguish predictive evaluation from causal inference."
-    legacy_phases: [P5]
-  - id: T10
-    path: 10-portfolio-risk-and-backtesting
-    title: Portfolio Risk, Execution, and Digital Assets
-    prerequisites: [T05, T06, T08]
-    core_concepts: [portfolio_optimization, var, cvar, drawdown, transaction_costs, on_chain_provenance]
-    outputs: [risk_report, costed_backtest, provenance_manifest]
-    verification_tests: [lecture_validator, notebook_validator, risk_tests]
-    mastery_criteria: "Produce a risk report and cost-aware backtest while documenting data provenance and limitations."
-    legacy_phases: [P6, P7]
-  - id: T12
-    path: 12-data-and-research-engineering
-    title: Research Engineering and Reproducibility
-    prerequisites: [T01, T02, T03, T04, T05, T06, T08, T10]
-    core_concepts: [research_protocols, estimands, provenance, reproducibility, model_cards, publication]
-    outputs: [reproduction_bundle, model_card, publication_draft]
-    verification_tests: [lecture_validator, notebook_validator, reproducibility_tests]
-    mastery_criteria: "Reproduce an independent result from a pinned protocol and report failures without changing the estimand post hoc."
-    legacy_phases: [P8]
-  - id: T00
-    path: 00-orientation-and-scientific-computing
-    title: Orientation and Scientific Computing
-    prerequisites: []
-    core_concepts: [finance_vocabulary, compounding, python, reproducibility]
-    outputs: [compounding_notebook]
-    verification_tests: [lecture_validator, notebook_validator]
-    mastery_criteria: "Convert simple returns to log returns and reproduce the calculation in a seeded notebook."
   - id: T07
     path: 07-fixed-income-rates-and-credit
     title: Fixed Income, Rates, and Credit
     prerequisites: [T02, T03, T06]
-    core_concepts: [bonds, duration, curves, short_rates, credit]
-    outputs: [bond_sensitivity_report]
-    verification_tests: [lecture_validator, notebook_validator]
-    mastery_criteria: "Price cash flows and explain duration, convexity, and survival assumptions."
+    core_concepts: [bonds, duration, curves, short_rates, hazard_rates, credit]
+    outputs: [bond_sensitivity_report, curve_bootstrap_report]
+    verification_tests: [lecture_validator, notebook_validator, fixed_income_tests]
+    mastery_criteria: "Price cash flows and explain duration, convexity, curve construction, and survival assumptions."
+    legacy_phases: [P4]
+  - id: T08
+    path: 08-econometrics-and-time-series
+    title: Econometrics and Time Series
+    prerequisites: [T02, T04]
+    core_concepts: [returns, stationarity, arima, volatility_models, cointegration, forecasting]
+    outputs: [baseline_forecast, stationarity_report, volatility_report]
+    verification_tests: [lecture_validator, notebook_validator, forecasting_tests]
+    mastery_criteria: "Build a time-ordered baseline and distinguish predictive evaluation from causal inference."
+    legacy_phases: [P5]
   - id: T09
     path: 09-machine-learning-and-alpha-research
     title: Machine Learning and Alpha Research
-    prerequisites: [T08, T10]
-    core_concepts: [factors, leakage_control, regularization, rmt, forecasting]
+    prerequisites: [T02, T08]
+    core_concepts: [factors, leakage_control, regularization, shrinkage, labels, calibration]
     outputs: [leakage_audit, validation_report]
-    verification_tests: [lecture_validator, notebook_validator]
+    verification_tests: [lecture_validator, notebook_validator, machine_learning_tests]
     mastery_criteria: "Evaluate a time-ordered model without leakage and compare it with a simple baseline."
+    legacy_phases: [P5, P6]
+  - id: T10
+    path: 10-portfolio-risk-and-backtesting
+    title: Portfolio Risk and Backtesting
+    prerequisites: [T05, T06, T08, T09]
+    core_concepts: [portfolio_optimization, var, cvar, drawdown, transaction_costs, capacity]
+    outputs: [risk_report, costed_backtest, stress_report]
+    verification_tests: [lecture_validator, notebook_validator, risk_tests]
+    mastery_criteria: "Produce a risk report and cost-aware backtest while documenting data provenance and limitations."
+    legacy_phases: [P6, P7]
   - id: T11
     path: 11-digital-assets-and-defi-quant
     title: Digital Assets and DeFi Quantitative Research
-    prerequisites: [T05, T10, T12]
-    core_concepts: [perpetuals, funding, amm, lvr, mev, protocol_risk]
+    prerequisites: [T05, T10]
+    core_concepts: [perpetuals, funding, amm, lvr, mev, on_chain_provenance, protocol_risk]
     outputs: [amm_invariant_report, protocol_risk_record]
-    verification_tests: [lecture_validator, notebook_validator]
-    mastery_criteria: "Derive constant-product output and separate market, oracle, contract, and liquidity risks."
+    verification_tests: [lecture_validator, notebook_validator, crypto_tests]
+    mastery_criteria: "Derive constant-product output and separate market, oracle, contract, provenance, and liquidity risks."
+    legacy_phases: [P7]
+  - id: T12
+    path: 12-data-and-research-engineering
+    title: Data and Research Engineering
+    prerequisites: [T00, T01, T02, T09, T10]
+    core_concepts: [point_in_time_data, manifests, provenance, testing, replay, model_cards, publication]
+    outputs: [reproduction_bundle, model_card, publication_draft]
+    verification_tests: [lecture_validator, notebook_validator, reproducibility_tests]
+    mastery_criteria: "Reproduce an independent result from a pinned protocol and report failures without changing the estimand post hoc."
+    legacy_phases: [P8]
   - id: T13
     path: 13-end-to-end-capstone-studies
     title: End-to-End Capstone Studies
@@ -122,6 +126,7 @@ tracks:
     outputs: [capstone_protocol, reproducible_paper]
     verification_tests: [lecture_validator, notebook_validator, reproducibility_tests]
     mastery_criteria: "Reproduce an integrated study from a pinned protocol and report limitations honestly."
+    legacy_phases: [P8]
 contracts:
   theory_note:
     required_sections: [objective, prerequisites, definitions, derivation, diagram_or_map, references, competence_check, limitations]

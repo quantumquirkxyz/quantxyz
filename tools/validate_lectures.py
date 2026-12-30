@@ -62,9 +62,7 @@ def cell_source(cell: dict[str, object]) -> str:
 def _math_errors(text: str) -> list[str]:
     errors = [message for pattern, message in FORBIDDEN_MATH_PATTERNS if pattern.search(text)]
     if UNSUPPORTED_MATH_DELIMITER_RE.search(text):
-        errors.append(
-            "unsupported math delimiter; use only $, $$, \\( ... \\), or \\[ ... \\]"
-        )
+        errors.append("unsupported math delimiter; use only $, $$, \\( ... \\), or \\[ ... \\]")
     if text.count("\\(") != text.count("\\)"):
         errors.append("unbalanced \\( ... \\) math delimiters")
     if text.count("\\[") != text.count("\\]"):
@@ -94,7 +92,9 @@ def _unused_quantxyz_imports(source: str) -> list[str]:
             for alias in node.names:
                 if alias.name == "quantxyz" or alias.name.startswith("quantxyz."):
                     imported[alias.asname or alias.name.split(".")[0]] = alias.name
-        elif isinstance(node, ast.ImportFrom) and node.module and node.module.startswith("quantxyz"):
+        elif (
+            isinstance(node, ast.ImportFrom) and node.module and node.module.startswith("quantxyz")
+        ):
             for alias in node.names:
                 if alias.name == "*":
                     continue
@@ -153,9 +153,7 @@ def validate_active_repository_paths() -> list[str]:
             paths.append(root)
         elif root.is_dir():
             paths.extend(
-                path
-                for path in root.rglob("*")
-                if path.is_file() and path.suffix in suffixes
+                path for path in root.rglob("*") if path.is_file() and path.suffix in suffixes
             )
     for path in paths:
         if any(part.lower() in {"migration", "archive"} for part in path.parts):
@@ -166,6 +164,35 @@ def validate_active_repository_paths() -> list[str]:
                 f"{path.relative_to(ROOT)}: removed learner-facing phase path: "
                 + ", ".join(matches)
             )
+    return failures
+
+
+def validate_decimal_structure() -> list[str]:
+    """Ensure every decimal sub-track prefix has exactly one directory."""
+    failures: list[str] = []
+    for track in REQUIRED_TRACKS:
+        directory = LECTURES / track
+        prefixes: dict[str, list[str]] = {}
+        for child in directory.iterdir() if directory.is_dir() else ():
+            if not child.is_dir():
+                continue
+            match = re.match(r"^(\d+\.\d+)-", child.name)
+            if match:
+                prefixes.setdefault(match.group(1), []).append(child.name)
+        for prefix, names in prefixes.items():
+            if len(names) > 1:
+                failures.append(
+                    f"{track}: duplicate decimal prefix {prefix}: {', '.join(sorted(names))}"
+                )
+    stale_headers = {
+        "08-econometrics-and-time-series": "Track 06",
+        "10-portfolio-risk-and-backtesting": "Track 07",
+        "12-data-and-research-engineering": "Track 08",
+    }
+    for track, stale in stale_headers.items():
+        readme = LECTURES / track / "README.md"
+        if readme.is_file() and stale in readme.read_text(encoding="utf-8"):
+            failures.append(f"{readme.relative_to(ROOT)}: stale heading {stale}")
     return failures
 
 
@@ -262,6 +289,9 @@ def main() -> int:
     repository_path_errors = validate_active_repository_paths()
     if repository_path_errors:
         failures["repository-paths"] = repository_path_errors
+    structure_errors = validate_decimal_structure()
+    if structure_errors:
+        failures["decimal-structure"] = structure_errors
     for track in REQUIRED_TRACKS:
         directory = LECTURES / track
         if not directory.is_dir():

@@ -1,0 +1,19 @@
+\documentclass{article}
+\usepackage{amsmath}
+\title{Discrete Delta Hedging and Model Error}
+\author{Quantitative Finance Research Lab}
+\begin{document}
+\maketitle
+\section{Scope}
+Continuous-time replication is an idealization; a discrete hedge leaves
+residual exposure to curvature, volatility, jumps, and transaction costs.
+\section{Local approximation}
+For a spot move $\Delta S$, the second-order value change is
+\[
+\Delta V\approx\Delta\,\Delta S+\frac12\Gamma(\Delta S)^2.
+\]
+The quadratic term explains why rebalancing frequency and realized volatility
+affect hedging error.
+\section*{References}
+See the derivatives-and-volatility lecture-domain references.
+\end{document}

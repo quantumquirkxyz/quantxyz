@@ -20,6 +20,8 @@ verification against an analytic or manufactured reference.
 
 ## Artifacts
 
+- [Canonical notebook index](notebooks/README.md)
+
 - [Curriculum map](curriculum-map.yaml)
 - [Floating-point and stability note](notes/01-floating-point-stability.md)
 - [Root-finding note](notes/02-root-finding.md)

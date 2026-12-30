@@ -1,4 +1,4 @@
-# Track 06 — Econometrics and Machine Learning
+# Domain 08 — Econometrics and Time Series
 
 This track develops statistically defensible forecasting research. It is organized by concepts and research decisions rather than by repository phase numbers.
 

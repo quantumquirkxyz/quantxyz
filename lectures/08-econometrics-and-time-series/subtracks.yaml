@@ -1,0 +1,10 @@
+# Decimal subtrack map
+subtracks:
+  - 8.1-returns-and-stylized-facts
+  - 8.2-stationarity-acf-and-ljung-box
+  - 8.3-arma-and-arima
+  - 8.4-unit-roots-adf-kpss
+  - 8.5-arch-garch-and-realized-volatility
+  - 8.6-var-granger-and-cointegration
+  - 8.7-pairs-trading-and-ornstein-uhlenbeck
+*** End Patch*** End Patch

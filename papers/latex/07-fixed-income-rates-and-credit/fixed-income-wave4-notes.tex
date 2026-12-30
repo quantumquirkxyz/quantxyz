@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,geometry}
+\geometry{margin=1in}
+\title{Fixed Income, Rates, and Credit: Worked Foundations}
+\author{Quantitative Finance Research Lab}
+\begin{document}
+\maketitle
+\section{Cash-flow valuation}
+For cash flows $CF_i$ at times $t_i$, continuous discounting gives
+\[P(y)=\sum_i CF_i e^{-yt_i}.\]
+Consequently,
+\[D_M=-P^{-1}\frac{\partial P}{\partial y},\qquad
+K=P^{-1}\frac{\partial^2P}{\partial y^2}.\]
+\section{Curves}
+Bootstrapping solves discount factors sequentially from quoted instruments.
+Forward rates are ratios of discount factors, not averages of spot rates.
+\section{Short rates and credit}
+The Vasicek conditional mean is
+\[\mathbb{E}[r_T\mid r_0]=\theta+(r_0-\theta)e^{-\kappa T}.\]
+With constant hazard $h$, survival is $S(T)=e^{-hT}$ and cumulative default is
+$1-S(T)$. These are model quantities and must be calibrated and stressed.
+\section*{References}
+Brigo, D., and Mercurio, F. (2006). \emph{Interest Rate Models---Theory and Practice}.
+\end{document}

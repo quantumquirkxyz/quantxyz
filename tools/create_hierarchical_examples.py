@@ -54,9 +54,18 @@ def notebook(title: str, setup: str, body: str) -> dict[str, object]:
     return {
         "cells": [
             {"cell_type": "markdown", "metadata": {}, "source": markdown.splitlines(True)},
-            {"cell_type": "code", "execution_count": None, "metadata": {}, "outputs": [], "source": (setup + body).splitlines(True)},
+            {
+                "cell_type": "code",
+                "execution_count": None,
+                "metadata": {},
+                "outputs": [],
+                "source": (setup + body).splitlines(True),
+            },
         ],
-        "metadata": {"kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"}, "language_info": {"name": "python", "version": "3"}},
+        "metadata": {
+            "kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"},
+            "language_info": {"name": "python", "version": "3"},
+        },
         "nbformat": 4,
         "nbformat_minor": 5,
     }

@@ -31,7 +31,9 @@ Rearranging gives
 
 $$V_t+\tfrac12\sigma^2S^2V_{SS}+rSV_S-rV=0.$$
 
-With stock income $qSdt$, the drift gains $qSV_S$ and the equation becomes
+With stock income $qSdt$, the hedged portfolio
+$d\Pi=-dV+V_SdS$ receives the additional drift term $+qSV_Sdt$ before the
+terms are rearranged to the left-hand side, so the equation becomes
 
 $$V_t+\tfrac12\sigma^2S^2V_{SS}+(r-q)SV_S-rV=0.$$
 
@@ -46,5 +48,6 @@ $0.4-0.05V=0$, hence $V=8$ at this local point.
 ## Pitfalls and code bridge
 
 Do not use $rSV_S$ when the model includes $q$; use $(r-q)SV_S$. The PDE is a
-model equation, not a data identity. Track 05 contains the full replication
-note; the next link is [6.4](../6.4-risk-neutral-expectation/notes/01-risk-neutral-expectation.md).
+model equation, not a data identity. The full replication and hedge material is
+in Domain 06, sub-track [6.5](../../6.5-greeks-and-hedging/notes/01-greeks.md);
+the next link is [6.4](../../6.4-risk-neutral-expectation/notes/01-risk-neutral-expectation.md).

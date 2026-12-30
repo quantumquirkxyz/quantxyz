@@ -180,8 +180,8 @@ Before any paper-trading or live-trading proposal, the project requires licensed
 
 - Learn the foundations: [Lecture Notes](lectures/README.md)
 - Read the operating design: [docs/architecture.md](docs/architecture.md)
-- Inspect the study protocol matrix: [research/protocols/phase-study-matrix.md](research/protocols/phase-study-matrix.md)
-- Start with the foundations track: [lectures/01-mathematical-foundations](lectures/01-mathematical-foundations/README.md)
+- Inspect the domain study matrix: [research/protocols/domain-study-matrix.md](research/protocols/domain-study-matrix.md)
+- Start with orientation and scientific computing: [lectures/00-orientation-and-scientific-computing](lectures/00-orientation-and-scientific-computing/README.md)
 - Browse research templates: [research/README.md](research/README.md) and [papers/README.md](papers/README.md)
 - Review swarm governance: [governance/README.md](governance/README.md)
 

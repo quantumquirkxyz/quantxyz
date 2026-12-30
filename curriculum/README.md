@@ -27,7 +27,7 @@ evidence merely because they are listed.
 ## Study materials
 
 - [Verified resource catalogue](../docs/resources/quant-finance-resources.md)
-- [Study protocol matrix](../research/protocols/phase-study-matrix.md)
+- [Domain study matrix](../research/protocols/domain-study-matrix.md)
 - [Lecture Notes](../lectures/README.md)
 - [Curriculum gates](../governance/curriculum-gates.yaml)
 - [Legacy migration map](../docs/migration/legacy-phase-map.md)

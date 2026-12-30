@@ -10,3 +10,5 @@ risks. Synthetic data is used unless a dataset is explicitly versioned.
 AMMs; 11.4 impermanent loss, LVR, and concentrated liquidity; 11.5 on-chain data,
 MEV, provenance, and protocol risk. All are Research-level after the required
 microstructure and risk prerequisites.
+
+Canonical notebook discovery: [notebooks/README.md](notebooks/README.md).

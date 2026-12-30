@@ -40,7 +40,9 @@ def _tracked_files(root: Path) -> list[str]:
         capture_output=True,
     ).stdout
     paths = [item.decode("utf-8") for item in output.split(b"\0") if item]
-    return sorted(path for path in paths if path != SELF_PATH)
+    return sorted(
+        path for path in paths if path != SELF_PATH and (root / path).is_file()
+    )
 
 
 def _sha256(path: Path) -> str:

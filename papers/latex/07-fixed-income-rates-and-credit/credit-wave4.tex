@@ -1,0 +1,19 @@
+\documentclass{article}
+\usepackage{amsmath}
+\title{Credit Survival and Hazard Rates}
+\author{Quantitative Finance Research Lab}
+\begin{document}
+\maketitle
+\section{Scope}
+Credit models separate survival probabilities, recovery assumptions, discounting,
+and the data used to estimate a hazard rate.
+\section{Constant hazard example}
+If the hazard rate is constant at $\lambda$, then
+\[
+S(T)=\exp(-\lambda T), \qquad Q(\tau\leq T)=1-S(T).
+\]
+This is a model assumption and does not by itself identify a market-implied
+default probability.
+\section*{References}
+See the fixed-income lecture-domain references.
+\end{document}

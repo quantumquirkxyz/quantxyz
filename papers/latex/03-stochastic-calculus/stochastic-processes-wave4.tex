@@ -1,0 +1,20 @@
+\documentclass{article}
+\usepackage{amsmath}
+\title{Stochastic Processes: A Computational Bridge}
+\author{Quantitative Finance Research Lab}
+\begin{document}
+\maketitle
+\section{Scope}
+This source connects discrete martingales, Brownian motion, and the numerical
+approximation of stochastic differential equations.
+\section{Euler--Maruyama}
+For $dX_t=a(X_t)dt+b(X_t)dW_t$, the grid approximation is
+\[
+X_{n+1}=X_n+a(X_n)\Delta t+b(X_n)\sqrt{\Delta t}Z_n,
+\qquad Z_n\sim N(0,1).
+\]
+The approximation error must be measured against the declared time step and
+not confused with model error.
+\section*{References}
+See the stochastic-calculus lecture-domain references.
+\end{document}

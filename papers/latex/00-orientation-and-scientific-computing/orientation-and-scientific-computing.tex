@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,geometry}
+\geometry{margin=1in}
+\title{Orientation and Scientific Computing for Quantitative Finance}
+\author{Quantitative Finance Research Lab}
+\begin{document}
+\maketitle
+\section{Valuation and measurement}
+For a deterministic payoff $X_T$ under a continuously compounded rate $r$,
+the discounted value is $V_0=e^{-rT}X_T$. A statistical forecast under
+$\mathbb{P}$ must be distinguished from pricing under a risk-neutral measure
+$\mathbb{Q}$:
+\[V_0=e^{-rT}\mathbb{E}^{\mathbb{Q}}[X_T].\]
+\section{Returns}
+For positive prices, simple and log returns are related by
+\[R_t=P_t/P_{t-1}-1,\qquad r_t=\log(1+R_t).\]
+The transformation is exact only when the price ratio is positive.
+\section{Reproducibility}
+Every numerical result should record its inputs, units, seed, code revision,
+and tolerance. A plot is an output of a transformation, not a substitute for
+the transformation.
+\section*{References}
+Hull, J. C. (2022). \emph{Options, Futures, and Other Derivatives}.
+\end{document}

@@ -17,3 +17,5 @@ jobs:
         run: python -m pip install -e ".[dev]"
       - name: Run quality checks
         run: make quality
+      - name: Check internal Markdown links
+        run: python tools/check_markdown_links.py

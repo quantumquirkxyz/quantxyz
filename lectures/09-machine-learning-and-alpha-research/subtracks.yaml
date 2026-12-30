@@ -1,0 +1,11 @@
+# Decimal subtrack map
+subtracks:
+  - 9.1-ols-and-newey-west
+  - 9.2-regularization-and-bias-variance
+  - 9.3-factor-models-and-attribution
+  - 9.4-covariance-shrinkage-and-rmt
+  - 9.5-features-fractional-diff-and-labels
+  - 9.6-purged-validation-and-meta-labeling
+  - 9.7-tree-ensembles-and-calibration
+  - 9.8-sequence-modeling-and-honest-baselines
+*** End Patch*** End Patch

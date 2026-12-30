@@ -13,6 +13,7 @@ except ImportError:  # pragma: no cover - supports ``python -m tools.validate_la
 ROOT = Path(__file__).resolve().parents[1]
 LATEX_ROOT = ROOT / "papers" / "latex"
 REQUIRED_DOMAINS = (
+    "00-orientation-and-scientific-computing",
     "01-mathematical-foundations",
     "02-probability-statistics",
     "03-stochastic-calculus",
@@ -27,6 +28,35 @@ REQUIRED_DOMAINS = (
     "12-data-and-research-engineering",
     "13-end-to-end-capstone-studies",
 )
+
+
+def _unescaped_percent_errors(source: str) -> list[str]:
+    r"""Reject literal percent signs inside Markdown math spans.
+
+    A percent sign is safe in prose, but inside Markdown math it is a TeX
+    comment marker.  Count backslashes immediately before the sign so ``\%``
+    is accepted while a sign preceded by an even number of slashes is not.
+    """
+    errors: list[str] = []
+    spans = re.compile(r"\$\$(.*?)\$\$|(?<!\$)\$(?!\$)(.*?)(?<!\$)\$(?!\$)", re.DOTALL)
+    for match in spans.finditer(source):
+        block = match.group(1) if match.group(1) is not None else match.group(2)
+        if block is None:
+            continue
+        for offset, char in enumerate(block):
+            if char != "%":
+                continue
+            slash_count = 0
+            cursor = offset - 1
+            while cursor >= 0 and block[cursor] == "\\":
+                slash_count += 1
+                cursor -= 1
+            if slash_count % 2 == 0:
+                errors.append("unescaped % inside Markdown math; use \\% or move % outside math")
+                break
+    return errors
+
+
 INVALID_PATTERNS = (
     (re.compile(r"\\over\b"), r"use \\frac{...}{...} instead of \\over"),
     (re.compile(r"\\sqrt\s+(?!\{)"), r"use \\sqrt{...} with braces"),
@@ -36,8 +66,14 @@ INVALID_PATTERNS = (
     ),
     (re.compile(r"\b(?:CBS|sigmaL|sigmaU|XT|ST)\b"), "write variables and symbols in LaTeX math"),
     (re.compile(r"\be\^\([^)]*\btimes\b[^)]*\)"), "write exponentiation in LaTeX math"),
-    (re.compile(r"(?<!\$)\((?:W_t|\\(?:mu|sigma|Delta|Gamma|Theta|Vega))(?:[^)]*)\)"), "bare-parenthesis math must use $...$ delimiters"),
-    (re.compile(r"\\(?:hat|bar|tilde)\{[^}]+\}\{[^}]+\}"), "suspect missing subscript or superscript delimiter"),
+    (
+        re.compile(r"(?<!\$)\((?:W_t|\\(?:mu|sigma|Delta|Gamma|Theta|Vega))(?:[^)]*)\)"),
+        "bare-parenthesis math must use $...$ delimiters",
+    ),
+    (
+        re.compile(r"\\(?:hat|bar|tilde)\{[^}]+\}\{[^}]+\}"),
+        "suspect missing subscript or superscript delimiter",
+    ),
     (re.compile(r"\\(?:sum|prod|int)\{[^}]+\}"), "operator limits require _{...} or ^{...}"),
 )
 
@@ -114,6 +150,10 @@ def main() -> int:
         failures[str(readme.relative_to(ROOT))] = [
             "use Markdown em dashes or spaced hyphens instead of raw --"
         ]
+    for markdown_path in sorted((ROOT / "lectures").rglob("*.md")):
+        errors = _unescaped_percent_errors(markdown_path.read_text(encoding="utf-8"))
+        if errors:
+            failures[str(markdown_path.relative_to(ROOT))] = errors
     if failures:
         for path, errors in failures.items():
             print(path + ":")

@@ -63,4 +63,4 @@ under the transition matrix.
 ## 7. Code bridge
 
 Use simulated paths only as a controlled experiment. The next bridge is
-[3.2 martingales](../../3.2-martingales/notes/01-discrete-martingales.md).
+[3.2 martingales](../../3.2-discrete-martingales/README.md).

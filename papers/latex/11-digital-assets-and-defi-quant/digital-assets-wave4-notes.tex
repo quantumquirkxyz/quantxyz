@@ -1,0 +1,23 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,geometry}
+\geometry{margin=1in}
+\title{Digital Assets and DeFi Quantitative Foundations}
+\author{Quantitative Finance Research Lab}
+\begin{document}
+\maketitle
+\section{Perpetuals}
+For notional $N$ and funding rate $f$, a long's funding cash flow is $-Nf$.
+This is separate from mark-to-market PnL and liquidation mechanics.
+\section{AMMs}
+An input $\Delta x$ with fee $\phi$ has effective input
+$\Delta x'=(1-\phi)\Delta x$ and output
+\[\Delta y=\frac{y\Delta x'}{x+\Delta x'}.\]
+The fee, oracle, ordering, and smart-contract assumptions are separate risk
+dimensions.
+\section{Liquidity risk}
+For a 50/50 pool and price ratio $p$,
+\[IL(p)=\frac{2\sqrt{p}}{1+p}-1.\]
+This endpoint identity excludes fees and does not replace a path simulation.
+\section*{References}
+Uniswap Labs. (2021). \emph{Uniswap v3 Core} technical documentation.
+\end{document}

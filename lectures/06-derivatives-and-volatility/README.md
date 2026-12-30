@@ -35,3 +35,5 @@ Read [6.1 payoffs and bounds](6.1-payoffs-and-bounds/notes/01-payoffs-and-bounds
 then work through [6.2 binomial pricing](6.2-binomial-trees/notes/01-crr-tree.md).
 Track 05 remains the prerequisite for the replication derivation and the
 implementation conventions.
+
+Canonical notebook discovery: [notebooks/README.md](notebooks/README.md).

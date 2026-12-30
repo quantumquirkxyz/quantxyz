@@ -13,13 +13,13 @@ not be used as the target for new lessons, notebooks, or research artifacts.
 | Legacy identifier | Canonical conceptual track | Main learner entry point | Migration status |
 |---|---|---|---|
 | Phase 1 | Mathematical foundations | [`lectures/01-mathematical-foundations`](../../lectures/01-mathematical-foundations/README.md) | Canonical track; source material archived |
-| Phase 2 | Probability, statistics, and stochastic computation | [`lectures/02-probability-statistics`](../../lectures/02-probability-statistics/README.md) and [`lectures/03-stochastic-computation`](../../lectures/03-stochastic-computation/README.md) | Split by conceptual dependency; source material archived |
-| Phase 3 | Markets and microstructure | [`lectures/04-markets-microstructure`](../../lectures/04-markets-microstructure/README.md) | Canonical track; source material archived |
-| Phase 4 | Derivatives and asset pricing | [`lectures/05-derivatives-asset-pricing`](../../lectures/05-derivatives-asset-pricing/README.md) | Canonical track; source material retained in the protected Track 05 area |
-| Phase 5 | Econometrics and machine learning | [`lectures/06-econometrics-machine-learning`](../../lectures/06-econometrics-machine-learning/README.md) | Canonical track; source material archived |
-| Phase 6 | Risk and portfolio construction | [`lectures/07-risk-portfolios-execution-digital-assets`](../../lectures/07-risk-portfolios-execution-digital-assets/README.md) | Combined with execution and digital-asset risk; source material archived |
-| Phase 7 | Execution, backtesting, and digital assets | [`lectures/07-risk-portfolios-execution-digital-assets`](../../lectures/07-risk-portfolios-execution-digital-assets/README.md) | Combined with risk track; source material archived |
-| Phase 8 | Research engineering and publication | [`lectures/08-research-engineering-publication`](../../lectures/08-research-engineering-publication/README.md) | Canonical track; source material archived |
+| Phase 2 | Probability, statistics, and stochastic computation | [`lectures/02-probability-statistics`](../../lectures/02-probability-statistics/README.md) and [`lectures/03-stochastic-calculus`](../../lectures/03-stochastic-calculus/README.md) | Split by conceptual dependency; source material archived |
+| Phase 3 | Markets and microstructure | [`lectures/05-market-structure-and-microstructure`](../../lectures/05-market-structure-and-microstructure/README.md) | Canonical track; source material archived |
+| Phase 4 | Derivatives and asset pricing | [`lectures/06-derivatives-and-volatility`](../../lectures/06-derivatives-and-volatility/README.md) | Canonical track; source material retained in the active derivatives domain |
+| Phase 5 | Econometrics and machine learning | [`lectures/08-econometrics-and-time-series`](../../lectures/08-econometrics-and-time-series/README.md) and [`lectures/09-machine-learning-and-alpha-research`](../../lectures/09-machine-learning-and-alpha-research/README.md) | Canonical tracks; source material archived |
+| Phase 6 | Risk and portfolio construction | [`lectures/10-portfolio-risk-and-backtesting`](../../lectures/10-portfolio-risk-and-backtesting/README.md) | Combined with execution and digital-asset risk; source material archived |
+| Phase 7 | Execution, backtesting, and digital assets | [`lectures/10-portfolio-risk-and-backtesting`](../../lectures/10-portfolio-risk-and-backtesting/README.md) and [`lectures/11-digital-assets-and-defi-quant`](../../lectures/11-digital-assets-and-defi-quant/README.md) | Combined with risk track; source material archived |
+| Phase 8 | Research engineering and publication | [`lectures/12-data-and-research-engineering`](../../lectures/12-data-and-research-engineering/README.md) | Canonical track; source material archived |
 
 ## Rules for new work
 

@@ -44,9 +44,5 @@ def explicit_heat_step(values: np.ndarray, alpha: float, dt: float, dx: float) -
     if ratio > 0.5:
         raise ValueError("explicit heat step violates ratio <= 0.5")
     result = values.copy()
-    result[1:-1] = (
-        (1.0 - 2.0 * ratio) * values[1:-1]
-        + ratio * values[:-2]
-        + ratio * values[2:]
-    )
+    result[1:-1] = (1.0 - 2.0 * ratio) * values[1:-1] + ratio * values[:-2] + ratio * values[2:]
     return result

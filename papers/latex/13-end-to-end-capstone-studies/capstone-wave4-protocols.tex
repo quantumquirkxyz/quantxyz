@@ -1,0 +1,23 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,geometry}
+\geometry{margin=1in}
+\title{Capstone Protocols for Reproducible Quantitative Studies}
+\author{Quantitative Finance Research Lab}
+\begin{document}
+\maketitle
+\section{Research contract}
+Each study states a question, hypothesis, estimand, data manifest, seed,
+benchmark, cost model, and falsification criterion before evaluation.
+\section{Examples}
+For execution, implementation shortfall is
+\[IS=\sum_iq_ip_i-qp_0+\text{fees}.\]
+For a risk-parity portfolio, equal contribution requires
+$w_i(\Sigma w)_i$ to be equal across assets. For an immunizing bond portfolio,
+match both value and first-order duration before applying curve-twist stress.
+\section{Replay}
+A replay must use the recorded manifest and seed and compare the regenerated
+summary with a declared tolerance. Reproduction does not establish causality;
+it establishes that the documented computation can be rerun.
+\section*{References}
+Peng, R. D. (2011). Reproducible research in computational science.
+\end{document}

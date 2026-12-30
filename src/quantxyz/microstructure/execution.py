@@ -51,7 +51,12 @@ def implementation_shortfall(
     if benchmark_price <= 0 or len(execution_prices) != len(quantities):
         raise ValueError("benchmark must be positive and input lengths must match")
     total_quantity = sum(quantities)
-    if total_quantity <= 0 or any(price <= 0 or quantity <= 0 for price, quantity in zip(execution_prices, quantities, strict=True)):
+    if total_quantity <= 0 or any(
+        price <= 0 or quantity <= 0
+        for price, quantity in zip(execution_prices, quantities, strict=True)
+    ):
         raise ValueError("prices and quantities must be positive")
-    executed_notional = sum(price * quantity for price, quantity in zip(execution_prices, quantities, strict=True))
+    executed_notional = sum(
+        price * quantity for price, quantity in zip(execution_prices, quantities, strict=True)
+    )
     return executed_notional / total_quantity - benchmark_price

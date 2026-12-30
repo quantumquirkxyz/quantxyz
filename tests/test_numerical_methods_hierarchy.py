@@ -43,7 +43,9 @@ def test_sde_diagnostics_recover_a_power_law() -> None:
     steps = np.array([0.5, 0.25, 0.125, 0.0625])
     errors = 3.0 * steps**1.5
     assert loglog_convergence_slope(steps, errors) == pytest.approx(1.5)
-    assert root_mean_square_error(np.array([1.0, 3.0]), np.array([1.0, 2.0])) == pytest.approx(np.sqrt(0.5))
+    assert root_mean_square_error(np.array([1.0, 3.0]), np.array([1.0, 2.0])) == pytest.approx(
+        np.sqrt(0.5)
+    )
 
 
 def test_monte_carlo_pi_reports_scaled_standard_error() -> None:

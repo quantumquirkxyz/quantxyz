@@ -48,5 +48,5 @@ $\max(100-102.9208606965,0)=0$, and the put upper bound is $102.9208606965$.
 
 Bounds are necessary, not sufficient for a tradable quote after costs. Confusing
 $K$ with $Ke^{-rT}$ creates an arbitrage test error. Continue to
-[6.2](../6.2-binomial-trees/notes/01-crr-tree.md); the payoff helpers and BSM
+[6.2](../../6.2-binomial-trees/notes/01-crr-tree.md); the payoff helpers and BSM
 implementation are in `src/quantxyz/pricing`.

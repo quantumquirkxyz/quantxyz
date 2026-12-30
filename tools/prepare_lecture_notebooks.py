@@ -91,7 +91,8 @@ def normalize(path: Path) -> None:
             text = text.replace("\\[", "$$").replace("\\]", "$$")
             cell["source"] = text.splitlines(keepends=True)
     cells = [
-        cell for cell in cells
+        cell
+        for cell in cells
         if not (
             cell.get("cell_type") == "markdown"
             and "The calculations use the recurrence" in "".join(cell.get("source", []))
@@ -119,7 +120,10 @@ def normalize(path: Path) -> None:
                 "source": [
                     "## Mathematical notation\n",
                     "\n",
-                    formulas.get(domain, "The notebook states each calculation in explicit mathematical notation.\n"),
+                    formulas.get(
+                        domain,
+                        "The notebook states each calculation in explicit mathematical notation.\n",
+                    ),
                 ],
             },
         )
@@ -136,7 +140,11 @@ def normalize(path: Path) -> None:
     }
     code_cells = [cell for cell in cells if cell.get("cell_type") == "code"]
     contract = contracts.get(domain, "")
-    if code_cells and contract and "from quantxyz" not in "\n".join(code_cells[0].get("source", [])):
+    if (
+        code_cells
+        and contract
+        and "from quantxyz" not in "\n".join(code_cells[0].get("source", []))
+    ):
         code_cells[0]["source"] = [contract] + code_cells[0].get("source", [])
     if not any(
         isinstance(node, ast.Assert)
@@ -160,9 +168,10 @@ def normalize(path: Path) -> None:
         raw_source = "".join(cell.get("source", []))
         raw_source = raw_source.replace(r"\nassert True\n", "\nassert True\n")
         source = split_simple_semicolons(raw_source)
-        source = "\n".join(
-            line for line in source.splitlines() if line.strip() != "import quantxyz"
-        ) + "\n"
+        source = (
+            "\n".join(line for line in source.splitlines() if line.strip() != "import quantxyz")
+            + "\n"
+        )
         ast.parse(source, filename=str(path))
         cell["source"] = source.splitlines(keepends=True)
         execution_count += 1
@@ -176,14 +185,23 @@ def normalize(path: Path) -> None:
         for figure_number in plt.get_fignums():
             buffer = io.BytesIO()
             plt.figure(figure_number).savefig(buffer, format="png", dpi=120, bbox_inches="tight")
-            outputs.append({
-                "output_type": "display_data",
-                "data": {"image/png": base64.b64encode(buffer.getvalue()).decode("ascii")},
-                "metadata": {},
-            })
+            outputs.append(
+                {
+                    "output_type": "display_data",
+                    "data": {"image/png": base64.b64encode(buffer.getvalue()).decode("ascii")},
+                    "metadata": {},
+                }
+            )
             plt.close(figure_number)
         if not outputs:
-            outputs.append({"output_type": "execute_result", "data": {"text/plain": "execution completed"}, "metadata": {}, "execution_count": execution_count})
+            outputs.append(
+                {
+                    "output_type": "execute_result",
+                    "data": {"text/plain": "execution completed"},
+                    "metadata": {},
+                    "execution_count": execution_count,
+                }
+            )
         cell["outputs"] = outputs
     notebook["cells"] = cells
     notebook.setdefault("metadata", {})["quantxyz_execution"] = {

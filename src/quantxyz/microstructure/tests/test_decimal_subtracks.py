@@ -15,7 +15,14 @@ from quantxyz.microstructure.order_flow import order_flow_imbalance, summarize_f
 
 def _quote(sequence: int, bid: float, ask: float, bid_size: float, ask_size: float) -> Quote:
     return Quote(
-        datetime(2027, 1, 1, tzinfo=UTC), sequence, "synthetic", "ABC-USD", bid, ask, bid_size, ask_size
+        datetime(2027, 1, 1, tzinfo=UTC),
+        sequence,
+        "synthetic",
+        "ABC-USD",
+        bid,
+        ask,
+        bid_size,
+        ask_size,
     )
 
 
@@ -44,7 +51,11 @@ def test_ofi_price_improvement_and_ask_reduction() -> None:
 
 def test_execution_schedules_and_shortfall() -> None:
     assert [child.quantity for child in twap_schedule(12.0, 4)] == [3.0] * 4
-    assert [child.quantity for child in participation_schedule(10.0, (8.0, 12.0, 20.0), 0.25)] == [2.0, 3.0, 5.0]
+    assert [child.quantity for child in participation_schedule(10.0, (8.0, 12.0, 20.0), 0.25)] == [
+        2.0,
+        3.0,
+        5.0,
+    ]
     assert implementation_shortfall(100.0, (101.0, 102.0), (2.0, 3.0)) == pytest.approx(1.6)
 
 

@@ -17,7 +17,7 @@ Use the templates in papers/templates/ and link each paper to the project and ex
 
 - [LaTeX derivation index](latex/README.md)
 - [Mathematical foundations monograph](latex/01-mathematical-foundations/mathematical-foundations.tex)
-- [Stochastic calculus and numerics monograph](latex/03-stochastic-computation/stochastic-calculus-and-numerics.tex)
+- [Stochastic calculus and numerics monograph](latex/03-stochastic-calculus/stochastic-calculus-and-numerics.tex)
 
 Historical phase manuscripts are retained only in
 `docs/archive/legacy-phases/latex/` and are not part of the active curriculum.

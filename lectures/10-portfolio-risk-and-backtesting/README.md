@@ -1,4 +1,4 @@
-# Track 07 — Risk, Portfolios, Execution, and Digital Assets
+# Domain 10 — Portfolio Risk and Backtesting
 
 This track connects portfolio mathematics to the operational realities of execution and crypto/DeFi. It is organized around decisions: what can be held, how risk is measured, how orders become fills, and how protocol-specific risks alter the model.
 

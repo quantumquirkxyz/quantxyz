@@ -99,7 +99,9 @@ def implied_volatility_newton(
     low, high = lower, upper
     volatility = initial_volatility
     for _ in range(max_iterations):
-        value = black_scholes_price(spot, strike, maturity, rate, volatility, option, dividend_yield)
+        value = black_scholes_price(
+            spot, strike, maturity, rate, volatility, option, dividend_yield
+        )
         residual = value - market_price
         if abs(residual) <= tolerance:
             return volatility
