@@ -1,5 +1,5 @@
 {
-  "file_count": 847,
+  "file_count": 860,
   "files": [
     {
       "path": ".github/workflows/quality.yml",
@@ -43,8 +43,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "0bb852445537717a3de153895ced0fbd46675b28f3ad14fa810e965c873c3811",
-      "size_bytes": 5046
+      "sha256": "18ac26670a9b0918faec88b81a8eda40463042a8bf81469b3196d1a9c2821c1a",
+      "size_bytes": 5170
     },
     {
       "path": "SECURITY.md",
@@ -407,14 +407,19 @@
       "size_bytes": 2423
     },
     {
+      "path": "docs/guides/advanced-quant-physics-and-mfe.md",
+      "sha256": "1e32441db8da53f1590013cbd290f027447aadcef8007545b5de963d67d97217",
+      "size_bytes": 7468
+    },
+    {
       "path": "docs/guides/devops-cicd-for-quants.md",
       "sha256": "1fb6ec79aed12cac9e8275b3092b3e90ebef8704e2c3ddc04ab37a957e6ce8ca",
       "size_bytes": 3221
     },
     {
       "path": "docs/guides/quant-glossary.md",
-      "sha256": "d94588c3ba8f16c0e2c3624bc17b7918512a2af998bac9f4f42ada8956413daa",
-      "size_bytes": 9773
+      "sha256": "eb27be0e9bec69c83da44938cffe4a775b2e2154615e8663e276988c8b9b3418",
+      "size_bytes": 10667
     },
     {
       "path": "docs/guides/quant-math-symbols-and-latex-guide.md",
@@ -2183,8 +2188,8 @@
     },
     {
       "path": "lectures/09-machine-learning-and-alpha-research/9.6-purged-validation-and-meta-labeling/notes/01-purged-validation-and-meta-labeling.md",
-      "sha256": "e23b64336ff52dddbd96725cacd1703824ab97e2b7ebf2557fe284bcf84c969d",
-      "size_bytes": 5941
+      "sha256": "32dc94d4af66cb80fa62d0680e440451db7ffa9de5e197fe2e04fa4682d86d17",
+      "size_bytes": 5956
     },
     {
       "path": "lectures/09-machine-learning-and-alpha-research/9.6-purged-validation-and-meta-labeling/worked-problems/01-purged-validation-and-meta-labeling.md",
@@ -3018,8 +3023,8 @@
     },
     {
       "path": "projects/advanced-lob-replay-and-almgren-chriss-execution/notebooks/01_project_lab.ipynb",
-      "sha256": "3164dddf0c9dd524898a67a3922b1fbc08341562f6320e869b0dc12d75a02106",
-      "size_bytes": 121790
+      "sha256": "ca78152650444b426918542ad9913c03cda30967966f7f327afe88da28da6eaa",
+      "size_bytes": 121908
     },
     {
       "path": "projects/advanced-lob-replay-and-almgren-chriss-execution/protocol.md",
@@ -3058,8 +3063,8 @@
     },
     {
       "path": "projects/advanced-purged-ml-factor-and-hrp-backtest/notebooks/01_project_lab.ipynb",
-      "sha256": "2a3e89fc5dd509d1cbd1ef1b1a260ffaf4cd6b1c2d63f41bd1359167ce44bb48",
-      "size_bytes": 121810
+      "sha256": "e61b8b770736ccd1e2fdfb5a83477e39ca8464aa488b742a276d32507dd613b0",
+      "size_bytes": 121901
     },
     {
       "path": "projects/advanced-purged-ml-factor-and-hrp-backtest/protocol.md",
@@ -3098,8 +3103,8 @@
     },
     {
       "path": "projects/beginner-compound-growth-and-bond-pricer/notebooks/01_project_lab.ipynb",
-      "sha256": "65c96a6fcfc4f4563bb003b086b4a4323c024d8a603ae47fb33936a622ee7d66",
-      "size_bytes": 121778
+      "sha256": "c13b3e24c296b8dffe4c3572e9e4de9500653c7666e7152e5b01d304c71d5db2",
+      "size_bytes": 121869
     },
     {
       "path": "projects/beginner-compound-growth-and-bond-pricer/protocol.md",
@@ -3138,8 +3143,8 @@
     },
     {
       "path": "projects/beginner-probability-and-monte-carlo-lab/notebooks/01_project_lab.ipynb",
-      "sha256": "dc78b84a0aee5f960e7f580df5baa96d6b48426c9a331c5e2c010f16ab0ee9ff",
-      "size_bytes": 121773
+      "sha256": "79915b0ef81f0b66040f226323afce04c8e8ab67dba49d5bed3ae952bb8f3002",
+      "size_bytes": 121858
     },
     {
       "path": "projects/beginner-probability-and-monte-carlo-lab/protocol.md",
@@ -3158,8 +3163,8 @@
     },
     {
       "path": "projects/beginner-probability-and-monte-carlo-lab/tests/test_project.py",
-      "sha256": "6dd812a0f21f0142050bce5cf0439e9e746a3918ae21488d3d36d54b8f1b77dc",
-      "size_bytes": 166
+      "sha256": "b2a3844c30b600ada4e6c1c42d45cfe8a68fa7a09bb844aaa6853c708fe09025",
+      "size_bytes": 204
     },
     {
       "path": "projects/foundations-study/README.md",
@@ -3238,8 +3243,8 @@
     },
     {
       "path": "projects/intermediate-binomial-vs-bsm-and-iv-smile/notebooks/01_project_lab.ipynb",
-      "sha256": "6445901b32a4c9fc5f976be71875f3cb0c8375432801e8cf0b2d6ffe4a2e2059",
-      "size_bytes": 121876
+      "sha256": "95798b2b50855c8a8dafa85df6cf202db760b231fc4b18723f4bfc841cf88f3a",
+      "size_bytes": 122051
     },
     {
       "path": "projects/intermediate-binomial-vs-bsm-and-iv-smile/protocol.md",
@@ -3278,8 +3283,8 @@
     },
     {
       "path": "projects/intermediate-garch-vol-and-cointegration-pairs/notebooks/01_project_lab.ipynb",
-      "sha256": "c5f0535ee5201f173ae01304b40ac535bc27c678d7fdc6784a5a1b3c249db720",
-      "size_bytes": 121861
+      "sha256": "f0f5647e433b08afbbbdb2e5141830506cffa7baca4ca7e72b6b19c769061ecd",
+      "size_bytes": 121973
     },
     {
       "path": "projects/intermediate-garch-vol-and-cointegration-pairs/protocol.md",
@@ -3413,8 +3418,8 @@
     },
     {
       "path": "scripts/generate_wave7_projects.py",
-      "sha256": "df41ae087ccb12fbfe3e7e4f104873a087b93398862b0ac8a49409b220d5bb40",
-      "size_bytes": 11141
+      "sha256": "f495cf3ea91612ca02829bf2f625199392be730253ef6533b94b0660d7bbad73",
+      "size_bytes": 11224
     },
     {
       "path": "scripts/reproduce_run.py",
@@ -3617,6 +3622,11 @@
       "size_bytes": 498
     },
     {
+      "path": "src/quantxyz/econometrics/kalman.py",
+      "sha256": "64f40957a43f3ae1b740d0d44120437b4d099e30d3046dfecac3e0e07be6d4c1",
+      "size_bytes": 3427
+    },
+    {
       "path": "src/quantxyz/econometrics/regression.py",
       "sha256": "e4a7ee1d32e3cd7679b095d131d3f8d74265168cff138c3532aa2dd80680e03f",
       "size_bytes": 957
@@ -3650,6 +3660,16 @@
       "path": "src/quantxyz/features/builders.py",
       "sha256": "6b76cacff166e4f6dd366325c1f68ee0a95967c27615c568a1f3ed1cdcd4507d",
       "size_bytes": 3856
+    },
+    {
+      "path": "src/quantxyz/fixed_income/credit_copula.py",
+      "sha256": "26aa19c21dc3eb50b27d678f97c174b1acb19bd53961aaf3b9321ea9d9de3ab5",
+      "size_bytes": 2297
+    },
+    {
+      "path": "src/quantxyz/fixed_income/xva.py",
+      "sha256": "3a7e2809e97eadeec1316ff2d4cf92a9cf08de297ffc6fd8f7689ac90c6bbff1",
+      "size_bytes": 2241
     },
     {
       "path": "src/quantxyz/forecasting/__init__.py",
@@ -3740,6 +3760,11 @@
       "path": "src/quantxyz/math/decompositions.py",
       "sha256": "ad0de342b9c927629e131695b0c9d3ac18e33488cef30e09f007428cf48114b9",
       "size_bytes": 1241
+    },
+    {
+      "path": "src/quantxyz/math/transforms.py",
+      "sha256": "01e0279b8103d9376f16a6f90cf91f162a04a84f609533d78b6df890d117450a",
+      "size_bytes": 3698
     },
     {
       "path": "src/quantxyz/microstructure/__init__.py",
@@ -3907,6 +3932,11 @@
       "size_bytes": 489
     },
     {
+      "path": "src/quantxyz/portfolio/merton_control.py",
+      "sha256": "8c9f896d1f64f5b2f42672b0a2fed8c8f83ce5a69e1ff16fc1a01f4225477387",
+      "size_bytes": 2033
+    },
+    {
       "path": "src/quantxyz/portfolio/risk.py",
       "sha256": "5cc060b9664b12e524aa1aa93470a78e49c281b0078e98df1d20bcd4df74d889",
       "size_bytes": 1796
@@ -3935,6 +3965,16 @@
       "path": "src/quantxyz/pricing/black_scholes.py",
       "sha256": "60fa8d48fd2ee818366af10c407e2bebd583ba38d61ffc850ee7053b1b7575ae",
       "size_bytes": 3598
+    },
+    {
+      "path": "src/quantxyz/pricing/fourier.py",
+      "sha256": "7740c6631deed8e9e3cccebfea157f93d79670385c1cd7e189c5f8fc64f6fd5b",
+      "size_bytes": 4444
+    },
+    {
+      "path": "src/quantxyz/pricing/fx.py",
+      "sha256": "d4cb7acc4d14055da3bd81ce3780df8126cee7fd4a7294e9688c002c4f1e0eef",
+      "size_bytes": 2254
     },
     {
       "path": "src/quantxyz/pricing/hedging.py",
@@ -3992,6 +4032,16 @@
       "size_bytes": 1719
     },
     {
+      "path": "src/quantxyz/stochastic/hawkes.py",
+      "sha256": "df82f9bd16082e29b8ac6e2b16d4d4af4fa4d7a28ee080beeed877ae34fa95e2",
+      "size_bytes": 1806
+    },
+    {
+      "path": "src/quantxyz/stochastic/jumps.py",
+      "sha256": "709e5cb88705c95608f387dc7939845bd3b532613b3f68f10ff6bc05242598bf",
+      "size_bytes": 2792
+    },
+    {
       "path": "src/quantxyz/stochastic/mean_reversion.py",
       "sha256": "ffe9c5e64e93ee762720975af8fc912d5ddf4b7914b68144ff8d859ff3288b57",
       "size_bytes": 1034
@@ -4012,9 +4062,19 @@
       "size_bytes": 276
     },
     {
+      "path": "src/quantxyz/variance_reduction/brownian_bridge.py",
+      "sha256": "8ba16f352443e45925aac54c45d556f409184e85fd0c4ff3b768953b27382188",
+      "size_bytes": 1229
+    },
+    {
       "path": "src/quantxyz/variance_reduction/estimators.py",
       "sha256": "93753368cb1fdd3d1f7169fcf5ca1abbc3fd6fc645e0d6e8b1e8ffa886e93b70",
       "size_bytes": 3094
+    },
+    {
+      "path": "src/quantxyz/variance_reduction/pathwise_lrm.py",
+      "sha256": "41e2f71fab55d598611f1d5baafb32aa5e079f653da7d9c4432e27b03755b371",
+      "size_bytes": 2306
     },
     {
       "path": "src/quantxyz/volatility_surfaces/__init__.py",
@@ -4187,6 +4247,11 @@
       "size_bytes": 4140
     },
     {
+      "path": "tests/test_wave8_advanced_primitives.py",
+      "sha256": "12a14dccd205ea8dce48a5475d5c689d2586acf6ae75c4993a86ce7805c73d61",
+      "size_bytes": 6466
+    },
+    {
       "path": "tools/check_markdown_links.py",
       "sha256": "3f4c02688d2e87529abf6b59b5d52430b58a9b3f1495bbcb54135f35482cf7ad",
       "size_bytes": 1203
@@ -4208,8 +4273,8 @@
     },
     {
       "path": "tools/validate_latex.py",
-      "sha256": "a117286ea217dd7a8893c87d82442d1a6cb0455a0a0710177ea61147daabdd13",
-      "size_bytes": 7590
+      "sha256": "9bd4fc524801767e107e100b658be19d462b67814f3891bbcd787e4bc11e7284",
+      "size_bytes": 9055
     },
     {
       "path": "tools/validate_lectures.py",
@@ -4238,5 +4303,5 @@
     }
   ],
   "schema": "quantxyz.release-manifest.v1",
-  "source_revision": "8d41552e655648c34a5d514de5e6ab6bf47aa4ab"
+  "source_revision": "9e1ef64b776c80e0b1bec6b76d7b62d1f003f477"
 }
