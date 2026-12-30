@@ -8,8 +8,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parents[1] / "tools"))
 
-import validate_lectures
 import validate_latex
+import validate_lectures
 import validate_notebooks
 from verify_worked_examples import verify_black_scholes_example
 
