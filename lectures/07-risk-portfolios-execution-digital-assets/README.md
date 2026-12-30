@@ -13,10 +13,13 @@ This track connects portfolio mathematics to the operational realities of execut
 
 ## Artifacts
 
-- [Portfolio risk mathematics](01-portfolio-risk-mathematics.md)
-- [Execution and transaction costs](02-execution-and-transaction-costs.md)
-- [Crypto and DeFi risk](03-crypto-and-defi-risk.md)
+- [Portfolio risk mathematics](notes/01-portfolio-risk-mathematics.md)
+- [Execution and transaction costs](notes/02-execution-and-transaction-costs.md)
+- [Crypto and DeFi risk](notes/03-crypto-and-defi-risk.md)
+- [Curriculum map](curriculum-map.yaml)
+- [Worked problem](worked-problems/01-portfolio-risk-and-transaction-costs.md)
 - [References](references.md)
 - [Practical notebook](notebooks/portfolio-risk-execution-and-defi.ipynb)
+- [Assets policy](assets/README.md)
 
 Every numerical example is synthetic and research-only.

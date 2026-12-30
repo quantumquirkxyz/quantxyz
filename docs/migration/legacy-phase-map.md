@@ -6,20 +6,20 @@ the learner-facing information architecture. New material belongs under the
 conceptual lecture tracks in [`lectures/`](../../lectures/README.md), whose
 dependencies are declared in [`learning-graph.yaml`](../../lectures/learning-graph.yaml).
 
-This file is the single historical map. Legacy phase paths remain available
-until their content is either migrated or intentionally retired; they should
+This file is the single historical map. Legacy phase documents are archived
+under [`docs/archive/legacy-phases/`](../archive/legacy-phases/); they should
 not be used as the target for new lessons, notebooks, or research artifacts.
 
 | Legacy identifier | Canonical conceptual track | Main learner entry point | Migration status |
 |---|---|---|---|
-| Phase 1 | Mathematical foundations | [`lectures/01-mathematical-foundations`](../../lectures/01-mathematical-foundations/README.md) | Canonical track available; legacy material retained |
-| Phase 2 | Probability, statistics, and stochastic computation | [`lectures/02-probability-statistics`](../../lectures/02-probability-statistics/README.md) and [`lectures/03-stochastic-computation`](../../lectures/03-stochastic-computation/README.md) | Split by conceptual dependency; legacy material retained |
-| Phase 3 | Markets and microstructure | [`lectures/04-markets-microstructure`](../../lectures/04-markets-microstructure/README.md) | Canonical track available; legacy material retained |
-| Phase 4 | Derivatives and asset pricing | [`lectures/05-derivatives-asset-pricing`](../../lectures/05-derivatives-asset-pricing/README.md) | Canonical track available; legacy material retained |
-| Phase 5 | Econometrics and machine learning | [`lectures/06-econometrics-machine-learning`](../../lectures/06-econometrics-machine-learning/README.md) | Canonical track available; legacy material retained |
-| Phase 6 | Risk and portfolio construction | [`lectures/07-risk-portfolios-execution-digital-assets`](../../lectures/07-risk-portfolios-execution-digital-assets/README.md) | Combined with execution and digital-asset risk; legacy material retained |
-| Phase 7 | Execution, backtesting, and digital assets | [`lectures/07-risk-portfolios-execution-digital-assets`](../../lectures/07-risk-portfolios-execution-digital-assets/README.md) | Combined with risk track; legacy material retained |
-| Phase 8 | Research engineering and publication | [`lectures/08-research-engineering-publication`](../../lectures/08-research-engineering-publication/README.md) | Canonical track available; legacy material retained |
+| Phase 1 | Mathematical foundations | [`lectures/01-mathematical-foundations`](../../lectures/01-mathematical-foundations/README.md) | Canonical track; source material archived |
+| Phase 2 | Probability, statistics, and stochastic computation | [`lectures/02-probability-statistics`](../../lectures/02-probability-statistics/README.md) and [`lectures/03-stochastic-computation`](../../lectures/03-stochastic-computation/README.md) | Split by conceptual dependency; source material archived |
+| Phase 3 | Markets and microstructure | [`lectures/04-markets-microstructure`](../../lectures/04-markets-microstructure/README.md) | Canonical track; source material archived |
+| Phase 4 | Derivatives and asset pricing | [`lectures/05-derivatives-asset-pricing`](../../lectures/05-derivatives-asset-pricing/README.md) | Canonical track; source material retained in the protected Track 05 area |
+| Phase 5 | Econometrics and machine learning | [`lectures/06-econometrics-machine-learning`](../../lectures/06-econometrics-machine-learning/README.md) | Canonical track; source material archived |
+| Phase 6 | Risk and portfolio construction | [`lectures/07-risk-portfolios-execution-digital-assets`](../../lectures/07-risk-portfolios-execution-digital-assets/README.md) | Combined with execution and digital-asset risk; source material archived |
+| Phase 7 | Execution, backtesting, and digital assets | [`lectures/07-risk-portfolios-execution-digital-assets`](../../lectures/07-risk-portfolios-execution-digital-assets/README.md) | Combined with risk track; source material archived |
+| Phase 8 | Research engineering and publication | [`lectures/08-research-engineering-publication`](../../lectures/08-research-engineering-publication/README.md) | Canonical track; source material archived |
 
 ## Rules for new work
 
@@ -32,5 +32,5 @@ not be used as the target for new lessons, notebooks, or research artifacts.
 4. Keep historical references in this map, release notes, or research records
    when removing them would destroy useful provenance.
 
-The migration is intentionally additive: this document changes the navigation
-contract without deleting historical teaching or research artifacts.
+The migration preserves historical teaching artifacts through archive moves and
+Git rename history without making phase names the active learning interface.

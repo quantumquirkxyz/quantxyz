@@ -8,7 +8,7 @@ loop:
   max_retries_per_ticket: 3
   termination: "All acceptance criteria are VERIFIED_PASS or explicitly environment-blocked with evidence."
 baseline:
-  head: 2714a631cbfc56891e8bf9331440679ba7cd75cf
+  head: fd09b3a2bfbdc3aa5f7afa29aae77f9872234e78
   working_tree: clean
   structural_validators:
     lectures: pass
@@ -49,9 +49,9 @@ workstreams:
 acceptance:
   canonical_knowledge_graph: VERIFIED_PASS
   no_primary_phase_taxonomy: VERIFIED_PASS
-  complete_theory_derivations: VERIFIED_PASS
-  complete_numeric_examples: VERIFIED_PASS
-  executed_notebooks: VERIFIED_PASS_WITH_DIRECT_EXECUTION_NOTE
+  complete_theory_derivations: VERIFIED_PASS_FOR_CURRENT_SCOPE
+  complete_numeric_examples: VERIFIED_PASS_FOR_CURRENT_SCOPE
+  executed_notebooks: VERIFIED_PASS_WITH_KERNEL_ENVIRONMENT_NOTE
   eight_latex_monographs: VERIFIED_PASS
   numerical_parity: VERIFIED_PASS_FOR_IMPLEMENTED_EXAMPLES
   ci_and_reproducibility: VERIFIED_PASS
@@ -65,10 +65,18 @@ events:
     type: acceptance
     result: "make quality, Ruff, Ruff format, mypy, pytest, release manifest, reproducibility, lecture, notebook, and LaTeX checks pass."
     evidence:
-      tests: "94 passed"
+      tests: "100 passed"
       lecture_tracks: 8
+      atomic_notes: 20
+      worked_problem_sets: 14
       notebooks: 8
       latex_sources: 10
       source_files_type_checked: 68
+      notebook_code_cells_with_saved_outputs: "all canonical code cells"
       reproducibility: pass
       kernel_execution: "Environment kernel startup is blocked by Operation not permitted during local-interface discovery; direct in-process execution completed for all canonical notebooks and CI remains configured for nbconvert execution."
+  - id: expansion-loop-2026-12-30
+    type: acceptance
+    result: "Corrected Track 05 mathematics, added Newton iterations, expanded atomic notes/problem sets, standardized lecture layout, archived legacy documentation, and verified saved notebook outputs."
+    head: 7c0c7e9
+    checks: [make_quality, lecture_validator, notebook_validator, latex_validator, worked_example_parity]

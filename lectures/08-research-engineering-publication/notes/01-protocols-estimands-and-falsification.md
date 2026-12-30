@@ -25,16 +25,16 @@ An informal question such as “does this signal work?” is not an estimand.
 
 An estimand is the quantity the study intends to learn. For a forecast model (f_	heta), one possible estimand is the expected test loss:
 
-\[
+$$
 \mathcal{L}(\theta)=\mathbb{E}\left[(Y_{t+h}-f_\theta(X_t))^2\right].
-\]
+$$
 
 The empirical estimate on a fixed test set (T) is
 
-\[
+$$
 \widehat{\mathcal{L}}_T(\theta)
 =\frac{1}{|T|}\sum_{t\in T}(Y_{t+h}-f_\theta(X_t))^2.
-\]
+$$
 
 The expectation is theoretical; the empirical value is sample-dependent.
 

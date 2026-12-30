@@ -13,8 +13,11 @@ This track connects probability to simulation and numerical finance. It introduc
 ## Artifacts
 
 - [Theory note: GBM and numerical discretization](notes/01-gbm-euler-milstein.md)
+- [Curriculum map](curriculum-map.yaml)
+- [Worked problem](worked-problems/01-gbm-discretization-error.md)
 - [References](references.md)
 - [Practical notebook](notebooks/01-gbm-euler-milstein.ipynb)
+- [Assets policy](assets/README.md)
 
 ## Competence check
 

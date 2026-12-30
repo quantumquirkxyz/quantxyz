@@ -17,9 +17,9 @@ A code commit alone is not a complete provenance record.
 
 For bytes (b), SHA-256 is
 
-\[
+$$
 h=\operatorname{SHA256}(b).
-\]
+$$
 
 A manifest can store ((\text{path},\text{size},h)) for every tracked artifact. A verifier recomputes (h) and fails if any byte differs.
 
@@ -29,9 +29,9 @@ The hash identifies content; it does not prove that the content is scientificall
 
 Let (C) be a canonical serialization of configuration and (S) the source revision. A stable run identifier can be defined as
 
-\[
+$$
 \text{run\_id}=\operatorname{SHA256}(S\Vert C\Vert D),
-\]
+$$
 
 where (D) is the data-manifest identifier. Canonical serialization must specify key ordering, encoding, and treatment of whitespace.
 

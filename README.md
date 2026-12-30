@@ -109,7 +109,8 @@ The branch currently contains tested vertical slices across the conceptual track
 - reproducibility identifiers, environment snapshots, and monitoring alerts.
 
 Educational lessons are available under [Lecture Notes](lectures/README.md),
-with supporting material under [docs/education](docs/education). The [resource
+with historical phase material preserved in the [legacy archive](docs/archive/legacy-phases/).
+The [resource
 catalogue](docs/resources/quant-finance-resources.md) maps books, courses,
 official documentation, and research papers to conceptual topics.
 

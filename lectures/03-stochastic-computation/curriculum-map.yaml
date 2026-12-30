@@ -1,0 +1,17 @@
+track: T03
+title: Stochastic Computation
+status: canonical
+prerequisites:
+  - T01
+  - T02
+sequence:
+  - id: brownian-motion-and-gbm
+    note: notes/01-gbm-euler-milstein.md
+    notebook: notebooks/01-gbm-euler-milstein.ipynb
+  - id: euler-milstein-and-convergence
+    note: notes/01-gbm-euler-milstein.md
+    notebook: notebooks/01-gbm-euler-milstein.ipynb
+worked_problems:
+  - worked-problems/01-gbm-discretization-error.md
+references: references.md
+assets: assets/README.md

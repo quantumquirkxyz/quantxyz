@@ -28,9 +28,9 @@ These risks are not captured by a covariance matrix alone.
 
 For a protocol position, define an exposure vector (x) over risk factors. A simple scenario loss is
 
-\[
+$$
 L(s)=x^\top\Delta v(s)+L_{\text{operational}}(s)+L_{\text{liquidity}}(s),
-\]
+$$
 
 where (Delta v(s)) is the scenario change in market value. The additive form is a modelling approximation; interactions can be nonlinear.
 
@@ -38,17 +38,17 @@ where (Delta v(s)) is the scenario change in market value. The additive form is 
 
 For a constant-product pool with reserves (x,y>0),
 
-\[
+$$
 xy=k.
-\]
+$$
 
 A trade changing (x) to (x+\Delta x) implies, before fees,
 
-\[
+$$
 y_{new}=\frac{k}{x+\Delta x},
 \qquad
 \Delta y=y-y_{new}.
-\]
+$$
 
 The effective execution price is (Delta y/\Delta x), not necessarily the displayed marginal price (y/x). Price impact increases with trade size.
 

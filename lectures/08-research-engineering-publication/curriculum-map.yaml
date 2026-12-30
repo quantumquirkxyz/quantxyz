@@ -1,0 +1,20 @@
+track: T08
+title: Research Engineering and Publication
+status: canonical
+prerequisites:
+  - T06
+  - T07
+sequence:
+  - id: protocol-and-estimand
+    note: notes/01-protocols-estimands-and-falsification.md
+    notebook: notebooks/reproducibility-and-publication.ipynb
+  - id: provenance-and-reproduction
+    note: notes/02-reproducibility-and-provenance.md
+    notebook: notebooks/reproducibility-and-publication.ipynb
+  - id: model-card-and-publication
+    note: notes/03-model-cards-and-publication.md
+    notebook: notebooks/reproducibility-and-publication.ipynb
+worked_problems:
+  - worked-problems/01-reproducible-research-record.md
+references: references.md
+assets: assets/README.md

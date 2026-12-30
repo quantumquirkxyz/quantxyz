@@ -26,6 +26,18 @@ REQUIRED_TRACKS = (
     "08-research-engineering-publication",
 )
 MATH_DELIMITER_RE = re.compile(r"\$\$|(?<!\$)\$(?!\$)|\\\(|\\\[")
+UNSUPPORTED_MATH_DELIMITER_RE = re.compile(
+    r"\\(?:begin|end)\{(?:equation\*?|align\*?|gather\*?|multline\*?|displaymath|math)\}"
+)
+BOILERPLATE_RE = re.compile(
+    r"(?im)(?:^\s*(?:todo|tbd|fixme)\b|lorem ipsum|placeholder text|"
+    r"replace (?:this|me)\b|your (?:text|answer|name) here|coming soon|"
+    r"insert (?:text|content) here)"
+)
+STALE_PHASE_PATH_RE = re.compile(
+    r"(?:\.\.?/|[A-Za-z0-9_.-]+/)(?:[A-Za-z0-9_.-]+/)*"
+    r"phase[-_]\d{1,2}(?:[-_/][A-Za-z0-9_.-]+)*"
+)
 FORBIDDEN_MATH_PATTERNS = (
     (re.compile(r"\\over\b"), "use \\frac{...}{...} instead of \\over"),
     (re.compile(r"\\sqrt\s+(?!\{)"), "use \\sqrt{...} with braces"),
@@ -45,12 +57,85 @@ def cell_source(cell: dict[str, object]) -> str:
 
 
 def _math_errors(text: str) -> list[str]:
-    return [message for pattern, message in FORBIDDEN_MATH_PATTERNS if pattern.search(text)]
+    errors = [message for pattern, message in FORBIDDEN_MATH_PATTERNS if pattern.search(text)]
+    if UNSUPPORTED_MATH_DELIMITER_RE.search(text):
+        errors.append(
+            "unsupported math delimiter; use only $, $$, \\( ... \\), or \\[ ... \\]"
+        )
+    if text.count("\\(") != text.count("\\)"):
+        errors.append("unbalanced \\( ... \\) math delimiters")
+    if text.count("\\[") != text.count("\\]"):
+        errors.append("unbalanced \\[ ... \\] math delimiters")
+    if len(re.findall(r"(?<!\\)\$\$", text)) % 2:
+        errors.append("unbalanced $$ ... $$ math delimiters")
+    single_dollars = re.sub(r"(?<!\\)\$\$", "", text)
+    if len(re.findall(r"(?<!\\)\$", single_dollars)) % 2:
+        errors.append("unbalanced $ ... $ math delimiters")
+    return errors
+
+
+def _boilerplate_errors(text: str) -> list[str]:
+    if BOILERPLATE_RE.search(text):
+        return ["boilerplate or placeholder text is not allowed"]
+    return []
+
+
+def _unused_quantxyz_imports(source: str) -> list[str]:
+    try:
+        tree = ast.parse(source)
+    except SyntaxError:
+        return []
+    imported: dict[str, str] = {}
+    for node in tree.body:
+        if isinstance(node, ast.Import):
+            for alias in node.names:
+                if alias.name == "quantxyz" or alias.name.startswith("quantxyz."):
+                    imported[alias.asname or alias.name.split(".")[0]] = alias.name
+        elif isinstance(node, ast.ImportFrom) and node.module and node.module.startswith("quantxyz"):
+            for alias in node.names:
+                if alias.name == "*":
+                    continue
+                imported[alias.asname or alias.name] = f"{node.module}.{alias.name}"
+    used = {
+        node.id
+        for node in ast.walk(tree)
+        if isinstance(node, ast.Name) and isinstance(node.ctx, ast.Load)
+    }
+    return [name for name in imported if name not in used]
+
+
+def _executed_cell_output_error(cell: dict[str, object]) -> str | None:
+    count = cell.get("execution_count")
+    if count is None:
+        return None
+    outputs = cell.get("outputs")
+    if not isinstance(outputs, list) or not outputs:
+        return "executed code cell has empty outputs"
+    for output in outputs:
+        if not isinstance(output, dict):
+            continue
+        output_type = output.get("output_type")
+        if output_type == "stream" and output.get("text"):
+            return None
+        if output_type in {"execute_result", "display_data"} and output.get("data"):
+            return None
+        if output_type == "error" and output.get("traceback"):
+            return None
+    return "executed code cell has empty outputs"
+
+
+def stale_phase_path_errors(path: Path, text: str) -> list[str]:
+    if any(part.lower() in {"migration", "archive"} for part in path.parts):
+        return []
+    matches = sorted(set(STALE_PHASE_PATH_RE.findall(text)))
+    if not matches:
+        return []
+    return ["stale phase path outside migration/archive: " + ", ".join(matches)]
 
 
 def validate_theory(path: Path) -> list[str]:
     text = path.read_text(encoding="utf-8")
-    errors = _math_errors(text)
+    errors = _math_errors(text) + _boilerplate_errors(text) + stale_phase_path_errors(path, text)
     if not MATH_DELIMITER_RE.search(text):
         errors.append("theory note must contain delimited LaTeX math")
     lowered = text.lower()
@@ -90,6 +175,9 @@ def validate_notebook(path: Path) -> list[str]:
         for cell in cells
         if isinstance(cell, dict) and cell.get("cell_type") == "markdown"
     )
+    errors.extend(_math_errors(markdown))
+    errors.extend(_boilerplate_errors(markdown))
+    errors.extend(stale_phase_path_errors(path, markdown))
     code_cells = [
         cell for cell in cells if isinstance(cell, dict) and cell.get("cell_type") == "code"
     ]
@@ -102,6 +190,12 @@ def validate_notebook(path: Path) -> list[str]:
     if not MATH_DELIMITER_RE.search(markdown):
         errors.append("notebook Markdown must contain delimited LaTeX math")
     combined_code = "\n".join(cell_source(cell) for cell in code_cells)
+    for name in _unused_quantxyz_imports(combined_code):
+        errors.append(f"unused quantxyz import: {name}")
+    for index, cell in enumerate(code_cells, start=1):
+        output_error = _executed_cell_output_error(cell)
+        if output_error:
+            errors.append(f"code cell {index}: {output_error}")
     if not any(
         token in combined_code for token in ("matplotlib", "plt.", "plot(", "hist(", "bar(")
     ):

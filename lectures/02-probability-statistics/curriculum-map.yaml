@@ -1,0 +1,16 @@
+track: T02
+title: Probability and Statistics
+status: canonical
+prerequisites:
+  - T01
+sequence:
+  - id: expectation-and-covariance
+    note: notes/01-expectation-covariance-bootstrap.md
+    notebook: notebooks/01-expectation-covariance-bootstrap.ipynb
+  - id: bootstrap-uncertainty
+    note: notes/01-expectation-covariance-bootstrap.md
+    notebook: notebooks/01-expectation-covariance-bootstrap.ipynb
+worked_problems:
+  - worked-problems/01-bootstrap-mean-and-covariance.md
+references: references.md
+assets: assets/README.md

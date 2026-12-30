@@ -13,11 +13,14 @@ This track develops statistically defensible forecasting research. It is organiz
 
 ## Artifacts
 
-- [Data-generating processes](01-data-generating-processes.md)
-- [Leakage-safe forecasting](02-leakage-safe-forecasting.md)
-- [Inference and model evaluation](03-inference-and-evaluation.md)
+- [Data-generating processes](notes/01-data-generating-processes.md)
+- [Leakage-safe forecasting](notes/02-leakage-safe-forecasting.md)
+- [Inference and model evaluation](notes/03-inference-and-evaluation.md)
+- [Curriculum map](curriculum-map.yaml)
+- [Worked problem](worked-problems/01-leakage-safe-forecasting.md)
 - [References](references.md)
 - [Practical notebook](notebooks/forecasting-leakage-and-baselines.ipynb)
+- [Assets policy](assets/README.md)
 
 ## Competence check
 

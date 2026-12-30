@@ -57,4 +57,4 @@ flowchart TD
 
 ## Relationship to the legacy phase map
 
-The legacy phase documents under `docs/phases/` and `curriculum/roadmap.md` remain authoritative for dependency gates and implementation history. They are linked from each lecture track where relevant. The lecture tree is the primary interface for learning; the phase tree is the primary interface for project governance.
+Legacy phase documents are preserved under [`docs/archive/legacy-phases/`](../docs/archive/legacy-phases/) and indexed by the [migration map](../docs/migration/legacy-phase-map.md). They remain useful for provenance and implementation history, but the lecture tree is the primary learning interface.

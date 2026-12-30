@@ -5,6 +5,11 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
+try:
+    from validate_lectures import _boilerplate_errors, _math_errors, stale_phase_path_errors
+except ImportError:  # pragma: no cover - supports ``python -m tools.validate_latex``
+    from tools.validate_lectures import _boilerplate_errors, _math_errors, stale_phase_path_errors
+
 ROOT = Path(__file__).resolve().parents[1]
 LATEX_ROOT = ROOT / "papers" / "latex"
 REQUIRED_DOMAINS = (
@@ -35,7 +40,9 @@ def tex_files() -> tuple[Path, ...]:
 
 def validate(path: Path) -> list[str]:
     source = path.read_text(encoding="utf-8")
-    errors: list[str] = []
+    errors: list[str] = _math_errors(source)
+    errors.extend(_boilerplate_errors(source))
+    errors.extend(stale_phase_path_errors(path, source))
     for marker in (r"\documentclass", r"\begin{document}", r"\end{document}"):
         if marker not in source:
             errors.append(f"missing {marker}")

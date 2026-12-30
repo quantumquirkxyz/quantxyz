@@ -25,18 +25,13 @@ These are the primary practical materials. Each track pairs Markdown theory with
 - [Risk, portfolios, execution, and digital assets](../lectures/07-risk-portfolios-execution-digital-assets/README.md)
 - [Research engineering and publication](../lectures/08-research-engineering-publication/README.md)
 
-## Legacy notebook index
+## Historical phase references
 
-The following paths are retained for historical compatibility while the migration is completed. They are deterministic and offline by default:
-
-- [Phase 1 — Numerical foundations](phase-01/01-numerical-foundations.ipynb)
-- [Phase 2 — Stochastic computation](phase-02/01-stochastic-computation.ipynb)
-- [Phase 3 — Synthetic order-book replay](phase-03/synthetic_order_book_replay.ipynb)
-- [Phase 4 — Derivatives pricing and Greeks](phase-04/derivatives_pricing_and_greeks.ipynb)
-- [Phase 5 — Leakage-safe forecasting](phase-05/leakage_safe_forecasting.ipynb)
-- [Phase 6 — Portfolio risk engineering](phase-06/portfolio_risk_engineering.ipynb)
-- [Phase 7 — Event backtesting and walk-forward analysis](phase-07/event_backtesting_and_walk_forward.ipynb)
-- [Phase 8 — Reproducibility, monitoring and model cards](phase-08/reproducibility_monitoring_and_model_cards.ipynb)
+Former phase notebook paths are not learner-facing paths and are not recreated
+as broken links here. Their migration status is documented in the
+[phase debris inventory](../docs/migration/phase-debris-inventory.md) and the
+[legacy phase map](../docs/migration/legacy-phase-map.md). Use the canonical
+track links above for all active notebooks.
 
 Validate the canonical and legacy notebook contracts with:
 

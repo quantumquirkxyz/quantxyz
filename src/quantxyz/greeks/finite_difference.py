@@ -33,9 +33,9 @@ def finite_difference_greeks(
 ) -> FiniteDifferenceGreeks:
     """Estimate Greeks using central differences where the domain permits.
 
-    ``theta`` is the derivative with respect to increasing time-to-maturity,
-    not the desk convention ``-dV/dT``. Bumps are absolute and must be small
-    relative to the experiment's units.
+    ``theta`` uses the desk convention ``dV/dt = -dV/dT``: calendar time
+    advances while the contractual maturity is fixed. Bumps are absolute and
+    must be small relative to the experiment's units.
     """
     if spot <= 0 or volatility < 0 or maturity <= time_bump:
         raise ValueError("spot must be positive, volatility non-negative, and maturity > time_bump")
@@ -54,6 +54,6 @@ def finite_difference_greeks(
         delta=(up_s - down_s) / (2 * spot_bump),
         gamma=(up_s - 2 * base + down_s) / spot_bump**2,
         vega=(up_v - down_v) / (2 * volatility_bump),
-        theta=(up_t - down_t) / (2 * time_bump),
+        theta=-(up_t - down_t) / (2 * time_bump),
         rho=(up_r - down_r) / (2 * rate_bump),
     )

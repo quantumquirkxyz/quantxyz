@@ -23,9 +23,9 @@ A model card is not a marketing summary. It is a structured risk disclosure.
 
 Every published figure should map to:
 
-\[
+$$
 \text{figure}\rightarrow\text{script/notebook}\rightarrow\text{configuration}\rightarrow\text{data manifest}\rightarrow\text{source revision}.
-\]
+$$
 
 A reader should be able to identify which computation produced the displayed object.
 

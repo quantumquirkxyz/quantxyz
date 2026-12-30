@@ -16,9 +16,9 @@ For each sample, store:
 
 A valid causal sample must satisfy
 
-\[
+$$
 \texttt{feature\_time}\leq\texttt{prediction\_time}<\texttt{target\_time}.
-\]
+$$
 
 If a rolling statistic includes the current or future target observation, it is not a valid predictor for that target.
 
@@ -26,15 +26,15 @@ If a rolling statistic includes the current or future target observation, it is 
 
 For prices (P_t), define the feature using the previous (k) prices:
 
-\[
+$$
 X_t=\frac{1}{k}\sum_{j=1}^{k}P_{t-j}.
-\]
+$$
 
 For (k=3),
 
-\[
+$$
 X_t=\frac{P_{t-1}+P_{t-2}+P_{t-3}}{3}.
-\]
+$$
 
 The current price (P_t) is intentionally excluded when the research question defines the decision as occurring before (P_t) is incorporated.
 
@@ -44,10 +44,10 @@ Suppose observations are temporally dependent. A random shuffle can place sample
 
 Use chronological splits:
 
-\[
+$$
 \mathcal{D}_{\text{train}}(k)=\{1,\ldots,t_k\},\qquad
 \mathcal{D}_{\text{test}}(k)=\{t_k+1,\ldots,t_{k+1}\}.
-\]
+$$
 
 For overlapping labels, add a gap or embargo. The gap removes observations close to the test boundary; the embargo prevents training observations whose information window overlaps the test interval.
 
@@ -55,20 +55,20 @@ For overlapping labels, add a gap or embargo. The gap removes observations close
 
 For errors (e_i=y_i-\widehat y_i), with (n) test observations:
 
-\[
+$$
 \operatorname{MSE}=\frac1n\sum_{i=1}^{n}e_i^2,
 \qquad
 \operatorname{RMSE}=\sqrt{\operatorname{MSE}},
 \qquad
 \operatorname{MAE}=\frac1n\sum_{i=1}^{n}|e_i|.
-\]
+$$
 
 If (y_i) is a return, these metrics are in return units or squared-return units. Directional accuracy is
 
-\[
+$$
 \frac1n\sum_{i=1}^{n}\mathbf{1}
 \{\operatorname{sign}(y_i)=\operatorname{sign}(\widehat y_i)\}.
-\]
+$$
 
 It is not a substitute for economic evaluation because it ignores magnitude, turnover, costs, and risk.
 

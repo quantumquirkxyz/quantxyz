@@ -28,7 +28,12 @@ def black_scholes_greeks(
     option: str = "call",
     dividend_yield: float = 0.0,
 ) -> BlackScholesGreeks:
-    """Return BSM Greeks; theta is the derivative with respect to maturity."""
+    """Return BSM Greeks using the desk convention ``Theta = dV/dt``.
+
+    Here ``t`` is calendar time with maturity held fixed.  Consequently the
+    reported theta is the negative of the derivative with respect to increasing
+    time-to-maturity.
+    """
     if option not in {"call", "put"}:
         raise ValueError("option must be 'call' or 'put'")
     d1, d2 = black_scholes_d1_d2(spot, strike, maturity, rate, volatility, dividend_yield)
@@ -41,17 +46,17 @@ def black_scholes_greeks(
     if option == "call":
         delta = sd * norm.cdf(d1)
         theta = (
-            spot * sd * density * volatility / (2 * root_t)
-            + rate * strike * kd * norm.cdf(d2)
-            - dividend_yield * spot * sd * norm.cdf(d1)
+            -spot * sd * density * volatility / (2 * root_t)
+            - rate * strike * kd * norm.cdf(d2)
+            + dividend_yield * spot * sd * norm.cdf(d1)
         )
         rho = strike * maturity * kd * norm.cdf(d2)
     else:
         delta = sd * (norm.cdf(d1) - 1.0)
         theta = (
-            spot * sd * density * volatility / (2 * root_t)
-            - rate * strike * kd * norm.cdf(-d2)
-            + dividend_yield * spot * sd * norm.cdf(-d1)
+            -spot * sd * density * volatility / (2 * root_t)
+            + rate * strike * kd * norm.cdf(-d2)
+            - dividend_yield * spot * sd * norm.cdf(-d1)
         )
         rho = -strike * maturity * kd * norm.cdf(-d2)
     return BlackScholesGreeks(delta, gamma, vega, theta, rho)

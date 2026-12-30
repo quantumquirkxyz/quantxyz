@@ -16,8 +16,11 @@ You should be comfortable with algebra, functions, derivatives, and basic Python
 ## Artifacts
 
 - [Theory note: vectors, matrices, quadratic forms, and conditioning](notes/01-linear-algebra-and-conditioning.md)
+- [Curriculum map](curriculum-map.yaml)
+- [Worked problem](worked-problems/01-conditioning-and-portfolio-variance.md)
 - [References](references.md)
 - [Practical notebook](notebooks/01-linear-algebra-and-conditioning.ipynb)
+- [Assets policy](assets/README.md)
 
 ## Competence check
 

@@ -12,6 +12,23 @@ import json
 import re
 from pathlib import Path
 
+try:
+    from validate_lectures import (
+        _boilerplate_errors,
+        _executed_cell_output_error,
+        _math_errors,
+        _unused_quantxyz_imports,
+        stale_phase_path_errors,
+    )
+except ImportError:  # pragma: no cover - supports ``python -m tools.validate_notebooks``
+    from tools.validate_lectures import (
+        _boilerplate_errors,
+        _executed_cell_output_error,
+        _math_errors,
+        _unused_quantxyz_imports,
+        stale_phase_path_errors,
+    )
+
 ROOT = Path(__file__).resolve().parents[1]
 FORBIDDEN_IMPORTS = {"requests", "urllib", "httpx", "yfinance", "ccxt"}
 REQUIRED_MARKERS = ("objective", "limitations", "seed", "synthetic")
@@ -52,6 +69,9 @@ def validate_notebook(path: Path, *, require_executed: bool = True) -> list[str]
         if marker not in lowered:
             errors.append(f"missing required marker: {marker}")
     markdown = "\n".join(source(cell) for cell in cells if cell.get("cell_type") == "markdown")
+    errors.extend(_math_errors(markdown))
+    errors.extend(_boilerplate_errors(markdown))
+    errors.extend(stale_phase_path_errors(path, markdown))
     if not _has_latex(markdown):
         errors.append("notebook Markdown must contain delimited LaTeX math")
     code_cells = [cell for cell in cells if cell.get("cell_type") == "code"]
@@ -87,10 +107,15 @@ def validate_notebook(path: Path, *, require_executed: bool = True) -> list[str]
         outputs = cell.get("outputs", [])
         if not isinstance(outputs, list):
             errors.append(f"code cell {index} outputs must be a list")
+        output_error = _executed_cell_output_error(cell)
+        if output_error:
+            errors.append(f"code cell {index}: {output_error}")
     if len(execution_counts) != len(set(execution_counts)):
         errors.append("executed code cells contain duplicate execution_count values")
     if "quantxyz." not in text and "from quantxyz" not in text and "import quantxyz" not in text:
         errors.append("notebook must exercise quantxyz package APIs")
+    for name in _unused_quantxyz_imports("\n".join(source(cell) for cell in code_cells)):
+        errors.append(f"unused quantxyz import: {name}")
     return errors
 
 

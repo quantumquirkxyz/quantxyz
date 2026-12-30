@@ -13,10 +13,13 @@ This track turns a computational investigation into a citable, reviewable, repro
 
 ## Artifacts
 
-- [Research protocols and estimands](01-protocols-estimands-and-falsification.md)
-- [Reproducibility and provenance](02-reproducibility-and-provenance.md)
-- [Model cards and publication](03-model-cards-and-publication.md)
+- [Research protocols and estimands](notes/01-protocols-estimands-and-falsification.md)
+- [Reproducibility and provenance](notes/02-reproducibility-and-provenance.md)
+- [Model cards and publication](notes/03-model-cards-and-publication.md)
+- [Curriculum map](curriculum-map.yaml)
+- [Worked problem](worked-problems/01-reproducible-research-record.md)
 - [References](references.md)
 - [Practical notebook](notebooks/reproducibility-and-publication.ipynb)
+- [Assets policy](assets/README.md)
 
 The notebook demonstrates deterministic hashes, a manifest-like record, a monitoring calculation, and a publication traceability table. It does not claim that a synthetic experiment is market evidence.

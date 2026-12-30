@@ -4,20 +4,20 @@
 
 Let (P_t>0) be the observed price at discrete time (t), measured in currency units per asset. The one-period log return is
 
-\[
+$$
 r_{t+1} = \log(P_{t+1})-\log(P_t)
        = \log\left(\frac{P_{t+1}}{P_t}\right).
-\]
+$$
 
 The target (r_{t+1}) is known only after time (t+1). If a decision is made immediately after observing (P_t), a valid feature (X_t) must be available at time (t). Formally, (X_t) must be measurable with respect to the information set (mathcal{F}_t).
 
 A simple forecasting model is
 
-\[
+$$
 \widehat r_{t+1}=\beta_0+\beta_1X_t+\varepsilon_{t+1},
 \qquad
 \mathbb{E}[\varepsilon_{t+1}\mid X_t]=0.
-\]
+$$
 
 This is a modelling assumption, not a theorem about markets.
 
@@ -30,9 +30,9 @@ This is a modelling assumption, not a theorem about markets.
 
 For a simple return (R_{t+1}=P_{t+1}/P_t-1), the exact relation is
 
-\[
+$$
 r_{t+1}=\log(1+R_{t+1}).
-\]
+$$
 
 For small (R), (\log(1+R)\approx R), but this approximation should not replace the exact definition in code.
 

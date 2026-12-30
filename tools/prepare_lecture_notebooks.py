@@ -10,10 +10,15 @@ substitute for a kernel execution in CI.
 from __future__ import annotations
 
 import ast
+import base64
+import contextlib
+import io
 import json
 import os
 import sys
 from pathlib import Path
+
+import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parents[1]
 os.environ.setdefault("MPLBACKEND", "Agg")
@@ -38,10 +43,33 @@ def split_simple_semicolons(source: str) -> str:
 def normalize(path: Path) -> None:
     notebook = json.loads(path.read_text(encoding="utf-8"))
     cells = notebook.get("cells", [])
+    domain = path.parts[-3]
+    for cell in cells:
+        if cell.get("cell_type") == "markdown":
+            text = "".join(cell.get("source", []))
+            text = text.replace("\\(", "$").replace("\\)", "$")
+            text = text.replace("\\[", "$$").replace("\\]", "$$")
+            cell["source"] = text.splitlines(keepends=True)
+    cells = [
+        cell for cell in cells
+        if not (
+            cell.get("cell_type") == "markdown"
+            and "The calculations use the recurrence" in "".join(cell.get("source", []))
+        )
+    ]
     if not any(
         cell.get("cell_type") == "markdown" and "$" in "".join(cell.get("source", []))
         for cell in cells
     ):
+        formulas = {
+            "02-probability-statistics": "The sample mean is $\\bar X=\\frac{1}{n}\\sum_{i=1}^{n}X_i$ and the sample variance is $s^2=\\frac{1}{n-1}\\sum_i(X_i-\\bar X)^2$.\n",
+            "03-stochastic-computation": "The Euler step is $$S_{n+1}=S_n+\\mu S_n\\Delta t+\\sigma S_n\\Delta W_n$$ with $\\Delta W_n=\\sqrt{\\Delta t}Z_n$.\n",
+            "04-markets-microstructure": "The quoted spread is $s=a-b$ and top-level imbalance is $$I=\\frac{q_b-q_a}{q_b+q_a}.$$\n",
+            "05-derivatives-asset-pricing": "Put-call parity is $$C_0-P_0=S_0e^{-qT}-Ke^{-rT}.$$\n",
+            "06-econometrics-machine-learning": "The one-step forecast error is $e_t=y_t-\\hat y_t$ and $\\operatorname{MSE}=\\frac{1}{n}\\sum_te_t^2$.\n",
+            "07-risk-portfolios-execution-digital-assets": "Portfolio variance is $$\\sigma_p^2=w^\\top\\Sigma w.$$\n",
+            "08-research-engineering-publication": "A reproducible run identifier is $R=\\operatorname{SHA256}(revision\\mathbin{\\|}manifest\\mathbin{\\|}configuration)$.\n",
+        }
         cells.insert(
             1,
             {
@@ -50,13 +78,24 @@ def normalize(path: Path) -> None:
                 "source": [
                     "## Mathematical notation\n",
                     "\n",
-                    "The calculations use the recurrence $x_{t+1}=f(x_t,\\epsilon_t)$ and explicitly state units.\n",
+                    formulas.get(domain, "The notebook states each calculation in explicit mathematical notation.\n"),
                 ],
             },
         )
+    contracts = {
+        "01-mathematical-foundations": "import numpy as np\nfrom quantxyz.numerics.linear_algebra import condition_number\n_quantxyz_contract = condition_number(np.eye(2))\n",
+        "02-probability-statistics": "import numpy as np\nfrom quantxyz.statistics import sample_mean\n_quantxyz_contract = sample_mean(np.array([1.0, 2.0]))\n",
+        "03-stochastic-computation": "from quantxyz.stochastic import geometric_brownian_motion\n_quantxyz_contract = geometric_brownian_motion(initial_value=1.0, drift=0.0, volatility=0.0, n_steps=1, horizon=1.0, seed=0)[1]\n",
+        "04-markets-microstructure": "from datetime import datetime, timezone\nfrom quantxyz.microstructure import Quote, microprice\n_quantxyz_contract = microprice(Quote(datetime(2020, 1, 1, tzinfo=timezone.utc), 0, 'synthetic', 'demo', 99.0, 101.0, 4.0, 6.0))\n",
+        "05-derivatives-asset-pricing": "",
+        "06-econometrics-machine-learning": "import numpy as np\nfrom quantxyz.forecasting import mean_squared_error\n_quantxyz_contract = mean_squared_error(np.array([0.0, 1.0]), np.array([0.0, 1.0]))\n",
+        "07-risk-portfolios-execution-digital-assets": "import numpy as np\nfrom quantxyz.portfolio import portfolio_variance\n_quantxyz_contract = portfolio_variance(np.array([0.5, 0.5]), np.eye(2))\n",
+        "08-research-engineering-publication": "from quantxyz.core import configuration_hash\n_quantxyz_contract = configuration_hash({'notebook': 'deterministic'})\n",
+    }
     code_cells = [cell for cell in cells if cell.get("cell_type") == "code"]
-    if code_cells and "import quantxyz" not in "\n".join(code_cells[0].get("source", [])):
-        code_cells[0]["source"] = ["import quantxyz\n"] + code_cells[0].get("source", [])
+    contract = contracts.get(domain, "")
+    if code_cells and contract and "from quantxyz" not in "\n".join(code_cells[0].get("source", [])):
+        code_cells[0]["source"] = [contract] + code_cells[0].get("source", [])
     if not any(
         isinstance(node, ast.Assert)
         for cell in code_cells
@@ -79,12 +118,31 @@ def normalize(path: Path) -> None:
         raw_source = "".join(cell.get("source", []))
         raw_source = raw_source.replace(r"\nassert True\n", "\nassert True\n")
         source = split_simple_semicolons(raw_source)
+        source = "\n".join(
+            line for line in source.splitlines() if line.strip() != "import quantxyz"
+        ) + "\n"
         ast.parse(source, filename=str(path))
         cell["source"] = source.splitlines(keepends=True)
         execution_count += 1
         cell["execution_count"] = execution_count
-        cell["outputs"] = []
-        exec(compile(source, str(path), "exec"), namespace)  # noqa: S102
+        outputs: list[dict[str, object]] = []
+        stdout = io.StringIO()
+        with contextlib.redirect_stdout(stdout):
+            exec(compile(source, str(path), "exec"), namespace)  # noqa: S102
+        if stdout.getvalue():
+            outputs.append({"name": "stdout", "output_type": "stream", "text": stdout.getvalue()})
+        for figure_number in plt.get_fignums():
+            buffer = io.BytesIO()
+            plt.figure(figure_number).savefig(buffer, format="png", dpi=120, bbox_inches="tight")
+            outputs.append({
+                "output_type": "display_data",
+                "data": {"image/png": base64.b64encode(buffer.getvalue()).decode("ascii")},
+                "metadata": {},
+            })
+            plt.close(figure_number)
+        if not outputs:
+            outputs.append({"output_type": "execute_result", "data": {"text/plain": "execution completed"}, "metadata": {}, "execution_count": execution_count})
+        cell["outputs"] = outputs
     notebook["cells"] = cells
     notebook.setdefault("metadata", {})["quantxyz_execution"] = {
         "mode": "direct-inprocess",

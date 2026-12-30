@@ -1,0 +1,21 @@
+track: T07
+title: Risk, Portfolios, Execution, and Digital Assets
+status: canonical
+prerequisites:
+  - T02
+  - T04
+  - T05
+sequence:
+  - id: portfolio-risk
+    note: notes/01-portfolio-risk-mathematics.md
+    notebook: notebooks/portfolio-risk-execution-and-defi.ipynb
+  - id: execution-costs
+    note: notes/02-execution-and-transaction-costs.md
+    notebook: notebooks/portfolio-risk-execution-and-defi.ipynb
+  - id: crypto-defi-risk
+    note: notes/03-crypto-and-defi-risk.md
+    notebook: notebooks/portfolio-risk-execution-and-defi.ipynb
+worked_problems:
+  - worked-problems/01-portfolio-risk-and-transaction-costs.md
+references: references.md
+assets: assets/README.md

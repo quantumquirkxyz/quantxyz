@@ -50,7 +50,16 @@ d\Pi_t&=-dV+V_SdS\\
 The portfolio is locally riskless, so $d\Pi_t=r\Pi_tdt=r(-V+SV_S)dt$.
 Moving all terms to the left gives the PDE
 
-$$\boxed{V_t+\tfrac12\sigma^2S^2V_{SS}+rSV_S-rV=0.}$$
+With a continuous dividend yield, the stock position also receives
+$qS_tdt$. Thus
+
+$$d\Pi_t=-dV+V_S(dS_t+qS_tdt),$$
+
+and the riskless drift is
+$-V_t-\tfrac12\sigma^2S^2V_{SS}+qSV_S$. Equating it to
+$r\Pi_t=r(-V+SV_S)$ gives the dividend-adjusted PDE
+
+$$\boxed{V_t+\tfrac12\sigma^2S^2V_{SS}+(r-q)SV_S-rV=0.}$$
 
 The terminal conditions are $V(T,S)=(S-K)^+$ for a call and
 $V(T,S)=(K-S)^+$ for a put. The unknown physical drift $\mu$ has disappeared.
@@ -109,13 +118,14 @@ C_0&=100(0.6368306512)-100(0.9512294245)(0.5596176924)\\
 and
 
 $$\begin{aligned}
-P_0&=100(0.9512294245)(0.4403823076)-100(0.3631693488)\\
-&=41.88923644-36.31571042=5.57352602.
+P_0&=100(0.951229424500714)(0.440382307629758)
+    -100(0.363169348824381)\\
+&=41.890460904695-36.316934882438=5.573526022257.
 \end{aligned}$$
 
 Parity is exact up to displayed rounding:
 
-$$C_0-P_0=10.45058357-5.57352602=4.87705755,$$
+$$C_0-P_0=10.450583572186-5.573526022257=4.877057549929,$$
 $$S_0-Ke^{-rT}=100-100(0.9512294245)=4.87705755.$$
 
 ## 5. Greeks and numerical differentiation
@@ -131,7 +141,11 @@ With $\phi(0.35)=0.3752403469$ this gives
 
 $$\Delta=0.6368306512,\quad \Gamma=0.0187620173,
 \quad \mathrm{Vega}=37.52403469,$$
-$$\Theta=6.41402755,\qquad \rho=53.23248155.$$
+$$\Theta=-6.41402755,\qquad \rho=53.23248155.$$
+
+Desk theta is the calendar-time derivative $dV/dt$. Since $T$ is time
+remaining, it is the negative of $dV/dT$; this sign convention is also used by
+the companion implementation and finite-difference check.
 
 Central finite differences make the approximation explicit:
 
@@ -144,17 +158,47 @@ compares all five finite-difference estimates to the closed forms.
 
 ## 6. Implied volatility, calibration, and hedging
 
-Implied volatility solves $f(\sigma)=C_{\mathrm{BS}}(\sigma)-C_{\mathrm{mkt}}=0$.
+Implied volatility solves
+
+$$f(\sigma)=V_{\mathrm{BS}}(\sigma)-V_{\mathrm{mkt}}=0.$$
+
 Since vega is positive for $T>0,\sigma>0$, bisection is valid after checking
 the no-arbitrage price bounds. At each iteration,
 
 $$\sigma_M=\frac{\sigma_L+\sigma_U}{2}.$$
 
-if $f(\sigma_M)<0$ replace $\sigma_L$ by $\sigma_M$, otherwise replace
+If $f(\sigma_M)<0$, replace $\sigma_L$ by $\sigma_M$; otherwise replace
 $\sigma_U$ by $\sigma_M$. Stop on a stated residual or interval tolerance.
 Invalid quotes are rejected, not silently fitted. A log-linear discount curve
 interpolates $\ln D(0,T)$, preserving positive discount factors; a volatility
 grid is only a finite-domain diagnostic, not a proof of global arbitrage-freedom.
+
+### Newton--Raphson derivation and worked iterations
+
+Linearizing the residual around $\sigma_n$ gives
+
+$$f(\sigma_{n+1})\approx f(\sigma_n)+f'(\sigma_n)(\sigma_{n+1}-\sigma_n)=0.$$
+
+Because $f'(\sigma)=\partial V_{\mathrm{BS}}/\partial\sigma=\mathrm{Vega}(\sigma)$,
+
+$$\boxed{\sigma_{n+1}=\sigma_n-
+\frac{V_{\mathrm{BS}}(\sigma_n)-V_{\mathrm{mkt}}}
+{S_0e^{-qT}\phi(d_1(\sigma_n))\sqrt{T}}}.$$
+
+For the synthetic call above, $V_{\mathrm{mkt}}=10.4505835722$ and
+$\sigma_0=0.30$. Each row is recomputed from the preceding row:
+
+| $n$ | $\sigma_n$ | $V_{\mathrm{BS}}(\sigma_n)$ | $f(\sigma_n)$ | Vega | $\sigma_{n+1}$ |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 0.3000000000 | 14.2312547860 | 3.7806712138 | 37.9432933117 | 0.2003599613 |
+| 1 | 0.2003599613 | 10.4640914094 | 0.0135078372 | 37.5275685223 | 0.2000000169 |
+| 2 | 0.2000000169 | 10.4505842074 | 0.0000006353 | 37.5240348584 | 0.2000000000 |
+| 3 | 0.2000000000 | 10.4505835722 | 0.0000000000 | 37.5240346917 | — |
+
+The implementation checks the price bracket, maintains a volatility bracket,
+and falls back to the midpoint if a Newton step leaves that bracket. This
+safeguard is important when vega is small; fast Newton convergence is not a
+guarantee for arbitrary or invalid quotes.
 
 For one-step delta hedging of a short option, $B_t=C_t-\Delta_tS_t$ and
 
