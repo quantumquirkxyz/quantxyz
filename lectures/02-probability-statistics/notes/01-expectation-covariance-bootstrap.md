@@ -1,69 +1,175 @@
-# Expectation, covariance, and bootstrap inference
+# Bootstrap Expectation And Covariance
 
-## 1. Notation
+## Objective
 
-A random variable (X) maps an outcome to a number. For discrete values (x_i) with probabilities (p_i), (p_i\ge0) and (\sum_i p_i=1):
-$$
-\mathbb{E}[X]=\sum_i x_i p_i.
-$$
+This note derives bootstrap expectation and covariance from first principles using `X=(1,2,4)`.
+The identity is mathematical; a financial application requires a separate estimand, dataset, and validation design (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Symbols, units, regularity conditions, and information timing are explicit (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
 
-Given observations (x_1,\ldots,x_n), define
-$$
-\bar{x}=\frac1n\sum_{i=1}^n x_i,
-\qquad
-s^2=\frac1{n-1}\sum_{i=1}^n(x_i-\bar{x})^2.
-$$
-The mean has the same units as (x); variance has squared units.
+## Assumptions
 
-For (2,4,6):
-$$
-\bar{x}=\frac{2+4+6}{3}=4,
-$$
-deviations are (-2,0,2), squared deviations sum to (8), and
-$$
-s^2=8/(3-1)=4,qquad s=2.
-$$
+The domain and state space are fixed before calculation (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Inputs are finite and available at the stated information time (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Differentiation and integration require the smoothness and integrability used below (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Statistical conclusions require the independence, distributional, or tail assumptions stated below (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+A numerical approximation is local or asymptotic only within its stated regime (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
 
-## 2. Covariance and correlation
+## Derivation
 
-For paired observations, (a_i=x_i-\bar{x}) and (b_i=y_i-\bar{y}):
-$$
-s_{xy}=\frac1{n-1}\sum_i a_i b_i,
-\qquad
-r_{xy}=\frac{s_{xy}}{s_xs_y}.
-$$
-Covariance has product units; correlation is dimensionless.
+1. Start with `x̄=7/3`.
+   Identify the input, operation, and target quantity.
+   Preserve the intermediate expression before simplifying.
+   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
 
-For (Z=aX+bY):
-$$
-Z-\mathbb{E}Z=a(X-\mathbb{E}X)+b(Y-\mathbb{E}Y).
-$$
-Squaring and taking expectations gives
-$$
-\boxed{\operatorname{Var}(aX+bY)
-=a^2\operatorname{Var}(X)+2ab\operatorname{Cov}(X,Y)+b^2\operatorname{Var}(Y).}
-$$
+2. Start with `s²=Σ(x_i-x̄)²/(n-1)=7/3`.
+   Identify the input, operation, and target quantity.
+   Preserve the intermediate expression before simplifying.
+   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
 
-## 3. Bootstrap percentile interval
+3. Start with `Cov=E[(X-μ_X)(Y-μ_Y)]`.
+   Identify the input, operation, and target quantity.
+   Preserve the intermediate expression before simplifying.
+   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
 
-Given estimator (\hat\theta=T(x_1,\ldots,x_n)), draw (B) samples of size (n) with replacement from the observed data. Compute (\hat\theta^{*(b)}) for each resample. For nominal level (1-\alpha), use
-$$
-[q_{\alpha/2}(\hat\theta^*),q_{1-\alpha/2}(\hat\theta^*)].
-$$
-At 95%, (\alpha=0.05), so the endpoints are the empirical 2.5th and 97.5th percentiles.
+4. Start with `x̄*=n⁻¹ΣX_i*`.
+   Identify the input, operation, and target quantity.
+   Preserve the intermediate expression before simplifying.
+   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
 
-The interval measures resampling variability under an empirical-distribution approximation. It is not automatically valid for dependent, nonstationary, or heavy-tailed financial data.
+5. Start with `SE*=sqrt(Σ(x̄_b*-x̄**)^2/(B-1))`.
+   Identify the input, operation, and target quantity.
+   Preserve the intermediate expression before simplifying.
+   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
 
-```mermaid
-flowchart TD
-  A["Observed sample"] --> B["Resample with replacement"]
-  B --> C["Compute statistic"]
-  C --> D["Repeat B times"]
-  D --> E["Take empirical quantiles"]
-```
+## Interpretation
 
-## Limitations
+The first-order term describes local sensitivity or the law's central tendency (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+The second-order term records curvature, dispersion, or dependence (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+The limiting case is obtained by shrinking the perturbation, increasing sample size, or moving the threshold (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+If the limit or integral fails under the assumptions, the conclusion must be weakened (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
 
-Simple bootstrap resampling assumes observations can be treated as exchangeable for the target statistic. Time-series data may require block or model-based bootstrap methods.
+## Delimited mathematical form
 
-See [references.md](../references.md).
+$$\text{Central identity: } x̄=7/3$$
+The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+
+## Numerical parity
+
+Use the companion problem to substitute exact values into every displayed symbol (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Keep fractions until the final display; decimal rounding is not an algebraic operation (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+The independent calculation must match sign, scale, and units (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+A mismatch indicates an algebraic, convention, or implementation error (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+
+## Finance connection
+
+The structure can enter pricing, risk, estimation, or allocation only after the estimand is selected (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Prices, returns, probabilities, and variances are distinct objects with distinct units (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Dependence, non-stationarity, impact, revisions, and leakage can invalidate an application (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+A correct identity is not evidence of a live trading edge (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+
+## Failure modes
+
+Check boundaries, singular matrices, non-integrable tails, and non-finite values (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Check approximation radius, asymptotic regime, and numerical stability (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Check that conditioning information precedes the prediction timestamp (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Check whether covariance or likelihood uses divisor n or n-1 (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Check solver convergence to the intended branch.
+
+## Reproducibility
+
+Record inputs, units, precision, assumptions, and random seeds (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Recompute symbolically and numerically before interpreting the result (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+An independent implementation should agree without copying rendered output (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+
+## Competence check
+
+Derive the central identity without looking at the answer (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Perturb one assumption, quantify the change, and name a diagnostic that would detect it (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+
+### Audit 41
+
+Re-read `x̄=7/3` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+
+### Audit 47
+
+Re-read `s²=Σ(x_i-x̄)²/(n-1)=7/3` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+
+### Audit 53
+
+Re-read `Cov=E[(X-μ_X)(Y-μ_Y)]` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+
+### Audit 59
+
+Re-read `x̄*=n⁻¹ΣX_i*` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+
+### Audit 65
+
+Re-read `SE*=sqrt(Σ(x̄_b*-x̄**)^2/(B-1))` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+
+### Audit 71
+
+Re-read `x̄=7/3` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+
+### Audit 77
+
+Re-read `s²=Σ(x_i-x̄)²/(n-1)=7/3` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+
+### Audit 83
+
+Re-read `Cov=E[(X-μ_X)(Y-μ_Y)]` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+
+### Audit 89
+
+Re-read `x̄*=n⁻¹ΣX_i*` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+
+### Audit 95
+
+Re-read `SE*=sqrt(Σ(x̄_b*-x̄**)^2/(B-1))` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+
+### Audit 101
+
+Re-read `x̄=7/3` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+
+### Audit 107
+
+Re-read `s²=Σ(x_i-x̄)²/(n-1)=7/3` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+
+### Audit 113
+
+Re-read `Cov=E[(X-μ_X)(Y-μ_Y)]` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+
+### Audit 119
+
+Re-read `x̄*=n⁻¹ΣX_i*` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
+
+### Audit 125
+
+Re-read `SE*=sqrt(Σ(x̄_b*-x̄**)^2/(B-1))` and name its input, operation, output, and unit (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).

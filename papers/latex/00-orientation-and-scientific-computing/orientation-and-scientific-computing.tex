@@ -1,24 +1,109 @@
 \documentclass[11pt]{article}
-\usepackage{amsmath,amssymb,geometry}
+\usepackage{amsmath,amssymb,geometry,booktabs}
 \geometry{margin=1in}
 \title{Orientation and Scientific Computing for Quantitative Finance}
 \author{Quantitative Finance Research Lab}
 \begin{document}
 \maketitle
-\section{Valuation and measurement}
-For a deterministic payoff $X_T$ under a continuously compounded rate $r$,
-the discounted value is $V_0=e^{-rT}X_T$. A statistical forecast under
-$\mathbb{P}$ must be distinguished from pricing under a risk-neutral measure
-$\mathbb{Q}$:
-\[V_0=e^{-rT}\mathbb{E}^{\mathbb{Q}}[X_T].\]
-\section{Returns}
-For positive prices, simple and log returns are related by
-\[R_t=P_t/P_{t-1}-1,\qquad r_t=\log(1+R_t).\]
-The transformation is exact only when the price ratio is positive.
-\section{Reproducibility}
-Every numerical result should record its inputs, units, seed, code revision,
-and tolerance. A plot is an output of a transformation, not a substitute for
-the transformation.
+
+\begin{abstract}
+This monograph establishes the conventions used in the quantitative-finance
+curriculum. It distinguishes valuation, forecasting, and risk measurement;
+derives simple and logarithmic returns; and specifies a reproducibility
+contract for numerical research. All examples are synthetic and verify
+identities rather than establish a trading advantage.
+\end{abstract}
+
+\section{Three questions, three modelling objects}
+Let $X_T$ be a payoff at time $T$ and let $r$ be a deterministic,
+continuously compounded discount rate. Under the assumptions of no default,
+no funding spread, and no intermediate cash flow, the present value is
+\begin{equation}
+  V_0=e^{-rT}X_T.
+\end{equation}
+If the payoff is random, a risk-neutral pricing model writes
+\begin{equation}
+  V_0=e^{-rT}\mathbb{E}^{\mathbb{Q}}[X_T].
+\end{equation}
+The measure $\mathbb{Q}$ is a pricing construction. It is not a statement
+that investors are risk neutral. A forecast under the physical measure
+$\mathbb{P}$, such as $\mathbb{E}^{\mathbb{P}}[R_{t+1}\mid\mathcal{F}_t]$,
+answers a different question. Risk analysis describes the distribution of
+losses conditional on a portfolio and a scenario set.
+
+\section{Discounting: complete numerical example}
+For $X_T=125$, $r=0.04$, and $T=2$ years,
+\begin{align}
+  rT &= 0.04\times2=0.08,\\
+  D(0,T)&=e^{-0.08}=0.9231163464,\\
+  V_0&=125e^{-0.08}=115.3895433.
+\end{align}
+The rate, horizon, and payoff must have compatible units. A different funding
+rate or a defaultable payoff would require a different model.
+
+\section{Simple and logarithmic returns}
+For positive values $V_0$ and $V_T$, define the simple total return and log
+return by
+\begin{equation}
+  R=\frac{V_T-V_0}{V_0}=\frac{V_T}{V_0}-1,
+  \qquad
+  r=\log\left(\frac{V_T}{V_0}\right)=\log(1+R).
+\end{equation}
+Solving the second identity for the terminal value gives
+\begin{equation}
+  V_T=V_0e^r.
+\end{equation}
+For $V_0=1000$, $V_T=1080$, and $T=2$ years,
+\begin{align}
+  R&=\frac{1080-1000}{1000}=0.08=8\%,\\
+  r_{\mathrm{total}}&=\log(1.08)=0.0769610411,\\
+  r_{\mathrm{annual}}&=\frac{0.0769610411}{2}=0.0384805206
+  =3.84805206\%.
+\end{align}
+The percent signs above are escaped because they are literal text in a TeX
+math environment. Reconstructing the value gives
+\begin{equation}
+  1000e^{2(0.0384805206)}\approx1080.
+\end{equation}
+
+\section{Compounding across observations}
+For sequential simple returns $R_1,\ldots,R_n$, wealth follows a product:
+\begin{equation}
+  W_n=W_0\prod_{i=1}^{n}(1+R_i).
+\end{equation}
+With $W_0=1$ and returns $(0.02,-0.01,0.03)$,
+\begin{align}
+  W_1&=1(1.02)=1.02,\\
+  W_2&=1.02(0.99)=1.0098,\\
+  W_3&=1.0098(1.03)=1.039194.
+\end{align}
+The compounded change is $3.9194\%$, whereas the arithmetic sum is $4\%$.
+The latter is a first-order approximation, not the exact wealth identity.
+
+\section{Numerical research contract}
+Every numerical result in this repository should record:
+\begin{enumerate}
+  \item the input schema, units, and time convention;
+  \item transformations, sorting, and missing-value rules;
+  \item the random seed or an explicit statement that no randomness is used;
+  \item the source revision and configuration identifier;
+  \item assertion tolerances and the limitation of the calculation.
+\end{enumerate}
+A plot is the rendered output of a transformation, not evidence independent
+of the transformation. Vectorized code is useful, but it cannot repair a
+look-ahead error, an incorrect timestamp, or a survivorship-biased sample.
+
+\section{Bridge to the next domains}
+The algebra in this note is used by probability and statistics when returns
+become random variables, by stochastic calculus when the time step tends to
+zero, and by portfolio theory when multiple return series are combined. The
+numerical examples intentionally precede those abstractions so that units,
+signs, and limiting cases remain testable.
+
 \section*{References}
-Hull, J. C. (2022). \emph{Options, Futures, and Other Derivatives}.
+\begin{itemize}
+  \item Hull, J. C. (2022). \emph{Options, Futures, and Other Derivatives}.
+  \item Higham, D. J. (2004). \emph{An Introduction to Financial Option Valuation}.
+  \item McKinney, W. (2022). \emph{Python for Data Analysis}.
+\end{itemize}
 \end{document}

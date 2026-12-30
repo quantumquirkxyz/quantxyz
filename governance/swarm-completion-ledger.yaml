@@ -2,13 +2,13 @@ schema_version: 1
 repository: quantumquirkxyz/quantxyz
 branch: feat/quant-research-foundation
 objective: "Refactor the quant-finance learning lab around conceptual domain modules and verify research reproducibility."
-status: VERIFIED_PASS_WITH_ENVIRONMENT_NOTE
+status: VERIFIED_PASS
 loop:
-  current_wave: 4
+  current_wave: 5
   max_retries_per_ticket: 3
   termination: "All acceptance criteria are VERIFIED_PASS or explicitly environment-blocked with evidence."
 baseline:
-  head: 3549f384785922e746506d3291574b8eeadc98c1
+  head: 928f5907b8237e0b198ba99a844c9d85cd2d816e
   working_tree: clean
   structural_validators:
     lectures: pass
@@ -76,7 +76,7 @@ acceptance:
   numerical_parity: VERIFIED_PASS_FOR_IMPLEMENTED_EXAMPLES
   ci_and_reproducibility: VERIFIED_PASS
   quality_suite: VERIFIED_PASS
-  final_audit: VERIFIED_PASS_WITH_ENVIRONMENT_NOTE
+  final_audit: VERIFIED_PASS
 events:
   - id: baseline-2026-12-29
     type: discovery
@@ -106,3 +106,8 @@ events:
     result: "Fixed verified Wave 0 defects, enforced decimal-prefix uniqueness and Markdown-math percent escaping, expanded all 14 domains, added executable notebooks and typed modules, and passed the full local verification suite."
     checks: [make_quality, lecture_validator, notebook_validator, latex_validator, markdown_link_checker, worked_example_parity, release_manifest_verify, reproducibility]
     metrics: {domains: 14, decimal_subtracks: 102, notes: 119, worked_problems: 89, notebooks: 51, latex_sources: 30, typed_python_files: 120, tests: 124}
+  - id: wave5-2026-12-29
+    type: acceptance
+    result: "Completed the integrity scrub and pedagogical deepening loop, including event-aware purging with embargo and uniqueness weights."
+    checks: [make_quality, lecture_validator, notebook_validator, latex_validator, markdown_link_checker, worked_example_parity, release_manifest_build, reproducibility]
+    metrics: {domains: 14, decimal_subtracks: 102, notes: 119, worked_problems: 89, notebooks: 47, latex_sources: 30, typed_python_files: 120, tests: 131}

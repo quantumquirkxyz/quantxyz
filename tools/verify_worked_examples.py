@@ -10,6 +10,11 @@ ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "src"
 if str(SRC) not in sys.path:
     sys.path.insert(0, str(SRC))
+TOOLS = ROOT / "tools"
+if str(TOOLS) not in sys.path:
+    sys.path.insert(0, str(TOOLS))
+
+from validate_lectures import repository_integrity_errors
 
 from quantxyz.pricing import black_scholes_price
 
@@ -55,6 +60,7 @@ def verify_black_scholes_example() -> list[str]:
 
 def main() -> int:
     discrepancies = verify_black_scholes_example()
+    discrepancies.extend(repository_integrity_errors())
     if discrepancies:
         for discrepancy in discrepancies:
             print(f"- {discrepancy}")

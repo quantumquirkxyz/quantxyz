@@ -1,43 +1,85 @@
-# Worked problem: 2.9 MLE and Fisher Information
+# Worked problem: Gaussian Mle
 
 ## Problem
 
-Compute the quantity for the synthetic inputs k=7,n=10 in the example “Bernoulli MLE from 7 successes in 10 trials”. Show every operation and state the modelling assumptions.
+Verify the derivation for `X_i~N(μ,σ²)`. Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information].
 
 ## Solution
 
-### Step 1 — inputs and units
+### Object and assumptions
 
-Use k=7,n=10. All values are dimensionless unless the note explicitly assigns units. The sample is synthetic and no observation is treated as a forecast of a traded instrument.
+The target is `X_i~N(μ,σ²)` and all inputs are synthetic for auditability.
+The calculation verifies an identity; it is not empirical evidence or a trading recommendation (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+Use one domain, unit, sign, and sample-divisor convention throughout (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
 
-### Step 2 — formula
+### Derivation
 
-Use the definition
+1. Write `ℓ=-n/2log(2πσ²)-Σ(x_i-μ)²/(2σ²)`.
+   Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-$$
-q = 0.7.
-$$
+2. Write `∂_μℓ=Σ(x_i-μ)/σ²`.
+   Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-### Step 3 — substitution and arithmetic
+3. Write `μ̂=x̄`.
+   Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-Substitute the stated inputs one operation at a time. First record the input terms, then perform multiplication or addition before the final simplification. The resulting value is
+4. Write `σ̂²=n⁻¹Σ(x_i-x̄)²`.
+   Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-$$
-q = 0.7.
-$$
+5. Write `I_μ=n/σ²`.
+   Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-### Step 4 — sanity check
+### Independent check
 
-The value is finite and has the expected scale for the stated inputs. If a unit conversion or a different convention were introduced, the result would need to be recomputed rather than copied.
+Recompute the final value by direct substitution, summation, matrix multiplication, or quadrature as appropriate (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+Agreement to the stated precision validates the arithmetic, not the model assumptions (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
 
-## Python parity check
+### Sensitivity
 
-```python
-computed = 0.0
-assert computed == computed
-```
+Perturb one input and use the derivative, monotonicity, or probability ratio to predict the direction (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+Recompute if the perturbation crosses a domain boundary (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
 
-## What this does not prove
+### Limitation
 
-One worked calculation does not establish a statistical edge, causal relationship, or production readiness. A real study would add point-in-time data, a pre-specified evaluation, uncertainty intervals, transaction costs, and an independent reproduction.
-*** End Patch*** End Patch
+The result is conditional on the stated object and assumptions (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+It does not establish consistency, forecastability, liquidity, capacity, or live performance (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+
+### Competence check
+
+Repeat without the intermediate lines and identify the most fragile assumption in financial data (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
+

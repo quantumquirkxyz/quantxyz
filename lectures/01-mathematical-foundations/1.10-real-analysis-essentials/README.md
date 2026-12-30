@@ -10,4 +10,3 @@ This subtrack isolates one dependency in the quantitative-finance curriculum. Re
 ## Learning contract
 
 The learner must state the assumptions, derive the displayed formula, compute the numerical example by hand, and explain one failure mode. Synthetic values are pedagogical and are not market evidence.
-*** End Patch*** End Patch

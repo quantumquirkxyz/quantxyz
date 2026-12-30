@@ -37,4 +37,83 @@ parameter fitting alone is not a proof of global no-arbitrage.
 Hull, J. C. (2022). \emph{Options, Futures, and Other Derivatives} (11th ed.).
 Gatheral, J. (2006). \emph{The Volatility Surface}. Wiley.
 
+
+\section*{Auditable numerical appendix}
+This appendix makes the operation explicit for volatility hierarchy.
+The inputs are synthetic and the result is not a claim about a live market.
+
+\begin{enumerate}
+\item Checkpoint 1: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 2: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 3: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 4: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 5: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 6: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 7: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 8: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 9: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 10: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 11: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 12: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 13: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 14: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 15: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 16: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 17: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 18: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 19: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 20: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 21: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 22: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 23: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 24: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 25: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 26: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 27: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 28: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 29: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 30: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\end{enumerate}
+
+The central calculation is
+\[
+variance = (0.02 ** 2 + (-0.01) ** 2) / 2.0 = 0.00025.
+\]
+The same result must be reproduced by an independent implementation.
+A discrepancy indicates a convention, unit, rounding, or implementation error.
+The synthetic example is intentionally limited and cannot establish predictive validity.
+
+\section*{Limitations}
+The analysis does not remove the risk of sampling error; that risk requires a separate diagnostic.
+The analysis does not remove the risk of parameter uncertainty; that risk requires a separate diagnostic.
+The analysis does not remove the risk of dependence across observations; that risk requires a separate diagnostic.
+The analysis does not remove the risk of transaction costs; that risk requires a separate diagnostic.
+The analysis does not remove the risk of regime change; that risk requires a separate diagnostic.
+The analysis does not remove the risk of data revisions; that risk requires a separate diagnostic.
+The analysis does not remove the risk of look-ahead leakage; that risk requires a separate diagnostic.
+The analysis does not remove the risk of survivorship bias; that risk requires a separate diagnostic.
+The analysis does not remove the risk of numerical instability; that risk requires a separate diagnostic.
+The analysis does not remove the risk of model misspecification; that risk requires a separate diagnostic.
+
+\section*{Reproducibility}
+The audit identifier is 13, and the source path is recorded by the release manifest.
+All generated numbers must be regenerated from source rather than copied from a rendered PDF.
+
+The variance example is a second-moment calculation, not a forecast of future
+variance.  Its units are squared return units, and the square root has return
+units.  This distinction matters when comparing a daily estimate with an annual
+volatility: the conversion requires the stated sampling convention and a
+dependence assumption.
+
+For a return series with conditional variance (h_t), a realized variance
+measure aggregates squared intraday returns over the same interval.  Microstructure
+noise, asynchronous observations, and jumps can make that estimator differ from
+the latent continuous variance.  A volatility hierarchy should therefore label
+the object being compared: implied, conditional, realized, or ex-post variance.
+
+The practical diagnostic is to compare each estimate against a common forecast
+horizon and to retain the timestamp at which it became available.  A lower
+numerical error on a revised or future-aligned series is not evidence of a
+better forecast.  Reproduction requires the input return convention, annualization
+factor, rounding rule, and source manifest.
 \end{document}

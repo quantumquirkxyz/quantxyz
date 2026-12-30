@@ -7,7 +7,8 @@ For a non-dividend-paying European call under constant (r,sigma),
 [
 C=S_0N(d_1)-Ke^{-rT}N(d_2),
 quad
-d_1=rac{ln(S_0/K)+(r+sigma^2/2)T}{sigmasqrt T},
+d_1=
+rac{ln(S_0/K)+(r+sigma^2/2)T}{sigmasqrt T},
 quad d_2=d_1-sigmasqrt T.
 ]
 

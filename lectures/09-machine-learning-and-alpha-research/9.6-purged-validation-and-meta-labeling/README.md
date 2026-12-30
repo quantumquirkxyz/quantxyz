@@ -1,6 +1,6 @@
 # 9.6 Purged Validation and Meta-Labeling
 
-This subtrack isolates one dependency in the quantitative-finance curriculum. Read the theory first, then reproduce the arithmetic in the worked problem.
+Protect event labels from overlap leakage with interval purging, a post-test embargo, and concurrency-aware uniqueness weights.
 
 ## Artifacts
 
@@ -9,5 +9,4 @@ This subtrack isolates one dependency in the quantitative-finance curriculum. Re
 
 ## Learning contract
 
-The learner must state the assumptions, derive the displayed formula, compute the numerical example by hand, and explain one failure mode. Synthetic values are pedagogical and are not market evidence.
-*** End Patch*** End Patch
+The learner must classify every row in the overlap table, reproduce the safe train set, and explain why meta-labeling inherits the same split discipline.

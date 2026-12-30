@@ -1,5 +1,37 @@
 # Worked problem — BSM parity and implied volatility
 
+## Independent checks on the implied-volatility calculation
+
+The parity calculation first fixes the put value from the call:
+
+$$
+P_0=C_0-S_0+Ke^{-rT}=5.5735260223.
+$$
+
+This relation does not identify volatility by itself.  Implied volatility is
+the root of (f(\sigma)=C_{BS}(\sigma)-C_{\mathrm{mkt}}), with (\sigma>0).
+For a non-expired vanilla call, vega is positive, so the price is strictly
+increasing in volatility under the standard Black--Scholes assumptions.  The
+root is therefore unique when the market price lies strictly between the
+no-arbitrage bounds.
+
+At each Newton iteration, retain the price, residual, vega, and updated
+volatility.  Reject an update that is non-positive or leaves a declared bracket;
+fall back to bisection in that case.  Stopping on a small volatility increment
+alone is unsafe when vega is small, because the price residual may remain large.
+
+The numerical audit should check both
+(\left|C_{BS}(\widehat\sigma)-C_{\mathrm{mkt}}\right|) and the bracket width.
+It should also recompute the price using the same discounting convention as the
+parity calculation.  A mismatch between continuously compounded and periodic
+rates can look like an implied-volatility effect while actually being a unit
+error.
+
+A useful perturbation test raises the market call price while holding the other
+inputs fixed; monotonicity predicts a higher implied volatility.  Raising the
+strike while holding the price fixed has no universal direction without checking
+the full moneyness and discounting configuration, so that conclusion must be
+computed rather than guessed.
 ## Intuition and assumptions
 
 Put–call parity is a replication identity. A call plus a discounted strike

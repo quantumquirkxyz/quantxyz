@@ -9,8 +9,10 @@ Build the ability to distinguish mathematical approximation error, sampling erro
 For independent draws (X_1,ldots,X_n) with finite variance, estimate (mu=E[X]) by
 
 [
-hatmu_n=rac1nsum_{i=1}^n X_i,qquad
-operatorname{SE}(hatmu_n)=rac{s_n}{sqrt n},
+hatmu_n=
+rac1nsum_{i=1}^n X_i,qquad
+operatorname{SE}(hatmu_n)=
+rac{s_n}{sqrt n},
 ]
 
 where (s_n^2=(n-1)^{-1}sum_i(X_i-hatmu_n)^2). The central limit theorem motivates the approximate interval (hatmu_npm z_{1-alpha/2}s_n/sqrt n), but the interval is not a guarantee: dependence, heavy tails and a poor normal approximation invalidate the simple interpretation.
@@ -31,7 +33,8 @@ For a linear solve (Ax=b), perturbations in (A) or (b) can be amplified by the c
 A basic portfolio-style problem is
 
 [
-min_w rac12w^	opSigma w-c^	op w
+min_w
+rac12w^	opSigma w-c^	op w
 quad	ext{subject to}quad Awle b,; Ew=d.
 ]
 

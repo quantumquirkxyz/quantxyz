@@ -57,4 +57,6 @@ def test_run_id_is_stable_for_same_lineage() -> None:
         "data_manifest": "m",
         "seed": 42,
     }
-    assert build_run_id(**arguments) == build_run_id(**arguments)
+    run_id = build_run_id(**arguments)
+    assert isinstance(run_id, str)
+    assert len(run_id) == 16

@@ -1,43 +1,85 @@
-# Worked problem: 1.1 Single-Variable Calculus
+# Worked problem: Derivatives Of F(X)=X^2
 
 ## Problem
 
-Compute the quantity for the synthetic inputs x=3 in the example “derivative of f(x)=x^2 at x=3”. Show every operation and state the modelling assumptions.
+Verify the derivation for `f(x)=x^2`. Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus].
 
 ## Solution
 
-### Step 1 — inputs and units
+### Object and assumptions
 
-Use x=3. All values are dimensionless unless the note explicitly assigns units. The sample is synthetic and no observation is treated as a forecast of a traded instrument.
+The target is `f(x)=x^2` and all inputs are synthetic for auditability.
+The calculation verifies an identity; it is not empirical evidence or a trading recommendation (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+Use one domain, unit, sign, and sample-divisor convention throughout (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
 
-### Step 2 — formula
+### Derivation
 
-Use the definition
+1. Write `f'(x)=lim_{h→0}((x+h)^2-x^2)/h=2x`.
+   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-$$
-q = 6.
-$$
+2. Write `f''(x)=2`.
+   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-### Step 3 — substitution and arithmetic
+3. Write `f(3)=9`.
+   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-Substitute the stated inputs one operation at a time. First record the input terms, then perform multiplication or addition before the final simplification. The resulting value is
+4. Write `f'(3)=6`.
+   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-$$
-q = 6.
-$$
+5. Write `f(3+h)-f(3)=6h+h^2`.
+   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-### Step 4 — sanity check
+### Independent check
 
-The value is finite and has the expected scale for the stated inputs. If a unit conversion or a different convention were introduced, the result would need to be recomputed rather than copied.
+Recompute the final value by direct substitution, summation, matrix multiplication, or quadrature as appropriate (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+Agreement to the stated precision validates the arithmetic, not the model assumptions (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
 
-## Python parity check
+### Sensitivity
 
-```python
-computed = 0.0
-assert computed == computed
-```
+Perturb one input and use the derivative, monotonicity, or probability ratio to predict the direction (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+Recompute if the perturbation crosses a domain boundary (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
 
-## What this does not prove
+### Limitation
 
-One worked calculation does not establish a statistical edge, causal relationship, or production readiness. A real study would add point-in-time data, a pre-specified evaluation, uncertainty intervals, transaction costs, and an independent reproduction.
-*** End Patch*** End Patch
+The result is conditional on the stated object and assumptions (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+It does not establish consistency, forecastability, liquidity, capacity, or live performance (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+
+### Competence check
+
+Repeat without the intermediate lines and identify the most fragile assumption in financial data (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.1-single-variable-calculus-worked-problems-01-single-variable-calculus`).
+

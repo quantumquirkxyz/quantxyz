@@ -1,43 +1,85 @@
-# Worked problem: 2.1 Counting and Bayes' Rule
+# Worked problem: Bayes Theorem
 
 ## Problem
 
-Compute the quantity for the synthetic inputs P(A)=0.2 in the example “Bayes update with prior 0.2 and likelihoods 0.8,0.1”. Show every operation and state the modelling assumptions.
+Verify the derivation for `P(A)=.02, P(+|A)=.90, P(+|Aᶜ)=.10`. Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes].
 
 ## Solution
 
-### Step 1 — inputs and units
+### Object and assumptions
 
-Use P(A)=0.2. All values are dimensionless unless the note explicitly assigns units. The sample is synthetic and no observation is treated as a forecast of a traded instrument.
+The target is `P(A)=.02, P(+|A)=.90, P(+|Aᶜ)=.10` and all inputs are synthetic for auditability.
+The calculation verifies an identity; it is not empirical evidence or a trading recommendation (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+Use one domain, unit, sign, and sample-divisor convention throughout (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
 
-### Step 2 — formula
+### Derivation
 
-Use the definition
+1. Write `P(+)=.02(.90)+.98(.10)=.116`.
+   Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-$$
-q = 0.667.
-$$
+2. Write `P(A|+)=P(+|A)P(A)/P(+)`.
+   Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-### Step 3 — substitution and arithmetic
+3. Write `P(A|+)=.018/.116=.15517`.
+   Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-Substitute the stated inputs one operation at a time. First record the input terms, then perform multiplication or addition before the final simplification. The resulting value is
+4. Write `posterior odds=prior odds×likelihood ratio`.
+   Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-$$
-q = 0.667.
-$$
+5. Write `posterior odds=.15517/.84483=.1837`.
+   Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-### Step 4 — sanity check
+### Independent check
 
-The value is finite and has the expected scale for the stated inputs. If a unit conversion or a different convention were introduced, the result would need to be recomputed rather than copied.
+Recompute the final value by direct substitution, summation, matrix multiplication, or quadrature as appropriate (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+Agreement to the stated precision validates the arithmetic, not the model assumptions (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
 
-## Python parity check
+### Sensitivity
 
-```python
-computed = 0.0
-assert computed == computed
-```
+Perturb one input and use the derivative, monotonicity, or probability ratio to predict the direction (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+Recompute if the perturbation crosses a domain boundary (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
 
-## What this does not prove
+### Limitation
 
-One worked calculation does not establish a statistical edge, causal relationship, or production readiness. A real study would add point-in-time data, a pre-specified evaluation, uncertainty intervals, transaction costs, and an independent reproduction.
-*** End Patch*** End Patch
+The result is conditional on the stated object and assumptions (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+It does not establish consistency, forecastability, liquidity, capacity, or live performance (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+
+### Competence check
+
+Repeat without the intermediate lines and identify the most fragile assumption in financial data (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
+

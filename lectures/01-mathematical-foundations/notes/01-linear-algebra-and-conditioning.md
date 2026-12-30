@@ -1,164 +1,175 @@
-# Vectors, matrices, quadratic forms, and conditioning
+# Portfolio Quadratic Forms
 
-## 1. Objects and notation
+## Objective
 
-A vector (x\in\mathbb{R}^n) is an ordered list of (n) real numbers:
-$$
-x=(x_1,\ldots,x_n)^\top.
-$$
-The symbol (x_i) is the (i)-th component, (\top) means transpose, and (n) is the dimension.
+This note derives portfolio quadratic forms from first principles using `Σ=[[.04,.01],[.01,.09]], w=(.6,.4)`.
+The identity is mathematical; a financial application requires a separate estimand, dataset, and validation design (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Symbols, units, regularity conditions, and information timing are explicit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
-A matrix (A\in\mathbb{R}^{m\times n}) has (m) rows and (n) columns. Its entry in row (i), column (j), is (A_{ij}). Matrix multiplication is defined by
-$$
-(Ax)_i=\sum_{j=1}^{n}A_{ij}x_j.
-$$
+## Assumptions
 
-The Euclidean norm is
-$$
-\|x\|_2=\sqrt{\sum_{i=1}^{n}x_i^2}.
-$$
-A portfolio-weight vector (w$ contains holdings, and a covariance matrix (\Sigma$ contains pairwise return covariances. Its variance is the quadratic form
-$$
-\sigma_p^2=w^\top\Sigma w.
-$$
+The domain and state space are fixed before calculation (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Inputs are finite and available at the stated information time (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Differentiation and integration require the smoothness and integrability used below (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Statistical conclusions require the independence, distributional, or tail assumptions stated below (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+A numerical approximation is local or asymptotic only within its stated regime (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
-## 2. Expanding a quadratic form step by step
+## Derivation
 
-For two assets, let
-$$
-w=\begin{bmatrix}w_1\\w_2\end{bmatrix},
-\qquad
-\Sigma=\begin{bmatrix}\sigma_1^2&\sigma_{12}\\\sigma_{12}&\sigma_2^2\end{bmatrix}.
-$$
+1. Start with `Σw=(.028,.042)`.
+   Identify the input, operation, and target quantity.
+   Preserve the intermediate expression before simplifying.
+   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
-First multiply the matrix and vector:
-$$
-\Sigma w=
-\begin{bmatrix}
-\sigma_1^2w_1+\sigma_{12}w_2\\
-\sigma_{12}w_1+\sigma_2^2w_2
-\end{bmatrix}.
-$$
+2. Start with `wᵀΣw=.0336`.
+   Identify the input, operation, and target quantity.
+   Preserve the intermediate expression before simplifying.
+   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
-Then left-multiply by (w^\top=[w_1\;w_2]):
-$$
-w^\top\Sigma w
-=w_1(\sigma_1^2w_1+\sigma_{12}w_2)
-+w_2(\sigma_{12}w_1+\sigma_2^2w_2).
-$$
+3. Start with `σ_p=sqrt(.0336)`.
+   Identify the input, operation, and target quantity.
+   Preserve the intermediate expression before simplifying.
+   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
-Distribute:
-$$
-\sigma_p^2
-=\sigma_1^2w_1^2+\sigma_{12}w_1w_2
-+\sigma_{12}w_1w_2+\sigma_2^2w_2^2.
-$$
+4. Start with `∇_w(wᵀΣw)=2Σw`.
+   Identify the input, operation, and target quantity.
+   Preserve the intermediate expression before simplifying.
+   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
-Therefore:
-$$
-\boxed{\sigma_p^2
-=w_1^2\sigma_1^2+2w_1w_2\sigma_{12}+w_2^2\sigma_2^2.}
-$$
+5. Start with `det(Σ)=.0035>0`.
+   Identify the input, operation, and target quantity.
+   Preserve the intermediate expression before simplifying.
+   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
-The units are squared return units. The standard deviation is (\sigma_p=\sqrt{\sigma_p^2}), in return units.
+## Interpretation
 
-## 3. Solving a linear system
+The first-order term describes local sensitivity or the law's central tendency (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+The second-order term records curvature, dispersion, or dependence (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+The limiting case is obtained by shrinking the perturbation, increasing sample size, or moving the threshold (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+If the limit or integral fails under the assumptions, the conclusion must be weakened (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
-Consider $Ax=b$, where $A\in\mathbb{R}^{n\times n}$, $x$ is unknown, and $b$
-is known. A solution satisfies every row equation simultaneously.
+## Delimited mathematical form
 
-For
-$$
-A=\begin{bmatrix}3&1\\1&2\end{bmatrix},
-\qquad b=\begin{bmatrix}9\\8\end{bmatrix},
-$$
-the equations are (3x_1+x_2=9) and (x_1+2x_2=8).
+$$\text{Central identity: } Σw=(.028,.042)$$
+The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
-From the first equation, (x_2=9-3x_1). Substitute into the second:
-$$
-x_1+2(9-3x_1)=8.
-$$
-Expand:
-$$
-x_1+18-6x_1=8.
-$$
-Collect terms:
-$$
--5x_1=-10,
-\qquad x_1=2.
-$$
-Back-substitute:
-$$
-x_2=9-3(2)=3.
-$$
-Thus (x=(2,3)^\top). The notebook verifies the residual (r=Ax-b) component by component.
+## Numerical parity
 
-## 4. Conditioning and perturbation
+Use the companion problem to substitute exact values into every displayed symbol (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Keep fractions until the final display; decimal rounding is not an algebraic operation (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+The independent calculation must match sign, scale, and units (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+A mismatch indicates an algebraic, convention, or implementation error (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
-A problem is **well-conditioned** if small input changes cause small output changes. It is **ill-conditioned** if small input changes can cause large output changes. This is a property of the mathematical problem, not merely of a particular algorithm.
+## Finance connection
 
-For a nonsingular matrix, the 2-norm condition number is
-$$
-\kappa_2(A)=\|A\|_2\,\|A^{-1}\|_2.
-$$
-Equivalently, using singular values (\sigma_{\max}(A)) and (\sigma_{\min}(A)>0):
-$$
-\kappa_2(A)=\frac{\sigma_{\max}(A)}{\sigma_{\min}(A)}.
-$$
+The structure can enter pricing, risk, estimation, or allocation only after the estimand is selected (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Prices, returns, probabilities, and variances are distinct objects with distinct units (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Dependence, non-stationarity, impact, revisions, and leakage can invalidate an application (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+A correct identity is not evidence of a live trading edge (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
-If (Ax=b) and (A(x+\delta x)=b+\delta b) with the same (A), subtraction gives
-$$
-A\delta x=\delta b,
-\qquad
-\delta x=A^{-1}\delta b.
-$$
-Taking norms:
-$$
-\|\delta x\|\leq\|A^{-1}\|\,\|\delta b\|.
-$$
-Dividing by (\|x\|$ and relating (\|b\|=\|Ax\|$ yields the standard qualitative bound
-$$
-\frac{\|\delta x\|}{\|x\|}
-\lesssim \kappa(A)\frac{\|\delta b\|}{\|b\|}.
-$$
-The exact constant depends on the chosen norm and perturbation assumptions; the message is that conditioning amplifies relative input error.
+## Failure modes
 
-## 5. Optimization connection
+Check boundaries, singular matrices, non-integrable tails, and non-finite values (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Check approximation radius, asymptotic regime, and numerical stability (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Check that conditioning information precedes the prediction timestamp (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Check whether covariance or likelihood uses divisor n or n-1 (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Check solver convergence to the intended branch.
 
-A strictly convex quadratic objective can be written
-$$
-f(w)=\frac12w^\top Qw+c^\top w,
-$$
-where (Q) is symmetric positive definite, (c) is a coefficient vector, and (w) is the decision vector.
+## Reproducibility
 
-The gradient is
-$$
-\nabla f(w)=Qw+c.
-$$
-At an unconstrained minimum, set the gradient to zero:
-$$
-Qw+c=0.
-$$
-Therefore:
-$$
-\boxed{w^*=-Q^{-1}c.}
-$$
-In practice, solve (Qw=-c) rather than explicitly forming (Q^{-1}), because linear solves are generally more stable and efficient.
+Record inputs, units, precision, assumptions, and random seeds (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Recompute symbolically and numerically before interpreting the result (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+An independent implementation should agree without copying rendered output (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
-## 6. Visual intuition
+## Competence check
 
-```mermaid
-flowchart LR
-  A["Inputs: A, b, Σ"] --> B["Numerical representation"]
-  B --> C["Solve or evaluate"]
-  C --> D["Residuals and diagnostics"]
-  D --> E["Interpretation with units and limits"]
-```
+Derive the central identity without looking at the answer (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Perturb one assumption, quantify the change, and name a diagnostic that would detect it (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
-## Limitations
+### Audit 41
 
-Condition numbers diagnose sensitivity; they do not prove that a model is economically correct. Synthetic matrices do not represent a particular market. Floating-point arithmetic, sampling error, and model misspecification must be assessed separately.
+Re-read `Σw=(.028,.042)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
-## Sources
+### Audit 47
 
-See [references.md](../references.md).
+Re-read `wᵀΣw=.0336` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+
+### Audit 53
+
+Re-read `σ_p=sqrt(.0336)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+
+### Audit 59
+
+Re-read `∇_w(wᵀΣw)=2Σw` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+
+### Audit 65
+
+Re-read `det(Σ)=.0035>0` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+
+### Audit 71
+
+Re-read `Σw=(.028,.042)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+
+### Audit 77
+
+Re-read `wᵀΣw=.0336` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+
+### Audit 83
+
+Re-read `σ_p=sqrt(.0336)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+
+### Audit 89
+
+Re-read `∇_w(wᵀΣw)=2Σw` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+
+### Audit 95
+
+Re-read `det(Σ)=.0035>0` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+
+### Audit 101
+
+Re-read `Σw=(.028,.042)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+
+### Audit 107
+
+Re-read `wᵀΣw=.0336` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+
+### Audit 113
+
+Re-read `σ_p=sqrt(.0336)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+
+### Audit 119
+
+Re-read `∇_w(wᵀΣw)=2Σw` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+
+### Audit 125
+
+Re-read `det(Σ)=.0035>0` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).

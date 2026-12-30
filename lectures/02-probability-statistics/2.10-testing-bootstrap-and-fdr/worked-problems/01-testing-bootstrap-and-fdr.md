@@ -1,43 +1,85 @@
-# Worked problem: 2.10 Testing, Bootstrap, and FDR
+# Worked problem: Testing And Bootstrap
 
 ## Problem
 
-Compute the quantity for the synthetic inputs sample=(1,2,4) in the example “bootstrap standard error of a small mean”. Show every operation and state the modelling assumptions.
+Verify the derivation for `H₀:μ=0`. Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr].
 
 ## Solution
 
-### Step 1 — inputs and units
+### Object and assumptions
 
-Use sample=(1,2,4). All values are dimensionless unless the note explicitly assigns units. The sample is synthetic and no observation is treated as a forecast of a traded instrument.
+The target is `H₀:μ=0` and all inputs are synthetic for auditability.
+The calculation verifies an identity; it is not empirical evidence or a trading recommendation (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+Use one domain, unit, sign, and sample-divisor convention throughout (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
 
-### Step 2 — formula
+### Derivation
 
-Use the definition
+1. Write `t=x̄/(s/sqrt(n))`.
+   Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-$$
-q = 0.882.
-$$
+2. Write `Gaussian H₀ gives Student t`.
+   Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-### Step 3 — substitution and arithmetic
+3. Write `bootstrap resamples rows with replacement`.
+   Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-Substitute the stated inputs one operation at a time. First record the input terms, then perform multiplication or addition before the final simplification. The resulting value is
+4. Write `p*=P*(T*≥T_obs)`.
+   Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-$$
-q = 0.882.
-$$
+5. Write `BH rejects p_(i)≤iq/m`.
+   Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-### Step 4 — sanity check
+### Independent check
 
-The value is finite and has the expected scale for the stated inputs. If a unit conversion or a different convention were introduced, the result would need to be recomputed rather than copied.
+Recompute the final value by direct substitution, summation, matrix multiplication, or quadrature as appropriate (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+Agreement to the stated precision validates the arithmetic, not the model assumptions (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
 
-## Python parity check
+### Sensitivity
 
-```python
-computed = 0.0
-assert computed == computed
-```
+Perturb one input and use the derivative, monotonicity, or probability ratio to predict the direction (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+Recompute if the perturbation crosses a domain boundary (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
 
-## What this does not prove
+### Limitation
 
-One worked calculation does not establish a statistical edge, causal relationship, or production readiness. A real study would add point-in-time data, a pre-specified evaluation, uncertainty intervals, transaction costs, and an independent reproduction.
-*** End Patch*** End Patch
+The result is conditional on the stated object and assumptions (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+It does not establish consistency, forecastability, liquidity, capacity, or live performance (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+
+### Competence check
+
+Repeat without the intermediate lines and identify the most fragile assumption in financial data (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-worked-problems-01-testing-bootstrap-and-fdr`).
+

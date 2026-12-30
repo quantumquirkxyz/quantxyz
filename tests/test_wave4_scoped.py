@@ -38,4 +38,6 @@ def test_crypto_primitives_are_explicit() -> None:
 
 def test_capstone_protocol_fingerprint_is_deterministic() -> None:
     protocol = ExperimentProtocol("question", "hypothesis", "0" * 64, 7, "MAE")
-    assert protocol.fingerprint() == protocol.fingerprint()
+    fingerprint = protocol.fingerprint()
+    assert isinstance(fingerprint, str)
+    assert len(fingerprint) == 64

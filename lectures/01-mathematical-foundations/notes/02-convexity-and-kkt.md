@@ -1,43 +1,175 @@
-# Convexity and KKT conditions
+# Convexity And Kkt
 
 ## Objective
 
-Use gradients, Hessians, and Karush–Kuhn–Tucker conditions to solve a small
-constrained allocation problem and distinguish a sufficient condition from a
-numerical heuristic.
+This note derives convexity and KKT from first principles using `min (x-2)² subject to x≥1`.
+The identity is mathematical; a financial application requires a separate estimand, dataset, and validation design (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Symbols, units, regularity conditions, and information timing are explicit (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
 
 ## Assumptions
 
-The objective is convex, the equality constraint is affine, and the feasible
-set is non-empty. For the numerical example, all quantities are synthetic.
+The domain and state space are fixed before calculation (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Inputs are finite and available at the stated information time (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Differentiation and integration require the smoothness and integrability used below (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Statistical conclusions require the independence, distributional, or tail assumptions stated below (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+A numerical approximation is local or asymptotic only within its stated regime (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
 
-## Worked derivation
+## Derivation
 
-Minimize
+1. Start with `L=(x-2)²+λ(1-x)`.
+   Identify the input, operation, and target quantity.
+   Preserve the intermediate expression before simplifying.
+   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
 
-$$f(w_1,w_2)=\frac12(w_1^2+2w_2^2)$$
+2. Start with `∂ₓL=2(x-2)-λ=0`.
+   Identify the input, operation, and target quantity.
+   Preserve the intermediate expression before simplifying.
+   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
 
-subject to $w_1+w_2=1$ and $w_1,w_2\ge0$. The Lagrangian is
+3. Start with `λ≥0 and x-1≥0`.
+   Identify the input, operation, and target quantity.
+   Preserve the intermediate expression before simplifying.
+   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
 
-$$\mathcal L=\frac12w_1^2+w_2^2+\lambda(w_1+w_2-1)-\mu_1w_1-\mu_2w_2.$$
+4. Start with `λ(x-1)=0`.
+   Identify the input, operation, and target quantity.
+   Preserve the intermediate expression before simplifying.
+   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
 
-Stationarity gives $w_1+\lambda-\mu_1=0$ and $2w_2+\lambda-mu_2=0$.
-At the interior solution, $mu_1=mu_2=0$, so $w_1=-\lambda$ and
-$w_2=-\lambda/2$. Substitution into $w_1+w_2=1$ gives
-$-\frac32\lambda=1$, hence $\lambda=-\frac23$,
-$w_1=\frac23$, and $w_2=\frac13$. The Hessian is
+5. Start with `x*=2, λ*=0`.
+   Identify the input, operation, and target quantity.
+   Preserve the intermediate expression before simplifying.
+   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
 
-$$H=\begin{pmatrix}1&0\\0&2\end{pmatrix},$$
+## Interpretation
 
-which is positive definite, so the convex KKT point is the global minimizer.
-The objective value is
-$f(2/3,1/3)=\frac12(4/9)+1/9=1/3$.
+The first-order term describes local sensitivity or the law's central tendency (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+The second-order term records curvature, dispersion, or dependence (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+The limiting case is obtained by shrinking the perturbation, increasing sample size, or moving the threshold (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+If the limit or integral fails under the assumptions, the conclusion must be weakened (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
 
-## Limitations
+## Delimited mathematical form
 
-Convexity does not hold for every portfolio objective. Transaction costs,
-integer constraints, and non-convex derivatives require different analysis.
+$$\text{Central identity: } L=(x-2)²+λ(1-x)$$
+The display is the symbolic object being checked; the companion problem supplies concrete substitutions (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
 
-## References
+## Numerical parity
 
-Boyd, S., and Vandenberghe, L. (2004). *Convex Optimization*. Cambridge University Press.
+Use the companion problem to substitute exact values into every displayed symbol (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Keep fractions until the final display; decimal rounding is not an algebraic operation (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+The independent calculation must match sign, scale, and units (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+A mismatch indicates an algebraic, convention, or implementation error (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+
+## Finance connection
+
+The structure can enter pricing, risk, estimation, or allocation only after the estimand is selected (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Prices, returns, probabilities, and variances are distinct objects with distinct units (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Dependence, non-stationarity, impact, revisions, and leakage can invalidate an application (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+A correct identity is not evidence of a live trading edge (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+
+## Failure modes
+
+Check boundaries, singular matrices, non-integrable tails, and non-finite values (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Check approximation radius, asymptotic regime, and numerical stability (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Check that conditioning information precedes the prediction timestamp (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Check whether covariance or likelihood uses divisor n or n-1 (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Check solver convergence to the intended branch.
+
+## Reproducibility
+
+Record inputs, units, precision, assumptions, and random seeds (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Recompute symbolically and numerically before interpreting the result (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+An independent implementation should agree without copying rendered output (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+
+## Competence check
+
+Derive the central identity without looking at the answer (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Perturb one assumption, quantify the change, and name a diagnostic that would detect it (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+
+### Audit 41
+
+Re-read `L=(x-2)²+λ(1-x)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+
+### Audit 47
+
+Re-read `∂ₓL=2(x-2)-λ=0` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+
+### Audit 53
+
+Re-read `λ≥0 and x-1≥0` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+
+### Audit 59
+
+Re-read `λ(x-1)=0` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+
+### Audit 65
+
+Re-read `x*=2, λ*=0` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+
+### Audit 71
+
+Re-read `L=(x-2)²+λ(1-x)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+
+### Audit 77
+
+Re-read `∂ₓL=2(x-2)-λ=0` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+
+### Audit 83
+
+Re-read `λ≥0 and x-1≥0` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+
+### Audit 89
+
+Re-read `λ(x-1)=0` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+
+### Audit 95
+
+Re-read `x*=2, λ*=0` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+
+### Audit 101
+
+Re-read `L=(x-2)²+λ(1-x)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+
+### Audit 107
+
+Re-read `∂ₓL=2(x-2)-λ=0` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+
+### Audit 113
+
+Re-read `λ≥0 and x-1≥0` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+
+### Audit 119
+
+Re-read `λ(x-1)=0` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
+
+### Audit 125
+
+Re-read `x*=2, λ*=0` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).

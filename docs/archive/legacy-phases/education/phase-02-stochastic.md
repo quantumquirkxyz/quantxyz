@@ -11,10 +11,12 @@ dS_t=mu S_t,dt+sigma S_t,dW_t,
 Itô's lemma applied to (log S_t) gives
 
 [
-S_t=S_0expleft((mu-	frac12sigma^2)t+sigma W_tight).
+S_t=S_0expleft((mu-	frac12sigma^2)t+sigma W_t
+ight).
 ]
 
-The (-rac12sigma^2) term is an Itô correction. Omitting it produces the wrong expectation and is a common implementation error.
+The (-
+rac12sigma^2) term is an Itô correction. Omitting it produces the wrong expectation and is a common implementation error.
 
 ## Euler–Maruyama and Milstein
 

@@ -1,5 +1,33 @@
 # Worked problem: Black–Scholes parity with a dividend yield
 
+## Sensitivity and implementation checks
+
+The parity identity is a replication statement, so it is independent of the
+volatility used to value the two options:
+
+$$
+C_0-P_0=S_0-Ke^{-rT}=100-100e^{-0.05}=4.87705755.
+$$
+
+Using the computed call and put gives (10.45058357-5.57352602=4.87705755),
+so the residual is below the displayed rounding precision.  The identity would
+fail if the call and put used different strikes, maturities, or discount curves.
+
+For a dividend yield (q), the right side becomes (S_0e^{-qT}-Ke^{-rT}).
+This is a model extension, not a correction to the zero-dividend calculation.
+The call delta is (N(d_1)), while the put delta is (N(d_1)-1); their
+difference is one, matching the derivative of parity with respect to spot.
+
+The lower bound for the call is (max(S_0-Ke^{-rT},0)), and the computed call
+lies above it because optionality has positive time value.  A numerical
+implementation should test positivity, monotonicity in spot, and the parity
+residual at several volatilities rather than checking one printed number.
+
+For this synthetic example, changing volatility changes both option values but
+should leave (C_0-P_0) unchanged.  Changing the interest rate changes the
+discounted strike and therefore changes the parity difference.  These limiting
+tests separate a pricing-function defect from a transcription or convention
+error.
 ## Problem
 
 Use $S_0=100$, $K=100$, $T=1$, $r=0.05$, $q=0.02$, and $\sigma=0.20$.

@@ -19,7 +19,8 @@ typecheck:
 
 validate:
 	$(PYTHON) tools/validate_lectures.py
-	$(PYTHON) tools/validate_notebooks.py --allow-unexecuted
+	$(PYTHON) tools/validate_notebooks.py
 	$(PYTHON) tools/validate_latex.py
+	$(PYTHON) tools/verify_worked_examples.py
 
-quality: lint typecheck test
+quality: lint typecheck test validate

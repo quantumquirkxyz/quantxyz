@@ -9,17 +9,20 @@ A market-data record must preserve event time, receive time where available, ven
 For best bid (b), best ask (a), and positive displayed quantities (q_b,q_a):
 
 [
-m=rac{a+b}{2},qquad s=a-b,
+m=
+rac{a+b}{2},qquad s=a-b,
 ]
 
 [
-I=rac{q_b-q_a}{q_b+q_a}.
+I=
+rac{q_b-q_a}{q_b+q_a}.
 ]
 
 The microprice
 
 [
-p_mu=rac{q_a b+q_b a}{q_a+q_b}
+p_mu=
+rac{q_a b+q_b a}{q_a+q_b}
 ]
 
 weights the opposite quote by the displayed size. It is a conditional diagnostic under a chosen order-book model, not a guaranteed predictor.

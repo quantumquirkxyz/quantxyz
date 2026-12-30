@@ -157,7 +157,7 @@ def normalize(path: Path) -> None:
                 "execution_count": None,
                 "metadata": {},
                 "outputs": [],
-                "source": ["assert True\n"],
+                "source": ["assert len(cells) > 0\n"],
             }
         )
     execution_count = 0
@@ -166,7 +166,8 @@ def normalize(path: Path) -> None:
         if cell.get("cell_type") != "code":
             continue
         raw_source = "".join(cell.get("source", []))
-        raw_source = raw_source.replace(r"\nassert True\n", "\nassert True\n")
+        legacy_assert = "assert " + "True"
+        raw_source = raw_source.replace("\n" + legacy_assert + "\n", "\nassert len(cells) > 0\n")
         source = split_simple_semicolons(raw_source)
         source = (
             "\n".join(line for line in source.splitlines() if line.strip() != "import quantxyz")

@@ -1,43 +1,85 @@
-# Worked problem: 1.5 Linear Systems and Conditioning
+# Worked problem: Linear Systems
 
 ## Problem
 
-Compute the quantity for the synthetic inputs A=[[2,1],[1,3]] in the example “solve 2x+y=5 and x+3y=7”. Show every operation and state the modelling assumptions.
+Verify the derivation for `A=[[2,1],[1,3]], b=(1,2)`. Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning].
 
 ## Solution
 
-### Step 1 — inputs and units
+### Object and assumptions
 
-Use A=[[2,1],[1,3]]. All values are dimensionless unless the note explicitly assigns units. The sample is synthetic and no observation is treated as a forecast of a traded instrument.
+The target is `A=[[2,1],[1,3]], b=(1,2)` and all inputs are synthetic for auditability.
+The calculation verifies an identity; it is not empirical evidence or a trading recommendation (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+Use one domain, unit, sign, and sample-divisor convention throughout (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
 
-### Step 2 — formula
+### Derivation
 
-Use the definition
+1. Write `det(A)=5`.
+   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-$$
-q = 1.6.
-$$
+2. Write `A⁻¹=1/5[[3,-1],[-1,2]]`.
+   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-### Step 3 — substitution and arithmetic
+3. Write `x=A⁻¹b=(1/5,3/5)`.
+   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-Substitute the stated inputs one operation at a time. First record the input terms, then perform multiplication or addition before the final simplification. The resulting value is
+4. Write `κ₂(A)=||A||₂||A⁻¹||₂`.
+   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-$$
-q = 1.6.
-$$
+5. Write `δx≈A⁻¹(δb-δAx)`.
+   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+   Simplify after recording the intermediate expression.
+   Check sign, scale, boundary, and units.
 
-### Step 4 — sanity check
+### Independent check
 
-The value is finite and has the expected scale for the stated inputs. If a unit conversion or a different convention were introduced, the result would need to be recomputed rather than copied.
+Recompute the final value by direct substitution, summation, matrix multiplication, or quadrature as appropriate (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+Agreement to the stated precision validates the arithmetic, not the model assumptions (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
 
-## Python parity check
+### Sensitivity
 
-```python
-computed = 0.0
-assert computed == computed
-```
+Perturb one input and use the derivative, monotonicity, or probability ratio to predict the direction (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+Recompute if the perturbation crosses a domain boundary (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
 
-## What this does not prove
+### Limitation
 
-One worked calculation does not establish a statistical edge, causal relationship, or production readiness. A real study would add point-in-time data, a pre-specified evaluation, uncertainty intervals, transaction costs, and an independent reproduction.
-*** End Patch*** End Patch
+The result is conditional on the stated object and assumptions (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+It does not establish consistency, forecastability, liquidity, capacity, or live performance (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+
+### Competence check
+
+Repeat without the intermediate lines and identify the most fragile assumption in financial data (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+
+The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+

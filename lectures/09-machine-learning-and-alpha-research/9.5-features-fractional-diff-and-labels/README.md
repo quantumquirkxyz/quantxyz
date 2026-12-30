@@ -1,6 +1,6 @@
 # 9.5 Features, Fractional Differentiation, and Triple-Barrier Labels
 
-This subtrack isolates one dependency in the quantitative-finance curriculum. Read the theory first, then reproduce the arithmetic in the worked problem.
+Construct memory-preserving features and event labels while making the information boundary explicit for every observation.
 
 ## Artifacts
 
@@ -9,5 +9,4 @@ This subtrack isolates one dependency in the quantitative-finance curriculum. Re
 
 ## Learning contract
 
-The learner must state the assumptions, derive the displayed formula, compute the numerical example by hand, and explain one failure mode. Synthetic values are pedagogical and are not market evidence.
-*** End Patch*** End Patch
+The learner must derive truncated fractional-difference weights, apply the triple-barrier stopping rule in order, and identify the leakage boundary.

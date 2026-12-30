@@ -6,9 +6,21 @@ import re
 from pathlib import Path
 
 try:
-    from validate_lectures import _boilerplate_errors, _math_errors, stale_phase_path_errors
+    from validate_lectures import (
+        _boilerplate_errors,
+        _depth_error,
+        _math_errors,
+        repository_integrity_errors,
+        stale_phase_path_errors,
+    )
 except ImportError:  # pragma: no cover - supports ``python -m tools.validate_latex``
-    from tools.validate_lectures import _boilerplate_errors, _math_errors, stale_phase_path_errors
+    from tools.validate_lectures import (
+        _boilerplate_errors,
+        _depth_error,
+        _math_errors,
+        repository_integrity_errors,
+        stale_phase_path_errors,
+    )
 
 ROOT = Path(__file__).resolve().parents[1]
 LATEX_ROOT = ROOT / "papers" / "latex"
@@ -110,6 +122,9 @@ def validate(path: Path) -> list[str]:
     ]
     errors.extend(_boilerplate_errors(source))
     errors.extend(stale_phase_path_errors(path, source))
+    depth_error = _depth_error(path, "latex")
+    if depth_error:
+        errors.append(depth_error)
     errors.extend(_display_math_blank_line_errors(source))
     for marker in (r"\documentclass", r"\begin{document}", r"\end{document}"):
         if marker not in source:
@@ -129,6 +144,9 @@ def validate(path: Path) -> list[str]:
 
 def main() -> int:
     failures: dict[str, list[str]] = {}
+    integrity_errors = repository_integrity_errors()
+    if integrity_errors:
+        failures["repository-integrity"] = integrity_errors
     if not LATEX_ROOT.is_dir():
         print("papers/latex directory is missing")
         return 1

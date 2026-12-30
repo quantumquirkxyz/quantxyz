@@ -1,6 +1,6 @@
 # 9.7 Tree Ensembles and Calibration
 
-This subtrack isolates one dependency in the quantitative-finance curriculum. Read the theory first, then reproduce the arithmetic in the worked problem.
+Contrast nonlinear tree ensembles with probability calibration and keep model selection separate from the final temporal evaluation.
 
 ## Artifacts
 
@@ -9,5 +9,4 @@ This subtrack isolates one dependency in the quantitative-finance curriculum. Re
 
 ## Learning contract
 
-The learner must state the assumptions, derive the displayed formula, compute the numerical example by hand, and explain one failure mode. Synthetic values are pedagogical and are not market evidence.
-*** End Patch*** End Patch
+The learner must derive the Brier score, distinguish calibration from discrimination, and name a temporal failure mode for random calibration folds.

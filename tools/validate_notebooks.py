@@ -14,18 +14,22 @@ from pathlib import Path
 
 try:
     from validate_lectures import (
+        _ast_integrity_errors,
         _boilerplate_errors,
         _executed_cell_output_error,
         _math_errors,
         _unused_quantxyz_imports,
+        repository_integrity_errors,
         stale_phase_path_errors,
     )
 except ImportError:  # pragma: no cover - supports ``python -m tools.validate_notebooks``
     from tools.validate_lectures import (
+        _ast_integrity_errors,
         _boilerplate_errors,
         _executed_cell_output_error,
         _math_errors,
         _unused_quantxyz_imports,
+        repository_integrity_errors,
         stale_phase_path_errors,
     )
 
@@ -112,10 +116,21 @@ def validate_notebook(path: Path, *, require_executed: bool = True) -> list[str]
             errors.append(f"code cell {index}: {output_error}")
     if len(execution_counts) != len(set(execution_counts)):
         errors.append("executed code cells contain duplicate execution_count values")
+    combined_code = "\n".join(source(cell) for cell in code_cells)
+    errors.extend(_ast_integrity_errors(combined_code, path))
     if "quantxyz." not in text and "from quantxyz" not in text and "import quantxyz" not in text:
         errors.append("notebook must exercise quantxyz package APIs")
     for name in _unused_quantxyz_imports("\n".join(source(cell) for cell in code_cells)):
         errors.append(f"unused quantxyz import: {name}")
+    has_embedded_visual = any(
+        isinstance(output, dict)
+        and isinstance(output.get("data"), dict)
+        and any(key in output["data"] for key in ("image/png", "image/svg+xml"))
+        for cell in code_cells
+        for output in (cell.get("outputs", []) if isinstance(cell.get("outputs", []), list) else [])
+    )
+    if not has_embedded_visual:
+        errors.append("notebook must contain a saved embedded PNG or SVG output")
     return errors
 
 
@@ -148,6 +163,9 @@ def main(argv: list[str] | None = None) -> int:
     )
     args = parser.parse_args(argv)
     failures: dict[str, list[str]] = {}
+    integrity_errors = repository_integrity_errors()
+    if integrity_errors:
+        failures["repository-integrity"] = integrity_errors
     paths = notebook_paths()
     for notebook in paths:
         errors = validate_notebook(notebook, require_executed=not args.allow_unexecuted)

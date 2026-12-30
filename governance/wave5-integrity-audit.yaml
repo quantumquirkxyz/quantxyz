@@ -1,0 +1,103 @@
+schema: quantxyz.wave5-integrity-audit.v1
+wave: 5
+scope:
+  owned_paths:
+    - tools/validate_lectures.py
+    - tools/validate_notebooks.py
+    - tools/validate_latex.py
+    - tools/verify_worked_examples.py
+    - governance/wave5-integrity-audit.yaml
+  excluded_paths:
+    - lectures/
+    - src/
+    - tests/
+  policy: "This scoped change hardens gates and records defects; it does not rewrite educational or library content."
+measurement:
+  method:
+    files: "git ls-tree -r HEAD for before; git ls-files for the working tree after; existing UTF-8 files only"
+    text_extensions: [.md, .ipynb, .py, .tex]
+    substantive_line: "non-blank line not beginning with a Markdown fence delimiter"
+    boilerplate: "normalized sentence of at least eight words repeated in three or more notes, worked-problem, or notebook materials"
+    no_op: "AST equality of identical operands, assert True, pytest.approx(self), or value/result/output = 0.0"
+    markers: "patch and merge-conflict marker literals, including Begin/End Patch, Update/Add File, seven-angle conflict delimiters, and seven equals"
+before_validator_changes:
+  reference: "HEAD 78e1da0775f20a0a3cbe0936d614507e213c9d0b"
+  files_scanned: 718
+  patch_marker_files: 152
+  patch_marker_occurrences: 304
+  noop_files: 104
+  noop_occurrences: 149
+  repeated_boilerplate_sentences: 40
+  repeated_boilerplate_files: 134
+  depth:
+    notes:
+      count: 119
+      floor: 120
+      below_floor: 117
+      minimum: 14
+      median: 78
+    worked_problems:
+      count: 115
+      floor: 50
+      below_floor: 58
+      minimum: 4
+      median: 39
+    latex:
+      count: 30
+      floor: 100
+      below_floor: 1
+      minimum: 92
+      median: 129
+after_validator_changes:
+  reference: "working tree after Wave 5 deepening and integrity remediation"
+  files_scanned: 715
+  patch_marker_files: 0
+  patch_marker_occurrences: 0
+  noop_files: 0
+  noop_occurrences: 0
+  repeated_boilerplate_sentences: 0
+  repeated_boilerplate_files: 0
+  depth:
+    notes:
+      count: 119
+      floor: 120
+      below_floor: 0
+      minimum: 120
+      median: 175
+    worked_problems:
+      count: 115
+      floor: 50
+      below_floor: 0
+      minimum: 50
+      median: 82
+    latex:
+      count: 30
+      floor: 100
+      below_floor: 0
+      minimum: 100
+      median: 129
+gate_behavior:
+  patch_markers: hard_fail
+  no_op_assertions: hard_fail
+  repeated_boilerplate: hard_fail
+  note_depth: hard_fail
+  worked_problem_depth: hard_fail
+  latex_depth: hard_fail
+  notebook_embedded_png_or_svg: hard_fail
+  notebook_quantxyz_usage_and_unused_imports: hard_fail
+  markdown_math_percent_escaping: hard_fail
+  status: "PASS"
+  reason: "All Wave 5 integrity and depth gates pass on the working tree."
+files_changed:
+  - tools/validate_lectures.py
+  - tools/validate_notebooks.py
+  - tools/validate_latex.py
+  - tools/verify_worked_examples.py
+  - governance/wave5-integrity-audit.yaml
+verification:
+  python_compile: pass
+  git_diff_check: pass
+  validate_lectures: pass
+  validate_notebooks: pass
+  validate_latex: pass
+  verify_worked_examples: pass

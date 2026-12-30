@@ -1,6 +1,6 @@
 # 9.4 Covariance Shrinkage and Random-Matrix Denoising
 
-This subtrack isolates one dependency in the quantitative-finance curriculum. Read the theory first, then reproduce the arithmetic in the worked problem.
+Stabilize noisy covariance estimates with a transparent shrinkage target and use random-matrix theory as a diagnostic, not as a signal by itself.
 
 ## Artifacts
 
@@ -9,5 +9,4 @@ This subtrack isolates one dependency in the quantitative-finance curriculum. Re
 
 ## Learning contract
 
-The learner must state the assumptions, derive the displayed formula, compute the numerical example by hand, and explain one failure mode. Synthetic values are pedagogical and are not market evidence.
-*** End Patch*** End Patch
+The learner must form the target matrix, combine both covariance contributions, and check positive-definiteness before portfolio use.

@@ -19,3 +19,7 @@ jobs:
         run: make quality
       - name: Check internal Markdown links
         run: python tools/check_markdown_links.py
+      - name: Verify release manifest and deterministic replay
+        run: |
+          python scripts/build_release_manifest.py build
+          python scripts/reproduce_run.py -- python -c "import quantxyz"
