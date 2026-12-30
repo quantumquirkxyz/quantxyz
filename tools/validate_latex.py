@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import re
 from pathlib import Path
 
@@ -119,6 +120,41 @@ def _display_math_blank_line_errors(source: str) -> list[str]:
     return errors
 
 
+def _inline_markdown_display_errors(source: str) -> list[str]:
+    """Reject display delimiters sharing a line with prose or table content."""
+    errors: list[str] = []
+    for number, line in enumerate(source.splitlines(), start=1):
+        if "$$" not in line:
+            continue
+        stripped = line.strip()
+        if stripped == "$$" or (stripped.startswith("$$") and stripped.endswith("$$")):
+            continue
+        errors.append(f"inline $$ display math at line {number}")
+    return errors
+
+
+def _markdown_and_notebook_math_errors() -> list[str]:
+    errors: list[str] = []
+    candidates = list(ROOT.rglob("*.md")) + list(ROOT.rglob("*.ipynb"))
+    for path in candidates:
+        source = path.read_text(encoding="utf-8")
+        if path.suffix == ".ipynb":
+            try:
+                document = json.loads(source)
+                source = "\n".join(
+                    "".join(cell.get("source", []))
+                    for cell in document.get("cells", [])
+                    if cell.get("cell_type") == "markdown"
+                )
+            except json.JSONDecodeError:
+                continue
+        errors.extend(
+            f"{path.relative_to(ROOT)}: {message}"
+            for message in _inline_markdown_display_errors(source)
+        )
+    return errors
+
+
 def tex_files() -> tuple[Path, ...]:
     return tuple(sorted(LATEX_ROOT.rglob("*.tex")))
 
@@ -166,6 +202,9 @@ def main() -> int:
     if not LATEX_ROOT.is_dir():
         print("papers/latex directory is missing")
         return 1
+    markdown_math_errors = _markdown_and_notebook_math_errors()
+    if markdown_math_errors:
+        failures["markdown-math"] = markdown_math_errors
     for domain in REQUIRED_DOMAINS:
         directory = LATEX_ROOT / domain
         sources = sorted(directory.glob("*.tex")) if directory.is_dir() else []
