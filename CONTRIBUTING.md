@@ -25,6 +25,10 @@ Examples include:
     test(pricing): add put-call parity invariant
     docs(data): define point-in-time data contract
 
+Issue titles use `[Area] Concrete verifiable goal`. Pull request titles use
+`<type>(<scope>): <imperative summary>` and the body includes
+`Closes #<issue-number>`.
+
 ## Research changes
 
 Research code must identify:
