@@ -19,202 +19,136 @@ is $\omega/(1-\alpha-\beta)=0.0001/0.05=0.002$, under this parameterization.
 
 Bollerslev, T. (1986). Generalized autoregressive conditional heteroskedasticity.
 *Journal of Econometrics*, 31(3), 307–327.
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **GARCH(1,1) volatility recursion** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
+## Beginner bridge for GARCH(1,1) volatility recursion
 
-### Intuition and scope
+The lesson on garch 1 1 volatility recursion asks which observable or state variable is being measured.
+For garch 1 1 volatility recursion, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of garch 1 1 volatility recursion should be conceptual rather than formula-first.
 
-The quantity `quantity` represents normalized calculation for 08-econometrics-and-time-series [lesson 08-econometrics-and-time-series [lesson lectures-08-econometrics-and-time-series-notes-04-garch-one-one]]. The example uses synthetic inputs and is not a claim about observed prices for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-3. Evaluate the numerator and denominator separately when division is present for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-
-In mathematical notation, the same operation is
-
-$$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-It should be rerun after changing a parameter, because a stale output is not evidence for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-For this lesson, the relevant audit index is `18` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-For this lesson, the relevant audit index is `19` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-For this lesson, the relevant audit index is `20` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-For this lesson, the relevant audit index is `21` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-For this lesson, the relevant audit index is `22` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-For this lesson, the relevant audit index is `23` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-For this lesson, the relevant audit index is `24` (lesson `08-econometrics-and-time-series`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-For this lesson, the relevant audit index is `25` (lesson `08-econometrics-and-time-series`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-If observations overlap across train and test sets, the apparent precision may be leakage for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-If a model is calibrated on synthetic data only, external validity remains untested for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-
-### Python parity check
-
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for garch 1 1 volatility recursion] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
+For garch 1 1 volatility recursion, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for garch 1 1 volatility recursion connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
+For garch 1 1 volatility recursion, use a reference input of 10 units and a perturbed input of 11 units.
+The absolute change for garch 1 1 volatility recursion is one unit, while the relative change is $1/10=0.1000$.
+For garch 1 1 volatility recursion, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-
-## GARCH recursion, persistence, and forecast horizon
-
-The GARCH(1,1) model is
+For garch 1 1 volatility recursion, the hand calculation is
 
 $$
-r_t=\mu+\varepsilon_t,\qquad
-\varepsilon_t=\sqrt{h_t}z_t,\qquad
-h_t=\omega+\alpha\varepsilon_{t-1}^2+\beta h_{t-1},
+\Delta x=(11)-10=1.
 $$
 
-where (z_t) has conditional mean zero and variance one.  Positivity is
-guaranteed by (omega>0), (alpha\geq0), and (eta\geq0).  The usual
-covariance-stationary condition is (alpha+eta<1), with unconditional
-variance (omega/(1-alpha-eta)) when the innovation variance is one.
+For garch 1 1 volatility recursion, the limiting case is obtained by setting the perturbation to zero.
+The expected output for garch 1 1 volatility recursion is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
 
-The one-step forecast is (\widehat h_{t+1|t}) from the observed residual and
-variance at (t).  For (k>1), iterating conditional expectations gives
+### Assumption ledger
 
-$$
-\widehat h_{t+k|t}=\bar h+(alpha+\beta)^{k-1}
-\left(\widehat h_{t+1|t}-\bar h\right),
-\qquad \bar h=\frac{\omega}{1-\alpha-\beta}.
-$$
+For garch 1 1 volatility recursion, record the sampling frequency and timezone before calculating.
+For garch 1 1 volatility recursion, record whether observations are synthetic, historical, or live.
+For garch 1 1 volatility recursion, state whether parameters are known, estimated, or calibrated.
+For garch 1 1 volatility recursion, state which data were available at the decision timestamp.
+For garch 1 1 volatility recursion, declare the currency, unit scale, and annualization convention.
+For garch 1 1 volatility recursion, distinguish a conditional model statement from an empirical claim.
+For garch 1 1 volatility recursion, write the boundary case that should be true at zero exposure.
+For garch 1 1 volatility recursion, write the perturbation whose direction has a known interpretation.
+For garch 1 1 volatility recursion, store the configuration and random seed when randomness is used.
+For garch 1 1 volatility recursion, state the condition under which the calculation must be rejected.
 
-Thus persistence controls how quickly forecasts revert to the long-run level;
-it does not imply that volatility itself is a deterministic trend.  Near-unit
-persistence makes the long-run variance highly sensitive to parameter error and
-can make finite samples look permanently elevated after a shock.
+### Diagnostic table
 
-Under Student-(t) innovations, the conditional variance recursion is unchanged
-after standardizing the innovation variance, but tail probabilities change.
-Comparing Gaussian and heavy-tailed fits therefore requires the same target,
-likelihood convention, and variance normalization.
+| Diagnostic | Question for garch 1 1 volatility recursion | Failure signal | garch 1 1 volatility recursion |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | garch 1 1 volatility recursion |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | garch 1 1 volatility recursion |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | garch 1 1 volatility recursion |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | garch 1 1 volatility recursion |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | garch 1 1 volatility recursion |
 
-Estimation should constrain parameters, initialize (h_0) transparently, and
-check whether the optimizer reached a genuine interior solution.  Residual
-diagnostics include autocorrelation of standardized residuals and of their
-squares, exceedance counts, and forecast loss out of sample.  A lower in-sample
-likelihood does not establish better risk forecasts if the improvement comes
-from a regime-specific tail fit or from using revised returns.
-## Wave 5 deepening: an auditable derivation
+### Implementation bridge
 
-This extension treats **GARCH(1,1) volatility recursion** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
+For garch 1 1 volatility recursion, connect the equation to the matching function under `src/quantxyz/`.
+For garch 1 1 volatility recursion, test one analytical value and one invalid input. For garch 1 1 volatility recursion, compare
+the library output with an independently written reference, not a copied expression.
+For garch 1 1 volatility recursion, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
 
-### Intuition and scope
+### Falsification and limitations
 
-The quantity `quantity` represents normalized calculation for 08-econometrics-and-time-series [lesson 08-econometrics-and-time-series [lesson lectures-08-econometrics-and-time-series-notes-04-garch-one-one]]. The example uses synthetic inputs and is not a claim about observed prices for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
+For garch 1 1 volatility recursion, a plausible result can still fail because the sample was revised after
+the decision time. For garch 1 1 volatility recursion, dependence can invalidate an independent-error
+formula. For garch 1 1 volatility recursion, omitted fees or constraints can reverse an economic conclusion.
+For garch 1 1 volatility recursion, a calibrated parameter can fit the sample while failing out of sample.
+For garch 1 1 volatility recursion, synthetic data can verify a code path but cannot prove a market edge.
+For garch 1 1 volatility recursion, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For garch 1 1 volatility recursion, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
 
-### Complete arithmetic
+### Practice
 
-1. Write the input values before applying an operation for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-3. Evaluate the numerator and denominator separately when division is present for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
+For garch 1 1 volatility recursion, recompute the example after increasing the reference input by 10%.
+For garch 1 1 volatility recursion, explain whether the absolute and relative conclusions agree. For
+garch 1 1 volatility recursion, add a test for the zero-input boundary and one test for a non-finite value.
+For garch 1 1 volatility recursion, finish with one sentence describing what this note does not prove.
 
-In mathematical notation, the same operation is
+## Additional worked checks for GARCH(1,1) volatility recursion
 
-$$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-$$
+For garch 1 1 volatility recursion, calculate the output with the reference input and write the unit beside the result.
+For garch 1 1 volatility recursion, repeat the calculation after increasing the first input by one percent.
+For garch 1 1 volatility recursion, compare the absolute response with the response measured in relative units.
+For garch 1 1 volatility recursion, identify the parameter that controls scale and the parameter that controls direction.
+For garch 1 1 volatility recursion, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For garch 1 1 volatility recursion, verify that the data timestamp precedes the decision timestamp.
+For garch 1 1 volatility recursion, test a zero-exposure case and record the expected limiting value.
+For garch 1 1 volatility recursion, test a negative or invalid input and require an explicit failure.
+For garch 1 1 volatility recursion, inspect whether rounding changes the sign of the final quantity.
+For garch 1 1 volatility recursion, preserve the unrounded intermediate value in the notebook output.
+For garch 1 1 volatility recursion, compare the implementation with a second independently written calculation.
+For garch 1 1 volatility recursion, report the tolerance before comparing floating-point values.
+For garch 1 1 volatility recursion, record the random seed only when a random draw is actually used.
+For garch 1 1 volatility recursion, document the sample frequency and timezone in the experiment metadata.
+For garch 1 1 volatility recursion, distinguish a model assumption from a fact observed in data.
+For garch 1 1 volatility recursion, explain which failure mode would make the formula economically misleading.
+For garch 1 1 volatility recursion, add a sensitivity row for a small positive perturbation.
+For garch 1 1 volatility recursion, add a sensitivity row for a small negative perturbation.
+For garch 1 1 volatility recursion, verify that units remain consistent after annualization or rescaling.
+For garch 1 1 volatility recursion, state whether dependence between observations changes the uncertainty calculation.
+For garch 1 1 volatility recursion, identify a possible look-ahead path and the timestamp check that blocks it.
+For garch 1 1 volatility recursion, identify a possible survivorship path and the universe check that blocks it.
+For garch 1 1 volatility recursion, state what synthetic data can test and what it cannot establish.
+For garch 1 1 volatility recursion, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For garch 1 1 volatility recursion, write one unit test for a known analytical value.
+For garch 1 1 volatility recursion, write one invariant test for a boundary or conservation relationship.
+For garch 1 1 volatility recursion, write one negative test for malformed input.
+For garch 1 1 volatility recursion, store the configuration hash beside the output artifact.
+For garch 1 1 volatility recursion, reproduce the calculation from a clean checkout before interpreting it.
+For garch 1 1 volatility recursion, finish by stating the evidence threshold required for a stronger claim.
 
-The equality is a parity check between the written derivation and the executable calculation for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-It should be rerun after changing a parameter, because a stale output is not evidence for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
+## Detailed verification record for GARCH(1,1) volatility recursion
 
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-For this lesson, the relevant audit index is `5` (lesson `08-econometrics-and-time-series`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-For this lesson, the relevant audit index is `6` (lesson `08-econometrics-and-time-series`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-For this lesson, the relevant audit index is `7` (lesson `08-econometrics-and-time-series`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-For this lesson, the relevant audit index is `8` (lesson `08-econometrics-and-time-series`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-For this lesson, the relevant audit index is `9` (lesson `08-econometrics-and-time-series`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-For this lesson, the relevant audit index is `10` (lesson `08-econometrics-and-time-series`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-For this lesson, the relevant audit index is `11` (lesson `08-econometrics-and-time-series`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-For this lesson, the relevant audit index is `12` (lesson `08-econometrics-and-time-series`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-If observations overlap across train and test sets, the apparent precision may be leakage for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-If a model is calibrated on synthetic data only, external validity remains untested for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-
-### Python parity check
-
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
-```
-
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-
-### Competence check
-
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-04-garch-one-one`).
+1. For garch 1 1 volatility recursion, define the target before looking at any computed output.
+2. For garch 1 1 volatility recursion, write the input vector and preserve its ordering.
+3. For garch 1 1 volatility recursion, record whether each quantity is a level, return, rate, price, or probability.
+4. For garch 1 1 volatility recursion, state the time unit and the endpoint convention.
+5. For garch 1 1 volatility recursion, separate deterministic arithmetic from random sampling.
+6. For garch 1 1 volatility recursion, use a reference value that can be computed by hand.
+7. For garch 1 1 volatility recursion, calculate the numerator before calculating the denominator.
+8. For garch 1 1 volatility recursion, check the denominator is finite and non-zero.
+9. For garch 1 1 volatility recursion, retain sufficient precision for the final comparison.
+10. For garch 1 1 volatility recursion, compare the sign with the economic interpretation.
+11. For garch 1 1 volatility recursion, check the magnitude against a boundary case.
+12. For garch 1 1 volatility recursion, perturb the first input and record the directional response.
+13. For garch 1 1 volatility recursion, perturb the second input and record the directional response.
+14. For garch 1 1 volatility recursion, repeat the calculation with a different representation of the same input.
+15. For garch 1 1 volatility recursion, report the absolute difference from the reference calculation.

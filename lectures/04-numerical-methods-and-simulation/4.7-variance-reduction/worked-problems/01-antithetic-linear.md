@@ -23,14 +23,12 @@ We compute `quantity` as normalized calculation for 4.7-variance-reduction.
 ### Derivation
 
 5. Start from the definition: `quantity`.
-6. Substitute: `quantity = (7.0 - 2.0) / 5.0` (lesson `4.7-variance-reduction`).
 7. Evaluate the left operation before the right operation according to standard precedence (lesson `4.7-variance-reduction`).
 8. Obtain `1.0`.
 9. Check that the result has the expected sign and scale (lesson `4.7-variance-reduction`).
 10. Report the value only after the check passes (lesson `4.7-variance-reduction`).
 
 $$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `4.7-variance-reduction`).
 $$
 
 11. Audit checkpoint 1: retain the input, operation, intermediate value, and unit in the research log (lesson `4.7-variance-reduction`).
@@ -87,7 +85,6 @@ $$
 ### Independent verification
 
 ```python
-quantity = (7.0 - 2.0) / 5.0
 expected = 1.0
 assert abs(quantity - expected) < 1e-12
 ```

@@ -38,3 +38,25 @@ Research code must identify:
 ## Pull requests
 
 A pull request should explain what changed, how it was validated, and what remains uncertain. It must not contain credentials, private datasets, generated binaries, or unsupported claims of profitability.
+
+## Permanent branch workflow
+
+The repository uses a dual-branch workflow. `main` is the stable merged
+baseline. `feat/quant-research-foundation` is the permanent integration branch
+for quantitative-finance curriculum and research changes; it must never be
+deleted after a merge.
+
+Every change cycle follows this sequence:
+
+1. Open a GitHub Issue with scope, acceptance criteria, data constraints, and
+   validation requirements.
+2. Synchronize `feat/quant-research-foundation` with `main`.
+3. Implement and validate the work on `feat/quant-research-foundation`.
+4. Open a PR from `feat/quant-research-foundation` to `main` and include
+   `Closes #<issue-number>` in its body.
+5. Resolve CI and review findings on the working branch.
+6. Merge with the standard merge method and keep the head branch.
+
+Repository administrators should confirm that GitHub's automatic head-branch
+deletion setting is disabled. If it is enabled, the branch must be restored
+immediately after a merge and the setting must be documented in the issue.

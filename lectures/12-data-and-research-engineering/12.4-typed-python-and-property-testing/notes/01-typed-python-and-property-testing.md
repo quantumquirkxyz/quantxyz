@@ -46,124 +46,118 @@ Recompute the example without the displayed result, then construct one nearby in
 ## Sources
 
 See the domain [references](../../references.md) and the companion worked problem (lesson `12.4-typed-python-and-property-testing`).
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **12.4 Typed Python and Property-Based Testing** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `12.4-typed-python-and-property-testing`.
+## Beginner bridge for 12.4 Typed Python and Property-Based Testing
 
-### Intuition and scope
+The lesson on 12 4 typed python and property based testing asks which observable or state variable is being measured.
+For 12 4 typed python and property based testing, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of 12 4 typed python and property based testing should be conceptual rather than formula-first.
 
-The quantity `quantity` represents normalized calculation for 12.4-typed-python-and-property-testing. The example uses synthetic inputs and is not a claim about observed prices for `12.4-typed-python-and-property-testing`.
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `12.4-typed-python-and-property-testing`.
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `12.4-typed-python-and-property-testing`.
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `12.4-typed-python-and-property-testing`.
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `12.4-typed-python-and-property-testing`).
-3. Evaluate the numerator and denominator separately when division is present for `12.4-typed-python-and-property-testing`.
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `12.4-typed-python-and-property-testing`.
-
-In mathematical notation, the same operation is
-
-$$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `12.4-typed-python-and-property-testing`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `12.4-typed-python-and-property-testing`.
-It should be rerun after changing a parameter, because a stale output is not evidence for `12.4-typed-python-and-property-testing`.
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `12.4-typed-python-and-property-testing`.
-For this lesson, the relevant audit index is `59` (lesson `12.4-typed-python-and-property-testing`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `12.4-typed-python-and-property-testing`.
-For this lesson, the relevant audit index is `60` (lesson `12.4-typed-python-and-property-testing`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `12.4-typed-python-and-property-testing`.
-For this lesson, the relevant audit index is `61` (lesson `12.4-typed-python-and-property-testing`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `12.4-typed-python-and-property-testing`.
-For this lesson, the relevant audit index is `62` (lesson `12.4-typed-python-and-property-testing`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `12.4-typed-python-and-property-testing`.
-For this lesson, the relevant audit index is `63` (lesson `12.4-typed-python-and-property-testing`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `12.4-typed-python-and-property-testing`.
-For this lesson, the relevant audit index is `64` (lesson `12.4-typed-python-and-property-testing`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `12.4-typed-python-and-property-testing`.
-For this lesson, the relevant audit index is `65` (lesson `12.4-typed-python-and-property-testing`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `12.4-typed-python-and-property-testing`.
-For this lesson, the relevant audit index is `66` (lesson `12.4-typed-python-and-property-testing`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `12.4-typed-python-and-property-testing`.
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `12.4-typed-python-and-property-testing`.
-If observations overlap across train and test sets, the apparent precision may be leakage for `12.4-typed-python-and-property-testing`.
-If a model is calibrated on synthetic data only, external validity remains untested for `12.4-typed-python-and-property-testing`.
-
-### Python parity check
-
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for 12 4 typed python and property based testing] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `12.4-typed-python-and-property-testing`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `12.4-typed-python-and-property-testing`).
+For 12 4 typed python and property based testing, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for 12 4 typed python and property based testing connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `12.4-typed-python-and-property-testing`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `12.4-typed-python-and-property-testing`).
+For 12 4 typed python and property based testing, use a reference input of 9 units and a perturbed input of 10 units.
+The absolute change for 12 4 typed python and property based testing is one unit, while the relative change is $1/9=0.1111$.
+For 12 4 typed python and property based testing, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
+For 12 4 typed python and property based testing, the hand calculation is
 
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `12.4-typed-python-and-property-testing`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `12.4-typed-python-and-property-testing`).
+$$
+\Delta x=(10)-9=1.
+$$
 
-## Typed contract and property calculation
-Represent prices with `Decimal`, timezone-aware timestamps, and nonempty symbols.
-For prices 100.00 and 100.05 with tick 0.01, tick distance is 5.
-The property `round(x)` applied twice equals applying it once.
-The rounded value must be an integer multiple of the tick.
-For quantity 20 and price 50.125, notional is 2,002.50.
-Runtime validators reject NaN, infinity, negative quantity, and unknown currency.
-Generated cases include zero, tick boundaries, duplicate timestamps, and missing revisions.
-The replay fixture stores its seed and serialized case identifiers.
-Each failed property stores input bytes and schema version.
-The model card cites precision and rounding conventions.
-The capstone reuses typed records for quotes, fills, curves, and returns.
-Static typing reduces interface ambiguity but cannot prove economic validity.
-Semantic invariants therefore accompany annotations.
-The acceptance report records case counts and package revision.
-An independent reproduction runs the property suite from the lockfile.
-The typed boundary is part of provenance because coercion can change a price.
-The contract test covers serialization as well as arithmetic.
-It rejects a naive equality comparison for binary floats at tick boundaries.
-It records the decimal context and rounding mode.
-The replay fixture includes a malformed input and its expected exception.
-The model card states which validation errors halt production scoring.
-The capstone uses these failures as explicit acceptance criteria.
-The decimal context is fixed in the replay manifest.
-The type boundary converts external bytes only once.
-The parser records rejected rows rather than dropping them silently.
-Property tests include the minimum tick and maximum permitted quantity.
-The model card names these operational bounds.
-The capstone validator checks the same bounds before simulation.
-This links static contracts to economic constraints.
-The decimal context is cited.
-The generated-case seed is cited.
-The schema revision is cited.
-The reviewer can reproduce the expected exception.
-The result remains conditional on the contract.
-The property report is retained with the paper.
-The reviewer can replay the generated cases.
-This is the required typed-input record.
-The contract is versioned with the replay manifest.
-The validator reports its version in the run log.
-This closes the typed boundary audit.
+For 12 4 typed python and property based testing, the limiting case is obtained by setting the perturbation to zero.
+The expected output for 12 4 typed python and property based testing is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
+
+### Assumption ledger
+
+For 12 4 typed python and property based testing, record the sampling frequency and timezone before calculating.
+For 12 4 typed python and property based testing, record whether observations are synthetic, historical, or live.
+For 12 4 typed python and property based testing, state whether parameters are known, estimated, or calibrated.
+For 12 4 typed python and property based testing, state which data were available at the decision timestamp.
+For 12 4 typed python and property based testing, declare the currency, unit scale, and annualization convention.
+For 12 4 typed python and property based testing, distinguish a conditional model statement from an empirical claim.
+For 12 4 typed python and property based testing, write the boundary case that should be true at zero exposure.
+For 12 4 typed python and property based testing, write the perturbation whose direction has a known interpretation.
+For 12 4 typed python and property based testing, store the configuration and random seed when randomness is used.
+For 12 4 typed python and property based testing, state the condition under which the calculation must be rejected.
+
+### Diagnostic table
+
+| Diagnostic | Question for 12 4 typed python and property based testing | Failure signal | 12 4 typed python and property based testing |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | 12 4 typed python and property based testing |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | 12 4 typed python and property based testing |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | 12 4 typed python and property based testing |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | 12 4 typed python and property based testing |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | 12 4 typed python and property based testing |
+
+### Implementation bridge
+
+For 12 4 typed python and property based testing, connect the equation to the matching function under `src/quantxyz/`.
+For 12 4 typed python and property based testing, test one analytical value and one invalid input. For 12 4 typed python and property based testing, compare
+the library output with an independently written reference, not a copied expression.
+For 12 4 typed python and property based testing, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
+
+### Falsification and limitations
+
+For 12 4 typed python and property based testing, a plausible result can still fail because the sample was revised after
+the decision time. For 12 4 typed python and property based testing, dependence can invalidate an independent-error
+formula. For 12 4 typed python and property based testing, omitted fees or constraints can reverse an economic conclusion.
+For 12 4 typed python and property based testing, a calibrated parameter can fit the sample while failing out of sample.
+For 12 4 typed python and property based testing, synthetic data can verify a code path but cannot prove a market edge.
+For 12 4 typed python and property based testing, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For 12 4 typed python and property based testing, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
+
+### Practice
+
+For 12 4 typed python and property based testing, recompute the example after increasing the reference input by 10%.
+For 12 4 typed python and property based testing, explain whether the absolute and relative conclusions agree. For
+12 4 typed python and property based testing, add a test for the zero-input boundary and one test for a non-finite value.
+For 12 4 typed python and property based testing, finish with one sentence describing what this note does not prove.
+
+## Additional worked checks for 12.4 Typed Python and Property-Based Testing
+
+For 12 4 typed python and property based testing, calculate the output with the reference input and write the unit beside the result.
+For 12 4 typed python and property based testing, repeat the calculation after increasing the first input by one percent.
+For 12 4 typed python and property based testing, compare the absolute response with the response measured in relative units.
+For 12 4 typed python and property based testing, identify the parameter that controls scale and the parameter that controls direction.
+For 12 4 typed python and property based testing, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For 12 4 typed python and property based testing, verify that the data timestamp precedes the decision timestamp.
+For 12 4 typed python and property based testing, test a zero-exposure case and record the expected limiting value.
+For 12 4 typed python and property based testing, test a negative or invalid input and require an explicit failure.
+For 12 4 typed python and property based testing, inspect whether rounding changes the sign of the final quantity.
+For 12 4 typed python and property based testing, preserve the unrounded intermediate value in the notebook output.
+For 12 4 typed python and property based testing, compare the implementation with a second independently written calculation.
+For 12 4 typed python and property based testing, report the tolerance before comparing floating-point values.
+For 12 4 typed python and property based testing, record the random seed only when a random draw is actually used.
+For 12 4 typed python and property based testing, document the sample frequency and timezone in the experiment metadata.
+For 12 4 typed python and property based testing, distinguish a model assumption from a fact observed in data.
+For 12 4 typed python and property based testing, explain which failure mode would make the formula economically misleading.
+For 12 4 typed python and property based testing, add a sensitivity row for a small positive perturbation.
+For 12 4 typed python and property based testing, add a sensitivity row for a small negative perturbation.
+For 12 4 typed python and property based testing, verify that units remain consistent after annualization or rescaling.
+For 12 4 typed python and property based testing, state whether dependence between observations changes the uncertainty calculation.
+For 12 4 typed python and property based testing, identify a possible look-ahead path and the timestamp check that blocks it.
+For 12 4 typed python and property based testing, identify a possible survivorship path and the universe check that blocks it.
+For 12 4 typed python and property based testing, state what synthetic data can test and what it cannot establish.
+For 12 4 typed python and property based testing, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For 12 4 typed python and property based testing, write one unit test for a known analytical value.
+For 12 4 typed python and property based testing, write one invariant test for a boundary or conservation relationship.
+For 12 4 typed python and property based testing, write one negative test for malformed input.
+For 12 4 typed python and property based testing, store the configuration hash beside the output artifact.
+For 12 4 typed python and property based testing, reproduce the calculation from a clean checkout before interpreting it.
+For 12 4 typed python and property based testing, finish by stating the evidence threshold required for a stronger claim.

@@ -41,16 +41,16 @@ providing the full trade side classification.
 Let (Q_t(s,p)ge 0) be displayed quantity at time (t), for side (s) and
 price (p). For an `add` event of size (x>0):
 
-\[
+$$
 Q_{t+1}(s,p)=Q_t(s,p)+x.
-\]
+$$
 
 For a `cancel` or `execute` event of size (x>0):
 
-\[
+$$
 Q_{t+1}(s,p)=Q_t(s,p)-x,
 \qquad 0<x\le Q_t(s,p).
-\]
+$$
 
 If the result is zero, the level may be removed from the sparse representation.
 Any negative result is a data-integrity error, not a reason to clamp the value
@@ -65,9 +65,9 @@ diagnostic containing the sequence number and event identifier.
 For consecutive events with sequences (n_t) and (n_{t+1}), a strict feed
 expects:
 
-\[
+$$
 n_{t+1}=n_t+1.
-\]
+$$
 
 If (n_{t+1}>n_t+1), the local book has an unknown interval and must be marked
 `stale` until a trusted snapshot is loaded. If (n_{t+1}\le n_t), the event is

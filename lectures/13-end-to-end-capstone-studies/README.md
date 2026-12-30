@@ -15,3 +15,12 @@ model card, independent replay, and a LaTeX manuscript.
    loss-versus-rebalancing on a pinned synthetic pool path.
 
 Canonical notebook discovery: [notebooks/README.md](notebooks/README.md).
+
+## Ordered sub-track map
+
+GitHub displays directory names lexicographically. Use this numerical order for study:
+
+- [13.1 — options surface delta hedging](13.1-options-surface-delta-hedging/)
+- [13.2 — yield curve immunization](13.2-yield-curve-immunization/)
+- [13.3 — factor risk parity pipeline](13.3-factor-risk-parity-pipeline/)
+- [13.4 — lob impact execution benchmark](13.4-lob-impact-execution-benchmark/)

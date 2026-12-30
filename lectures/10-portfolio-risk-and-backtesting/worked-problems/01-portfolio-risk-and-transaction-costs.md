@@ -9,7 +9,7 @@ means $20/10{,}000=0.002$ of notional.
 For weights (w=(0.5,0.5)^	op) and covariance matrix
 
 $$
-\Sigma=\begin{bmatrix}0.04&0.01\\0.01&0.09\end{bmatrix},
+\Sigma=\begin{bmatrix}0.04&0.01\0.01&0.09\end{bmatrix},
 $$
 
 compute $\Sigma w=(0.025,0.05)^\top$, then

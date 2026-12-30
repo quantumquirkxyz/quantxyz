@@ -2,61 +2,61 @@
 
 ## Intuition
 
-A label beginning at \\(t_0\\) can consume information until \\(t_1\\). Row order alone cannot detect leakage: a training label may start before a test label but finish during the test interval. Purging removes overlapping training events; embargo removes events that begin immediately after the test window.
+A label beginning at $t_0$ can consume information until $t_1$. Row order alone cannot detect leakage: a training label may start before a test label but finish during the test interval. Purging removes overlapping training events; embargo removes events that begin immediately after the test window.
 
 ## Formal rule
 
-Represent every event as a half-open interval \\[t_{0i},t_{1i})\\]. For a test set \\(T\\), define
+Represent every event as a half-open interval $$t_{0i},t_{1i})$$. For a test set $T$, define
 $$
-t_0^T=\\min_{j\\in T}t_{0j},
-\\qquad
-t_1^T=\\max_{j\\in T}t_{1j}.
+t_0^T=\min_{j\in T}t_{0j},
+\qquad
+t_1^T=\max_{j\in T}t_{1j}.
 $$
-A training event \\(i\\) is excluded when
+A training event $i$ is excluded when
 $$
 t_{0i}<t_1^T
-\\quad\\text{and}\\quad
+\quad\text{and}\quad
 t_{1i}>t_0^T,
 $$
-because the intervals overlap. With embargo width \\(h\\), also exclude
+because the intervals overlap. With embargo width $h$, also exclude
 $$
-t_1^T\\le t_{0i}<t_1^T+h.
+t_1^T\le t_{0i}<t_1^T+h.
 $$
 
 ## Complete overlap table
 
-Take test row 2 with interval \\[4,5)\\], embargo \\(h=1\\), and events:
+Take test row 2 with interval $$4,5)$$, embargo $h=1$, and events:
 
-| row | interval | overlaps test? | starts in embargo \\[5,6)\\]? | training decision |
+| row | interval | overlaps test? | starts in embargo $$5,6)$$? | training decision |
 |---:|:---:|:---:|:---:|:---:|
-| 0 | \\[0,2)\\] | no | no | keep |
-| 1 | \\[2,6)\\] | yes, because \\(2<5\\) and \\(6>4\\) | no | purge |
-| 2 | \\[4,5)\\] | test row | no | test only |
-| 3 | \\[5,9)\\] | no under half-open overlap | yes | embargo |
-| 4 | \\[8,11)\\] | no | no | keep |
-| 5 | \\[10,13)\\] | no | no | keep |
+| 0 | $$0,2)$$ | no | no | keep |
+| 1 | $$2,6)$$ | yes, because $2<5$ and $6>4$ | no | purge |
+| 2 | $$4,5)$$ | test row | no | test only |
+| 3 | $$5,9)$$ | no under half-open overlap | yes | embargo |
+| 4 | $$8,11)$$ | no | no | keep |
+| 5 | $$10,13)$$ | no | no | keep |
 
-The resulting training rows are \\[0,4,5\\]. This table shows why removing only rows adjacent to the test fold is insufficient.
+The resulting training rows are $$0,4,5$$. This table shows why removing only rows adjacent to the test fold is insufficient.
 
 ## Uniqueness weights
 
-If \\(c(t)\\) is the number of active labels, define
+If $c(t)$ is the number of active labels, define
 $$
-u_i=\\frac{1}{t_{1i}-t_{0i}}
-\\int_{t_{0i}}^{t_{1i}}\\frac{1}{c(t)}\\,dt.
+u_i=\frac{1}{t_{1i}-t_{0i}}
+\int_{t_{0i}}^{t_{1i}}\frac{1}{c(t)}\,dt.
 $$
-For events \\[0,3),[1,4),[3,5)\\], event 0 has concurrency 1 on \\[0,1)\\] and 2 on \\[1,3)\\]:
+For events $$0,3),[1,4),[3,5)$$, event 0 has concurrency 1 on $$0,1)$$ and 2 on $$1,3)$$:
 $$
-u_0=\\frac{1(1)+2(1/2)}{3}=\\frac23.
+u_0=\frac{1(1)+2(1/2)}{3}=\frac23.
 $$
-Event 2 has concurrency 2 on \\[3,4)\\] and 1 on \\[4,5)\\]:
+Event 2 has concurrency 2 on $$3,4)$$ and 1 on $$4,5)$$:
 $$
-u_2=\\frac{1(1/2)+1(1)}{2}=\\frac34.
+u_2=\frac{1(1/2)+1(1)}{2}=\frac34.
 $$
 
 ## Meta-labeling
 
-A primary model proposes a side \\(s_i\\in\\{-1,+1\\}\\). A secondary model estimates \\(p_i=P(\\text{primary side is correct}\\mid X_i)\\). The trade decision must be defined before evaluation, for example take the primary side only when \\(p_i\\ge0.6\\). The secondary model must be trained with the same point-in-time and purging rules.
+A primary model proposes a side $s_i\in\{-1,+1\}$. A secondary model estimates $p_i=P(\text{primary side is correct}\mid X_i)$. The trade decision must be defined before evaluation, for example take the primary side only when $p_i\ge0.6$. The secondary model must be trained with the same point-in-time and purging rules.
 
 ## Python parity check
 
@@ -69,83 +69,98 @@ assert uniqueness_weights([0, 1, 3], [3, 4, 5])[0] == 2 / 3
 
 ## Competence check
 
-Change the test interval to \\[4,7)\\] and redraw the table. Which events are removed by overlap and which only by embargo?
-## Wave 5 deepening: an auditable derivation
+Change the test interval to $$4,7)$$ and redraw the table. Which events are removed by overlap and which only by embargo?
 
-This extension treats **9.6 Purged Validation, Embargo, and Meta-Labeling** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `9.6-purged-validation-and-meta-labeling`.
+## Worked meta-labeling example
 
-### Intuition and scope
+Suppose a primary directional model produces five signals. The secondary model
+estimates the probability that each primary signal is correct. We choose the
+position only when the estimate is at least $0.60$.
 
-The quantity `quantity` represents normalized calculation for 9.6-purged-validation-and-meta-labeling. The example uses synthetic inputs and is not a claim about observed prices for `9.6-purged-validation-and-meta-labeling`.
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `9.6-purged-validation-and-meta-labeling`.
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `9.6-purged-validation-and-meta-labeling`.
+| Signal | Primary side | Realized side | Secondary probability | Accepted? |
+|---:|---:|---:|---:|---|
+| 1 | +1 | +1 | 0.82 | yes |
+| 2 | +1 | -1 | 0.71 | yes |
+| 3 | -1 | -1 | 0.58 | no |
+| 4 | -1 | -1 | 0.66 | yes |
+| 5 | +1 | +1 | 0.63 | yes |
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `9.6-purged-validation-and-meta-labeling`.
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `9.6-purged-validation-and-meta-labeling`).
-3. Evaluate the numerator and denominator separately when division is present for `9.6-purged-validation-and-meta-labeling`.
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `9.6-purged-validation-and-meta-labeling`.
-
-In mathematical notation, the same operation is
+The selected set is $\{1,2,4,5\}$. It contains three correct decisions and one
+incorrect decision. Therefore
 
 $$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `9.6-purged-validation-and-meta-labeling`).
+\text{precision}=\frac{3}{4}=0.75.
 $$
 
-The equality is a parity check between the written derivation and the executable calculation for `9.6-purged-validation-and-meta-labeling`.
-It should be rerun after changing a parameter, because a stale output is not evidence for `9.6-purged-validation-and-meta-labeling`.
+There are four correct signals in the full table, and the selector retained
+three of them, so recall is also $3/4=0.75$. The harmonic mean is
 
-### Sensitivity and failure modes
+$$
+F_1=2\frac{0.75\times0.75}{0.75+0.75}=0.75.
+$$
 
-1. The first checkpoint fixes the convention before any arithmetic is performed for `9.6-purged-validation-and-meta-labeling`.
-For this lesson, the relevant audit index is `11` (lesson `9.6-purged-validation-and-meta-labeling`).
+These metrics describe classification behavior, not trading profitability. A
+selected signal can still lose more money than several smaller winners make.
+Economic evaluation must multiply the accepted side by realized return and
+subtract fees and slippage.
 
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `9.6-purged-validation-and-meta-labeling`.
-For this lesson, the relevant audit index is `12` (lesson `9.6-purged-validation-and-meta-labeling`).
+## Position sizing from calibrated probability
 
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `9.6-purged-validation-and-meta-labeling`.
-For this lesson, the relevant audit index is `13` (lesson `9.6-purged-validation-and-meta-labeling`).
+Let a primary signal have payoff $+1$ when correct and $-1$ when wrong. A
+probability estimate $p=0.70$ gives expected payoff
 
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `9.6-purged-validation-and-meta-labeling`.
-For this lesson, the relevant audit index is `14` (lesson `9.6-purged-validation-and-meta-labeling`).
+$$
+\mathbb{E}[R\mid p]=p(1)+(1-p)(-1)=2p-1=0.40.
+$$
 
-5. A useful research habit is to preserve every intermediate term in the audit trail for `9.6-purged-validation-and-meta-labeling`.
-For this lesson, the relevant audit index is `15` (lesson `9.6-purged-validation-and-meta-labeling`).
+If the risk budget permits a maximum fraction $0.25$ and the strategy uses a
+linear confidence rule, the proposed fraction is
 
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `9.6-purged-validation-and-meta-labeling`.
-For this lesson, the relevant audit index is `16` (lesson `9.6-purged-validation-and-meta-labeling`).
+$$
+w=0.25(2p-1)=0.25\times0.40=0.10.
+$$
 
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `9.6-purged-validation-and-meta-labeling`.
-For this lesson, the relevant audit index is `17` (lesson `9.6-purged-validation-and-meta-labeling`).
+The rule is a modelling choice, not a theorem. It must be clipped to the risk
+limit, stress-tested under probability miscalibration, and compared with a
+constant-size baseline. If the true probability is $0.55$ rather than $0.70$,
+the expected payoff falls to $0.10$ while the proposed size is unchanged.
 
-8. A second implementation should reproduce the same result without copying the displayed answer for `9.6-purged-validation-and-meta-labeling`.
-For this lesson, the relevant audit index is `18` (lesson `9.6-purged-validation-and-meta-labeling`).
+## Purging and embargo as an algorithm
 
-If the input is missing, the correct result is an explicit missing-data state, not zero for `9.6-purged-validation-and-meta-labeling`.
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `9.6-purged-validation-and-meta-labeling`.
-If observations overlap across train and test sets, the apparent precision may be leakage for `9.6-purged-validation-and-meta-labeling`.
-If a model is calibrated on synthetic data only, external validity remains untested for `9.6-purged-validation-and-meta-labeling`.
+For each candidate training event $i$, retain it only if its half-open label
+interval does not overlap the test interval:
 
-### Python parity check
+$$
+[t_{0i},t_{1i})\cap[t_0^{\text{test}},t_1^{\text{test}})=\varnothing.
+$$
 
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
-```
+After purging, remove events whose start time lies in the embargo interval
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `9.6-purged-validation-and-meta-labeling`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `9.6-purged-validation-and-meta-labeling`).
+$$
+[t_1^{\text{test}},t_1^{\text{test}}+\delta),
+$$
 
-### Competence check
+where $\delta$ is a fraction of the training span or a domain-specific window.
+The choice must be recorded before inspecting test performance.
 
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `9.6-purged-validation-and-meta-labeling`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `9.6-purged-validation-and-meta-labeling`).
+The implementation should validate that every start time is no later than its
+end time, test indices are unique, and returned training indices are sorted and
+disjoint from the test indices. A zero-overlap assertion is a real leakage
+invariant: if it fails, the split cannot be used for model evaluation.
 
-### Research connection
+## Limitations and falsification
 
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `9.6-purged-validation-and-meta-labeling`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `9.6-purged-validation-and-meta-labeling`).
+Purging does not solve leakage caused by revised fundamentals, survivorship,
+future availability timestamps, or a feature pipeline fitted on the whole
+sample. Embargo does not create independent observations when the market has
+long memory. Meta-labeling does not create an edge when the primary model has no
+signal. Falsify the workflow with an overlapping fixture, an availability-time
+shift, and a permutation test whose labels are unrelated to the features.
+
+## Code bridge
+
+The canonical implementation is `src/quantxyz/ml/purged_cv.py`. Use its event
+interval representation rather than deleting a fixed number of neighboring
+rows, because the correct exclusion width depends on each label horizon. The
+notebook should report exact intervals, selected indices, uniqueness weights,
+random seed, and configuration hash beside every result.

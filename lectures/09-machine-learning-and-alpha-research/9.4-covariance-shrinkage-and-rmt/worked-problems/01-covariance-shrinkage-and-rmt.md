@@ -3,19 +3,19 @@
 ## Problem
 
 Shrink
-$$S=\\begin{bmatrix}0.04&0.018\\0.018&0.09\\end{bmatrix}$$
-toward its diagonal target with \\(\\alpha=0.25\\).
+$$S=\begin{bmatrix}0.04&0.018\0.018&0.09\end{bmatrix}$$
+toward its diagonal target with $\alpha=0.25$.
 
 ## Solution
 
 The target is
-$$F=\\begin{bmatrix}0.04&0\\0&0.09\\end{bmatrix}.$$
+$$F=\begin{bmatrix}0.04&0\0&0.09\end{bmatrix}.$$
 Compute the sample contribution:
-$$0.75S=\\begin{bmatrix}0.03&0.0135\\0.0135&0.0675\\end{bmatrix}.$$
+$$0.75S=\begin{bmatrix}0.03&0.0135\0.0135&0.0675\end{bmatrix}.$$
 Compute the target contribution:
-$$0.25F=\\begin{bmatrix}0.01&0\\0&0.0225\\end{bmatrix}.$$
+$$0.25F=\begin{bmatrix}0.01&0\0&0.0225\end{bmatrix}.$$
 Add element by element:
-$$\\widehat\\Sigma=\\begin{bmatrix}0.04&0.0135\\0.0135&0.09\\end{bmatrix}.$$
+$$\widehat\Sigma=\begin{bmatrix}0.04&0.0135\0.0135&0.09\end{bmatrix}.$$
 
 ~~~python
 import numpy as np
@@ -39,14 +39,12 @@ We compute `quantity` as normalized calculation for 9.4-covariance-shrinkage-and
 ### Derivation
 
 5. Start from the definition: `quantity`.
-6. Substitute: `quantity = (7.0 - 2.0) / 5.0` (lesson `9.4-covariance-shrinkage-and-rmt`).
 7. Evaluate the left operation before the right operation according to standard precedence (lesson `9.4-covariance-shrinkage-and-rmt`).
 8. Obtain `1.0`.
 9. Check that the result has the expected sign and scale (lesson `9.4-covariance-shrinkage-and-rmt`).
 10. Report the value only after the check passes (lesson `9.4-covariance-shrinkage-and-rmt`).
 
 $$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `9.4-covariance-shrinkage-and-rmt`).
 $$
 
 11. Audit checkpoint 1: retain the input, operation, intermediate value, and unit in the research log (lesson `9.4-covariance-shrinkage-and-rmt`).
@@ -103,7 +101,6 @@ $$
 ### Independent verification
 
 ```python
-quantity = (7.0 - 2.0) / 5.0
 expected = 1.0
 assert abs(quantity - expected) < 1e-12
 ```

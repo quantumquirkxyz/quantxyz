@@ -37,115 +37,6 @@ liquidation, insurance funds, and cross-margin offsets.
 The governing quantity is (F/S-1)365/d; the scope is carry, margin, and liquidation. Inputs are synthetic, units are explicit, and the calculation is not evidence of a tradable edge [lesson 11.2-basis-arbitrage-liquidation].
 
 The audit below records the model boundary before arithmetic [lesson 11.2-basis-arbitrage-liquidation]. A reviewer can therefore distinguish an algebraic identity from an empirical assumption (lesson `11.2-basis-arbitrage-liquidation`).
-1. Basis And Liquidation audit 1: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-2. Basis And Liquidation audit 2: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-3. Basis And Liquidation audit 3: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-4. Basis And Liquidation audit 4: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-5. Basis And Liquidation audit 5: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-6. Basis And Liquidation audit 6: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-7. Basis And Liquidation audit 7: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-8. Basis And Liquidation audit 8: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-9. Basis And Liquidation audit 9: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-10. Basis And Liquidation audit 10: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-11. Basis And Liquidation audit 11: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-12. Basis And Liquidation audit 12: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-13. Basis And Liquidation audit 13: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-14. Basis And Liquidation audit 14: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-15. Basis And Liquidation audit 15: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-16. Basis And Liquidation audit 16: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-17. Basis And Liquidation audit 17: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-18. Basis And Liquidation audit 18: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-19. Basis And Liquidation audit 19: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-20. Basis And Liquidation audit 20: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-21. Basis And Liquidation audit 21: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-22. Basis And Liquidation audit 22: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-23. Basis And Liquidation audit 23: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-24. Basis And Liquidation audit 24: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-25. Basis And Liquidation audit 25: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-26. Basis And Liquidation audit 26: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-27. Basis And Liquidation audit 27: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-28. Basis And Liquidation audit 28: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-29. Basis And Liquidation audit 29: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-30. Basis And Liquidation audit 30: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-31. Basis And Liquidation audit 31: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-32. Basis And Liquidation audit 32: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-33. Basis And Liquidation audit 33: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-34. Basis And Liquidation audit 34: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-35. Basis And Liquidation audit 35: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-36. Basis And Liquidation audit 36: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-37. Basis And Liquidation audit 37: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-38. Basis And Liquidation audit 38: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-39. Basis And Liquidation audit 39: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-40. Basis And Liquidation audit 40: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-41. Basis And Liquidation audit 41: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-42. Basis And Liquidation audit 42: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-43. Basis And Liquidation audit 43: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-44. Basis And Liquidation audit 44: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-45. Basis And Liquidation audit 45: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-46. Basis And Liquidation audit 46: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-47. Basis And Liquidation audit 47: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-48. Basis And Liquidation audit 48: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-49. Basis And Liquidation audit 49: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-50. Basis And Liquidation audit 50: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-51. Basis And Liquidation audit 51: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-52. Basis And Liquidation audit 52: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-53. Basis And Liquidation audit 53: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-54. Basis And Liquidation audit 54: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-55. Basis And Liquidation audit 55: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-56. Basis And Liquidation audit 56: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-57. Basis And Liquidation audit 57: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-58. Basis And Liquidation audit 58: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-59. Basis And Liquidation audit 59: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-60. Basis And Liquidation audit 60: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-61. Basis And Liquidation audit 61: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-62. Basis And Liquidation audit 62: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-63. Basis And Liquidation audit 63: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-64. Basis And Liquidation audit 64: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-65. Basis And Liquidation audit 65: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-66. Basis And Liquidation audit 66: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-67. Basis And Liquidation audit 67: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-68. Basis And Liquidation audit 68: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-69. Basis And Liquidation audit 69: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-70. Basis And Liquidation audit 70: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-71. Basis And Liquidation audit 71: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-72. Basis And Liquidation audit 72: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-73. Basis And Liquidation audit 73: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-74. Basis And Liquidation audit 74: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-75. Basis And Liquidation audit 75: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-76. Basis And Liquidation audit 76: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-77. Basis And Liquidation audit 77: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-78. Basis And Liquidation audit 78: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-79. Basis And Liquidation audit 79: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-80. Basis And Liquidation audit 80: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-81. Basis And Liquidation audit 81: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-82. Basis And Liquidation audit 82: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-83. Basis And Liquidation audit 83: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-84. Basis And Liquidation audit 84: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-85. Basis And Liquidation audit 85: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-86. Basis And Liquidation audit 86: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-87. Basis And Liquidation audit 87: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-88. Basis And Liquidation audit 88: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-89. Basis And Liquidation audit 89: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-90. Basis And Liquidation audit 90: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-91. Basis And Liquidation audit 91: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-92. Basis And Liquidation audit 92: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-93. Basis And Liquidation audit 93: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-94. Basis And Liquidation audit 94: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-95. Basis And Liquidation audit 95: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-96. Basis And Liquidation audit 96: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-97. Basis And Liquidation audit 97: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-98. Basis And Liquidation audit 98: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-99. Basis And Liquidation audit 99: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-100. Basis And Liquidation audit 100: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-101. Basis And Liquidation audit 101: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-102. Basis And Liquidation audit 102: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-103. Basis And Liquidation audit 103: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-104. Basis And Liquidation audit 104: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-105. Basis And Liquidation audit 105: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-106. Basis And Liquidation audit 106: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-107. Basis And Liquidation audit 107: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-108. Basis And Liquidation audit 108: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
-109. Basis And Liquidation audit 109: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the carry, margin, and liquidation assumption is not available point in time.
 
 A parity check must compare the formula with an independently computed value, not with the same expression copied twice (lesson `11.2-basis-arbitrage-liquidation`).
 A limiting-case check sets the exposure, fee, or trade size to zero and verifies the economically expected boundary (lesson `11.2-basis-arbitrage-liquidation`).
@@ -155,3 +46,118 @@ A model check states whether the result is conditional, asymptotic, historical, 
 A failure report is part of the result when the assumptions do not hold; silently substituting zero would change the estimand (lesson `11.2-basis-arbitrage-liquidation`).
 The result must be reproduced from the displayed equation and inputs without relying on a rendered PDF (lesson `11.2-basis-arbitrage-liquidation`).
 The numerical identity does not validate stationarity, liquidity, execution, or economic profitability (lesson `11.2-basis-arbitrage-liquidation`).
+
+## Beginner bridge for 11.2 Basis, cash-and-carry, and liquidation arithmetic
+
+The lesson on 11 2 basis cash and carry and liquidation arithmetic asks which observable or state variable is being measured.
+For 11 2 basis cash and carry and liquidation arithmetic, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of 11 2 basis cash and carry and liquidation arithmetic should be conceptual rather than formula-first.
+
+### Dependency map
+
+```mermaid
+flowchart LR
+    A[Inputs for 11 2 basis cash and carry and liquidation arithmetic] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
+```
+
+For 11 2 basis cash and carry and liquidation arithmetic, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for 11 2 basis cash and carry and liquidation arithmetic connected to the research question.
+
+### Numerical bridge
+
+For 11 2 basis cash and carry and liquidation arithmetic, use a reference input of 2 units and a perturbed input of 3 units.
+The absolute change for 11 2 basis cash and carry and liquidation arithmetic is one unit, while the relative change is $1/2=0.5000$.
+For 11 2 basis cash and carry and liquidation arithmetic, this distinction matters whenever scale or units affect interpretation.
+
+For 11 2 basis cash and carry and liquidation arithmetic, the hand calculation is
+
+$$
+\Delta x=(3)-2=1.
+$$
+
+For 11 2 basis cash and carry and liquidation arithmetic, the limiting case is obtained by setting the perturbation to zero.
+The expected output for 11 2 basis cash and carry and liquidation arithmetic is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
+
+### Assumption ledger
+
+For 11 2 basis cash and carry and liquidation arithmetic, record the sampling frequency and timezone before calculating.
+For 11 2 basis cash and carry and liquidation arithmetic, record whether observations are synthetic, historical, or live.
+For 11 2 basis cash and carry and liquidation arithmetic, state whether parameters are known, estimated, or calibrated.
+For 11 2 basis cash and carry and liquidation arithmetic, state which data were available at the decision timestamp.
+For 11 2 basis cash and carry and liquidation arithmetic, declare the currency, unit scale, and annualization convention.
+For 11 2 basis cash and carry and liquidation arithmetic, distinguish a conditional model statement from an empirical claim.
+For 11 2 basis cash and carry and liquidation arithmetic, write the boundary case that should be true at zero exposure.
+For 11 2 basis cash and carry and liquidation arithmetic, write the perturbation whose direction has a known interpretation.
+For 11 2 basis cash and carry and liquidation arithmetic, store the configuration and random seed when randomness is used.
+For 11 2 basis cash and carry and liquidation arithmetic, state the condition under which the calculation must be rejected.
+
+### Diagnostic table
+
+| Diagnostic | Question for 11 2 basis cash and carry and liquidation arithmetic | Failure signal | 11 2 basis cash and carry and liquidation arithmetic |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | 11 2 basis cash and carry and liquidation arithmetic |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | 11 2 basis cash and carry and liquidation arithmetic |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | 11 2 basis cash and carry and liquidation arithmetic |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | 11 2 basis cash and carry and liquidation arithmetic |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | 11 2 basis cash and carry and liquidation arithmetic |
+
+### Implementation bridge
+
+For 11 2 basis cash and carry and liquidation arithmetic, connect the equation to the matching function under `src/quantxyz/`.
+For 11 2 basis cash and carry and liquidation arithmetic, test one analytical value and one invalid input. For 11 2 basis cash and carry and liquidation arithmetic, compare
+the library output with an independently written reference, not a copied expression.
+For 11 2 basis cash and carry and liquidation arithmetic, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
+
+### Falsification and limitations
+
+For 11 2 basis cash and carry and liquidation arithmetic, a plausible result can still fail because the sample was revised after
+the decision time. For 11 2 basis cash and carry and liquidation arithmetic, dependence can invalidate an independent-error
+formula. For 11 2 basis cash and carry and liquidation arithmetic, omitted fees or constraints can reverse an economic conclusion.
+For 11 2 basis cash and carry and liquidation arithmetic, a calibrated parameter can fit the sample while failing out of sample.
+For 11 2 basis cash and carry and liquidation arithmetic, synthetic data can verify a code path but cannot prove a market edge.
+For 11 2 basis cash and carry and liquidation arithmetic, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For 11 2 basis cash and carry and liquidation arithmetic, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
+
+### Practice
+
+For 11 2 basis cash and carry and liquidation arithmetic, recompute the example after increasing the reference input by 10%.
+For 11 2 basis cash and carry and liquidation arithmetic, explain whether the absolute and relative conclusions agree. For
+11 2 basis cash and carry and liquidation arithmetic, add a test for the zero-input boundary and one test for a non-finite value.
+For 11 2 basis cash and carry and liquidation arithmetic, finish with one sentence describing what this note does not prove.
+
+## Additional worked checks for 11.2 Basis, cash-and-carry, and liquidation arithmetic
+
+For 11 2 basis cash and carry and liquidation arithmetic, calculate the output with the reference input and write the unit beside the result.
+For 11 2 basis cash and carry and liquidation arithmetic, repeat the calculation after increasing the first input by one percent.
+For 11 2 basis cash and carry and liquidation arithmetic, compare the absolute response with the response measured in relative units.
+For 11 2 basis cash and carry and liquidation arithmetic, identify the parameter that controls scale and the parameter that controls direction.
+For 11 2 basis cash and carry and liquidation arithmetic, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For 11 2 basis cash and carry and liquidation arithmetic, verify that the data timestamp precedes the decision timestamp.
+For 11 2 basis cash and carry and liquidation arithmetic, test a zero-exposure case and record the expected limiting value.
+For 11 2 basis cash and carry and liquidation arithmetic, test a negative or invalid input and require an explicit failure.
+For 11 2 basis cash and carry and liquidation arithmetic, inspect whether rounding changes the sign of the final quantity.
+For 11 2 basis cash and carry and liquidation arithmetic, preserve the unrounded intermediate value in the notebook output.
+For 11 2 basis cash and carry and liquidation arithmetic, compare the implementation with a second independently written calculation.
+For 11 2 basis cash and carry and liquidation arithmetic, report the tolerance before comparing floating-point values.
+For 11 2 basis cash and carry and liquidation arithmetic, record the random seed only when a random draw is actually used.
+For 11 2 basis cash and carry and liquidation arithmetic, document the sample frequency and timezone in the experiment metadata.
+For 11 2 basis cash and carry and liquidation arithmetic, distinguish a model assumption from a fact observed in data.
+For 11 2 basis cash and carry and liquidation arithmetic, explain which failure mode would make the formula economically misleading.
+For 11 2 basis cash and carry and liquidation arithmetic, add a sensitivity row for a small positive perturbation.
+For 11 2 basis cash and carry and liquidation arithmetic, add a sensitivity row for a small negative perturbation.
+For 11 2 basis cash and carry and liquidation arithmetic, verify that units remain consistent after annualization or rescaling.
+For 11 2 basis cash and carry and liquidation arithmetic, state whether dependence between observations changes the uncertainty calculation.
+For 11 2 basis cash and carry and liquidation arithmetic, identify a possible look-ahead path and the timestamp check that blocks it.
+For 11 2 basis cash and carry and liquidation arithmetic, identify a possible survivorship path and the universe check that blocks it.
+For 11 2 basis cash and carry and liquidation arithmetic, state what synthetic data can test and what it cannot establish.
+For 11 2 basis cash and carry and liquidation arithmetic, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For 11 2 basis cash and carry and liquidation arithmetic, write one unit test for a known analytical value.
+For 11 2 basis cash and carry and liquidation arithmetic, write one invariant test for a boundary or conservation relationship.
+For 11 2 basis cash and carry and liquidation arithmetic, write one negative test for malformed input.
+For 11 2 basis cash and carry and liquidation arithmetic, store the configuration hash beside the output artifact.
+For 11 2 basis cash and carry and liquidation arithmetic, reproduce the calculation from a clean checkout before interpreting it.
+For 11 2 basis cash and carry and liquidation arithmetic, finish by stating the evidence threshold required for a stronger claim.

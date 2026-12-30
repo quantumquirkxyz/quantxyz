@@ -19,7 +19,7 @@
 
 ## 1. Monte Carlo error
 
-Target: \(\mathbb{E}[X^2] = 1\) for \(X \sim \mathcal{N}(0,1)\).
+Target: $\mathbb{E}[X^2] = 1$ for $X \sim \mathcal{N}(0,1)$.
 
 | Samples | Estimate | Absolute error | Standard error | Observed slope/remark |
 |---:|---:|---:|---:|---|
@@ -29,7 +29,7 @@ Target: \(\mathbb{E}[X^2] = 1\) for \(X \sim \mathcal{N}(0,1)\).
 | 8,192 | TODO | TODO | TODO | TODO |
 
 Interpretation must distinguish the observed finite-sample path from the
-asymptotic \(O(N^{-1/2})\) Monte Carlo rate. Do not describe one run as a
+asymptotic $O(N^{-1/2})$ Monte Carlo rate. Do not describe one run as a
 guarantee.
 
 ## 2. Bootstrap uncertainty

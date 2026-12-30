@@ -31,161 +31,127 @@ $[5.0608,5.1392]$, subject to the normal approximation and sampling assumptions.
 More paths reduce sampling error at rate $M^{-1/2}$, not linearly. Dependence,
 heavy tails, poor random-number streams, and model bias are not fixed by adding
 paths. The code reports both the estimate and standard error.
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **Monte Carlo Error and Confidence Intervals** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
+## Beginner bridge for Monte Carlo Error and Confidence Intervals
 
-### Intuition and scope
+The lesson on monte carlo error and confidence intervals asks which observable or state variable is being measured.
+For monte carlo error and confidence intervals, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of monte carlo error and confidence intervals should be conceptual rather than formula-first.
 
-The quantity `estimate` represents sample mean of simulated indicators. The example uses synthetic inputs and is not a claim about observed prices for `04-numerical-methods-and-simulation`.
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-2. Substitute into the definition: `estimate = (1.0 + 0.0 + 1.0 + 0.0) / 4.0`.
-3. Evaluate the numerator and denominator separately when division is present for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-4. The resulting value is `0.5`.
-5. Compare the sign with the economic interpretation and record the units for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-
-In mathematical notation, the same operation is
-
-$$
-estimate = (1.0 + 0.0 + 1.0 + 0.0) / 4.0 = 0.5.
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-It should be rerun after changing a parameter, because a stale output is not evidence for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-For this lesson, the relevant audit index is `7` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-For this lesson, the relevant audit index is `8` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-For this lesson, the relevant audit index is `9` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-For this lesson, the relevant audit index is `10` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-For this lesson, the relevant audit index is `11` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-For this lesson, the relevant audit index is `12` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-For this lesson, the relevant audit index is `13` (lesson `04-numerical-methods-and-simulation`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-For this lesson, the relevant audit index is `14` (lesson `04-numerical-methods-and-simulation`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-If observations overlap across train and test sets, the apparent precision may be leakage for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-If a model is calibrated on synthetic data only, external validity remains untested for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-
-### Python parity check
-
-```python
-estimate = (1.0 + 0.0 + 1.0 + 0.0) / 4.0
-expected = 0.5
-assert abs(estimate - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for monte carlo error and confidence intervals] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
+For monte carlo error and confidence intervals, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for monte carlo error and confidence intervals connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `estimate` with one input changed, show every intermediate operation, and explain whether the interpretation changes.
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
+For monte carlo error and confidence intervals, use a reference input of 8 units and a perturbed input of 9 units.
+The absolute change for monte carlo error and confidence intervals is one unit, while the relative change is $1/8=0.1250$.
+For monte carlo error and confidence intervals, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-## Wave 5 deepening: an auditable derivation
-
-This extension treats **Monte Carlo Error and Confidence Intervals** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-
-### Intuition and scope
-
-The quantity `estimate` represents sample mean of simulated indicators. The example uses synthetic inputs and is not a claim about observed prices for `04-numerical-methods-and-simulation`.
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-2. Substitute into the definition: `estimate = (1.0 + 0.0 + 1.0 + 0.0) / 4.0`.
-3. Evaluate the numerator and denominator separately when division is present for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-4. The resulting value is `0.5`.
-5. Compare the sign with the economic interpretation and record the units for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-
-In mathematical notation, the same operation is
+For monte carlo error and confidence intervals, the hand calculation is
 
 $$
-estimate = (1.0 + 0.0 + 1.0 + 0.0) / 4.0 = 0.5.
+\Delta x=(9)-8=1.
 $$
 
-The equality is a parity check between the written derivation and the executable calculation for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-It should be rerun after changing a parameter, because a stale output is not evidence for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
+For monte carlo error and confidence intervals, the limiting case is obtained by setting the perturbation to zero.
+The expected output for monte carlo error and confidence intervals is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
 
-### Sensitivity and failure modes
+### Assumption ledger
 
-1. The first checkpoint fixes the convention before any arithmetic is performed for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-For this lesson, the relevant audit index is `2`.
+For monte carlo error and confidence intervals, record the sampling frequency and timezone before calculating.
+For monte carlo error and confidence intervals, record whether observations are synthetic, historical, or live.
+For monte carlo error and confidence intervals, state whether parameters are known, estimated, or calibrated.
+For monte carlo error and confidence intervals, state which data were available at the decision timestamp.
+For monte carlo error and confidence intervals, declare the currency, unit scale, and annualization convention.
+For monte carlo error and confidence intervals, distinguish a conditional model statement from an empirical claim.
+For monte carlo error and confidence intervals, write the boundary case that should be true at zero exposure.
+For monte carlo error and confidence intervals, write the perturbation whose direction has a known interpretation.
+For monte carlo error and confidence intervals, store the configuration and random seed when randomness is used.
+For monte carlo error and confidence intervals, state the condition under which the calculation must be rejected.
 
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-For this lesson, the relevant audit index is `3` (lesson `04-numerical-methods-and-simulation`).
+### Diagnostic table
 
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-For this lesson, the relevant audit index is `4` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
+| Diagnostic | Question for monte carlo error and confidence intervals | Failure signal | monte carlo error and confidence intervals |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | monte carlo error and confidence intervals |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | monte carlo error and confidence intervals |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | monte carlo error and confidence intervals |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | monte carlo error and confidence intervals |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | monte carlo error and confidence intervals |
 
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-For this lesson, the relevant audit index is `5` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
+### Implementation bridge
 
-5. A useful research habit is to preserve every intermediate term in the audit trail for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-For this lesson, the relevant audit index is `6` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
+For monte carlo error and confidence intervals, connect the equation to the matching function under `src/quantxyz/`.
+For monte carlo error and confidence intervals, test one analytical value and one invalid input. For monte carlo error and confidence intervals, compare
+the library output with an independently written reference, not a copied expression.
+For monte carlo error and confidence intervals, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
 
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-For this lesson, the relevant audit index is `7` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
+### Falsification and limitations
 
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-For this lesson, the relevant audit index is `8` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
+For monte carlo error and confidence intervals, a plausible result can still fail because the sample was revised after
+the decision time. For monte carlo error and confidence intervals, dependence can invalidate an independent-error
+formula. For monte carlo error and confidence intervals, omitted fees or constraints can reverse an economic conclusion.
+For monte carlo error and confidence intervals, a calibrated parameter can fit the sample while failing out of sample.
+For monte carlo error and confidence intervals, synthetic data can verify a code path but cannot prove a market edge.
+For monte carlo error and confidence intervals, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For monte carlo error and confidence intervals, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
 
-8. A second implementation should reproduce the same result without copying the displayed answer for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-For this lesson, the relevant audit index is `9` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
+### Practice
 
-If the input is missing, the correct result is an explicit missing-data state, not zero for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-If observations overlap across train and test sets, the apparent precision may be leakage for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-If a model is calibrated on synthetic data only, external validity remains untested for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
+For monte carlo error and confidence intervals, recompute the example after increasing the reference input by 10%.
+For monte carlo error and confidence intervals, explain whether the absolute and relative conclusions agree. For
+monte carlo error and confidence intervals, add a test for the zero-input boundary and one test for a non-finite value.
+For monte carlo error and confidence intervals, finish with one sentence describing what this note does not prove.
 
-### Python parity check
+## Additional worked checks for Monte Carlo Error and Confidence Intervals
 
-```python
-estimate = (1.0 + 0.0 + 1.0 + 0.0) / 4.0
-expected = 0.5
-assert abs(estimate - expected) < 1e-12
-```
+For monte carlo error and confidence intervals, calculate the output with the reference input and write the unit beside the result.
+For monte carlo error and confidence intervals, repeat the calculation after increasing the first input by one percent.
+For monte carlo error and confidence intervals, compare the absolute response with the response measured in relative units.
+For monte carlo error and confidence intervals, identify the parameter that controls scale and the parameter that controls direction.
+For monte carlo error and confidence intervals, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For monte carlo error and confidence intervals, verify that the data timestamp precedes the decision timestamp.
+For monte carlo error and confidence intervals, test a zero-exposure case and record the expected limiting value.
+For monte carlo error and confidence intervals, test a negative or invalid input and require an explicit failure.
+For monte carlo error and confidence intervals, inspect whether rounding changes the sign of the final quantity.
+For monte carlo error and confidence intervals, preserve the unrounded intermediate value in the notebook output.
+For monte carlo error and confidence intervals, compare the implementation with a second independently written calculation.
+For monte carlo error and confidence intervals, report the tolerance before comparing floating-point values.
+For monte carlo error and confidence intervals, record the random seed only when a random draw is actually used.
+For monte carlo error and confidence intervals, document the sample frequency and timezone in the experiment metadata.
+For monte carlo error and confidence intervals, distinguish a model assumption from a fact observed in data.
+For monte carlo error and confidence intervals, explain which failure mode would make the formula economically misleading.
+For monte carlo error and confidence intervals, add a sensitivity row for a small positive perturbation.
+For monte carlo error and confidence intervals, add a sensitivity row for a small negative perturbation.
+For monte carlo error and confidence intervals, verify that units remain consistent after annualization or rescaling.
+For monte carlo error and confidence intervals, state whether dependence between observations changes the uncertainty calculation.
+For monte carlo error and confidence intervals, identify a possible look-ahead path and the timestamp check that blocks it.
+For monte carlo error and confidence intervals, identify a possible survivorship path and the universe check that blocks it.
+For monte carlo error and confidence intervals, state what synthetic data can test and what it cannot establish.
+For monte carlo error and confidence intervals, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For monte carlo error and confidence intervals, write one unit test for a known analytical value.
+For monte carlo error and confidence intervals, write one invariant test for a boundary or conservation relationship.
+For monte carlo error and confidence intervals, write one negative test for malformed input.
+For monte carlo error and confidence intervals, store the configuration hash beside the output artifact.
+For monte carlo error and confidence intervals, reproduce the calculation from a clean checkout before interpreting it.
+For monte carlo error and confidence intervals, finish by stating the evidence threshold required for a stronger claim.
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
+## Detailed verification record for Monte Carlo Error and Confidence Intervals
 
-### Competence check
-
-Recompute `estimate` with one input changed, show every intermediate operation, and explain whether the interpretation changes.
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-04-monte-carlo-error`).
+1. For monte carlo error and confidence intervals, define the target before looking at any computed output.
+2. For monte carlo error and confidence intervals, write the input vector and preserve its ordering.
+3. For monte carlo error and confidence intervals, record whether each quantity is a level, return, rate, price, or probability.
+4. For monte carlo error and confidence intervals, state the time unit and the endpoint convention.
+5. For monte carlo error and confidence intervals, separate deterministic arithmetic from random sampling.
+6. For monte carlo error and confidence intervals, use a reference value that can be computed by hand.

@@ -23,3 +23,14 @@ This track turns a computational investigation into a citable, reviewable, repro
 - [Assets policy](assets/README.md)
 
 The notebook demonstrates deterministic hashes, a manifest-like record, a monitoring calculation, and a publication traceability table. It does not claim that a synthetic experiment is market evidence.
+
+## Ordered sub-track map
+
+GitHub displays directory names lexicographically. Use this numerical order for study:
+
+- [12.1 — point in time and survivorship](12.1-point-in-time-and-survivorship/)
+- [12.2 — manifests hashes and partitioned storage](12.2-manifests-hashes-and-partitioned-storage/)
+- [12.3 — preregistration and falsification](12.3-preregistration-and-falsification/)
+- [12.4 — typed python and property testing](12.4-typed-python-and-property-testing/)
+- [12.5 — deterministic replay](12.5-deterministic-replay/)
+- [12.6 — model cards and latex publication](12.6-model-cards-and-latex-publication/)

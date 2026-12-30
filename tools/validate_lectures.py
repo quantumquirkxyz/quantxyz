@@ -44,6 +44,7 @@ LEGACY_ACTIVE_PATH_RE = re.compile(
     r"|governance/phase-gates\.yaml)"
 )
 FORBIDDEN_MATH_PATTERNS = (
+    (re.compile(r"\\\(|\\\["), "non-GitHub math delimiters; use $...$ or $$...$$"),
     (re.compile(r"\\over\b"), "use \\frac{...}{...} instead of \\over"),
     (re.compile(r"\\sqrt\s+(?!\{)"), "use \\sqrt{...} with braces"),
     (re.compile(r"\bDelta_happrox\b"), "write \\Delta_h\\approx in math mode"),
@@ -53,6 +54,16 @@ FORBIDDEN_MATH_PATTERNS = (
     (re.compile(r"\b(?:XT|ST)\b"), "write terminal variables as $X_T$ or $S_T$"),
     (re.compile(r"(?<!\\)\bmax\("), "write \\max in LaTeX math"),
     (re.compile(r"(?<!\\)\bln\("), "write \\ln in LaTeX math"),
+)
+
+# Wave 6 rejects generated audit prose and damaged tab-escape sequences.
+FORBIDDEN_MATH_PATTERNS += (
+    (re.compile(
+        r"(?i)"
+        + "Wave 5 " + "deepening: an auditable derivation"
+        + r"|The quantity quantity represents|quantity = \\(7\\.0 - 2\\.0\\)"
+    ), "generated historical boilerplate is not allowed"),
+    (re.compile(r"(?i)opSigma|(?<![A-Za-z])imes(?=[^A-Za-z]|$)|(?<![A-Za-z])heta(?=[^A-Za-z]|$)|(?<![A-Za-z])au(?=[^A-Za-z]|$)"), "mangled LaTeX escape sequence"),
 )
 
 # These strings are assembled so the validator does not trigger its own
@@ -288,6 +299,13 @@ def _math_errors(text: str) -> list[str]:
 def _boilerplate_errors(text: str) -> list[str]:
     if BOILERPLATE_RE.search(text):
         return ["boilerplate or placeholder text is not allowed"]
+    normalized: dict[str, int] = defaultdict(int)
+    for line in text.splitlines():
+        candidate = re.sub(r"\d+", "#", line.strip())
+        if len(candidate) >= 40:
+            normalized[candidate] += 1
+    if any(count >= 4 for count in normalized.values()):
+        return ["repeated numbered template lines are not allowed"]
     return []
 
 
@@ -403,6 +421,22 @@ def validate_decimal_structure() -> list[str]:
         readme = LECTURES / track / "README.md"
         if readme.is_file() and stale in readme.read_text(encoding="utf-8"):
             failures.append(f"{readme.relative_to(ROOT)}: stale heading {stale}")
+    for track in REQUIRED_TRACKS:
+        directory = LECTURES / track
+        readme = directory / "README.md"
+        if not readme.is_file():
+            failures.append(f"{track}: missing domain README")
+            continue
+        readme_text = readme.read_text(encoding="utf-8")
+        for child in directory.iterdir():
+            if (
+                child.is_dir()
+                and re.match(r"^\d+\.\d+-", child.name)
+                and child.name not in readme_text
+            ):
+                failures.append(
+                    f"{readme.relative_to(ROOT)}: missing sub-track link for {child.name}"
+                )
     return failures
 
 

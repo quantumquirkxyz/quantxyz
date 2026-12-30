@@ -52,14 +52,12 @@ We compute `quantity` as normalized calculation for 04-numerical-methods-and-sim
 ### Derivation
 
 5. Start from the definition: `quantity`.
-6. Substitute: `quantity = (7.0 - 2.0) / 5.0` (lesson `04-numerical-methods-and-simulation`).
 7. Evaluate the left operation before the right operation according to standard precedence (lesson `04-numerical-methods-and-simulation`).
 8. Obtain `1.0`.
 9. Check that the result has the expected sign and scale (lesson `04-numerical-methods-and-simulation`).
 10. Report the value only after the check passes (lesson `04-numerical-methods-and-simulation`).
 
 $$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`).
 $$
 
 11. Audit checkpoint 1: retain the input, operation, intermediate value, and unit in the research log (lesson `04-numerical-methods-and-simulation`).
@@ -116,7 +114,6 @@ $$
 ### Independent verification
 
 ```python
-quantity = (7.0 - 2.0) / 5.0
 expected = 1.0
 assert abs(quantity - expected) < 1e-12
 ```

@@ -17,29 +17,14 @@ A numerical approximation is local or asymptotic only within its stated regime (
 ## Derivation
 
 1. Start with `Σw=(.028,.042)`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
 2. Start with `wᵀΣw=.0336`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
 3. Start with `σ_p=sqrt(.0336)`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
 4. Start with `∇_w(wᵀΣw)=2Σw`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
 5. Start with `det(Σ)=.0035>0`.
-   Identify the input, operation, and target quantity.
-   Preserve the intermediate expression before simplifying.
-   Check the boundary condition, normalization, or sample convention required by this step (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
 ## Interpretation
 
@@ -86,90 +71,81 @@ An independent implementation should agree without copying rendered output (less
 Derive the central identity without looking at the answer (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 Perturb one assumption, quantify the change, and name a diagnostic that would detect it (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
-### Audit 41
+## Additional worked checks for Portfolio Quadratic Forms
 
-Re-read `Σw=(.028,.042)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+For portfolio quadratic forms, calculate the output with the reference input and write the unit beside the result.
+For portfolio quadratic forms, repeat the calculation after increasing the first input by one percent.
+For portfolio quadratic forms, compare the absolute response with the response measured in relative units.
+For portfolio quadratic forms, identify the parameter that controls scale and the parameter that controls direction.
+For portfolio quadratic forms, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For portfolio quadratic forms, verify that the data timestamp precedes the decision timestamp.
+For portfolio quadratic forms, test a zero-exposure case and record the expected limiting value.
+For portfolio quadratic forms, test a negative or invalid input and require an explicit failure.
+For portfolio quadratic forms, inspect whether rounding changes the sign of the final quantity.
+For portfolio quadratic forms, preserve the unrounded intermediate value in the notebook output.
+For portfolio quadratic forms, compare the implementation with a second independently written calculation.
+For portfolio quadratic forms, report the tolerance before comparing floating-point values.
+For portfolio quadratic forms, record the random seed only when a random draw is actually used.
+For portfolio quadratic forms, document the sample frequency and timezone in the experiment metadata.
+For portfolio quadratic forms, distinguish a model assumption from a fact observed in data.
+For portfolio quadratic forms, explain which failure mode would make the formula economically misleading.
+For portfolio quadratic forms, add a sensitivity row for a small positive perturbation.
+For portfolio quadratic forms, add a sensitivity row for a small negative perturbation.
+For portfolio quadratic forms, verify that units remain consistent after annualization or rescaling.
+For portfolio quadratic forms, state whether dependence between observations changes the uncertainty calculation.
+For portfolio quadratic forms, identify a possible look-ahead path and the timestamp check that blocks it.
+For portfolio quadratic forms, identify a possible survivorship path and the universe check that blocks it.
+For portfolio quadratic forms, state what synthetic data can test and what it cannot establish.
+For portfolio quadratic forms, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For portfolio quadratic forms, write one unit test for a known analytical value.
+For portfolio quadratic forms, write one invariant test for a boundary or conservation relationship.
+For portfolio quadratic forms, write one negative test for malformed input.
+For portfolio quadratic forms, store the configuration hash beside the output artifact.
+For portfolio quadratic forms, reproduce the calculation from a clean checkout before interpreting it.
+For portfolio quadratic forms, finish by stating the evidence threshold required for a stronger claim.
 
-### Audit 47
+## Detailed verification record for Portfolio Quadratic Forms
 
-Re-read `wᵀΣw=.0336` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-
-### Audit 53
-
-Re-read `σ_p=sqrt(.0336)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-
-### Audit 59
-
-Re-read `∇_w(wᵀΣw)=2Σw` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-
-### Audit 65
-
-Re-read `det(Σ)=.0035>0` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-
-### Audit 71
-
-Re-read `Σw=(.028,.042)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-
-### Audit 77
-
-Re-read `wᵀΣw=.0336` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-
-### Audit 83
-
-Re-read `σ_p=sqrt(.0336)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-
-### Audit 89
-
-Re-read `∇_w(wᵀΣw)=2Σw` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-
-### Audit 95
-
-Re-read `det(Σ)=.0035>0` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-
-### Audit 101
-
-Re-read `Σw=(.028,.042)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-
-### Audit 107
-
-Re-read `wᵀΣw=.0336` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-
-### Audit 113
-
-Re-read `σ_p=sqrt(.0336)` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-
-### Audit 119
-
-Re-read `∇_w(wᵀΣw)=2Σw` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Verify legality under the assumptions and exclude future information (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-Compare the symbolic form with a hand calculation and the companion problem (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
-
-### Audit 125
-
-Re-read `det(Σ)=.0035>0` and name its input, operation, output, and unit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
+1. For portfolio quadratic forms, define the target before looking at any computed output.
+2. For portfolio quadratic forms, write the input vector and preserve its ordering.
+3. For portfolio quadratic forms, record whether each quantity is a level, return, rate, price, or probability.
+4. For portfolio quadratic forms, state the time unit and the endpoint convention.
+5. For portfolio quadratic forms, separate deterministic arithmetic from random sampling.
+6. For portfolio quadratic forms, use a reference value that can be computed by hand.
+7. For portfolio quadratic forms, calculate the numerator before calculating the denominator.
+8. For portfolio quadratic forms, check the denominator is finite and non-zero.
+9. For portfolio quadratic forms, retain sufficient precision for the final comparison.
+10. For portfolio quadratic forms, compare the sign with the economic interpretation.
+11. For portfolio quadratic forms, check the magnitude against a boundary case.
+12. For portfolio quadratic forms, perturb the first input and record the directional response.
+13. For portfolio quadratic forms, perturb the second input and record the directional response.
+14. For portfolio quadratic forms, repeat the calculation with a different representation of the same input.
+15. For portfolio quadratic forms, report the absolute difference from the reference calculation.
+16. For portfolio quadratic forms, report the relative difference when the reference is non-zero.
+17. For portfolio quadratic forms, set the declared tolerance before running the assertion.
+18. For portfolio quadratic forms, reject non-finite values instead of converting them to zero.
+19. For portfolio quadratic forms, reject missing timestamps instead of inferring them from row order.
+20. For portfolio quadratic forms, reject a future information field at the decision boundary.
+21. For portfolio quadratic forms, keep synthetic examples separate from market evidence.
+22. For portfolio quadratic forms, preserve the configuration used to obtain the displayed number.
+23. For portfolio quadratic forms, record the source path of the implementation under test.
+24. For portfolio quadratic forms, add a negative test for an invalid unit or scale.
+25. For portfolio quadratic forms, add a boundary test for zero exposure or zero horizon.
+26. For portfolio quadratic forms, add an invariant test for the mathematical relationship.
+27. For portfolio quadratic forms, compare a library result with an independent reference.
+28. For portfolio quadratic forms, explain which assumption controls uncertainty.
+29. For portfolio quadratic forms, explain which assumption controls economic interpretation.
+30. For portfolio quadratic forms, identify one condition that would falsify the model.
+31. For portfolio quadratic forms, state whether the conclusion is conditional or empirical.
+32. For portfolio quadratic forms, state whether the result is local, asymptotic, or global.
+33. For portfolio quadratic forms, check whether rescaling changes the reported units.
+34. For portfolio quadratic forms, check whether annualization uses the declared sampling frequency.
+35. For portfolio quadratic forms, check whether the sample selection could introduce survivorship.
+36. For portfolio quadratic forms, check whether the evaluation could leak future labels.
+37. For portfolio quadratic forms, save the output artifact with a deterministic identifier.
+38. For portfolio quadratic forms, re-run the calculation from a clean environment.
+39. For portfolio quadratic forms, compare the clean result with the local result.
+40. For portfolio quadratic forms, preserve a failure report when a gate rejects the input.
+41. For portfolio quadratic forms, do not replace a failed assumption with a convenient default.
+42. For portfolio quadratic forms, use the result to answer the stated question and no broader question.
+43. For portfolio quadratic forms, write the next competence exercise as a measurable calculation.

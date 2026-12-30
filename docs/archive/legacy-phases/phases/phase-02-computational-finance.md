@@ -11,19 +11,19 @@ This slice adds three numerical components required by the Phase 2 roadmap:
 Under the Black–Scholes assumptions, let `x = log(S)`. The European value
 solves
 
-\[
+$$
 V_t + \tfrac12\sigma^2 V_{xx} + (r-q-\tfrac12\sigma^2)V_x-rV=0.
-\]
+$$
 
 The implementation discretizes `x` uniformly and uses backward Euler time
 steps. If `a = σ²/2`, `b = r-q-σ²/2`, and `Δx`, `Δt` are the grid increments,
 the interior equation is
 
-\[
+$$
 (1+Δt(2a/Δx^2+r))V_i^n
 -Δt(a/Δx^2-b/(2Δx))V_{i-1}^n
 -Δt(a/Δx^2+b/(2Δx))V_{i+1}^n=V_i^{n+1}.
-\]
+$$
 
 The method is implicit, so it is more tolerant of large time steps than an
 explicit scheme, but it still has spatial and temporal discretization error.
@@ -45,9 +45,9 @@ barrier options and does not perform market calibration.
 
 For a standard-normal driver `Z`, antithetic sampling pairs `Z` and `-Z`:
 
-\[
+$$
 \bar Y_i = \frac{f(Z_i)+f(-Z_i)}{2}.
-\]
+$$
 
 The estimator remains unbiased when both draws have the same distribution.
 Its benefit depends on negative covariance between the paired payoffs; it is
@@ -55,10 +55,10 @@ not guaranteed for every payoff.
 
 For a control `C` with independently known mean `m_C`, the adjusted sample is
 
-\[
+$$
 Y_i^* = Y_i - \beta(C_i-m_C), \qquad
 \hat\beta = \frac{\widehat{\operatorname{Cov}}(Y,C)}{\widehat{\operatorname{Var}}(C)}.
-\]
+$$
 
 The known control mean is a hard assumption. Estimating it from the same
 sample changes the variance argument and must be documented separately.

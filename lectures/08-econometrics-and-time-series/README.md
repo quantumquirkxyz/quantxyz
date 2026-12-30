@@ -27,3 +27,15 @@ This track develops statistically defensible forecasting research. It is organiz
 Given a price series (P_t), define a one-period log-return target, construct a lagged feature, prove that the feature is measurable with respect to (mathcal{F}_t), and explain why a random shuffle can create an optimistic estimate of generalization error.
 
 All examples in this track are synthetic and educational. They do not establish a trading edge.
+
+## Ordered sub-track map
+
+GitHub displays directory names lexicographically. Use this numerical order for study:
+
+- [8.1 — returns and stylized facts](8.1-returns-and-stylized-facts/)
+- [8.2 — stationarity acf and ljung box](8.2-stationarity-acf-and-ljung-box/)
+- [8.3 — arma and arima](8.3-arma-and-arima/)
+- [8.4 — unit roots adf kpss](8.4-unit-roots-adf-kpss/)
+- [8.5 — arch garch and realized volatility](8.5-arch-garch-and-realized-volatility/)
+- [8.6 — var granger and cointegration](8.6-var-granger-and-cointegration/)
+- [8.7 — pairs trading and ornstein uhlenbeck](8.7-pairs-trading-and-ornstein-uhlenbeck/)

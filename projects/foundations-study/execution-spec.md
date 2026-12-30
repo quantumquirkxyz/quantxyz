@@ -26,9 +26,9 @@ repository package metadata.
 
 Estimates the known expectation
 
-\[
+$$
 \mathbb{E}[X^2] = 1, \qquad X \sim \mathcal{N}(0,1),
-\]
+$$
 
 at increasing sample sizes. The output records the estimate, absolute error,
 and plug-in standard error. The output is a single finite simulation and must
@@ -45,10 +45,10 @@ because coverage requires a repeated-simulation study with a declared design.
 
 Solves the declared long-only quadratic program
 
-\[
+$$
 \min_{w \geq 0,\;\mathbf{1}^{\top}w=1}
 \frac{\lambda}{2}w^{\top}\Sigma w - \mu^{\top}w.
-\]
+$$
 
 The output includes the weights, objective components, solver iterations, and
 constraint diagnostics. The synthetic inputs are not market estimates and do

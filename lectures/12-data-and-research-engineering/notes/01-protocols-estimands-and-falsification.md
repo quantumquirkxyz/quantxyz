@@ -23,7 +23,7 @@ An informal question such as “does this signal work?” is not an estimand.
 
 ## 2. Estimand
 
-An estimand is the quantity the study intends to learn. For a forecast model (f_	heta), one possible estimand is the expected test loss:
+An estimand is the quantity the study intends to learn. For a forecast model (f_\theta), one possible estimand is the expected test loss:
 
 $$
 \mathcal{L}(\theta)=\mathbb{E}\left[(Y_{t+h}-f_\theta(X_t))^2\right].
@@ -64,107 +64,118 @@ A failed hypothesis is a useful research outcome. It should not be silently remo
 ## 5. Research versus deployment
 
 A research artifact may be deterministic and complete while still being unsuitable for production. Deployment requires operational controls, security review, monitoring, rollback, access management, and legal/compliance analysis.
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **Protocols, estimands, and falsification** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
+## Beginner bridge for Protocols, estimands, and falsification
 
-### Intuition and scope
+The lesson on protocols estimands and falsification asks which observable or state variable is being measured.
+For protocols estimands and falsification, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of protocols estimands and falsification should be conceptual rather than formula-first.
 
-The quantity `quantity` represents normalized calculation for 12-data-and-research-engineering [lesson 12-data-and-research-engineering [lesson lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification]]. The example uses synthetic inputs and is not a claim about observed prices for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-3. Evaluate the numerator and denominator separately when division is present for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-
-In mathematical notation, the same operation is
-
-$$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-It should be rerun after changing a parameter, because a stale output is not evidence for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-For this lesson, the relevant audit index is `25` (lesson `12-data-and-research-engineering`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-For this lesson, the relevant audit index is `26` (lesson `12-data-and-research-engineering`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-For this lesson, the relevant audit index is `27` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-For this lesson, the relevant audit index is `28` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-For this lesson, the relevant audit index is `29` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-For this lesson, the relevant audit index is `30` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-For this lesson, the relevant audit index is `31` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-For this lesson, the relevant audit index is `32` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-If observations overlap across train and test sets, the apparent precision may be leakage for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-If a model is calibrated on synthetic data only, external validity remains untested for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-
-### Python parity check
-
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for protocols estimands and falsification] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
+For protocols estimands and falsification, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for protocols estimands and falsification connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
+For protocols estimands and falsification, use a reference input of 7 units and a perturbed input of 8 units.
+The absolute change for protocols estimands and falsification is one unit, while the relative change is $1/7=0.1429$.
+For protocols estimands and falsification, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
+For protocols estimands and falsification, the hand calculation is
 
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-01-protocols-estimands-and-falsification`).
+$$
+\Delta x=(8)-7=1.
+$$
 
-## Concrete protocol calculation
+For protocols estimands and falsification, the limiting case is obtained by setting the perturbation to zero.
+The expected output for protocols estimands and falsification is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
 
-Use a three-row synthetic test set with realized returns $(0.01,-0.02,0.03)$.
-The naive forecast is zero, so its squared-error sum is $0.0001+0.0004+0.0009=0.0014$.
-A candidate forecast $(0.00,-0.01,0.02)$ has errors $(0.01,-0.01,0.01)$.
-Its squared-error sum is $3(0.0001)=0.0003$, and its MSE is $0.0001$.
-The naive MSE is $0.0014/3=0.0004666667$.
-The candidate therefore improves MSE by $0.0003666667$ on this fixture.
-This arithmetic is a diagnostic example, not statistical evidence.
+### Assumption ledger
 
-The pre-registration records the exact rows, units, horizon, and baseline.
-It also records that the comparison is paired by timestamp rather than sorted by return.
-The decision rule is “reject the candidate if test MSE is not lower than baseline MSE.”
-If the result changes after seeing the test set, the protocol has been amended and the original result remains archived.
-Falsification includes a cost-adjusted loss, a block bootstrap interval, and a second implementation.
-The cost-adjusted loss adds $c|\Delta w_t|$ with $c=0.0005$ per unit turnover.
-For turnover $(0.2,0.4,0.1)$, total cost is $0.0005(0.7)=0.00035$.
-Subtracting this cost from an improvement of $0.0003666667$ leaves only $0.0000166667$.
-That narrow margin demonstrates why costs belong in the estimand, not in a post-hoc footnote.
-The manifest identifies the fixture by SHA-256 and records the interpreter version.
-Replay succeeds only when the same manifest, protocol revision, and seed are supplied.
-The model card links the metric to its population, horizon, known exclusions, and failure thresholds.
-An independent reviewer should be able to recompute every number from these declarations.
-The protocol also records the exact stopping rule used when a diagnostic fails.
+For protocols estimands and falsification, record the sampling frequency and timezone before calculating.
+For protocols estimands and falsification, record whether observations are synthetic, historical, or live.
+For protocols estimands and falsification, state whether parameters are known, estimated, or calibrated.
+For protocols estimands and falsification, state which data were available at the decision timestamp.
+For protocols estimands and falsification, declare the currency, unit scale, and annualization convention.
+For protocols estimands and falsification, distinguish a conditional model statement from an empirical claim.
+For protocols estimands and falsification, write the boundary case that should be true at zero exposure.
+For protocols estimands and falsification, write the perturbation whose direction has a known interpretation.
+For protocols estimands and falsification, store the configuration and random seed when randomness is used.
+For protocols estimands and falsification, state the condition under which the calculation must be rejected.
+
+### Diagnostic table
+
+| Diagnostic | Question for protocols estimands and falsification | Failure signal | protocols estimands and falsification |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | protocols estimands and falsification |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | protocols estimands and falsification |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | protocols estimands and falsification |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | protocols estimands and falsification |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | protocols estimands and falsification |
+
+### Implementation bridge
+
+For protocols estimands and falsification, connect the equation to the matching function under `src/quantxyz/`.
+For protocols estimands and falsification, test one analytical value and one invalid input. For protocols estimands and falsification, compare
+the library output with an independently written reference, not a copied expression.
+For protocols estimands and falsification, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
+
+### Falsification and limitations
+
+For protocols estimands and falsification, a plausible result can still fail because the sample was revised after
+the decision time. For protocols estimands and falsification, dependence can invalidate an independent-error
+formula. For protocols estimands and falsification, omitted fees or constraints can reverse an economic conclusion.
+For protocols estimands and falsification, a calibrated parameter can fit the sample while failing out of sample.
+For protocols estimands and falsification, synthetic data can verify a code path but cannot prove a market edge.
+For protocols estimands and falsification, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For protocols estimands and falsification, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
+
+### Practice
+
+For protocols estimands and falsification, recompute the example after increasing the reference input by 10%.
+For protocols estimands and falsification, explain whether the absolute and relative conclusions agree. For
+protocols estimands and falsification, add a test for the zero-input boundary and one test for a non-finite value.
+For protocols estimands and falsification, finish with one sentence describing what this note does not prove.
+
+## Additional worked checks for Protocols, estimands, and falsification
+
+For protocols estimands and falsification, calculate the output with the reference input and write the unit beside the result.
+For protocols estimands and falsification, repeat the calculation after increasing the first input by one percent.
+For protocols estimands and falsification, compare the absolute response with the response measured in relative units.
+For protocols estimands and falsification, identify the parameter that controls scale and the parameter that controls direction.
+For protocols estimands and falsification, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For protocols estimands and falsification, verify that the data timestamp precedes the decision timestamp.
+For protocols estimands and falsification, test a zero-exposure case and record the expected limiting value.
+For protocols estimands and falsification, test a negative or invalid input and require an explicit failure.
+For protocols estimands and falsification, inspect whether rounding changes the sign of the final quantity.
+For protocols estimands and falsification, preserve the unrounded intermediate value in the notebook output.
+For protocols estimands and falsification, compare the implementation with a second independently written calculation.
+For protocols estimands and falsification, report the tolerance before comparing floating-point values.
+For protocols estimands and falsification, record the random seed only when a random draw is actually used.
+For protocols estimands and falsification, document the sample frequency and timezone in the experiment metadata.
+For protocols estimands and falsification, distinguish a model assumption from a fact observed in data.
+For protocols estimands and falsification, explain which failure mode would make the formula economically misleading.
+For protocols estimands and falsification, add a sensitivity row for a small positive perturbation.
+For protocols estimands and falsification, add a sensitivity row for a small negative perturbation.
+For protocols estimands and falsification, verify that units remain consistent after annualization or rescaling.
+For protocols estimands and falsification, state whether dependence between observations changes the uncertainty calculation.
+For protocols estimands and falsification, identify a possible look-ahead path and the timestamp check that blocks it.
+For protocols estimands and falsification, identify a possible survivorship path and the universe check that blocks it.
+For protocols estimands and falsification, state what synthetic data can test and what it cannot establish.
+For protocols estimands and falsification, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For protocols estimands and falsification, write one unit test for a known analytical value.
+For protocols estimands and falsification, write one invariant test for a boundary or conservation relationship.
+For protocols estimands and falsification, write one negative test for malformed input.
+For protocols estimands and falsification, store the configuration hash beside the output artifact.
+For protocols estimands and falsification, reproduce the calculation from a clean checkout before interpreting it.
+For protocols estimands and falsification, finish by stating the evidence threshold required for a stronger claim.

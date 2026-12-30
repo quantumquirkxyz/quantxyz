@@ -17,9 +17,9 @@ strategy, a broker control, or proof that a model is valid.
 
 For a capital series (V_t), the drawdown used by this contract is
 
-\[
+$$
   D_t = 1 - \frac{V_t}{\max_{u\le t}V_u}, \qquad D_t\ge 0.
-\]
+$$
 
 If a system reports signed drawdown, negative values, or a percentage in the
 range 0–100 rather than a fraction in 0–1, it must normalize before creating a
@@ -29,17 +29,17 @@ snapshot. The helper does not infer units.
 
 Given non-negative limits (a_d,a_e,a_D), the pure function emits:
 
-\[
+$$
   \texttt{stale\_data} \quad\text{iff}\quad d>a_d,
-\]
+$$
 
-\[
+$$
   \texttt{gross\_exposure\_limit} \quad\text{iff}\quad e>a_e,
-\]
+$$
 
-\[
+$$
   \texttt{drawdown\_limit} \quad\text{iff}\quad D>a_D,
-\]
+$$
 
 and emits `reconciliation_failure` iff the boolean reconciliation result is
 false. Equality is not a breach in the current implementation. That boundary

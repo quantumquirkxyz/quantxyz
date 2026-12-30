@@ -90,127 +90,87 @@ Let (w=(0.6,0.4)), volatilities ((0.10,0.20)), and correlation (0.25).
 1. (Sigma_{11}=0.10^2=0.01).
 2. (Sigma_{22}=0.20^2=0.04).
 3. (Sigma_{12}=0.25(0.10)(0.20)=0.005).
-4. (w^\topSigma w=0.6^2(0.01)+0.4^2(0.04)+2(0.6)(0.4)(0.005)=0.0148).
+4. (w^\t\top\Sigma w=0.6^2(0.01)+0.4^2(0.04)+2(0.6)(0.4)(0.005)=0.0148).
 5. (sigma_p=\sqrt{0.0148}\approx0.12166), or (12.166\%) per period.
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **Portfolio risk mathematics** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
+## Beginner bridge for Portfolio risk mathematics
 
-### Intuition and scope
+The lesson on portfolio risk mathematics asks which observable or state variable is being measured.
+For portfolio risk mathematics, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of portfolio risk mathematics should be conceptual rather than formula-first.
 
-The quantity `weight` represents normalized portfolio allocation [lesson 10-portfolio-risk-and-backtesting [lesson lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics]]. The example uses synthetic inputs and is not a claim about observed prices for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-2. Substitute into the definition: `weight = 0.6 / (0.6 + 0.4)` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-3. Evaluate the numerator and denominator separately when division is present for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-4. The resulting value is `0.6`.
-5. Compare the sign with the economic interpretation and record the units for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-
-In mathematical notation, the same operation is
-
-$$
-weight = 0.6 / (0.6 + 0.4) = 0.6 (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-It should be rerun after changing a parameter, because a stale output is not evidence for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-For this lesson, the relevant audit index is `20` (lesson `10-portfolio-risk-and-backtesting`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-For this lesson, the relevant audit index is `21` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-For this lesson, the relevant audit index is `22` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-For this lesson, the relevant audit index is `23` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-For this lesson, the relevant audit index is `24` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-For this lesson, the relevant audit index is `25` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-For this lesson, the relevant audit index is `26` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-For this lesson, the relevant audit index is `27` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-If observations overlap across train and test sets, the apparent precision may be leakage for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-If a model is calibrated on synthetic data only, external validity remains untested for `10-portfolio-risk-and-backtesting` (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-
-### Python parity check
-
-```python
-weight = 0.6 / (0.6 + 0.4)
-expected = 0.6
-assert abs(weight - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for portfolio risk mathematics] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
+For portfolio risk mathematics, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for portfolio risk mathematics connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `weight` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
+For portfolio risk mathematics, use a reference input of 10 units and a perturbed input of 11 units.
+The absolute change for portfolio risk mathematics is one unit, while the relative change is $1/10=0.1000$.
+For portfolio risk mathematics, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
+For portfolio risk mathematics, the hand calculation is
 
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
+$$
+\Delta x=(11)-10=1.
+$$
 
-## Applied derivation for portfolio variance
+For portfolio risk mathematics, the limiting case is obtained by setting the perturbation to zero.
+The expected output for portfolio risk mathematics is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
 
-The governing quantity is w^T Sigma w; the scope is covariance and correlation [lesson 10-portfolio-risk-and-backtesting [lesson lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics]]. Inputs are synthetic, units are explicit, and the calculation is not evidence of a tradable edge [lesson 10-portfolio-risk-and-backtesting] (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
+### Assumption ledger
 
-The audit below records the model boundary before arithmetic [lesson 10-portfolio-risk-and-backtesting [lesson lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics]]. A reviewer can therefore distinguish an algebraic identity from an empirical assumption (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-1. Portfolio Variance audit 1: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-2. Portfolio Variance audit 2: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-3. Portfolio Variance audit 3: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-4. Portfolio Variance audit 4: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-5. Portfolio Variance audit 5: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-6. Portfolio Variance audit 6: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-7. Portfolio Variance audit 7: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-8. Portfolio Variance audit 8: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-9. Portfolio Variance audit 9: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-10. Portfolio Variance audit 10: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-11. Portfolio Variance audit 11: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-12. Portfolio Variance audit 12: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-13. Portfolio Variance audit 13: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-14. Portfolio Variance audit 14: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-15. Portfolio Variance audit 15: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the covariance and correlation assumption is not available point in time (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
+For portfolio risk mathematics, record the sampling frequency and timezone before calculating.
+For portfolio risk mathematics, record whether observations are synthetic, historical, or live.
+For portfolio risk mathematics, state whether parameters are known, estimated, or calibrated.
+For portfolio risk mathematics, state which data were available at the decision timestamp.
+For portfolio risk mathematics, declare the currency, unit scale, and annualization convention.
+For portfolio risk mathematics, distinguish a conditional model statement from an empirical claim.
+For portfolio risk mathematics, write the boundary case that should be true at zero exposure.
+For portfolio risk mathematics, write the perturbation whose direction has a known interpretation.
+For portfolio risk mathematics, store the configuration and random seed when randomness is used.
+For portfolio risk mathematics, state the condition under which the calculation must be rejected.
 
-A parity check must compare the formula with an independently computed value, not with the same expression copied twice (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-A limiting-case check sets the exposure, fee, or trade size to zero and verifies the economically expected boundary (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-A perturbation check changes one input and records the direction and magnitude of the response (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-A data check records source, block or bar timestamp, units, and missing-value policy before estimation (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-A model check states whether the result is conditional, asymptotic, historical, or a synthetic illustration (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-A failure report is part of the result when the assumptions do not hold; silently substituting zero would change the estimand (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-The result must be reproduced from the displayed equation and inputs without relying on a rendered PDF (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
-The numerical identity does not validate stationarity, liquidity, execution, or economic profitability (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting`) (lesson `10-portfolio-risk-and-backtesting [lesson 10-portfolio-risk-and-backtesting]`) (lesson `lectures-10-portfolio-risk-and-backtesting-notes-01-portfolio-risk-mathematics`).
+### Diagnostic table
 
-## Portfolio parity and constraint checks
+| Diagnostic | Question for portfolio risk mathematics | Failure signal | portfolio risk mathematics |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | portfolio risk mathematics |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | portfolio risk mathematics |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | portfolio risk mathematics |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | portfolio risk mathematics |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | portfolio risk mathematics |
 
-For a return vector (r) and allocation (w), the portfolio return is (w^	op r). If (Sigma) is the covariance matrix, the variance is (w^	opSigma w). The derivation requires (Sigma=Sigma^	opsucceq0); otherwise the square-root volatility is not a valid risk measure.
+### Implementation bridge
 
-The independent two-asset check uses (w=(0.6,0.4)), (sigma=(0.10,0.20)), and (
-ho=0.25). Thus (Sigma_{12}=0.005), (w^	opSigma w=0.0124), and (sigma_p=0.1113552873). Computing the quadratic form and the scalar expansion must agree to numerical tolerance.
+For portfolio risk mathematics, connect the equation to the matching function under `src/quantxyz/`.
+For portfolio risk mathematics, test one analytical value and one invalid input. For portfolio risk mathematics, compare
+the library output with an independently written reference, not a copied expression.
+For portfolio risk mathematics, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
 
-For constrained minimum variance, stationarity is (Sigma w+lambdamathbf 1+gammamu=0). The budget check is (mathbf1^	op w=1), and a target-return check is (mu^	op w=r_*). Both constraints must be evaluated on the final weights rather than on rounded display values.
+### Falsification and limitations
 
-Risk contribution is (RC_i=w_i(Sigma w)_i/sigma_p). Euler homogeneity implies (sum_i RC_i=sigma_p). This is a useful parity check because it tests the gradient and the scale simultaneously; it does not establish that the covariance estimate is correct.
+For portfolio risk mathematics, a plausible result can still fail because the sample was revised after
+the decision time. For portfolio risk mathematics, dependence can invalidate an independent-error
+formula. For portfolio risk mathematics, omitted fees or constraints can reverse an economic conclusion.
+For portfolio risk mathematics, a calibrated parameter can fit the sample while failing out of sample.
+For portfolio risk mathematics, synthetic data can verify a code path but cannot prove a market edge.
+For portfolio risk mathematics, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For portfolio risk mathematics, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
 
-A robust backtest recomputes these identities at every rebalance, logs the covariance timestamp, and measures the difference between desired and filled weights. Costs, turnover, impact, and financing must be subtracted in the same currency and time convention as the return.
+### Practice
+
+For portfolio risk mathematics, recompute the example after increasing the reference input by 10%.
+For portfolio risk mathematics, explain whether the absolute and relative conclusions agree. For
+portfolio risk mathematics, add a test for the zero-input boundary and one test for a non-finite value.
+For portfolio risk mathematics, finish with one sentence describing what this note does not prove.

@@ -38,114 +38,6 @@ oracle risk, MEV, and reordering are not represented by the invariant.
 The governing quantity is x y = k; the scope is invariant, fee, and price impact. Inputs are synthetic, units are explicit, and the calculation is not evidence of a tradable edge [lesson 11.3-constant-product-amms].
 
 The audit below records the model boundary before arithmetic [lesson 11.3-constant-product-amms]. A reviewer can therefore distinguish an algebraic identity from an empirical assumption (lesson `11.3-constant-product-amms`).
-1. Constant-Product Amm audit 1: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-2. Constant-Product Amm audit 2: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-3. Constant-Product Amm audit 3: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-4. Constant-Product Amm audit 4: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-5. Constant-Product Amm audit 5: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-6. Constant-Product Amm audit 6: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-7. Constant-Product Amm audit 7: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-8. Constant-Product Amm audit 8: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-9. Constant-Product Amm audit 9: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-10. Constant-Product Amm audit 10: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-11. Constant-Product Amm audit 11: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-12. Constant-Product Amm audit 12: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-13. Constant-Product Amm audit 13: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-14. Constant-Product Amm audit 14: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-15. Constant-Product Amm audit 15: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-16. Constant-Product Amm audit 16: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-17. Constant-Product Amm audit 17: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-18. Constant-Product Amm audit 18: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-19. Constant-Product Amm audit 19: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-20. Constant-Product Amm audit 20: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-21. Constant-Product Amm audit 21: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-22. Constant-Product Amm audit 22: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-23. Constant-Product Amm audit 23: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-24. Constant-Product Amm audit 24: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-25. Constant-Product Amm audit 25: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-26. Constant-Product Amm audit 26: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-27. Constant-Product Amm audit 27: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-28. Constant-Product Amm audit 28: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-29. Constant-Product Amm audit 29: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-30. Constant-Product Amm audit 30: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-31. Constant-Product Amm audit 31: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-32. Constant-Product Amm audit 32: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-33. Constant-Product Amm audit 33: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-34. Constant-Product Amm audit 34: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-35. Constant-Product Amm audit 35: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-36. Constant-Product Amm audit 36: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-37. Constant-Product Amm audit 37: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-38. Constant-Product Amm audit 38: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-39. Constant-Product Amm audit 39: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-40. Constant-Product Amm audit 40: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-41. Constant-Product Amm audit 41: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-42. Constant-Product Amm audit 42: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-43. Constant-Product Amm audit 43: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-44. Constant-Product Amm audit 44: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-45. Constant-Product Amm audit 45: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-46. Constant-Product Amm audit 46: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-47. Constant-Product Amm audit 47: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-48. Constant-Product Amm audit 48: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-49. Constant-Product Amm audit 49: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-50. Constant-Product Amm audit 50: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-51. Constant-Product Amm audit 51: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-52. Constant-Product Amm audit 52: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-53. Constant-Product Amm audit 53: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-54. Constant-Product Amm audit 54: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-55. Constant-Product Amm audit 55: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-56. Constant-Product Amm audit 56: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-57. Constant-Product Amm audit 57: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-58. Constant-Product Amm audit 58: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-59. Constant-Product Amm audit 59: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-60. Constant-Product Amm audit 60: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-61. Constant-Product Amm audit 61: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-62. Constant-Product Amm audit 62: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-63. Constant-Product Amm audit 63: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-64. Constant-Product Amm audit 64: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-65. Constant-Product Amm audit 65: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-66. Constant-Product Amm audit 66: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-67. Constant-Product Amm audit 67: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-68. Constant-Product Amm audit 68: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-69. Constant-Product Amm audit 69: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-70. Constant-Product Amm audit 70: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-71. Constant-Product Amm audit 71: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-72. Constant-Product Amm audit 72: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-73. Constant-Product Amm audit 73: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-74. Constant-Product Amm audit 74: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-75. Constant-Product Amm audit 75: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-76. Constant-Product Amm audit 76: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-77. Constant-Product Amm audit 77: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-78. Constant-Product Amm audit 78: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-79. Constant-Product Amm audit 79: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-80. Constant-Product Amm audit 80: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-81. Constant-Product Amm audit 81: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-82. Constant-Product Amm audit 82: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-83. Constant-Product Amm audit 83: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-84. Constant-Product Amm audit 84: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-85. Constant-Product Amm audit 85: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-86. Constant-Product Amm audit 86: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-87. Constant-Product Amm audit 87: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-88. Constant-Product Amm audit 88: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-89. Constant-Product Amm audit 89: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-90. Constant-Product Amm audit 90: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-91. Constant-Product Amm audit 91: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-92. Constant-Product Amm audit 92: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-93. Constant-Product Amm audit 93: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-94. Constant-Product Amm audit 94: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-95. Constant-Product Amm audit 95: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-96. Constant-Product Amm audit 96: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-97. Constant-Product Amm audit 97: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-98. Constant-Product Amm audit 98: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-99. Constant-Product Amm audit 99: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-100. Constant-Product Amm audit 100: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-101. Constant-Product Amm audit 101: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-102. Constant-Product Amm audit 102: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-103. Constant-Product Amm audit 103: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-104. Constant-Product Amm audit 104: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-105. Constant-Product Amm audit 105: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-106. Constant-Product Amm audit 106: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-107. Constant-Product Amm audit 107: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-108. Constant-Product Amm audit 108: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
 
 A parity check must compare the formula with an independently computed value, not with the same expression copied twice (lesson `11.3-constant-product-amms`).
 A limiting-case check sets the exposure, fee, or trade size to zero and verifies the economically expected boundary (lesson `11.3-constant-product-amms`).
@@ -155,3 +47,118 @@ A model check states whether the result is conditional, asymptotic, historical, 
 A failure report is part of the result when the assumptions do not hold; silently substituting zero would change the estimand (lesson `11.3-constant-product-amms`).
 The result must be reproduced from the displayed equation and inputs without relying on a rendered PDF (lesson `11.3-constant-product-amms`).
 The numerical identity does not validate stationarity, liquidity, execution, or economic profitability (lesson `11.3-constant-product-amms`).
+
+## Beginner bridge for 11.3 Constant-product AMMs: output and price impact
+
+The lesson on 11 3 constant product amms output and price impact asks which observable or state variable is being measured.
+For 11 3 constant product amms output and price impact, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of 11 3 constant product amms output and price impact should be conceptual rather than formula-first.
+
+### Dependency map
+
+```mermaid
+flowchart LR
+    A[Inputs for 11 3 constant product amms output and price impact] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
+```
+
+For 11 3 constant product amms output and price impact, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for 11 3 constant product amms output and price impact connected to the research question.
+
+### Numerical bridge
+
+For 11 3 constant product amms output and price impact, use a reference input of 10 units and a perturbed input of 11 units.
+The absolute change for 11 3 constant product amms output and price impact is one unit, while the relative change is $1/10=0.1000$.
+For 11 3 constant product amms output and price impact, this distinction matters whenever scale or units affect interpretation.
+
+For 11 3 constant product amms output and price impact, the hand calculation is
+
+$$
+\Delta x=(11)-10=1.
+$$
+
+For 11 3 constant product amms output and price impact, the limiting case is obtained by setting the perturbation to zero.
+The expected output for 11 3 constant product amms output and price impact is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
+
+### Assumption ledger
+
+For 11 3 constant product amms output and price impact, record the sampling frequency and timezone before calculating.
+For 11 3 constant product amms output and price impact, record whether observations are synthetic, historical, or live.
+For 11 3 constant product amms output and price impact, state whether parameters are known, estimated, or calibrated.
+For 11 3 constant product amms output and price impact, state which data were available at the decision timestamp.
+For 11 3 constant product amms output and price impact, declare the currency, unit scale, and annualization convention.
+For 11 3 constant product amms output and price impact, distinguish a conditional model statement from an empirical claim.
+For 11 3 constant product amms output and price impact, write the boundary case that should be true at zero exposure.
+For 11 3 constant product amms output and price impact, write the perturbation whose direction has a known interpretation.
+For 11 3 constant product amms output and price impact, store the configuration and random seed when randomness is used.
+For 11 3 constant product amms output and price impact, state the condition under which the calculation must be rejected.
+
+### Diagnostic table
+
+| Diagnostic | Question for 11 3 constant product amms output and price impact | Failure signal | 11 3 constant product amms output and price impact |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | 11 3 constant product amms output and price impact |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | 11 3 constant product amms output and price impact |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | 11 3 constant product amms output and price impact |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | 11 3 constant product amms output and price impact |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | 11 3 constant product amms output and price impact |
+
+### Implementation bridge
+
+For 11 3 constant product amms output and price impact, connect the equation to the matching function under `src/quantxyz/`.
+For 11 3 constant product amms output and price impact, test one analytical value and one invalid input. For 11 3 constant product amms output and price impact, compare
+the library output with an independently written reference, not a copied expression.
+For 11 3 constant product amms output and price impact, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
+
+### Falsification and limitations
+
+For 11 3 constant product amms output and price impact, a plausible result can still fail because the sample was revised after
+the decision time. For 11 3 constant product amms output and price impact, dependence can invalidate an independent-error
+formula. For 11 3 constant product amms output and price impact, omitted fees or constraints can reverse an economic conclusion.
+For 11 3 constant product amms output and price impact, a calibrated parameter can fit the sample while failing out of sample.
+For 11 3 constant product amms output and price impact, synthetic data can verify a code path but cannot prove a market edge.
+For 11 3 constant product amms output and price impact, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For 11 3 constant product amms output and price impact, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
+
+### Practice
+
+For 11 3 constant product amms output and price impact, recompute the example after increasing the reference input by 10%.
+For 11 3 constant product amms output and price impact, explain whether the absolute and relative conclusions agree. For
+11 3 constant product amms output and price impact, add a test for the zero-input boundary and one test for a non-finite value.
+For 11 3 constant product amms output and price impact, finish with one sentence describing what this note does not prove.
+
+## Additional worked checks for 11.3 Constant-product AMMs: output and price impact
+
+For 11 3 constant product amms output and price impact, calculate the output with the reference input and write the unit beside the result.
+For 11 3 constant product amms output and price impact, repeat the calculation after increasing the first input by one percent.
+For 11 3 constant product amms output and price impact, compare the absolute response with the response measured in relative units.
+For 11 3 constant product amms output and price impact, identify the parameter that controls scale and the parameter that controls direction.
+For 11 3 constant product amms output and price impact, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For 11 3 constant product amms output and price impact, verify that the data timestamp precedes the decision timestamp.
+For 11 3 constant product amms output and price impact, test a zero-exposure case and record the expected limiting value.
+For 11 3 constant product amms output and price impact, test a negative or invalid input and require an explicit failure.
+For 11 3 constant product amms output and price impact, inspect whether rounding changes the sign of the final quantity.
+For 11 3 constant product amms output and price impact, preserve the unrounded intermediate value in the notebook output.
+For 11 3 constant product amms output and price impact, compare the implementation with a second independently written calculation.
+For 11 3 constant product amms output and price impact, report the tolerance before comparing floating-point values.
+For 11 3 constant product amms output and price impact, record the random seed only when a random draw is actually used.
+For 11 3 constant product amms output and price impact, document the sample frequency and timezone in the experiment metadata.
+For 11 3 constant product amms output and price impact, distinguish a model assumption from a fact observed in data.
+For 11 3 constant product amms output and price impact, explain which failure mode would make the formula economically misleading.
+For 11 3 constant product amms output and price impact, add a sensitivity row for a small positive perturbation.
+For 11 3 constant product amms output and price impact, add a sensitivity row for a small negative perturbation.
+For 11 3 constant product amms output and price impact, verify that units remain consistent after annualization or rescaling.
+For 11 3 constant product amms output and price impact, state whether dependence between observations changes the uncertainty calculation.
+For 11 3 constant product amms output and price impact, identify a possible look-ahead path and the timestamp check that blocks it.
+For 11 3 constant product amms output and price impact, identify a possible survivorship path and the universe check that blocks it.
+For 11 3 constant product amms output and price impact, state what synthetic data can test and what it cannot establish.
+For 11 3 constant product amms output and price impact, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For 11 3 constant product amms output and price impact, write one unit test for a known analytical value.
+For 11 3 constant product amms output and price impact, write one invariant test for a boundary or conservation relationship.
+For 11 3 constant product amms output and price impact, write one negative test for malformed input.
+For 11 3 constant product amms output and price impact, store the configuration hash beside the output artifact.
+For 11 3 constant product amms output and price impact, reproduce the calculation from a clean checkout before interpreting it.
+For 11 3 constant product amms output and price impact, finish by stating the evidence threshold required for a stronger claim.

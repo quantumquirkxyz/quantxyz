@@ -23,3 +23,15 @@ This track connects portfolio mathematics to the operational realities of execut
 - [Assets policy](assets/README.md)
 
 Every numerical example is synthetic and research-only.
+
+## Ordered sub-track map
+
+GitHub displays directory names lexicographically. Use this numerical order for study:
+
+- [10.1 — diversification math](10.1-diversification-math/)
+- [10.2 — markowitz kkt and tangency](10.2-markowitz-kkt-and-tangency/)
+- [10.3 — black litterman erc and hrp](10.3-black-litterman-erc-and-hrp/)
+- [10.4 — kelly and fractional kelly](10.4-kelly-and-fractional-kelly/)
+- [10.5 — var cvar drawdowns and stress](10.5-var-cvar-drawdowns-and-stress/)
+- [10.6 — event ledger latency and fees](10.6-event-ledger-latency-and-fees/)
+- [10.7 — sharpe psr dsr pbo and capacity](10.7-sharpe-psr-dsr-pbo-and-capacity/)

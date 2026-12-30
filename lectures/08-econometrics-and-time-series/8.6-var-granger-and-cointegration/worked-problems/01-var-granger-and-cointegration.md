@@ -55,14 +55,12 @@ We compute `quantity` as normalized calculation for 8.6-var-granger-and-cointegr
 ### Derivation
 
 5. Start from the definition: `quantity`.
-6. Substitute: `quantity = (7.0 - 2.0) / 5.0` (lesson `8.6-var-granger-and-cointegration`).
 7. Evaluate the left operation before the right operation according to standard precedence (lesson `8.6-var-granger-and-cointegration`).
 8. Obtain `1.0`.
 9. Check that the result has the expected sign and scale (lesson `8.6-var-granger-and-cointegration`).
 10. Report the value only after the check passes (lesson `8.6-var-granger-and-cointegration`).
 
 $$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `8.6-var-granger-and-cointegration`).
 $$
 
 11. Audit checkpoint 1: retain the input, operation, intermediate value, and unit in the research log (lesson `8.6-var-granger-and-cointegration`).
@@ -119,7 +117,6 @@ $$
 ### Independent verification
 
 ```python
-quantity = (7.0 - 2.0) / 5.0
 expected = 1.0
 assert abs(quantity - expected) < 1e-12
 ```

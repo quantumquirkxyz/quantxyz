@@ -78,6 +78,12 @@ acceptance:
   quality_suite: VERIFIED_PASS
   final_audit: VERIFIED_PASS
 events:
+  - id: wave6-workflow-2026-12-30
+    type: workflow
+    issue: 2
+    result: "PR #1 merged into main with a standard merge commit; feat/quant-research-foundation retained as the permanent working branch."
+    merge_commit: e638c7497af8347031138bd6b01e420d99b6c676
+    checks: [branch_retention, issue_created, workflow_documented]
   - id: baseline-2026-12-29
     type: discovery
     result: "Structural validators pass; reproduce_run requires an explicit command; legacy phase trees remain."

@@ -46,124 +46,118 @@ Recompute the example without the displayed result, then construct one nearby in
 ## Sources
 
 See the domain [references](../../references.md) and the companion worked problem (lesson `12.5-deterministic-replay`).
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **12.5 Clean-Room Deterministic Replay** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `12.5-deterministic-replay`.
+## Beginner bridge for 12.5 Clean-Room Deterministic Replay
 
-### Intuition and scope
+The lesson on 12 5 clean room deterministic replay asks which observable or state variable is being measured.
+For 12 5 clean room deterministic replay, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of 12 5 clean room deterministic replay should be conceptual rather than formula-first.
 
-The quantity `quantity` represents normalized calculation for 12.5-deterministic-replay. The example uses synthetic inputs and is not a claim about observed prices for `12.5-deterministic-replay`.
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `12.5-deterministic-replay`.
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `12.5-deterministic-replay`.
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `12.5-deterministic-replay`.
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `12.5-deterministic-replay`).
-3. Evaluate the numerator and denominator separately when division is present for `12.5-deterministic-replay`.
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `12.5-deterministic-replay`.
-
-In mathematical notation, the same operation is
-
-$$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `12.5-deterministic-replay`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `12.5-deterministic-replay`.
-It should be rerun after changing a parameter, because a stale output is not evidence for `12.5-deterministic-replay`.
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `12.5-deterministic-replay`.
-For this lesson, the relevant audit index is `60` (lesson `12.5-deterministic-replay`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `12.5-deterministic-replay`.
-For this lesson, the relevant audit index is `61` (lesson `12.5-deterministic-replay`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `12.5-deterministic-replay`.
-For this lesson, the relevant audit index is `62` (lesson `12.5-deterministic-replay`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `12.5-deterministic-replay`.
-For this lesson, the relevant audit index is `63` (lesson `12.5-deterministic-replay`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `12.5-deterministic-replay`.
-For this lesson, the relevant audit index is `64` (lesson `12.5-deterministic-replay`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `12.5-deterministic-replay`.
-For this lesson, the relevant audit index is `65` (lesson `12.5-deterministic-replay`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `12.5-deterministic-replay`.
-For this lesson, the relevant audit index is `66` (lesson `12.5-deterministic-replay`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `12.5-deterministic-replay`.
-For this lesson, the relevant audit index is `67` (lesson `12.5-deterministic-replay`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `12.5-deterministic-replay`.
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `12.5-deterministic-replay`.
-If observations overlap across train and test sets, the apparent precision may be leakage for `12.5-deterministic-replay`.
-If a model is calibrated on synthetic data only, external validity remains untested for `12.5-deterministic-replay`.
-
-### Python parity check
-
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for 12 5 clean room deterministic replay] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `12.5-deterministic-replay`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `12.5-deterministic-replay`).
+For 12 5 clean room deterministic replay, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for 12 5 clean room deterministic replay connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `12.5-deterministic-replay`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `12.5-deterministic-replay`).
+For 12 5 clean room deterministic replay, use a reference input of 2 units and a perturbed input of 3 units.
+The absolute change for 12 5 clean room deterministic replay is one unit, while the relative change is $1/2=0.5000$.
+For 12 5 clean room deterministic replay, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
+For 12 5 clean room deterministic replay, the hand calculation is
 
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `12.5-deterministic-replay`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `12.5-deterministic-replay`).
+$$
+\Delta x=(3)-2=1.
+$$
 
-## Replay ledger
-Replay begins with a manifest digest and configuration hash.
-The configuration contains seed 7, sample length 4, and generator name.
-The first vector is retained as a fixture, not copied from a screenshot.
-The second run must match every element under the same seed.
-Changing the seed is a sensitivity run with a new identifier.
-Changing thread count tests parallel nondeterminism.
-The ledger stores input hash, code revision, lockfile, output hash, and status.
-It stores stdout and error messages for failed runs.
-Replay fails on a missing input or mismatched digest.
-Replay fails when dictionary serialization is unordered.
-Replay fails when timestamps use a host-local timezone.
-The acceptance test compares expected and regenerated checksums.
-The model card links metrics to the replay identifier.
-The capstone uses the same seed discipline for simulation and bootstrap.
-Determinism does not remove sampling uncertainty.
-It makes computational uncertainty inspectable.
-The publication distinguishes exact replay from approximate numerical agreement.
-The ledger separates deterministic preprocessing from stochastic estimation.
-It records random streams by component when several generators are used.
-The replay test compares serialized intermediate checkpoints.
-An output checksum alone cannot localize a changed transformation.
-The model card cites the replay status for each reported metric.
-The capstone marks approximate floating-point matches with tolerance bounds.
-The generator version is cited.
-The serialization rule is cited.
-The checksum is cited.
-The reviewer can reproduce the exact comparison.
-The result remains conditional on the environment lock.
-The tolerance is expressed in the output units.
-An exact checksum is required for serialized manifests.
-Numerical tolerances are not used to excuse changed inputs.
-The run ledger records whether a comparison was exact or approximate.
-The model card exposes that distinction to readers.
-The capstone report preserves failed replay logs.
-The replay ledger is retained with the paper.
-The reviewer can regenerate the checksum.
-This is the required deterministic record.
-The environment lock is archived beside the checksum.
-The independent reproducer reads that same lock.
-This closes the replay audit.
+For 12 5 clean room deterministic replay, the limiting case is obtained by setting the perturbation to zero.
+The expected output for 12 5 clean room deterministic replay is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
+
+### Assumption ledger
+
+For 12 5 clean room deterministic replay, record the sampling frequency and timezone before calculating.
+For 12 5 clean room deterministic replay, record whether observations are synthetic, historical, or live.
+For 12 5 clean room deterministic replay, state whether parameters are known, estimated, or calibrated.
+For 12 5 clean room deterministic replay, state which data were available at the decision timestamp.
+For 12 5 clean room deterministic replay, declare the currency, unit scale, and annualization convention.
+For 12 5 clean room deterministic replay, distinguish a conditional model statement from an empirical claim.
+For 12 5 clean room deterministic replay, write the boundary case that should be true at zero exposure.
+For 12 5 clean room deterministic replay, write the perturbation whose direction has a known interpretation.
+For 12 5 clean room deterministic replay, store the configuration and random seed when randomness is used.
+For 12 5 clean room deterministic replay, state the condition under which the calculation must be rejected.
+
+### Diagnostic table
+
+| Diagnostic | Question for 12 5 clean room deterministic replay | Failure signal | 12 5 clean room deterministic replay |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | 12 5 clean room deterministic replay |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | 12 5 clean room deterministic replay |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | 12 5 clean room deterministic replay |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | 12 5 clean room deterministic replay |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | 12 5 clean room deterministic replay |
+
+### Implementation bridge
+
+For 12 5 clean room deterministic replay, connect the equation to the matching function under `src/quantxyz/`.
+For 12 5 clean room deterministic replay, test one analytical value and one invalid input. For 12 5 clean room deterministic replay, compare
+the library output with an independently written reference, not a copied expression.
+For 12 5 clean room deterministic replay, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
+
+### Falsification and limitations
+
+For 12 5 clean room deterministic replay, a plausible result can still fail because the sample was revised after
+the decision time. For 12 5 clean room deterministic replay, dependence can invalidate an independent-error
+formula. For 12 5 clean room deterministic replay, omitted fees or constraints can reverse an economic conclusion.
+For 12 5 clean room deterministic replay, a calibrated parameter can fit the sample while failing out of sample.
+For 12 5 clean room deterministic replay, synthetic data can verify a code path but cannot prove a market edge.
+For 12 5 clean room deterministic replay, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For 12 5 clean room deterministic replay, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
+
+### Practice
+
+For 12 5 clean room deterministic replay, recompute the example after increasing the reference input by 10%.
+For 12 5 clean room deterministic replay, explain whether the absolute and relative conclusions agree. For
+12 5 clean room deterministic replay, add a test for the zero-input boundary and one test for a non-finite value.
+For 12 5 clean room deterministic replay, finish with one sentence describing what this note does not prove.
+
+## Additional worked checks for 12.5 Clean-Room Deterministic Replay
+
+For 12 5 clean room deterministic replay, calculate the output with the reference input and write the unit beside the result.
+For 12 5 clean room deterministic replay, repeat the calculation after increasing the first input by one percent.
+For 12 5 clean room deterministic replay, compare the absolute response with the response measured in relative units.
+For 12 5 clean room deterministic replay, identify the parameter that controls scale and the parameter that controls direction.
+For 12 5 clean room deterministic replay, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For 12 5 clean room deterministic replay, verify that the data timestamp precedes the decision timestamp.
+For 12 5 clean room deterministic replay, test a zero-exposure case and record the expected limiting value.
+For 12 5 clean room deterministic replay, test a negative or invalid input and require an explicit failure.
+For 12 5 clean room deterministic replay, inspect whether rounding changes the sign of the final quantity.
+For 12 5 clean room deterministic replay, preserve the unrounded intermediate value in the notebook output.
+For 12 5 clean room deterministic replay, compare the implementation with a second independently written calculation.
+For 12 5 clean room deterministic replay, report the tolerance before comparing floating-point values.
+For 12 5 clean room deterministic replay, record the random seed only when a random draw is actually used.
+For 12 5 clean room deterministic replay, document the sample frequency and timezone in the experiment metadata.
+For 12 5 clean room deterministic replay, distinguish a model assumption from a fact observed in data.
+For 12 5 clean room deterministic replay, explain which failure mode would make the formula economically misleading.
+For 12 5 clean room deterministic replay, add a sensitivity row for a small positive perturbation.
+For 12 5 clean room deterministic replay, add a sensitivity row for a small negative perturbation.
+For 12 5 clean room deterministic replay, verify that units remain consistent after annualization or rescaling.
+For 12 5 clean room deterministic replay, state whether dependence between observations changes the uncertainty calculation.
+For 12 5 clean room deterministic replay, identify a possible look-ahead path and the timestamp check that blocks it.
+For 12 5 clean room deterministic replay, identify a possible survivorship path and the universe check that blocks it.
+For 12 5 clean room deterministic replay, state what synthetic data can test and what it cannot establish.
+For 12 5 clean room deterministic replay, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For 12 5 clean room deterministic replay, write one unit test for a known analytical value.
+For 12 5 clean room deterministic replay, write one invariant test for a boundary or conservation relationship.
+For 12 5 clean room deterministic replay, write one negative test for malformed input.
+For 12 5 clean room deterministic replay, store the configuration hash beside the output artifact.
+For 12 5 clean room deterministic replay, reproduce the calculation from a clean checkout before interpreting it.
+For 12 5 clean room deterministic replay, finish by stating the evidence threshold required for a stronger claim.

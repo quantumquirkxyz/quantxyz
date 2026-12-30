@@ -34,3 +34,17 @@ verification against an analytic or manufactured reference.
 All data in this domain are synthetic or analytic. Numerical agreement with a
 reference validates the implementation under declared assumptions; it does not
 validate a financial model or imply profitability.
+
+## Ordered sub-track map
+
+GitHub displays directory names lexicographically. Use this numerical order for study:
+
+- [4.1 — floating point](4.1-floating-point/)
+- [4.2 — root finding](4.2-root-finding/)
+- [4.3 — quadrature](4.3-quadrature/)
+- [4.4 — linear solvers](4.4-linear-solvers/)
+- [4.5 — sde discretization](4.5-sde-discretization/)
+- [4.6 — monte carlo](4.6-monte-carlo/)
+- [4.7 — variance reduction](4.7-variance-reduction/)
+- [4.8 — finite difference pdes](4.8-finite-difference-pdes/)
+- [4.9 — calibration](4.9-calibration/)

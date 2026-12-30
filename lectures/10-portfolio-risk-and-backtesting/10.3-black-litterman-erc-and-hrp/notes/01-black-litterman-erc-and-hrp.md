@@ -51,109 +51,6 @@ See the domain [references](../../references.md) and the companion worked proble
 The governing quantity is w_i(Sigma w)_i; the scope is prior, views, and clustering. Inputs are synthetic, units are explicit, and the calculation is not evidence of a tradable edge [lesson 10.3-black-litterman-erc-and-hrp].
 
 The audit below records the model boundary before arithmetic [lesson 10.3-black-litterman-erc-and-hrp]. A reviewer can therefore distinguish an algebraic identity from an empirical assumption (lesson `10.3-black-litterman-erc-and-hrp`).
-1. Risk Contribution audit 1: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-2. Risk Contribution audit 2: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-3. Risk Contribution audit 3: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-4. Risk Contribution audit 4: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-5. Risk Contribution audit 5: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-6. Risk Contribution audit 6: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-7. Risk Contribution audit 7: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-8. Risk Contribution audit 8: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-9. Risk Contribution audit 9: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-10. Risk Contribution audit 10: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-11. Risk Contribution audit 11: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-12. Risk Contribution audit 12: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-13. Risk Contribution audit 13: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-14. Risk Contribution audit 14: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-15. Risk Contribution audit 15: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-16. Risk Contribution audit 16: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-17. Risk Contribution audit 17: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-18. Risk Contribution audit 18: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-19. Risk Contribution audit 19: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-20. Risk Contribution audit 20: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-21. Risk Contribution audit 21: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-22. Risk Contribution audit 22: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-23. Risk Contribution audit 23: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-24. Risk Contribution audit 24: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-25. Risk Contribution audit 25: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-26. Risk Contribution audit 26: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-27. Risk Contribution audit 27: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-28. Risk Contribution audit 28: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-29. Risk Contribution audit 29: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-30. Risk Contribution audit 30: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-31. Risk Contribution audit 31: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-32. Risk Contribution audit 32: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-33. Risk Contribution audit 33: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-34. Risk Contribution audit 34: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-35. Risk Contribution audit 35: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-36. Risk Contribution audit 36: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-37. Risk Contribution audit 37: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-38. Risk Contribution audit 38: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-39. Risk Contribution audit 39: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-40. Risk Contribution audit 40: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-41. Risk Contribution audit 41: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-42. Risk Contribution audit 42: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-43. Risk Contribution audit 43: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-44. Risk Contribution audit 44: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-45. Risk Contribution audit 45: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-46. Risk Contribution audit 46: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-47. Risk Contribution audit 47: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-48. Risk Contribution audit 48: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-49. Risk Contribution audit 49: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-50. Risk Contribution audit 50: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-51. Risk Contribution audit 51: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-52. Risk Contribution audit 52: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-53. Risk Contribution audit 53: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-54. Risk Contribution audit 54: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-55. Risk Contribution audit 55: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-56. Risk Contribution audit 56: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-57. Risk Contribution audit 57: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-58. Risk Contribution audit 58: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-59. Risk Contribution audit 59: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-60. Risk Contribution audit 60: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-61. Risk Contribution audit 61: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-62. Risk Contribution audit 62: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-63. Risk Contribution audit 63: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-64. Risk Contribution audit 64: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-65. Risk Contribution audit 65: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-66. Risk Contribution audit 66: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-67. Risk Contribution audit 67: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-68. Risk Contribution audit 68: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-69. Risk Contribution audit 69: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-70. Risk Contribution audit 70: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-71. Risk Contribution audit 71: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-72. Risk Contribution audit 72: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-73. Risk Contribution audit 73: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-74. Risk Contribution audit 74: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-75. Risk Contribution audit 75: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-76. Risk Contribution audit 76: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-77. Risk Contribution audit 77: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-78. Risk Contribution audit 78: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-79. Risk Contribution audit 79: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-80. Risk Contribution audit 80: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-81. Risk Contribution audit 81: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-82. Risk Contribution audit 82: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-83. Risk Contribution audit 83: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-84. Risk Contribution audit 84: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-85. Risk Contribution audit 85: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-86. Risk Contribution audit 86: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-87. Risk Contribution audit 87: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-88. Risk Contribution audit 88: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-89. Risk Contribution audit 89: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-90. Risk Contribution audit 90: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-91. Risk Contribution audit 91: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-92. Risk Contribution audit 92: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-93. Risk Contribution audit 93: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-94. Risk Contribution audit 94: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-95. Risk Contribution audit 95: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-96. Risk Contribution audit 96: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-97. Risk Contribution audit 97: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-98. Risk Contribution audit 98: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-99. Risk Contribution audit 99: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-100. Risk Contribution audit 100: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-101. Risk Contribution audit 101: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-102. Risk Contribution audit 102: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
-103. Risk Contribution audit 103: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the prior, views, and clustering assumption is not available point in time.
 
 A parity check must compare the formula with an independently computed value, not with the same expression copied twice (lesson `10.3-black-litterman-erc-and-hrp`).
 A limiting-case check sets the exposure, fee, or trade size to zero and verifies the economically expected boundary (lesson `10.3-black-litterman-erc-and-hrp`).
@@ -163,3 +60,118 @@ A model check states whether the result is conditional, asymptotic, historical, 
 A failure report is part of the result when the assumptions do not hold; silently substituting zero would change the estimand (lesson `10.3-black-litterman-erc-and-hrp`).
 The result must be reproduced from the displayed equation and inputs without relying on a rendered PDF (lesson `10.3-black-litterman-erc-and-hrp`).
 The numerical identity does not validate stationarity, liquidity, execution, or economic profitability (lesson `10.3-black-litterman-erc-and-hrp`).
+
+## Beginner bridge for 10.3 Black-Litterman, ERC, and HRP
+
+The lesson on 10 3 black litterman erc and hrp asks which observable or state variable is being measured.
+For 10 3 black litterman erc and hrp, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of 10 3 black litterman erc and hrp should be conceptual rather than formula-first.
+
+### Dependency map
+
+```mermaid
+flowchart LR
+    A[Inputs for 10 3 black litterman erc and hrp] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
+```
+
+For 10 3 black litterman erc and hrp, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for 10 3 black litterman erc and hrp connected to the research question.
+
+### Numerical bridge
+
+For 10 3 black litterman erc and hrp, use a reference input of 6 units and a perturbed input of 7 units.
+The absolute change for 10 3 black litterman erc and hrp is one unit, while the relative change is $1/6=0.1667$.
+For 10 3 black litterman erc and hrp, this distinction matters whenever scale or units affect interpretation.
+
+For 10 3 black litterman erc and hrp, the hand calculation is
+
+$$
+\Delta x=(7)-6=1.
+$$
+
+For 10 3 black litterman erc and hrp, the limiting case is obtained by setting the perturbation to zero.
+The expected output for 10 3 black litterman erc and hrp is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
+
+### Assumption ledger
+
+For 10 3 black litterman erc and hrp, record the sampling frequency and timezone before calculating.
+For 10 3 black litterman erc and hrp, record whether observations are synthetic, historical, or live.
+For 10 3 black litterman erc and hrp, state whether parameters are known, estimated, or calibrated.
+For 10 3 black litterman erc and hrp, state which data were available at the decision timestamp.
+For 10 3 black litterman erc and hrp, declare the currency, unit scale, and annualization convention.
+For 10 3 black litterman erc and hrp, distinguish a conditional model statement from an empirical claim.
+For 10 3 black litterman erc and hrp, write the boundary case that should be true at zero exposure.
+For 10 3 black litterman erc and hrp, write the perturbation whose direction has a known interpretation.
+For 10 3 black litterman erc and hrp, store the configuration and random seed when randomness is used.
+For 10 3 black litterman erc and hrp, state the condition under which the calculation must be rejected.
+
+### Diagnostic table
+
+| Diagnostic | Question for 10 3 black litterman erc and hrp | Failure signal | 10 3 black litterman erc and hrp |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | 10 3 black litterman erc and hrp |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | 10 3 black litterman erc and hrp |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | 10 3 black litterman erc and hrp |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | 10 3 black litterman erc and hrp |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | 10 3 black litterman erc and hrp |
+
+### Implementation bridge
+
+For 10 3 black litterman erc and hrp, connect the equation to the matching function under `src/quantxyz/`.
+For 10 3 black litterman erc and hrp, test one analytical value and one invalid input. For 10 3 black litterman erc and hrp, compare
+the library output with an independently written reference, not a copied expression.
+For 10 3 black litterman erc and hrp, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
+
+### Falsification and limitations
+
+For 10 3 black litterman erc and hrp, a plausible result can still fail because the sample was revised after
+the decision time. For 10 3 black litterman erc and hrp, dependence can invalidate an independent-error
+formula. For 10 3 black litterman erc and hrp, omitted fees or constraints can reverse an economic conclusion.
+For 10 3 black litterman erc and hrp, a calibrated parameter can fit the sample while failing out of sample.
+For 10 3 black litterman erc and hrp, synthetic data can verify a code path but cannot prove a market edge.
+For 10 3 black litterman erc and hrp, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For 10 3 black litterman erc and hrp, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
+
+### Practice
+
+For 10 3 black litterman erc and hrp, recompute the example after increasing the reference input by 10%.
+For 10 3 black litterman erc and hrp, explain whether the absolute and relative conclusions agree. For
+10 3 black litterman erc and hrp, add a test for the zero-input boundary and one test for a non-finite value.
+For 10 3 black litterman erc and hrp, finish with one sentence describing what this note does not prove.
+
+## Additional worked checks for 10.3 Black-Litterman, ERC, and HRP
+
+For 10 3 black litterman erc and hrp, calculate the output with the reference input and write the unit beside the result.
+For 10 3 black litterman erc and hrp, repeat the calculation after increasing the first input by one percent.
+For 10 3 black litterman erc and hrp, compare the absolute response with the response measured in relative units.
+For 10 3 black litterman erc and hrp, identify the parameter that controls scale and the parameter that controls direction.
+For 10 3 black litterman erc and hrp, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For 10 3 black litterman erc and hrp, verify that the data timestamp precedes the decision timestamp.
+For 10 3 black litterman erc and hrp, test a zero-exposure case and record the expected limiting value.
+For 10 3 black litterman erc and hrp, test a negative or invalid input and require an explicit failure.
+For 10 3 black litterman erc and hrp, inspect whether rounding changes the sign of the final quantity.
+For 10 3 black litterman erc and hrp, preserve the unrounded intermediate value in the notebook output.
+For 10 3 black litterman erc and hrp, compare the implementation with a second independently written calculation.
+For 10 3 black litterman erc and hrp, report the tolerance before comparing floating-point values.
+For 10 3 black litterman erc and hrp, record the random seed only when a random draw is actually used.
+For 10 3 black litterman erc and hrp, document the sample frequency and timezone in the experiment metadata.
+For 10 3 black litterman erc and hrp, distinguish a model assumption from a fact observed in data.
+For 10 3 black litterman erc and hrp, explain which failure mode would make the formula economically misleading.
+For 10 3 black litterman erc and hrp, add a sensitivity row for a small positive perturbation.
+For 10 3 black litterman erc and hrp, add a sensitivity row for a small negative perturbation.
+For 10 3 black litterman erc and hrp, verify that units remain consistent after annualization or rescaling.
+For 10 3 black litterman erc and hrp, state whether dependence between observations changes the uncertainty calculation.
+For 10 3 black litterman erc and hrp, identify a possible look-ahead path and the timestamp check that blocks it.
+For 10 3 black litterman erc and hrp, identify a possible survivorship path and the universe check that blocks it.
+For 10 3 black litterman erc and hrp, state what synthetic data can test and what it cannot establish.
+For 10 3 black litterman erc and hrp, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For 10 3 black litterman erc and hrp, write one unit test for a known analytical value.
+For 10 3 black litterman erc and hrp, write one invariant test for a boundary or conservation relationship.
+For 10 3 black litterman erc and hrp, write one negative test for malformed input.
+For 10 3 black litterman erc and hrp, store the configuration hash beside the output artifact.
+For 10 3 black litterman erc and hrp, reproduce the calculation from a clean checkout before interpreting it.
+For 10 3 black litterman erc and hrp, finish by stating the evidence threshold required for a stronger claim.

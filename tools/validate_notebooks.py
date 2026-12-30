@@ -49,7 +49,7 @@ def source(cell: dict[str, object]) -> str:
 
 
 def _has_latex(text: str) -> bool:
-    return any(token in text for token in ("$$", "\\(", "\\[")) or bool(
+    return any(token in text for token in ("$$",)) or bool(
         re.search(r"(?<!\$)\$(?!\$)", text)
     )
 

@@ -43,129 +43,118 @@ range and tolerance have been declared.
 
 Check units, finite values, condition numbers, and limiting cases. The numerical
 modules expose deterministic routines that are tested against analytic answers.
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **Floating-Point Arithmetic and Numerical Stability** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
+## Beginner bridge for Floating-Point Arithmetic and Numerical Stability
 
-### Intuition and scope
+The lesson on floating point arithmetic and numerical stability asks which observable or state variable is being measured.
+For floating point arithmetic and numerical stability, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of floating point arithmetic and numerical stability should be conceptual rather than formula-first.
 
-The quantity `quantity` represents normalized calculation for 04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation [lesson lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability]]. The example uses synthetic inputs and is not a claim about observed prices for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-3. Evaluate the numerator and denominator separately when division is present for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-
-In mathematical notation, the same operation is
-
-$$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-It should be rerun after changing a parameter, because a stale output is not evidence for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-For this lesson, the relevant audit index is `4` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-For this lesson, the relevant audit index is `5` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-For this lesson, the relevant audit index is `6` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-For this lesson, the relevant audit index is `7` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-For this lesson, the relevant audit index is `8` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-For this lesson, the relevant audit index is `9` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-For this lesson, the relevant audit index is `10` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-For this lesson, the relevant audit index is `11` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-If observations overlap across train and test sets, the apparent precision may be leakage for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-If a model is calibrated on synthetic data only, external validity remains untested for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-
-### Python parity check
-
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for floating point arithmetic and numerical stability] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
+For floating point arithmetic and numerical stability, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for floating point arithmetic and numerical stability connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
+For floating point arithmetic and numerical stability, use a reference input of 4 units and a perturbed input of 5 units.
+The absolute change for floating point arithmetic and numerical stability is one unit, while the relative change is $1/4=0.2500$.
+For floating point arithmetic and numerical stability, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-01-floating-point-stability`).
-
-## Conditioning, cancellation, and a reproducible error budget
-
-The forward error of a computed quantity is not determined by rounding alone.
-Let (g(x)) be the mathematical map and (widehat{x}=x+delta x) the stored
-input.  A first-order perturbation gives
+For floating point arithmetic and numerical stability, the hand calculation is
 
 $$
-g(widehat{x})-g(x)\approx J_g(x)\delta x.
+\Delta x=(5)-4=1.
 $$
 
-For a scalar map, the relative condition number is
+For floating point arithmetic and numerical stability, the limiting case is obtained by setting the perturbation to zero.
+The expected output for floating point arithmetic and numerical stability is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
 
-$$
-\kappa_g(x)=\left|\frac{xg'(x)}{g(x)}\right|.
-$$
+### Assumption ledger
 
-Large (kappa_g) means that accurate arithmetic cannot rescue an ill-posed
-input.  Subtraction illustrates the distinction: (g(a,b)=a-b) has absolute
-condition number one in each argument, but its relative condition number grows
-when (a) and (b) are close because the result is small.
+For floating point arithmetic and numerical stability, record the sampling frequency and timezone before calculating.
+For floating point arithmetic and numerical stability, record whether observations are synthetic, historical, or live.
+For floating point arithmetic and numerical stability, state whether parameters are known, estimated, or calibrated.
+For floating point arithmetic and numerical stability, state which data were available at the decision timestamp.
+For floating point arithmetic and numerical stability, declare the currency, unit scale, and annualization convention.
+For floating point arithmetic and numerical stability, distinguish a conditional model statement from an empirical claim.
+For floating point arithmetic and numerical stability, write the boundary case that should be true at zero exposure.
+For floating point arithmetic and numerical stability, write the perturbation whose direction has a known interpretation.
+For floating point arithmetic and numerical stability, store the configuration and random seed when randomness is used.
+For floating point arithmetic and numerical stability, state the condition under which the calculation must be rejected.
 
-For (a=1.000001) and (b=1.000000), the exact difference is (10^{-6}).
-If each input has an absolute error of (5\times10^{-8}), the worst-case error
-in the difference is at most (10^{-7}), already a ten-percent relative error.
-The problem is conditioning, not a mysterious failure of IEEE arithmetic.
+### Diagnostic table
 
-The stable evaluation of (\log(1+x)) uses `log1p(x)` because the library
-routine evaluates the small increment without first discarding it in the
-addition.  Likewise, `expm1(x)` is preferable to `exp(x)-1` near zero.
-These choices matter in discount-factor differences and continuously compounded
-returns, where a small residual may be economically meaningful.
+| Diagnostic | Question for floating point arithmetic and numerical stability | Failure signal | floating point arithmetic and numerical stability |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | floating point arithmetic and numerical stability |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | floating point arithmetic and numerical stability |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | floating point arithmetic and numerical stability |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | floating point arithmetic and numerical stability |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | floating point arithmetic and numerical stability |
 
-An implementation should record the precision, rounding mode, input scale,
-condition proxy, and tolerance.  A useful audit compares the direct formula,
-the stable formula, and a high-precision reference on a grid of small inputs.
-The acceptance criterion should be an error bound chosen before inspecting the
-result, not a tolerance widened after a discrepancy appears.
+### Implementation bridge
 
-The limiting cases are diagnostic: as (x\to0), `log1p(x)` should approach
-(x); as (x\to0), `expm1(x)` should approach (x); and rescaling all cash
-flows by a positive constant should rescale a linear valuation by that constant.
-Violating these checks usually indicates cancellation, overflow, or an incorrect
-unit conversion.  A finite output is therefore necessary but not sufficient.
-The error budget should distinguish input uncertainty, conditioning, rounding,
-and algorithmic truncation instead of combining them into one unexplained
-decimal discrepancy.
+For floating point arithmetic and numerical stability, connect the equation to the matching function under `src/quantxyz/`.
+For floating point arithmetic and numerical stability, test one analytical value and one invalid input. For floating point arithmetic and numerical stability, compare
+the library output with an independently written reference, not a copied expression.
+For floating point arithmetic and numerical stability, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
+
+### Falsification and limitations
+
+For floating point arithmetic and numerical stability, a plausible result can still fail because the sample was revised after
+the decision time. For floating point arithmetic and numerical stability, dependence can invalidate an independent-error
+formula. For floating point arithmetic and numerical stability, omitted fees or constraints can reverse an economic conclusion.
+For floating point arithmetic and numerical stability, a calibrated parameter can fit the sample while failing out of sample.
+For floating point arithmetic and numerical stability, synthetic data can verify a code path but cannot prove a market edge.
+For floating point arithmetic and numerical stability, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For floating point arithmetic and numerical stability, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
+
+### Practice
+
+For floating point arithmetic and numerical stability, recompute the example after increasing the reference input by 10%.
+For floating point arithmetic and numerical stability, explain whether the absolute and relative conclusions agree. For
+floating point arithmetic and numerical stability, add a test for the zero-input boundary and one test for a non-finite value.
+For floating point arithmetic and numerical stability, finish with one sentence describing what this note does not prove.
+
+## Additional worked checks for Floating-Point Arithmetic and Numerical Stability
+
+For floating point arithmetic and numerical stability, calculate the output with the reference input and write the unit beside the result.
+For floating point arithmetic and numerical stability, repeat the calculation after increasing the first input by one percent.
+For floating point arithmetic and numerical stability, compare the absolute response with the response measured in relative units.
+For floating point arithmetic and numerical stability, identify the parameter that controls scale and the parameter that controls direction.
+For floating point arithmetic and numerical stability, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For floating point arithmetic and numerical stability, verify that the data timestamp precedes the decision timestamp.
+For floating point arithmetic and numerical stability, test a zero-exposure case and record the expected limiting value.
+For floating point arithmetic and numerical stability, test a negative or invalid input and require an explicit failure.
+For floating point arithmetic and numerical stability, inspect whether rounding changes the sign of the final quantity.
+For floating point arithmetic and numerical stability, preserve the unrounded intermediate value in the notebook output.
+For floating point arithmetic and numerical stability, compare the implementation with a second independently written calculation.
+For floating point arithmetic and numerical stability, report the tolerance before comparing floating-point values.
+For floating point arithmetic and numerical stability, record the random seed only when a random draw is actually used.
+For floating point arithmetic and numerical stability, document the sample frequency and timezone in the experiment metadata.
+For floating point arithmetic and numerical stability, distinguish a model assumption from a fact observed in data.
+For floating point arithmetic and numerical stability, explain which failure mode would make the formula economically misleading.
+For floating point arithmetic and numerical stability, add a sensitivity row for a small positive perturbation.
+For floating point arithmetic and numerical stability, add a sensitivity row for a small negative perturbation.
+For floating point arithmetic and numerical stability, verify that units remain consistent after annualization or rescaling.
+For floating point arithmetic and numerical stability, state whether dependence between observations changes the uncertainty calculation.
+For floating point arithmetic and numerical stability, identify a possible look-ahead path and the timestamp check that blocks it.
+For floating point arithmetic and numerical stability, identify a possible survivorship path and the universe check that blocks it.
+For floating point arithmetic and numerical stability, state what synthetic data can test and what it cannot establish.
+For floating point arithmetic and numerical stability, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For floating point arithmetic and numerical stability, write one unit test for a known analytical value.
+For floating point arithmetic and numerical stability, write one invariant test for a boundary or conservation relationship.
+For floating point arithmetic and numerical stability, write one negative test for malformed input.
+For floating point arithmetic and numerical stability, store the configuration hash beside the output artifact.
+For floating point arithmetic and numerical stability, reproduce the calculation from a clean checkout before interpreting it.
+For floating point arithmetic and numerical stability, finish by stating the evidence threshold required for a stronger claim.

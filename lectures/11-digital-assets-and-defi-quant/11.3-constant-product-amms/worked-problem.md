@@ -1,74 +1,155 @@
-# Worked problem: fee-adjusted AMM output
+# Worked problem: a fee-adjusted constant-product swap
 
-For reserves $(500,2000)$, input $50$, and fee $.003$, effective input is
-$49.85$. Output is $2000(49.85)/(500+49.85)=181.3221787760$. Evaluating the
-fraction gives approximately $181.3221787760$, so use Python to retain full
-precision rather than rounding an intermediate value. The exercise is to
-compare this output with the zero-fee result and quantify the fee effect.
+We study a synthetic pool with $x=500$ units of token X and $y=2{,}000$
+units of token Y. A trader sells $50$ X, and the pool charges a fee
+$f=0.003$. The objective is to compute the output, compare it with a
+zero-fee swap, measure execution price and price impact, and verify the
+constant-product invariant.
 
-## Applied derivation for constant-product AMM
+## 1. Model and units
 
-The governing quantity is x y = k; the scope is invariant, fee, and price impact. Inputs are synthetic, units are explicit, and the calculation is not evidence of a tradable edge.
+The pool follows the constant-product rule
 
-The audit below records the model boundary before arithmetic. A reviewer can therefore distinguish an algebraic identity from an empirical assumption.
-1. Constant-Product Amm audit 1: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-2. Constant-Product Amm audit 2: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-3. Constant-Product Amm audit 3: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-4. Constant-Product Amm audit 4: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-5. Constant-Product Amm audit 5: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-6. Constant-Product Amm audit 6: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-7. Constant-Product Amm audit 7: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-8. Constant-Product Amm audit 8: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-9. Constant-Product Amm audit 9: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-10. Constant-Product Amm audit 10: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-11. Constant-Product Amm audit 11: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-12. Constant-Product Amm audit 12: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-13. Constant-Product Amm audit 13: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-14. Constant-Product Amm audit 14: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-15. Constant-Product Amm audit 15: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-16. Constant-Product Amm audit 16: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-17. Constant-Product Amm audit 17: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-18. Constant-Product Amm audit 18: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-19. Constant-Product Amm audit 19: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-20. Constant-Product Amm audit 20: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-21. Constant-Product Amm audit 21: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-22. Constant-Product Amm audit 22: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-23. Constant-Product Amm audit 23: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-24. Constant-Product Amm audit 24: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-25. Constant-Product Amm audit 25: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-26. Constant-Product Amm audit 26: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-27. Constant-Product Amm audit 27: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-28. Constant-Product Amm audit 28: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-29. Constant-Product Amm audit 29: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-30. Constant-Product Amm audit 30: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-31. Constant-Product Amm audit 31: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-32. Constant-Product Amm audit 32: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-33. Constant-Product Amm audit 33: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-34. Constant-Product Amm audit 34: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-35. Constant-Product Amm audit 35: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-36. Constant-Product Amm audit 36: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-37. Constant-Product Amm audit 37: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-38. Constant-Product Amm audit 38: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-39. Constant-Product Amm audit 39: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-40. Constant-Product Amm audit 40: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-41. Constant-Product Amm audit 41: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-42. Constant-Product Amm audit 42: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-43. Constant-Product Amm audit 43: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-44. Constant-Product Amm audit 44: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-45. Constant-Product Amm audit 45: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-46. Constant-Product Amm audit 46: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-47. Constant-Product Amm audit 47: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-48. Constant-Product Amm audit 48: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-49. Constant-Product Amm audit 49: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-50. Constant-Product Amm audit 50: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-51. Constant-Product Amm audit 51: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
-52. Constant-Product Amm audit 52: preserve the input, operation, unit, and decision timestamp; reject the conclusion if the invariant, fee, and price impact assumption is not available point in time.
+$$
+xy=k.
+$$
 
-A parity check must compare the formula with an independently computed value, not with the same expression copied twice.
-A limiting-case check sets the exposure, fee, or trade size to zero and verifies the economically expected boundary.
-A perturbation check changes one input and records the direction and magnitude of the response.
-A data check records source, block or bar timestamp, units, and missing-value policy before estimation.
-A model check states whether the result is conditional, asymptotic, historical, or a synthetic illustration.
-A failure report is part of the result when the assumptions do not hold; silently substituting zero would change the estimand.
-The result must be reproduced from the displayed equation and inputs without relying on a rendered PDF.
-The numerical identity does not validate stationarity, liquidity, execution, or economic profitability.
+Before the trade,
+
+$$
+k=500\times2{,}000=1{,}000{,}000.
+$$
+
+The fee is taken from the trader's input. Therefore the amount that moves the
+pricing curve is
+
+$$
+\Delta x_{\text{effective}}=50(1-0.003)=49.85.
+$$
+
+The trader transfers $50$ X, but only $49.85$ X determines the quoted output.
+The remaining $0.15$ X stays in the pool as fee revenue under this simplified
+accounting convention.
+
+## 2. Zero-fee comparison
+
+With no fee, the post-trade X reserve would be $550$. Solving the invariant for
+the new Y reserve gives
+
+$$
+y'_0=\frac{1{,}000{,}000}{550}=1{,}818.181818.
+$$
+
+The trader receives
+
+$$
+\Delta y_0=2{,}000-1{,}818.181818=181.818182.
+$$
+
+The effective execution price is $50/181.818182=0.275$ X per Y. The
+pre-trade marginal spot price is $x/y=0.25$ X per Y, so even the zero-fee
+execution is more expensive than the infinitesimal price because the trade
+moves along the curve.
+
+## 3. Swap with a 0.30% fee
+
+The curve sees $49.85$ X, so the output is
+
+$$
+\Delta y_f=\frac{2{,}000\times49.85}{500+49.85}=181.322178776.
+$$
+
+The trader's effective execution price, including the full $50$ X paid, is
+
+$$
+p_{\text{exec}}=\frac{50}{181.322178776}=0.275752\;\text{X/Y}.
+$$
+
+The fee reduces output by $0.496003$ Y, or $0.2728\%$ relative to the
+zero-fee output for this trade size.
+
+## 4. Marginal price and price impact
+
+The pool's initial marginal price is $p_0=x/y=0.25$ X per Y. The average
+execution price in the zero-fee case is $0.275$, so the curve-induced impact is
+
+$$
+\frac{0.275-0.25}{0.25}=10\%.
+$$
+
+With the fee included in the trader's payment, the total execution price is
+$0.275752$ and the combined fee-plus-impact premium is
+
+$$
+\frac{0.275752-0.25}{0.25}=10.3008\%.
+$$
+
+These are average prices. The marginal post-trade price is different. After
+the fee-adjusted swap the reserves are approximately
+
+$$
+x'=550,\qquad y'=1{,}818.677821.
+$$
+
+Thus the post-trade marginal price is $x'/y'=0.302418$ X per Y under the
+reserve convention used here. A protocol implementation must document whether
+the fee is included in the invariant reserve or tracked separately.
+
+## 5. Slippage curve
+
+The same calculation for several input sizes gives the following synthetic
+slippage table. The quoted price uses the initial spot price $0.25$ X/Y.
+
+| Input X | Effective input X | Output Y | Average price X/Y | Premium over spot |
+|---:|---:|---:|---:|---:|
+| 1 | 0.997 | 3.974 | 0.2516 | 0.64% |
+| 10 | 9.970 | 39.099 | 0.2558 | 2.32% |
+| 25 | 24.925 | 95.156 | 0.2627 | 5.08% |
+| 50 | 49.850 | 181.322 | 0.2758 | 10.30% |
+| 100 | 99.700 | 332.666 | 0.3003 | 20.12% |
+
+The curve is nonlinear: doubling the input does not merely double the price
+impact. This is why a backtest that assumes a fixed spread can overstate AMM
+capacity.
+
+## 6. Invariant and fee verification
+
+The effective pricing reserves satisfy
+
+$$
+(x+49.85)(y-181.322178776)\approx1{,}000{,}000.
+$$
+
+Using the full reserve that contains the fee gives a value greater than the
+initial $k$; the difference is fee revenue. In production, test the exact
+protocol reserve accounting rather than assuming every AMM uses this convention.
+
+## 7. Python verification
+
+```python
+from math import isclose
+import pytest
+
+x, y, dx, fee = 500.0, 2_000.0, 50.0, 0.003
+k = x * y
+effective = dx * (1.0 - fee)
+dy = y * effective / (x + effective)
+dy_zero_fee = y * dx / (x + dx)
+
+assert isclose(dy, 181.322178776, rel_tol=1e-10)
+assert dy < dy_zero_fee
+assert (x + effective) * (y - dy) == pytest.approx(k)
+assert (x + dx) * (y - dy) > k
+```
+
+The executable repository implementation in `src/quantxyz/crypto/` should be
+used for a production test; the displayed arithmetic makes the assumptions
+auditable by hand. The calculation does not model latency, oracle risk, gas,
+MEV, concentrated liquidity, or adverse selection.
+
+## Competence check
+
+Recompute the output for a $25$ X trade, then explain why its percentage impact
+is not half of the impact of a $50$ trade. State which reserve accounting
+convention your implementation uses and write the invariant test that would fail
+if the convention changed.

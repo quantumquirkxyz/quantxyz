@@ -70,6 +70,12 @@ def _unescaped_percent_errors(source: str) -> list[str]:
 
 
 INVALID_PATTERNS = (
+    (re.compile(
+        r"(?i)"
+        + "Wave 5 " + "deepening: an auditable derivation"
+        + r"|The quantity quantity represents|quantity = \\(7\\.0 - 2\\.0\\)"
+    ), "generated historical boilerplate is forbidden"),
+    (re.compile(r"opSigma|(?<![A-Za-z])imes(?=[^A-Za-z]|$)|(?<![A-Za-z])heta(?=[^A-Za-z]|$)|(?<![A-Za-z])au(?=[^A-Za-z]|$)"), "mangled LaTeX escape sequence"),
     (re.compile(r"\\over\b"), r"use \\frac{...}{...} instead of \\over"),
     (re.compile(r"\\sqrt\s+(?!\{)"), r"use \\sqrt{...} with braces"),
     (
@@ -119,6 +125,7 @@ def validate(path: Path) -> list[str]:
         for error in _math_errors(source)
         if not error.startswith("unsupported math delimiter")
         and not error.startswith("bare-parenthesis math")
+        and not error.startswith("non-GitHub math delimiters")
     ]
     errors.extend(_boilerplate_errors(source))
     errors.extend(stale_phase_path_errors(path, source))

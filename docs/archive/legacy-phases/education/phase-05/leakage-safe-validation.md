@@ -10,22 +10,22 @@ The Phase 5 implementation already provides chronological and purged split helpe
 
 Let (P_t) be the price observed at timestamp (t), and let (\mathcal F_t) denote all information available at that timestamp. For a horizon (h), a simple log-return target is
 
-\[
+$$
 y_t^{(h)} = \log(P_{t+h}) - \log(P_t).
-\]
+$$
 
 The feature vector must be measurable with respect to (\mathcal F_t):
 
-\[
+$$
 X_t = f(\mathcal F_t),
 \qquad \text{not } f(\mathcal F_{t+1}), f(\mathcal F_{t+h}), \text{ or a revised future dataset}.
-\]
+$$
 
 For example, a five-period moving average available at (t) is
 
-\[
+$$
 \operatorname{MA}_t = \frac{1}{5}\sum_{j=0}^{4}P_{t-j}.
-\]
+$$
 
 If the feature is computed from a daily bar, the timestamp convention must state whether the bar is known at its close or only at the next session open. A correct formula with an incorrect timestamp convention is still leakage.
 
@@ -35,15 +35,15 @@ Randomly assigning timestamps to folds can place observations from the future in
 
 For a label at time (t) with horizon (h), define its label interval as
 
-\[
+$$
 I_t = [t, t+h].
-\]
+$$
 
 Two labels overlap when (I_t\cap I_s\neq\varnothing). If a training label overlaps the test interval, the training sample contains information about part of the test outcome. The safe split condition is therefore
 
-\[
+$$
 \max_{t\in\text{train}}(t+h) < \min_{s\in\text{test}}s.
-\]
+$$
 
 This is a data-design condition, not a claim that markets are independent or identically distributed.
 
@@ -53,9 +53,9 @@ This is a data-design condition, not a claim that markets are independent or ide
 
 The training window grows as time advances:
 
-\[
+$$
 \text{train}_k=[t_0, a_k], \qquad \text{test}_k=[b_k,c_k], \qquad a_k<b_k.
-\]
+$$
 
 This is appropriate when older observations remain relevant and the estimator is refit with all historical data.
 
@@ -63,9 +63,9 @@ This is appropriate when older observations remain relevant and the estimator is
 
 The training window has fixed length (L):
 
-\[
+$$
 \text{train}_k=[a_k-L+1,a_k].
-\]
+$$
 
 This is appropriate when structural change makes distant history less representative, but it increases estimator variance by using fewer observations.
 
@@ -73,9 +73,9 @@ This is appropriate when structural change makes distant history less representa
 
 Given a test interval ([b_k,c_k]), remove every training observation whose label interval intersects it:
 
-\[
+$$
 \text{keep }t\text{ only if }[t,t+h]\cap[b_k,c_k]=\varnothing.
-\]
+$$
 
 This is required for overlapping forward-return labels, event labels, and any target whose outcome window extends beyond its feature timestamp.
 
@@ -87,15 +87,15 @@ After the test interval, exclude a further interval of length (g) before the nex
 
 Suppose observations are indexed (1,\ldots,10), and the target is a two-step forward return:
 
-\[
+$$
 y_t=\log(P_{t+2}/P_t).
-\]
+$$
 
 Take training feature timestamps (\{1,2,3,4,5\}). The last training label ends at timestamp (7), because (5+h=7). A test set starting at timestamp (8) is safe:
 
-\[
+$$
 7 < 8.
-\]
+$$
 
 If the test set started at (7), the label from (t=5) would overlap the test boundary. It must be purged. In an index-based implementation, a conservative gap of at least (h) raw observations between the final training feature and the first test feature enforces this boundary, subject to the exact timestamp and endpoint convention.
 
@@ -115,15 +115,15 @@ The target must match the decision the model will support.
 
 For a point forecast (\hat y_t), the squared error is
 
-\[
+$$
 \operatorname{MSE}=\frac{1}{n}\sum_{t=1}^n(y_t-\hat y_t)^2.
-\]
+$$
 
 For a quantile forecast (\hat q_{\alpha,t}), pinball loss is
 
-\[
+$$
 L_\alpha(u)=u(\alpha-1[u<0]),\qquad u=y_t-\hat q_{\alpha,t}.
-\]
+$$
 
 With (\alpha=0.90), an underprediction of a large positive outcome is penalized more heavily than an overprediction of the same magnitude. This is appropriate only if the 90th conditional quantile is the intended object.
 

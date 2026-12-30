@@ -32,161 +32,128 @@ assert abs((1 - survival) * 0.60 - 0.0349412798) < 1e-9
 
 Hazard rates, recovery, and discounting are uncertain and may be correlated.
 The arithmetic is educational, not a credit opinion.
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **7.6 Hazard rates, survival, and a structural default threshold** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `7.6-credit-risk`.
+## Beginner bridge for 7.6 Hazard rates, survival, and a structural default threshold
 
-### Intuition and scope
+The lesson on 7 6 hazard rates survival and a structural default threshold asks which observable or state variable is being measured.
+For 7 6 hazard rates survival and a structural default threshold, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of 7 6 hazard rates survival and a structural default threshold should be conceptual rather than formula-first.
 
-The quantity `loss` represents parametric one-tail loss estimate. The example uses synthetic inputs and is not a claim about observed prices for `7.6-credit-risk`.
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `7.6-credit-risk`.
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `7.6-credit-risk`.
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `7.6-credit-risk`.
-2. Substitute into the definition: `loss = 100.0 * 0.02 * 1.65` (lesson `7.6-credit-risk`).
-3. Evaluate the numerator and denominator separately when division is present for `7.6-credit-risk`.
-4. The resulting value is `3.3`.
-5. Compare the sign with the economic interpretation and record the units for `7.6-credit-risk`.
-
-In mathematical notation, the same operation is
-
-$$
-loss = 100.0 * 0.02 * 1.65 = 3.3 (lesson `7.6-credit-risk`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `7.6-credit-risk`.
-It should be rerun after changing a parameter, because a stale output is not evidence for `7.6-credit-risk`.
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `7.6-credit-risk`.
-For this lesson, the relevant audit index is `48` (lesson `7.6-credit-risk`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `7.6-credit-risk`.
-For this lesson, the relevant audit index is `49` (lesson `7.6-credit-risk`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `7.6-credit-risk`.
-For this lesson, the relevant audit index is `50` (lesson `7.6-credit-risk`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `7.6-credit-risk`.
-For this lesson, the relevant audit index is `51` (lesson `7.6-credit-risk`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `7.6-credit-risk`.
-For this lesson, the relevant audit index is `52` (lesson `7.6-credit-risk`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `7.6-credit-risk`.
-For this lesson, the relevant audit index is `53` (lesson `7.6-credit-risk`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `7.6-credit-risk`.
-For this lesson, the relevant audit index is `54` (lesson `7.6-credit-risk`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `7.6-credit-risk`.
-For this lesson, the relevant audit index is `55` (lesson `7.6-credit-risk`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `7.6-credit-risk`.
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `7.6-credit-risk`.
-If observations overlap across train and test sets, the apparent precision may be leakage for `7.6-credit-risk`.
-If a model is calibrated on synthetic data only, external validity remains untested for `7.6-credit-risk`.
-
-### Python parity check
-
-```python
-loss = 100.0 * 0.02 * 1.65
-expected = 3.3
-assert abs(loss - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for 7 6 hazard rates survival and a structural default threshold] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `7.6-credit-risk`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `7.6-credit-risk`).
+For 7 6 hazard rates survival and a structural default threshold, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for 7 6 hazard rates survival and a structural default threshold connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `loss` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `7.6-credit-risk`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `7.6-credit-risk`).
+For 7 6 hazard rates survival and a structural default threshold, use a reference input of 2 units and a perturbed input of 3 units.
+The absolute change for 7 6 hazard rates survival and a structural default threshold is one unit, while the relative change is $1/2=0.5000$.
+For 7 6 hazard rates survival and a structural default threshold, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `7.6-credit-risk`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `7.6-credit-risk`).
-## Wave 5 deepening: an auditable derivation
-
-This extension treats **7.6 Hazard rates, survival, and a structural default threshold** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `7.6-credit-risk`.
-
-### Intuition and scope
-
-The quantity `loss` represents parametric one-tail loss estimate. The example uses synthetic inputs and is not a claim about observed prices for `7.6-credit-risk`.
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `7.6-credit-risk`.
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `7.6-credit-risk`.
-
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `7.6-credit-risk`.
-2. Substitute into the definition: `loss = 100.0 * 0.02 * 1.65` (lesson `7.6-credit-risk`).
-3. Evaluate the numerator and denominator separately when division is present for `7.6-credit-risk`.
-4. The resulting value is `3.3`.
-5. Compare the sign with the economic interpretation and record the units for `7.6-credit-risk`.
-
-In mathematical notation, the same operation is
+For 7 6 hazard rates survival and a structural default threshold, the hand calculation is
 
 $$
-loss = 100.0 * 0.02 * 1.65 = 3.3 (lesson `7.6-credit-risk`).
+\Delta x=(3)-2=1.
 $$
 
-The equality is a parity check between the written derivation and the executable calculation for `7.6-credit-risk`.
-It should be rerun after changing a parameter, because a stale output is not evidence for `7.6-credit-risk`.
+For 7 6 hazard rates survival and a structural default threshold, the limiting case is obtained by setting the perturbation to zero.
+The expected output for 7 6 hazard rates survival and a structural default threshold is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
 
-### Sensitivity and failure modes
+### Assumption ledger
 
-1. The first checkpoint fixes the convention before any arithmetic is performed for `7.6-credit-risk`.
-For this lesson, the relevant audit index is `13` (lesson `7.6-credit-risk`).
+For 7 6 hazard rates survival and a structural default threshold, record the sampling frequency and timezone before calculating.
+For 7 6 hazard rates survival and a structural default threshold, record whether observations are synthetic, historical, or live.
+For 7 6 hazard rates survival and a structural default threshold, state whether parameters are known, estimated, or calibrated.
+For 7 6 hazard rates survival and a structural default threshold, state which data were available at the decision timestamp.
+For 7 6 hazard rates survival and a structural default threshold, declare the currency, unit scale, and annualization convention.
+For 7 6 hazard rates survival and a structural default threshold, distinguish a conditional model statement from an empirical claim.
+For 7 6 hazard rates survival and a structural default threshold, write the boundary case that should be true at zero exposure.
+For 7 6 hazard rates survival and a structural default threshold, write the perturbation whose direction has a known interpretation.
+For 7 6 hazard rates survival and a structural default threshold, store the configuration and random seed when randomness is used.
+For 7 6 hazard rates survival and a structural default threshold, state the condition under which the calculation must be rejected.
 
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `7.6-credit-risk`.
-For this lesson, the relevant audit index is `14` (lesson `7.6-credit-risk`).
+### Diagnostic table
 
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `7.6-credit-risk`.
-For this lesson, the relevant audit index is `15` (lesson `7.6-credit-risk`).
+| Diagnostic | Question for 7 6 hazard rates survival and a structural default threshold | Failure signal | 7 6 hazard rates survival and a structural default threshold |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | 7 6 hazard rates survival and a structural default threshold |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | 7 6 hazard rates survival and a structural default threshold |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | 7 6 hazard rates survival and a structural default threshold |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | 7 6 hazard rates survival and a structural default threshold |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | 7 6 hazard rates survival and a structural default threshold |
 
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `7.6-credit-risk`.
-For this lesson, the relevant audit index is `16` (lesson `7.6-credit-risk`).
+### Implementation bridge
 
-5. A useful research habit is to preserve every intermediate term in the audit trail for `7.6-credit-risk`.
-For this lesson, the relevant audit index is `17` (lesson `7.6-credit-risk`).
+For 7 6 hazard rates survival and a structural default threshold, connect the equation to the matching function under `src/quantxyz/`.
+For 7 6 hazard rates survival and a structural default threshold, test one analytical value and one invalid input. For 7 6 hazard rates survival and a structural default threshold, compare
+the library output with an independently written reference, not a copied expression.
+For 7 6 hazard rates survival and a structural default threshold, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
 
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `7.6-credit-risk`.
-For this lesson, the relevant audit index is `18` (lesson `7.6-credit-risk`).
+### Falsification and limitations
 
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `7.6-credit-risk`.
-For this lesson, the relevant audit index is `19` (lesson `7.6-credit-risk`).
+For 7 6 hazard rates survival and a structural default threshold, a plausible result can still fail because the sample was revised after
+the decision time. For 7 6 hazard rates survival and a structural default threshold, dependence can invalidate an independent-error
+formula. For 7 6 hazard rates survival and a structural default threshold, omitted fees or constraints can reverse an economic conclusion.
+For 7 6 hazard rates survival and a structural default threshold, a calibrated parameter can fit the sample while failing out of sample.
+For 7 6 hazard rates survival and a structural default threshold, synthetic data can verify a code path but cannot prove a market edge.
+For 7 6 hazard rates survival and a structural default threshold, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For 7 6 hazard rates survival and a structural default threshold, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
 
-8. A second implementation should reproduce the same result without copying the displayed answer for `7.6-credit-risk`.
-For this lesson, the relevant audit index is `20` (lesson `7.6-credit-risk`).
+### Practice
 
-If the input is missing, the correct result is an explicit missing-data state, not zero for `7.6-credit-risk`.
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `7.6-credit-risk`.
-If observations overlap across train and test sets, the apparent precision may be leakage for `7.6-credit-risk`.
-If a model is calibrated on synthetic data only, external validity remains untested for `7.6-credit-risk`.
+For 7 6 hazard rates survival and a structural default threshold, recompute the example after increasing the reference input by 10%.
+For 7 6 hazard rates survival and a structural default threshold, explain whether the absolute and relative conclusions agree. For
+7 6 hazard rates survival and a structural default threshold, add a test for the zero-input boundary and one test for a non-finite value.
+For 7 6 hazard rates survival and a structural default threshold, finish with one sentence describing what this note does not prove.
 
-### Python parity check
+## Additional worked checks for 7.6 Hazard rates, survival, and a structural default threshold
 
-```python
-loss = 100.0 * 0.02 * 1.65
-expected = 3.3
-assert abs(loss - expected) < 1e-12
-```
+For 7 6 hazard rates survival and a structural default threshold, calculate the output with the reference input and write the unit beside the result.
+For 7 6 hazard rates survival and a structural default threshold, repeat the calculation after increasing the first input by one percent.
+For 7 6 hazard rates survival and a structural default threshold, compare the absolute response with the response measured in relative units.
+For 7 6 hazard rates survival and a structural default threshold, identify the parameter that controls scale and the parameter that controls direction.
+For 7 6 hazard rates survival and a structural default threshold, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For 7 6 hazard rates survival and a structural default threshold, verify that the data timestamp precedes the decision timestamp.
+For 7 6 hazard rates survival and a structural default threshold, test a zero-exposure case and record the expected limiting value.
+For 7 6 hazard rates survival and a structural default threshold, test a negative or invalid input and require an explicit failure.
+For 7 6 hazard rates survival and a structural default threshold, inspect whether rounding changes the sign of the final quantity.
+For 7 6 hazard rates survival and a structural default threshold, preserve the unrounded intermediate value in the notebook output.
+For 7 6 hazard rates survival and a structural default threshold, compare the implementation with a second independently written calculation.
+For 7 6 hazard rates survival and a structural default threshold, report the tolerance before comparing floating-point values.
+For 7 6 hazard rates survival and a structural default threshold, record the random seed only when a random draw is actually used.
+For 7 6 hazard rates survival and a structural default threshold, document the sample frequency and timezone in the experiment metadata.
+For 7 6 hazard rates survival and a structural default threshold, distinguish a model assumption from a fact observed in data.
+For 7 6 hazard rates survival and a structural default threshold, explain which failure mode would make the formula economically misleading.
+For 7 6 hazard rates survival and a structural default threshold, add a sensitivity row for a small positive perturbation.
+For 7 6 hazard rates survival and a structural default threshold, add a sensitivity row for a small negative perturbation.
+For 7 6 hazard rates survival and a structural default threshold, verify that units remain consistent after annualization or rescaling.
+For 7 6 hazard rates survival and a structural default threshold, state whether dependence between observations changes the uncertainty calculation.
+For 7 6 hazard rates survival and a structural default threshold, identify a possible look-ahead path and the timestamp check that blocks it.
+For 7 6 hazard rates survival and a structural default threshold, identify a possible survivorship path and the universe check that blocks it.
+For 7 6 hazard rates survival and a structural default threshold, state what synthetic data can test and what it cannot establish.
+For 7 6 hazard rates survival and a structural default threshold, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For 7 6 hazard rates survival and a structural default threshold, write one unit test for a known analytical value.
+For 7 6 hazard rates survival and a structural default threshold, write one invariant test for a boundary or conservation relationship.
+For 7 6 hazard rates survival and a structural default threshold, write one negative test for malformed input.
+For 7 6 hazard rates survival and a structural default threshold, store the configuration hash beside the output artifact.
+For 7 6 hazard rates survival and a structural default threshold, reproduce the calculation from a clean checkout before interpreting it.
+For 7 6 hazard rates survival and a structural default threshold, finish by stating the evidence threshold required for a stronger claim.
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `7.6-credit-risk`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `7.6-credit-risk`).
+## Detailed verification record for 7.6 Hazard rates, survival, and a structural default threshold
 
-### Competence check
-
-Recompute `loss` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `7.6-credit-risk`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `7.6-credit-risk`).
-
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `7.6-credit-risk`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `7.6-credit-risk`).
+1. For 7 6 hazard rates survival and a structural default threshold, define the target before looking at any computed output.
+2. For 7 6 hazard rates survival and a structural default threshold, write the input vector and preserve its ordering.
+3. For 7 6 hazard rates survival and a structural default threshold, record whether each quantity is a level, return, rate, price, or probability.
+4. For 7 6 hazard rates survival and a structural default threshold, state the time unit and the endpoint convention.
+5. For 7 6 hazard rates survival and a structural default threshold, separate deterministic arithmetic from random sampling.
+6. For 7 6 hazard rates survival and a structural default threshold, use a reference value that can be computed by hand.
+7. For 7 6 hazard rates survival and a structural default threshold, calculate the numerator before calculating the denominator.

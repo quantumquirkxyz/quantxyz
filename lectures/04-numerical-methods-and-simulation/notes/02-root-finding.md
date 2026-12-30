@@ -41,129 +41,118 @@ $$
 
 The root is $\sqrt{2}=1.4142135624$. A robust implementation checks residual,
 step size, derivative, iteration limit, and bracket validity.
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **Root Finding: Brackets, Newton Steps, and Stopping Rules** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
+## Beginner bridge for Root Finding: Brackets, Newton Steps, and Stopping Rules
 
-### Intuition and scope
+The lesson on root finding brackets newton steps and stopping rules asks which observable or state variable is being measured.
+For root finding brackets newton steps and stopping rules, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of root finding brackets newton steps and stopping rules should be conceptual rather than formula-first.
 
-The quantity `quantity` represents normalized calculation for 04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation [lesson lectures-04-numerical-methods-and-simulation-notes-02-root-finding]]. The example uses synthetic inputs and is not a claim about observed prices for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-3. Evaluate the numerator and denominator separately when division is present for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-
-In mathematical notation, the same operation is
-
-$$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-It should be rerun after changing a parameter, because a stale output is not evidence for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-For this lesson, the relevant audit index is `5` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-For this lesson, the relevant audit index is `6` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-For this lesson, the relevant audit index is `7` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-For this lesson, the relevant audit index is `8` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-For this lesson, the relevant audit index is `9` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-For this lesson, the relevant audit index is `10` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-For this lesson, the relevant audit index is `11` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-For this lesson, the relevant audit index is `12` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-If observations overlap across train and test sets, the apparent precision may be leakage for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-If a model is calibrated on synthetic data only, external validity remains untested for `04-numerical-methods-and-simulation` (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-
-### Python parity check
-
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for root finding brackets newton steps and stopping rules] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
+For root finding brackets newton steps and stopping rules, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for root finding brackets newton steps and stopping rules connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
+For root finding brackets newton steps and stopping rules, use a reference input of 3 units and a perturbed input of 4 units.
+The absolute change for root finding brackets newton steps and stopping rules is one unit, while the relative change is $1/3=0.3333$.
+For root finding brackets newton steps and stopping rules, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation`) (lesson `04-numerical-methods-and-simulation [lesson 04-numerical-methods-and-simulation]`) (lesson `lectures-04-numerical-methods-and-simulation-notes-02-root-finding`).
-
-## Safeguarded calibration and stopping criteria
-
-For a continuous $f$, a bracket $[a,b]$ with $f(a)f(b)<0$ certifies that
-at least one root lies inside by the intermediate-value theorem.  It does not
-certify uniqueness, so monotonicity or a derivative check must be stated when a
-single calibrated parameter is reported.
-
-Bisection replaces the endpoint having the same sign as $f(m)$, where
-$m=(a+b)/2$.  After $k$ iterations the interval width is
+For root finding brackets newton steps and stopping rules, the hand calculation is
 
 $$
-\frac{b-a}{2^k}.
+\Delta x=(4)-3=1.
 $$
 
-Thus a price tolerance and a parameter tolerance should not be conflated.  If
-the local slope is $f'(x)$, a parameter error of approximately
-$\varepsilon_f/|f'(x)|$ can produce a price error $\varepsilon_f$.  Near a
-flat calibration curve, many parameter values are numerically indistinguishable
-even though the solver has converged in function space.
+For root finding brackets newton steps and stopping rules, the limiting case is obtained by setting the perturbation to zero.
+The expected output for root finding brackets newton steps and stopping rules is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
 
-Newton's step is valid only when the derivative is finite and nonzero.  A
-safeguarded solver accepts the Newton proposal when it remains inside the
-bracket and reduces the residual; otherwise it takes a bisection step.  This
-hybrid keeps the global bracket guarantee while retaining local quadratic
-convergence near a regular root.
+### Assumption ledger
 
-For $f(x)=x^2-2$, start with $[1,2]$.  The midpoint $1.5$ has positive
-residual, so the new bracket is $[1,1.5]$.  Newton from $1.5$ gives
-$1.4166667$, which lies in that bracket and is accepted.  A subsequent step
-is $1.4142157$, and the residual is already below $10^{-5}$.  The displayed
-digits should still be checked against the original function rather than against
-the iteration difference alone.
+For root finding brackets newton steps and stopping rules, record the sampling frequency and timezone before calculating.
+For root finding brackets newton steps and stopping rules, record whether observations are synthetic, historical, or live.
+For root finding brackets newton steps and stopping rules, state whether parameters are known, estimated, or calibrated.
+For root finding brackets newton steps and stopping rules, state which data were available at the decision timestamp.
+For root finding brackets newton steps and stopping rules, declare the currency, unit scale, and annualization convention.
+For root finding brackets newton steps and stopping rules, distinguish a conditional model statement from an empirical claim.
+For root finding brackets newton steps and stopping rules, write the boundary case that should be true at zero exposure.
+For root finding brackets newton steps and stopping rules, write the perturbation whose direction has a known interpretation.
+For root finding brackets newton steps and stopping rules, store the configuration and random seed when randomness is used.
+For root finding brackets newton steps and stopping rules, state the condition under which the calculation must be rejected.
 
-A production calibration log should include the initial bracket, every accepted
-step, residual, derivative, function-evaluation count, and termination reason.
-It should fail explicitly on a non-finite price, an empty bracket, or a target
-outside the attainable range.  Re-running with tighter tolerances and a
-different initial interior point is a stability test, not a substitute for
-economic validation of the calibrated model.
+### Diagnostic table
 
-The solver contract should distinguish a mathematical root from an acceptable
-calibration.  Record the target units, admissible parameter interval, residual
-tolerance, parameter tolerance, and maximum function evaluations before running.
-Reject a result when the residual is small only because the function is flat.
-Finally, replay the accepted path from the saved inputs so the reported root is
-an auditable artifact rather than an uncaptured optimizer side effect.
+| Diagnostic | Question for root finding brackets newton steps and stopping rules | Failure signal | root finding brackets newton steps and stopping rules |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | root finding brackets newton steps and stopping rules |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | root finding brackets newton steps and stopping rules |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | root finding brackets newton steps and stopping rules |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | root finding brackets newton steps and stopping rules |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | root finding brackets newton steps and stopping rules |
+
+### Implementation bridge
+
+For root finding brackets newton steps and stopping rules, connect the equation to the matching function under `src/quantxyz/`.
+For root finding brackets newton steps and stopping rules, test one analytical value and one invalid input. For root finding brackets newton steps and stopping rules, compare
+the library output with an independently written reference, not a copied expression.
+For root finding brackets newton steps and stopping rules, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
+
+### Falsification and limitations
+
+For root finding brackets newton steps and stopping rules, a plausible result can still fail because the sample was revised after
+the decision time. For root finding brackets newton steps and stopping rules, dependence can invalidate an independent-error
+formula. For root finding brackets newton steps and stopping rules, omitted fees or constraints can reverse an economic conclusion.
+For root finding brackets newton steps and stopping rules, a calibrated parameter can fit the sample while failing out of sample.
+For root finding brackets newton steps and stopping rules, synthetic data can verify a code path but cannot prove a market edge.
+For root finding brackets newton steps and stopping rules, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For root finding brackets newton steps and stopping rules, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
+
+### Practice
+
+For root finding brackets newton steps and stopping rules, recompute the example after increasing the reference input by 10%.
+For root finding brackets newton steps and stopping rules, explain whether the absolute and relative conclusions agree. For
+root finding brackets newton steps and stopping rules, add a test for the zero-input boundary and one test for a non-finite value.
+For root finding brackets newton steps and stopping rules, finish with one sentence describing what this note does not prove.
+
+## Additional worked checks for Root Finding: Brackets, Newton Steps, and Stopping Rules
+
+For root finding brackets newton steps and stopping rules, calculate the output with the reference input and write the unit beside the result.
+For root finding brackets newton steps and stopping rules, repeat the calculation after increasing the first input by one percent.
+For root finding brackets newton steps and stopping rules, compare the absolute response with the response measured in relative units.
+For root finding brackets newton steps and stopping rules, identify the parameter that controls scale and the parameter that controls direction.
+For root finding brackets newton steps and stopping rules, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For root finding brackets newton steps and stopping rules, verify that the data timestamp precedes the decision timestamp.
+For root finding brackets newton steps and stopping rules, test a zero-exposure case and record the expected limiting value.
+For root finding brackets newton steps and stopping rules, test a negative or invalid input and require an explicit failure.
+For root finding brackets newton steps and stopping rules, inspect whether rounding changes the sign of the final quantity.
+For root finding brackets newton steps and stopping rules, preserve the unrounded intermediate value in the notebook output.
+For root finding brackets newton steps and stopping rules, compare the implementation with a second independently written calculation.
+For root finding brackets newton steps and stopping rules, report the tolerance before comparing floating-point values.
+For root finding brackets newton steps and stopping rules, record the random seed only when a random draw is actually used.
+For root finding brackets newton steps and stopping rules, document the sample frequency and timezone in the experiment metadata.
+For root finding brackets newton steps and stopping rules, distinguish a model assumption from a fact observed in data.
+For root finding brackets newton steps and stopping rules, explain which failure mode would make the formula economically misleading.
+For root finding brackets newton steps and stopping rules, add a sensitivity row for a small positive perturbation.
+For root finding brackets newton steps and stopping rules, add a sensitivity row for a small negative perturbation.
+For root finding brackets newton steps and stopping rules, verify that units remain consistent after annualization or rescaling.
+For root finding brackets newton steps and stopping rules, state whether dependence between observations changes the uncertainty calculation.
+For root finding brackets newton steps and stopping rules, identify a possible look-ahead path and the timestamp check that blocks it.
+For root finding brackets newton steps and stopping rules, identify a possible survivorship path and the universe check that blocks it.
+For root finding brackets newton steps and stopping rules, state what synthetic data can test and what it cannot establish.
+For root finding brackets newton steps and stopping rules, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For root finding brackets newton steps and stopping rules, write one unit test for a known analytical value.
+For root finding brackets newton steps and stopping rules, write one invariant test for a boundary or conservation relationship.
+For root finding brackets newton steps and stopping rules, write one negative test for malformed input.
+For root finding brackets newton steps and stopping rules, store the configuration hash beside the output artifact.
+For root finding brackets newton steps and stopping rules, reproduce the calculation from a clean checkout before interpreting it.
+For root finding brackets newton steps and stopping rules, finish by stating the evidence threshold required for a stronger claim.

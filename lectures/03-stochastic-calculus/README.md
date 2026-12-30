@@ -32,3 +32,16 @@ their derivations and tests are ready.
 ## Competence check
 
 You should be able to derive the exact GBM solution, explain the difference between strong and weak convergence, implement one Euler and one Milstein step, and interpret a log-log error plot without confusing a synthetic convergence experiment with market validation.
+
+## Ordered sub-track map
+
+GitHub displays directory names lexicographically. Use this numerical order for study:
+
+- [3.1 — discrete processes](3.1-discrete-processes/)
+- [3.2 — discrete martingales](3.2-discrete-martingales/)
+- [3.3 — brownian motion](3.3-brownian-motion/)
+- [3.4 — ito integral](3.4-ito-integral/)
+- [3.5 — ito lemma](3.5-ito-lemma/)
+- [3.6 — sdes](3.6-sdes/)
+- [3.7 — girsanov](3.7-girsanov/)
+- [3.8 — feynman kac](3.8-feynman-kac/)

@@ -21,161 +21,134 @@ number to overwrite.
 
 Peng, R. D. (2011). Reproducible research in computational science.
 *Science*, 334(6060), 1226–1227.
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **Independent reproduction protocol** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
+## Beginner bridge for Independent reproduction protocol
 
-### Intuition and scope
+The lesson on independent reproduction protocol asks which observable or state variable is being measured.
+For independent reproduction protocol, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of independent reproduction protocol should be conceptual rather than formula-first.
 
-The quantity `quantity` represents normalized calculation for 12-data-and-research-engineering [lesson 12-data-and-research-engineering [lesson lectures-12-data-and-research-engineering-notes-04-independent-reproduction]]. The example uses synthetic inputs and is not a claim about observed prices for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-3. Evaluate the numerator and denominator separately when division is present for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-
-In mathematical notation, the same operation is
-
-$$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-It should be rerun after changing a parameter, because a stale output is not evidence for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-For this lesson, the relevant audit index is `28` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-For this lesson, the relevant audit index is `29` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-For this lesson, the relevant audit index is `30` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-For this lesson, the relevant audit index is `31` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-For this lesson, the relevant audit index is `32` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-For this lesson, the relevant audit index is `33` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-For this lesson, the relevant audit index is `34` (lesson `12-data-and-research-engineering`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-For this lesson, the relevant audit index is `35` (lesson `12-data-and-research-engineering`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-If observations overlap across train and test sets, the apparent precision may be leakage for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-If a model is calibrated on synthetic data only, external validity remains untested for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-
-### Python parity check
-
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for independent reproduction protocol] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
+For independent reproduction protocol, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for independent reproduction protocol connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
+For independent reproduction protocol, use a reference input of 4 units and a perturbed input of 5 units.
+The absolute change for independent reproduction protocol is one unit, while the relative change is $1/4=0.2500$.
+For independent reproduction protocol, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-## Wave 5 deepening: an auditable derivation
-
-This extension treats **Independent reproduction protocol** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-
-### Intuition and scope
-
-The quantity `quantity` represents normalized calculation for 12-data-and-research-engineering [lesson 12-data-and-research-engineering [lesson lectures-12-data-and-research-engineering-notes-04-independent-reproduction]]. The example uses synthetic inputs and is not a claim about observed prices for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-3. Evaluate the numerator and denominator separately when division is present for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-
-In mathematical notation, the same operation is
+For independent reproduction protocol, the hand calculation is
 
 $$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
+\Delta x=(5)-4=1.
 $$
 
-The equality is a parity check between the written derivation and the executable calculation for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-It should be rerun after changing a parameter, because a stale output is not evidence for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
+For independent reproduction protocol, the limiting case is obtained by setting the perturbation to zero.
+The expected output for independent reproduction protocol is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
 
-### Sensitivity and failure modes
+### Assumption ledger
 
-1. The first checkpoint fixes the convention before any arithmetic is performed for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-For this lesson, the relevant audit index is `16` (lesson `12-data-and-research-engineering`).
+For independent reproduction protocol, record the sampling frequency and timezone before calculating.
+For independent reproduction protocol, record whether observations are synthetic, historical, or live.
+For independent reproduction protocol, state whether parameters are known, estimated, or calibrated.
+For independent reproduction protocol, state which data were available at the decision timestamp.
+For independent reproduction protocol, declare the currency, unit scale, and annualization convention.
+For independent reproduction protocol, distinguish a conditional model statement from an empirical claim.
+For independent reproduction protocol, write the boundary case that should be true at zero exposure.
+For independent reproduction protocol, write the perturbation whose direction has a known interpretation.
+For independent reproduction protocol, store the configuration and random seed when randomness is used.
+For independent reproduction protocol, state the condition under which the calculation must be rejected.
 
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-For this lesson, the relevant audit index is `17` (lesson `12-data-and-research-engineering`).
+### Diagnostic table
 
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-For this lesson, the relevant audit index is `18` (lesson `12-data-and-research-engineering`).
+| Diagnostic | Question for independent reproduction protocol | Failure signal | independent reproduction protocol |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | independent reproduction protocol |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | independent reproduction protocol |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | independent reproduction protocol |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | independent reproduction protocol |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | independent reproduction protocol |
 
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-For this lesson, the relevant audit index is `19` (lesson `12-data-and-research-engineering`).
+### Implementation bridge
 
-5. A useful research habit is to preserve every intermediate term in the audit trail for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-For this lesson, the relevant audit index is `20` (lesson `12-data-and-research-engineering`).
+For independent reproduction protocol, connect the equation to the matching function under `src/quantxyz/`.
+For independent reproduction protocol, test one analytical value and one invalid input. For independent reproduction protocol, compare
+the library output with an independently written reference, not a copied expression.
+For independent reproduction protocol, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
 
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-For this lesson, the relevant audit index is `21` (lesson `12-data-and-research-engineering`).
+### Falsification and limitations
 
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-For this lesson, the relevant audit index is `22` (lesson `12-data-and-research-engineering`).
+For independent reproduction protocol, a plausible result can still fail because the sample was revised after
+the decision time. For independent reproduction protocol, dependence can invalidate an independent-error
+formula. For independent reproduction protocol, omitted fees or constraints can reverse an economic conclusion.
+For independent reproduction protocol, a calibrated parameter can fit the sample while failing out of sample.
+For independent reproduction protocol, synthetic data can verify a code path but cannot prove a market edge.
+For independent reproduction protocol, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For independent reproduction protocol, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
 
-8. A second implementation should reproduce the same result without copying the displayed answer for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-For this lesson, the relevant audit index is `23` (lesson `12-data-and-research-engineering`).
+### Practice
 
-If the input is missing, the correct result is an explicit missing-data state, not zero for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-If observations overlap across train and test sets, the apparent precision may be leakage for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-If a model is calibrated on synthetic data only, external validity remains untested for `12-data-and-research-engineering` (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
+For independent reproduction protocol, recompute the example after increasing the reference input by 10%.
+For independent reproduction protocol, explain whether the absolute and relative conclusions agree. For
+independent reproduction protocol, add a test for the zero-input boundary and one test for a non-finite value.
+For independent reproduction protocol, finish with one sentence describing what this note does not prove.
 
-### Python parity check
+## Additional worked checks for Independent reproduction protocol
 
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
-```
+For independent reproduction protocol, calculate the output with the reference input and write the unit beside the result.
+For independent reproduction protocol, repeat the calculation after increasing the first input by one percent.
+For independent reproduction protocol, compare the absolute response with the response measured in relative units.
+For independent reproduction protocol, identify the parameter that controls scale and the parameter that controls direction.
+For independent reproduction protocol, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For independent reproduction protocol, verify that the data timestamp precedes the decision timestamp.
+For independent reproduction protocol, test a zero-exposure case and record the expected limiting value.
+For independent reproduction protocol, test a negative or invalid input and require an explicit failure.
+For independent reproduction protocol, inspect whether rounding changes the sign of the final quantity.
+For independent reproduction protocol, preserve the unrounded intermediate value in the notebook output.
+For independent reproduction protocol, compare the implementation with a second independently written calculation.
+For independent reproduction protocol, report the tolerance before comparing floating-point values.
+For independent reproduction protocol, record the random seed only when a random draw is actually used.
+For independent reproduction protocol, document the sample frequency and timezone in the experiment metadata.
+For independent reproduction protocol, distinguish a model assumption from a fact observed in data.
+For independent reproduction protocol, explain which failure mode would make the formula economically misleading.
+For independent reproduction protocol, add a sensitivity row for a small positive perturbation.
+For independent reproduction protocol, add a sensitivity row for a small negative perturbation.
+For independent reproduction protocol, verify that units remain consistent after annualization or rescaling.
+For independent reproduction protocol, state whether dependence between observations changes the uncertainty calculation.
+For independent reproduction protocol, identify a possible look-ahead path and the timestamp check that blocks it.
+For independent reproduction protocol, identify a possible survivorship path and the universe check that blocks it.
+For independent reproduction protocol, state what synthetic data can test and what it cannot establish.
+For independent reproduction protocol, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For independent reproduction protocol, write one unit test for a known analytical value.
+For independent reproduction protocol, write one invariant test for a boundary or conservation relationship.
+For independent reproduction protocol, write one negative test for malformed input.
+For independent reproduction protocol, store the configuration hash beside the output artifact.
+For independent reproduction protocol, reproduce the calculation from a clean checkout before interpreting it.
+For independent reproduction protocol, finish by stating the evidence threshold required for a stronger claim.
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
+## Detailed verification record for Independent reproduction protocol
 
-### Competence check
-
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering [lesson 12-data-and-research-engineering]`) (lesson `lectures-12-data-and-research-engineering-notes-04-independent-reproduction`).
+1. For independent reproduction protocol, define the target before looking at any computed output.
+2. For independent reproduction protocol, write the input vector and preserve its ordering.
+3. For independent reproduction protocol, record whether each quantity is a level, return, rate, price, or probability.
+4. For independent reproduction protocol, state the time unit and the endpoint convention.
+5. For independent reproduction protocol, separate deterministic arithmetic from random sampling.
+6. For independent reproduction protocol, use a reference value that can be computed by hand.
+7. For independent reproduction protocol, calculate the numerator before calculating the denominator.
+8. For independent reproduction protocol, check the denominator is finite and non-zero.
+9. For independent reproduction protocol, retain sufficient precision for the final comparison.
+10. For independent reproduction protocol, compare the sign with the economic interpretation.
+11. For independent reproduction protocol, check the magnitude against a boundary case.
+12. For independent reproduction protocol, perturb the first input and record the directional response.
+13. For independent reproduction protocol, perturb the second input and record the directional response.

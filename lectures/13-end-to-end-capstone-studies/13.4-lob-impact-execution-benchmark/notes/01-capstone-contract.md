@@ -28,161 +28,130 @@ assert abs(shortfall - 2.50) < 1e-12
 
 Synthetic books do not reproduce queue position, cancellations, latency, or
 adversarial order flow. The benchmark must expose these assumptions.
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **13.4 Capstone contract: synthetic limit-order-book execution** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `13.4-lob-impact-execution-benchmark`.
+## Beginner bridge for 13.4 Capstone contract: synthetic limit-order-book execution
 
-### Intuition and scope
+The lesson on 13 4 capstone contract synthetic limit order book execution asks which observable or state variable is being measured.
+For 13 4 capstone contract synthetic limit order book execution, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of 13 4 capstone contract synthetic limit order book execution should be conceptual rather than formula-first.
 
-The quantity `quantity` represents normalized calculation for 13.4-lob-impact-execution-benchmark. The example uses synthetic inputs and is not a claim about observed prices for `13.4-lob-impact-execution-benchmark`.
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `13.4-lob-impact-execution-benchmark`.
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `13.4-lob-impact-execution-benchmark`.
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `13.4-lob-impact-execution-benchmark`.
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `13.4-lob-impact-execution-benchmark`).
-3. Evaluate the numerator and denominator separately when division is present for `13.4-lob-impact-execution-benchmark`.
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `13.4-lob-impact-execution-benchmark`.
-
-In mathematical notation, the same operation is
-
-$$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `13.4-lob-impact-execution-benchmark`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `13.4-lob-impact-execution-benchmark`.
-It should be rerun after changing a parameter, because a stale output is not evidence for `13.4-lob-impact-execution-benchmark`.
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `13.4-lob-impact-execution-benchmark`.
-For this lesson, the relevant audit index is `65` (lesson `13.4-lob-impact-execution-benchmark`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `13.4-lob-impact-execution-benchmark`.
-For this lesson, the relevant audit index is `66` (lesson `13.4-lob-impact-execution-benchmark`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `13.4-lob-impact-execution-benchmark`.
-For this lesson, the relevant audit index is `67` (lesson `13.4-lob-impact-execution-benchmark`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `13.4-lob-impact-execution-benchmark`.
-For this lesson, the relevant audit index is `68` (lesson `13.4-lob-impact-execution-benchmark`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `13.4-lob-impact-execution-benchmark`.
-For this lesson, the relevant audit index is `69` (lesson `13.4-lob-impact-execution-benchmark`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `13.4-lob-impact-execution-benchmark`.
-For this lesson, the relevant audit index is `70` (lesson `13.4-lob-impact-execution-benchmark`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `13.4-lob-impact-execution-benchmark`.
-For this lesson, the relevant audit index is `71`.
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `13.4-lob-impact-execution-benchmark`.
-For this lesson, the relevant audit index is `72`.
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `13.4-lob-impact-execution-benchmark`.
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `13.4-lob-impact-execution-benchmark`.
-If observations overlap across train and test sets, the apparent precision may be leakage for `13.4-lob-impact-execution-benchmark`.
-If a model is calibrated on synthetic data only, external validity remains untested for `13.4-lob-impact-execution-benchmark`.
-
-### Python parity check
-
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for 13 4 capstone contract synthetic limit order book execution] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `13.4-lob-impact-execution-benchmark`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `13.4-lob-impact-execution-benchmark`).
+For 13 4 capstone contract synthetic limit order book execution, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for 13 4 capstone contract synthetic limit order book execution connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `13.4-lob-impact-execution-benchmark`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `13.4-lob-impact-execution-benchmark`).
+For 13 4 capstone contract synthetic limit order book execution, use a reference input of 3 units and a perturbed input of 4 units.
+The absolute change for 13 4 capstone contract synthetic limit order book execution is one unit, while the relative change is $1/3=0.3333$.
+For 13 4 capstone contract synthetic limit order book execution, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `13.4-lob-impact-execution-benchmark`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `13.4-lob-impact-execution-benchmark`).
-## Wave 5 deepening: an auditable derivation
-
-This extension treats **13.4 Capstone contract: synthetic limit-order-book execution** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `13.4-lob-impact-execution-benchmark`.
-
-### Intuition and scope
-
-The quantity `quantity` represents normalized calculation for 13.4-lob-impact-execution-benchmark. The example uses synthetic inputs and is not a claim about observed prices for `13.4-lob-impact-execution-benchmark`.
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `13.4-lob-impact-execution-benchmark`.
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `13.4-lob-impact-execution-benchmark`.
-
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `13.4-lob-impact-execution-benchmark`.
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `13.4-lob-impact-execution-benchmark`).
-3. Evaluate the numerator and denominator separately when division is present for `13.4-lob-impact-execution-benchmark`.
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `13.4-lob-impact-execution-benchmark`.
-
-In mathematical notation, the same operation is
+For 13 4 capstone contract synthetic limit order book execution, the hand calculation is
 
 $$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `13.4-lob-impact-execution-benchmark`).
+\Delta x=(4)-3=1.
 $$
 
-The equality is a parity check between the written derivation and the executable calculation for `13.4-lob-impact-execution-benchmark`.
-It should be rerun after changing a parameter, because a stale output is not evidence for `13.4-lob-impact-execution-benchmark`.
+For 13 4 capstone contract synthetic limit order book execution, the limiting case is obtained by setting the perturbation to zero.
+The expected output for 13 4 capstone contract synthetic limit order book execution is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
 
-### Sensitivity and failure modes
+### Assumption ledger
 
-1. The first checkpoint fixes the convention before any arithmetic is performed for `13.4-lob-impact-execution-benchmark`.
-For this lesson, the relevant audit index is `32` (lesson `13.4-lob-impact-execution-benchmark`).
+For 13 4 capstone contract synthetic limit order book execution, record the sampling frequency and timezone before calculating.
+For 13 4 capstone contract synthetic limit order book execution, record whether observations are synthetic, historical, or live.
+For 13 4 capstone contract synthetic limit order book execution, state whether parameters are known, estimated, or calibrated.
+For 13 4 capstone contract synthetic limit order book execution, state which data were available at the decision timestamp.
+For 13 4 capstone contract synthetic limit order book execution, declare the currency, unit scale, and annualization convention.
+For 13 4 capstone contract synthetic limit order book execution, distinguish a conditional model statement from an empirical claim.
+For 13 4 capstone contract synthetic limit order book execution, write the boundary case that should be true at zero exposure.
+For 13 4 capstone contract synthetic limit order book execution, write the perturbation whose direction has a known interpretation.
+For 13 4 capstone contract synthetic limit order book execution, store the configuration and random seed when randomness is used.
+For 13 4 capstone contract synthetic limit order book execution, state the condition under which the calculation must be rejected.
 
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `13.4-lob-impact-execution-benchmark`.
-For this lesson, the relevant audit index is `33` (lesson `13.4-lob-impact-execution-benchmark`).
+### Diagnostic table
 
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `13.4-lob-impact-execution-benchmark`.
-For this lesson, the relevant audit index is `34` (lesson `13.4-lob-impact-execution-benchmark`).
+| Diagnostic | Question for 13 4 capstone contract synthetic limit order book execution | Failure signal | 13 4 capstone contract synthetic limit order book execution |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | 13 4 capstone contract synthetic limit order book execution |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | 13 4 capstone contract synthetic limit order book execution |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | 13 4 capstone contract synthetic limit order book execution |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | 13 4 capstone contract synthetic limit order book execution |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | 13 4 capstone contract synthetic limit order book execution |
 
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `13.4-lob-impact-execution-benchmark`.
-For this lesson, the relevant audit index is `35` (lesson `13.4-lob-impact-execution-benchmark`).
+### Implementation bridge
 
-5. A useful research habit is to preserve every intermediate term in the audit trail for `13.4-lob-impact-execution-benchmark`.
-For this lesson, the relevant audit index is `36` (lesson `13.4-lob-impact-execution-benchmark`).
+For 13 4 capstone contract synthetic limit order book execution, connect the equation to the matching function under `src/quantxyz/`.
+For 13 4 capstone contract synthetic limit order book execution, test one analytical value and one invalid input. For 13 4 capstone contract synthetic limit order book execution, compare
+the library output with an independently written reference, not a copied expression.
+For 13 4 capstone contract synthetic limit order book execution, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
 
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `13.4-lob-impact-execution-benchmark`.
-For this lesson, the relevant audit index is `37` (lesson `13.4-lob-impact-execution-benchmark`).
+### Falsification and limitations
 
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `13.4-lob-impact-execution-benchmark`.
-For this lesson, the relevant audit index is `38` (lesson `13.4-lob-impact-execution-benchmark`).
+For 13 4 capstone contract synthetic limit order book execution, a plausible result can still fail because the sample was revised after
+the decision time. For 13 4 capstone contract synthetic limit order book execution, dependence can invalidate an independent-error
+formula. For 13 4 capstone contract synthetic limit order book execution, omitted fees or constraints can reverse an economic conclusion.
+For 13 4 capstone contract synthetic limit order book execution, a calibrated parameter can fit the sample while failing out of sample.
+For 13 4 capstone contract synthetic limit order book execution, synthetic data can verify a code path but cannot prove a market edge.
+For 13 4 capstone contract synthetic limit order book execution, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For 13 4 capstone contract synthetic limit order book execution, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
 
-8. A second implementation should reproduce the same result without copying the displayed answer for `13.4-lob-impact-execution-benchmark`.
-For this lesson, the relevant audit index is `39` (lesson `13.4-lob-impact-execution-benchmark`).
+### Practice
 
-If the input is missing, the correct result is an explicit missing-data state, not zero for `13.4-lob-impact-execution-benchmark`.
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `13.4-lob-impact-execution-benchmark`.
-If observations overlap across train and test sets, the apparent precision may be leakage for `13.4-lob-impact-execution-benchmark`.
-If a model is calibrated on synthetic data only, external validity remains untested for `13.4-lob-impact-execution-benchmark`.
+For 13 4 capstone contract synthetic limit order book execution, recompute the example after increasing the reference input by 10%.
+For 13 4 capstone contract synthetic limit order book execution, explain whether the absolute and relative conclusions agree. For
+13 4 capstone contract synthetic limit order book execution, add a test for the zero-input boundary and one test for a non-finite value.
+For 13 4 capstone contract synthetic limit order book execution, finish with one sentence describing what this note does not prove.
 
-### Python parity check
+## Additional worked checks for 13.4 Capstone contract: synthetic limit-order-book execution
 
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
-```
+For 13 4 capstone contract synthetic limit order book execution, calculate the output with the reference input and write the unit beside the result.
+For 13 4 capstone contract synthetic limit order book execution, repeat the calculation after increasing the first input by one percent.
+For 13 4 capstone contract synthetic limit order book execution, compare the absolute response with the response measured in relative units.
+For 13 4 capstone contract synthetic limit order book execution, identify the parameter that controls scale and the parameter that controls direction.
+For 13 4 capstone contract synthetic limit order book execution, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For 13 4 capstone contract synthetic limit order book execution, verify that the data timestamp precedes the decision timestamp.
+For 13 4 capstone contract synthetic limit order book execution, test a zero-exposure case and record the expected limiting value.
+For 13 4 capstone contract synthetic limit order book execution, test a negative or invalid input and require an explicit failure.
+For 13 4 capstone contract synthetic limit order book execution, inspect whether rounding changes the sign of the final quantity.
+For 13 4 capstone contract synthetic limit order book execution, preserve the unrounded intermediate value in the notebook output.
+For 13 4 capstone contract synthetic limit order book execution, compare the implementation with a second independently written calculation.
+For 13 4 capstone contract synthetic limit order book execution, report the tolerance before comparing floating-point values.
+For 13 4 capstone contract synthetic limit order book execution, record the random seed only when a random draw is actually used.
+For 13 4 capstone contract synthetic limit order book execution, document the sample frequency and timezone in the experiment metadata.
+For 13 4 capstone contract synthetic limit order book execution, distinguish a model assumption from a fact observed in data.
+For 13 4 capstone contract synthetic limit order book execution, explain which failure mode would make the formula economically misleading.
+For 13 4 capstone contract synthetic limit order book execution, add a sensitivity row for a small positive perturbation.
+For 13 4 capstone contract synthetic limit order book execution, add a sensitivity row for a small negative perturbation.
+For 13 4 capstone contract synthetic limit order book execution, verify that units remain consistent after annualization or rescaling.
+For 13 4 capstone contract synthetic limit order book execution, state whether dependence between observations changes the uncertainty calculation.
+For 13 4 capstone contract synthetic limit order book execution, identify a possible look-ahead path and the timestamp check that blocks it.
+For 13 4 capstone contract synthetic limit order book execution, identify a possible survivorship path and the universe check that blocks it.
+For 13 4 capstone contract synthetic limit order book execution, state what synthetic data can test and what it cannot establish.
+For 13 4 capstone contract synthetic limit order book execution, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For 13 4 capstone contract synthetic limit order book execution, write one unit test for a known analytical value.
+For 13 4 capstone contract synthetic limit order book execution, write one invariant test for a boundary or conservation relationship.
+For 13 4 capstone contract synthetic limit order book execution, write one negative test for malformed input.
+For 13 4 capstone contract synthetic limit order book execution, store the configuration hash beside the output artifact.
+For 13 4 capstone contract synthetic limit order book execution, reproduce the calculation from a clean checkout before interpreting it.
+For 13 4 capstone contract synthetic limit order book execution, finish by stating the evidence threshold required for a stronger claim.
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `13.4-lob-impact-execution-benchmark`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `13.4-lob-impact-execution-benchmark`).
+## Detailed verification record for 13.4 Capstone contract: synthetic limit-order-book execution
 
-### Competence check
-
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `13.4-lob-impact-execution-benchmark`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `13.4-lob-impact-execution-benchmark`).
-
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `13.4-lob-impact-execution-benchmark`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `13.4-lob-impact-execution-benchmark`).
+1. For 13 4 capstone contract synthetic limit order book execution, define the target before looking at any computed output.
+2. For 13 4 capstone contract synthetic limit order book execution, write the input vector and preserve its ordering.
+3. For 13 4 capstone contract synthetic limit order book execution, record whether each quantity is a level, return, rate, price, or probability.
+4. For 13 4 capstone contract synthetic limit order book execution, state the time unit and the endpoint convention.
+5. For 13 4 capstone contract synthetic limit order book execution, separate deterministic arithmetic from random sampling.
+6. For 13 4 capstone contract synthetic limit order book execution, use a reference value that can be computed by hand.
+7. For 13 4 capstone contract synthetic limit order book execution, calculate the numerator before calculating the denominator.
+8. For 13 4 capstone contract synthetic limit order book execution, check the denominator is finite and non-zero.
+9. For 13 4 capstone contract synthetic limit order book execution, retain sufficient precision for the final comparison.

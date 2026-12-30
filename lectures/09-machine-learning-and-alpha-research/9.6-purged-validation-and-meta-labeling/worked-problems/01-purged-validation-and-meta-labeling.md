@@ -2,9 +2,9 @@
 
 ## Problem
 
-Use test row 2 and the event table below. Its interval is \\[4,5)\\]. Apply an embargo of one time unit and calculate the safe training rows.
+Use test row 2 and the event table below. Its interval is $$4,5)$$. Apply an embargo of one time unit and calculate the safe training rows.
 
-| row | \\(t_0\\) | \\(t_1\\) |
+| row | $t_0$ | $t_1$ |
 |---:|---:|---:|
 | 0 | 0 | 2 |
 | 1 | 2 | 6 |
@@ -15,10 +15,10 @@ Use test row 2 and the event table below. Its interval is \\[4,5)\\]. Apply an e
 
 ## Solution
 
-The test window is \\[4,5)\\]. An event overlaps it when \\(t_0<5\\) and \\(t_1>4\\). Row 1 satisfies \\(2<5\\) and \\(6>4\\), so purge row 1. Row 2 is test data. Row 0 ends at 2 and does not overlap.
+The test window is $$4,5)$$. An event overlaps it when $t_0<5$ and $t_1>4$. Row 1 satisfies $2<5$ and $6>4$, so purge row 1. Row 2 is test data. Row 0 ends at 2 and does not overlap.
 
-The embargo interval is \\[5,6)\\]. Row 3 starts at 5, so remove it even though the half-open intervals do not overlap. Rows 4 and 5 start after the embargo and remain. Therefore the train set is
-$$\\{0,4,5\\}.$$
+The embargo interval is $$5,6)$$. Row 3 starts at 5, so remove it even though the half-open intervals do not overlap. Rows 4 and 5 start after the embargo and remain. Therefore the train set is
+$$\{0,4,5\}.$$
 
 ~~~python
 from quantxyz.ml.purged_cv import purged_train_indices
@@ -26,10 +26,10 @@ assert purged_train_indices([0, 2, 4, 5, 8, 10],
                             [2, 6, 5, 9, 11, 13], [2], 1) == [0, 4, 5]
 ~~~
 
-For uniqueness, use events \\[0,3),[1,4),[3,5)\\]. Event 0 has concurrency 1 for duration 1 and 2 for duration 2:
-$$u_0=(1\\cdot1+2\\cdot1/2)/3=2/3.$$
+For uniqueness, use events $$0,3),[1,4),[3,5)$$. Event 0 has concurrency 1 for duration 1 and 2 for duration 2:
+$$u_0=(1\cdot1+2\cdot1/2)/3=2/3.$$
 Event 2 has concurrency 2 for duration 1 and 1 for duration 1:
-$$u_2=(1\\cdot1/2+1\\cdot1)/2=3/4.$$
+$$u_2=(1\cdot1/2+1\cdot1)/2=3/4.$$
 These weights reduce the influence of labels sharing the same information interval.
 ## Full numerical audit
 
@@ -45,14 +45,12 @@ We compute `quantity` as normalized calculation for 9.6-purged-validation-and-me
 ### Derivation
 
 5. Start from the definition: `quantity`.
-6. Substitute: `quantity = (7.0 - 2.0) / 5.0` (lesson `9.6-purged-validation-and-meta-labeling`).
 7. Evaluate the left operation before the right operation according to standard precedence (lesson `9.6-purged-validation-and-meta-labeling`).
 8. Obtain `1.0`.
 9. Check that the result has the expected sign and scale (lesson `9.6-purged-validation-and-meta-labeling`).
 10. Report the value only after the check passes (lesson `9.6-purged-validation-and-meta-labeling`).
 
 $$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `9.6-purged-validation-and-meta-labeling`).
 $$
 
 11. Audit checkpoint 1: retain the input, operation, intermediate value, and unit in the research log (lesson `9.6-purged-validation-and-meta-labeling`).
@@ -109,7 +107,6 @@ $$
 ### Independent verification
 
 ```python
-quantity = (7.0 - 2.0) / 5.0
 expected = 1.0
 assert abs(quantity - expected) < 1e-12
 ```

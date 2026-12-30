@@ -19,3 +19,19 @@ This track builds the language of uncertainty quantification.
 - [Assets policy](assets/README.md)
 
 The notebook uses deterministic synthetic data and reports units, assertions, visualizations, and limitations. The track is educational and does not establish market evidence.
+
+## Ordered sub-track map
+
+GitHub displays directory names lexicographically. Use this numerical order for study:
+
+- [2.1 — counting and bayes](2.1-counting-and-bayes/)
+- [2.2 — random variables](2.2-random-variables/)
+- [2.3 — core distributions](2.3-core-distributions/)
+- [2.4 — joint laws and covariance](2.4-joint-laws-and-covariance/)
+- [2.5 — mgf cf and clt](2.5-mgf-cf-and-clt/)
+- [2.6 — measure theoretic probability](2.6-measure-theoretic-probability/)
+- [2.7 — conditional expectation](2.7-conditional-expectation/)
+- [2.8 — heavy tails evt and copulas](2.8-heavy-tails-evt-and-copulas/)
+- [2.9 — mle and fisher information](2.9-mle-and-fisher-information/)
+- [2.10 — testing bootstrap and fdr](2.10-testing-bootstrap-and-fdr/)
+- [2.11 — bayesian kl and kelly](2.11-bayesian-kl-and-kelly/)

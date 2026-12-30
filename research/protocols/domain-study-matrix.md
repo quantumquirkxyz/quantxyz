@@ -27,9 +27,9 @@ empirical trading edge exists.
 
 ## Calculation conventions
 
-- For a Monte Carlo mean, report \(\hat\mu=n^{-1}\sum_i X_i\) and \(s/\sqrt{n}\), with sampling assumptions stated.
+- For a Monte Carlo mean, report $\hat\mu=n^{-1}\sum_i X_i$ and $s/\sqrt{n}$, with sampling assumptions stated.
 - For coupled discretization comparisons, use identical Brownian increments and report paired differences; do not call them confidence intervals without a defined sampling procedure.
-- For a portfolio, report \(w^\top\Sigma w\), the exact covariance estimator, units and constraints; annualization must state the sampling frequency.
+- For a portfolio, report $w^\top\Sigma w$, the exact covariance estimator, units and constraints; annualization must state the sampling frequency.
 - For a loss sample, define the empirical quantile convention before calculating VaR and expected shortfall.
 - For backtests, define cash-flow sign, fill timestamp, signal timestamp, delay, fees and slippage before calculating net returns.
 

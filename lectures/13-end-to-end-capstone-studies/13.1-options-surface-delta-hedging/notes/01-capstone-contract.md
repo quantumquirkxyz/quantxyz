@@ -27,161 +27,130 @@ assert np.isclose(np.abs(errors).mean(), 2.0)
 
 Synthetic option quotes cannot establish live calibration quality. The study
 must include bid/ask costs, no-arbitrage diagnostics, and an out-of-sample path.
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **13.1 Capstone contract: options surface and discrete hedging** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `13.1-options-surface-delta-hedging`.
+## Beginner bridge for 13.1 Capstone contract: options surface and discrete hedging
 
-### Intuition and scope
+The lesson on 13 1 capstone contract options surface and discrete hedging asks which observable or state variable is being measured.
+For 13 1 capstone contract options surface and discrete hedging, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of 13 1 capstone contract options surface and discrete hedging should be conceptual rather than formula-first.
 
-The quantity `quantity` represents normalized calculation for 13.1-options-surface-delta-hedging. The example uses synthetic inputs and is not a claim about observed prices for `13.1-options-surface-delta-hedging`.
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `13.1-options-surface-delta-hedging`.
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `13.1-options-surface-delta-hedging`.
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `13.1-options-surface-delta-hedging`.
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `13.1-options-surface-delta-hedging`).
-3. Evaluate the numerator and denominator separately when division is present for `13.1-options-surface-delta-hedging`.
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `13.1-options-surface-delta-hedging`.
-
-In mathematical notation, the same operation is
-
-$$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `13.1-options-surface-delta-hedging`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `13.1-options-surface-delta-hedging`.
-It should be rerun after changing a parameter, because a stale output is not evidence for `13.1-options-surface-delta-hedging`.
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `13.1-options-surface-delta-hedging`.
-For this lesson, the relevant audit index is `62` (lesson `13.1-options-surface-delta-hedging`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `13.1-options-surface-delta-hedging`.
-For this lesson, the relevant audit index is `63` (lesson `13.1-options-surface-delta-hedging`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `13.1-options-surface-delta-hedging`.
-For this lesson, the relevant audit index is `64` (lesson `13.1-options-surface-delta-hedging`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `13.1-options-surface-delta-hedging`.
-For this lesson, the relevant audit index is `65` (lesson `13.1-options-surface-delta-hedging`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `13.1-options-surface-delta-hedging`.
-For this lesson, the relevant audit index is `66` (lesson `13.1-options-surface-delta-hedging`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `13.1-options-surface-delta-hedging`.
-For this lesson, the relevant audit index is `67` (lesson `13.1-options-surface-delta-hedging`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `13.1-options-surface-delta-hedging`.
-For this lesson, the relevant audit index is `68` (lesson `13.1-options-surface-delta-hedging`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `13.1-options-surface-delta-hedging`.
-For this lesson, the relevant audit index is `69` (lesson `13.1-options-surface-delta-hedging`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `13.1-options-surface-delta-hedging`.
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `13.1-options-surface-delta-hedging`.
-If observations overlap across train and test sets, the apparent precision may be leakage for `13.1-options-surface-delta-hedging`.
-If a model is calibrated on synthetic data only, external validity remains untested for `13.1-options-surface-delta-hedging`.
-
-### Python parity check
-
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for 13 1 capstone contract options surface and discrete hedging] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `13.1-options-surface-delta-hedging`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `13.1-options-surface-delta-hedging`).
+For 13 1 capstone contract options surface and discrete hedging, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for 13 1 capstone contract options surface and discrete hedging connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `13.1-options-surface-delta-hedging`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `13.1-options-surface-delta-hedging`).
+For 13 1 capstone contract options surface and discrete hedging, use a reference input of 4 units and a perturbed input of 5 units.
+The absolute change for 13 1 capstone contract options surface and discrete hedging is one unit, while the relative change is $1/4=0.2500$.
+For 13 1 capstone contract options surface and discrete hedging, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `13.1-options-surface-delta-hedging`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `13.1-options-surface-delta-hedging`).
-## Wave 5 deepening: an auditable derivation
-
-This extension treats **13.1 Capstone contract: options surface and discrete hedging** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `13.1-options-surface-delta-hedging`.
-
-### Intuition and scope
-
-The quantity `quantity` represents normalized calculation for 13.1-options-surface-delta-hedging. The example uses synthetic inputs and is not a claim about observed prices for `13.1-options-surface-delta-hedging`.
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `13.1-options-surface-delta-hedging`.
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `13.1-options-surface-delta-hedging`.
-
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `13.1-options-surface-delta-hedging`.
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `13.1-options-surface-delta-hedging`).
-3. Evaluate the numerator and denominator separately when division is present for `13.1-options-surface-delta-hedging`.
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `13.1-options-surface-delta-hedging`.
-
-In mathematical notation, the same operation is
+For 13 1 capstone contract options surface and discrete hedging, the hand calculation is
 
 $$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `13.1-options-surface-delta-hedging`).
+\Delta x=(5)-4=1.
 $$
 
-The equality is a parity check between the written derivation and the executable calculation for `13.1-options-surface-delta-hedging`.
-It should be rerun after changing a parameter, because a stale output is not evidence for `13.1-options-surface-delta-hedging`.
+For 13 1 capstone contract options surface and discrete hedging, the limiting case is obtained by setting the perturbation to zero.
+The expected output for 13 1 capstone contract options surface and discrete hedging is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
 
-### Sensitivity and failure modes
+### Assumption ledger
 
-1. The first checkpoint fixes the convention before any arithmetic is performed for `13.1-options-surface-delta-hedging`.
-For this lesson, the relevant audit index is `29` (lesson `13.1-options-surface-delta-hedging`).
+For 13 1 capstone contract options surface and discrete hedging, record the sampling frequency and timezone before calculating.
+For 13 1 capstone contract options surface and discrete hedging, record whether observations are synthetic, historical, or live.
+For 13 1 capstone contract options surface and discrete hedging, state whether parameters are known, estimated, or calibrated.
+For 13 1 capstone contract options surface and discrete hedging, state which data were available at the decision timestamp.
+For 13 1 capstone contract options surface and discrete hedging, declare the currency, unit scale, and annualization convention.
+For 13 1 capstone contract options surface and discrete hedging, distinguish a conditional model statement from an empirical claim.
+For 13 1 capstone contract options surface and discrete hedging, write the boundary case that should be true at zero exposure.
+For 13 1 capstone contract options surface and discrete hedging, write the perturbation whose direction has a known interpretation.
+For 13 1 capstone contract options surface and discrete hedging, store the configuration and random seed when randomness is used.
+For 13 1 capstone contract options surface and discrete hedging, state the condition under which the calculation must be rejected.
 
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `13.1-options-surface-delta-hedging`.
-For this lesson, the relevant audit index is `30` (lesson `13.1-options-surface-delta-hedging`).
+### Diagnostic table
 
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `13.1-options-surface-delta-hedging`.
-For this lesson, the relevant audit index is `31` (lesson `13.1-options-surface-delta-hedging`).
+| Diagnostic | Question for 13 1 capstone contract options surface and discrete hedging | Failure signal | 13 1 capstone contract options surface and discrete hedging |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | 13 1 capstone contract options surface and discrete hedging |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | 13 1 capstone contract options surface and discrete hedging |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | 13 1 capstone contract options surface and discrete hedging |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | 13 1 capstone contract options surface and discrete hedging |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | 13 1 capstone contract options surface and discrete hedging |
 
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `13.1-options-surface-delta-hedging`.
-For this lesson, the relevant audit index is `32` (lesson `13.1-options-surface-delta-hedging`).
+### Implementation bridge
 
-5. A useful research habit is to preserve every intermediate term in the audit trail for `13.1-options-surface-delta-hedging`.
-For this lesson, the relevant audit index is `33` (lesson `13.1-options-surface-delta-hedging`).
+For 13 1 capstone contract options surface and discrete hedging, connect the equation to the matching function under `src/quantxyz/`.
+For 13 1 capstone contract options surface and discrete hedging, test one analytical value and one invalid input. For 13 1 capstone contract options surface and discrete hedging, compare
+the library output with an independently written reference, not a copied expression.
+For 13 1 capstone contract options surface and discrete hedging, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
 
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `13.1-options-surface-delta-hedging`.
-For this lesson, the relevant audit index is `34` (lesson `13.1-options-surface-delta-hedging`).
+### Falsification and limitations
 
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `13.1-options-surface-delta-hedging`.
-For this lesson, the relevant audit index is `35` (lesson `13.1-options-surface-delta-hedging`).
+For 13 1 capstone contract options surface and discrete hedging, a plausible result can still fail because the sample was revised after
+the decision time. For 13 1 capstone contract options surface and discrete hedging, dependence can invalidate an independent-error
+formula. For 13 1 capstone contract options surface and discrete hedging, omitted fees or constraints can reverse an economic conclusion.
+For 13 1 capstone contract options surface and discrete hedging, a calibrated parameter can fit the sample while failing out of sample.
+For 13 1 capstone contract options surface and discrete hedging, synthetic data can verify a code path but cannot prove a market edge.
+For 13 1 capstone contract options surface and discrete hedging, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For 13 1 capstone contract options surface and discrete hedging, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
 
-8. A second implementation should reproduce the same result without copying the displayed answer for `13.1-options-surface-delta-hedging`.
-For this lesson, the relevant audit index is `36` (lesson `13.1-options-surface-delta-hedging`).
+### Practice
 
-If the input is missing, the correct result is an explicit missing-data state, not zero for `13.1-options-surface-delta-hedging`.
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `13.1-options-surface-delta-hedging`.
-If observations overlap across train and test sets, the apparent precision may be leakage for `13.1-options-surface-delta-hedging`.
-If a model is calibrated on synthetic data only, external validity remains untested for `13.1-options-surface-delta-hedging`.
+For 13 1 capstone contract options surface and discrete hedging, recompute the example after increasing the reference input by 10%.
+For 13 1 capstone contract options surface and discrete hedging, explain whether the absolute and relative conclusions agree. For
+13 1 capstone contract options surface and discrete hedging, add a test for the zero-input boundary and one test for a non-finite value.
+For 13 1 capstone contract options surface and discrete hedging, finish with one sentence describing what this note does not prove.
 
-### Python parity check
+## Additional worked checks for 13.1 Capstone contract: options surface and discrete hedging
 
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
-```
+For 13 1 capstone contract options surface and discrete hedging, calculate the output with the reference input and write the unit beside the result.
+For 13 1 capstone contract options surface and discrete hedging, repeat the calculation after increasing the first input by one percent.
+For 13 1 capstone contract options surface and discrete hedging, compare the absolute response with the response measured in relative units.
+For 13 1 capstone contract options surface and discrete hedging, identify the parameter that controls scale and the parameter that controls direction.
+For 13 1 capstone contract options surface and discrete hedging, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For 13 1 capstone contract options surface and discrete hedging, verify that the data timestamp precedes the decision timestamp.
+For 13 1 capstone contract options surface and discrete hedging, test a zero-exposure case and record the expected limiting value.
+For 13 1 capstone contract options surface and discrete hedging, test a negative or invalid input and require an explicit failure.
+For 13 1 capstone contract options surface and discrete hedging, inspect whether rounding changes the sign of the final quantity.
+For 13 1 capstone contract options surface and discrete hedging, preserve the unrounded intermediate value in the notebook output.
+For 13 1 capstone contract options surface and discrete hedging, compare the implementation with a second independently written calculation.
+For 13 1 capstone contract options surface and discrete hedging, report the tolerance before comparing floating-point values.
+For 13 1 capstone contract options surface and discrete hedging, record the random seed only when a random draw is actually used.
+For 13 1 capstone contract options surface and discrete hedging, document the sample frequency and timezone in the experiment metadata.
+For 13 1 capstone contract options surface and discrete hedging, distinguish a model assumption from a fact observed in data.
+For 13 1 capstone contract options surface and discrete hedging, explain which failure mode would make the formula economically misleading.
+For 13 1 capstone contract options surface and discrete hedging, add a sensitivity row for a small positive perturbation.
+For 13 1 capstone contract options surface and discrete hedging, add a sensitivity row for a small negative perturbation.
+For 13 1 capstone contract options surface and discrete hedging, verify that units remain consistent after annualization or rescaling.
+For 13 1 capstone contract options surface and discrete hedging, state whether dependence between observations changes the uncertainty calculation.
+For 13 1 capstone contract options surface and discrete hedging, identify a possible look-ahead path and the timestamp check that blocks it.
+For 13 1 capstone contract options surface and discrete hedging, identify a possible survivorship path and the universe check that blocks it.
+For 13 1 capstone contract options surface and discrete hedging, state what synthetic data can test and what it cannot establish.
+For 13 1 capstone contract options surface and discrete hedging, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For 13 1 capstone contract options surface and discrete hedging, write one unit test for a known analytical value.
+For 13 1 capstone contract options surface and discrete hedging, write one invariant test for a boundary or conservation relationship.
+For 13 1 capstone contract options surface and discrete hedging, write one negative test for malformed input.
+For 13 1 capstone contract options surface and discrete hedging, store the configuration hash beside the output artifact.
+For 13 1 capstone contract options surface and discrete hedging, reproduce the calculation from a clean checkout before interpreting it.
+For 13 1 capstone contract options surface and discrete hedging, finish by stating the evidence threshold required for a stronger claim.
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `13.1-options-surface-delta-hedging`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `13.1-options-surface-delta-hedging`).
+## Detailed verification record for 13.1 Capstone contract: options surface and discrete hedging
 
-### Competence check
-
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `13.1-options-surface-delta-hedging`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `13.1-options-surface-delta-hedging`).
-
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `13.1-options-surface-delta-hedging`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `13.1-options-surface-delta-hedging`).
+1. For 13 1 capstone contract options surface and discrete hedging, define the target before looking at any computed output.
+2. For 13 1 capstone contract options surface and discrete hedging, write the input vector and preserve its ordering.
+3. For 13 1 capstone contract options surface and discrete hedging, record whether each quantity is a level, return, rate, price, or probability.
+4. For 13 1 capstone contract options surface and discrete hedging, state the time unit and the endpoint convention.
+5. For 13 1 capstone contract options surface and discrete hedging, separate deterministic arithmetic from random sampling.
+6. For 13 1 capstone contract options surface and discrete hedging, use a reference value that can be computed by hand.
+7. For 13 1 capstone contract options surface and discrete hedging, calculate the numerator before calculating the denominator.
+8. For 13 1 capstone contract options surface and discrete hedging, check the denominator is finite and non-zero.
+9. For 13 1 capstone contract options surface and discrete hedging, retain sufficient precision for the final comparison.

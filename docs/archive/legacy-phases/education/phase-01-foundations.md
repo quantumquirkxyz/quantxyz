@@ -34,8 +34,8 @@ A basic portfolio-style problem is
 
 [
 min_w
-rac12w^	opSigma w-c^	op w
-quad	ext{subject to}quad Awle b,; Ew=d.
+rac12w^	\top\Sigma w-c^	op w
+quad\text{subject to}quad Awle b,; Ew=d.
 ]
 
 The matrix (Sigma) must be symmetric positive semidefinite for a convex quadratic objective. The implementation must report infeasibility rather than silently relaxing constraints. A valid result is checked by constraint residuals and objective consistency, not merely by solver termination.

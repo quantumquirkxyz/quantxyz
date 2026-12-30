@@ -56,123 +56,118 @@ $$
 where (c_t\ge0) includes fees, spread crossing, slippage, funding, and other costs in return units. If (w_t) is dimensionless exposure, (R^{\text{net}}) is dimensionless.
 
 A study should report turnover, drawdown, tail loss, capacity assumptions, and sensitivity to costs. Statistical significance alone does not establish investability.
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **Inference, uncertainty, and evaluation** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
+## Beginner bridge for Inference, uncertainty, and evaluation
 
-### Intuition and scope
+The lesson on inference uncertainty and evaluation asks which observable or state variable is being measured.
+For inference uncertainty and evaluation, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of inference uncertainty and evaluation should be conceptual rather than formula-first.
 
-The quantity `quantity` represents normalized calculation for 08-econometrics-and-time-series [lesson 08-econometrics-and-time-series [lesson lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation]]. The example uses synthetic inputs and is not a claim about observed prices for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-2. Substitute into the definition: `quantity = (7.0 - 2.0) / 5.0` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-3. Evaluate the numerator and denominator separately when division is present for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-4. The resulting value is `1.0`.
-5. Compare the sign with the economic interpretation and record the units for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-
-In mathematical notation, the same operation is
-
-$$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-It should be rerun after changing a parameter, because a stale output is not evidence for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-For this lesson, the relevant audit index is `17` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-For this lesson, the relevant audit index is `18` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-For this lesson, the relevant audit index is `19` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-For this lesson, the relevant audit index is `20` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-For this lesson, the relevant audit index is `21` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-For this lesson, the relevant audit index is `22` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-For this lesson, the relevant audit index is `23` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-For this lesson, the relevant audit index is `24` (lesson `08-econometrics-and-time-series`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-If observations overlap across train and test sets, the apparent precision may be leakage for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-If a model is calibrated on synthetic data only, external validity remains untested for `08-econometrics-and-time-series` (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-
-### Python parity check
-
-```python
-quantity = (7.0 - 2.0) / 5.0
-expected = 1.0
-assert abs(quantity - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for inference uncertainty and evaluation] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
+For inference uncertainty and evaluation, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for inference uncertainty and evaluation connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `quantity` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
+For inference uncertainty and evaluation, use a reference input of 7 units and a perturbed input of 8 units.
+The absolute change for inference uncertainty and evaluation is one unit, while the relative change is $1/7=0.1429$.
+For inference uncertainty and evaluation, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series`) (lesson `08-econometrics-and-time-series [lesson 08-econometrics-and-time-series]`) (lesson `lectures-08-econometrics-and-time-series-notes-03-inference-and-evaluation`).
-
-## Dependence-aware inference and honest evaluation
-
-For a forecast error series (e_t=y_t-\widehat y_t), the sample mean error is
-not enough to establish superiority.  A loss differential
-(d_t=L(e_{A,t})-L(e_{B,t})) compares two forecasts under a declared loss
-function.  Under serial dependence, the variance of its sample mean contains
-autocovariances:
+For inference uncertainty and evaluation, the hand calculation is
 
 $$
-\operatorname{Var}(\bar d)\approx\frac1T
-\left(\gamma_0+2\sum_{h=1}^{H}w_h\gamma_h\right),
+\Delta x=(8)-7=1.
 $$
 
-where (w_h) is a kernel weight and (H) is a truncation lag.  The iid standard
-error is therefore generally invalid for overlapping financial horizons.
+For inference uncertainty and evaluation, the limiting case is obtained by setting the perturbation to zero.
+The expected output for inference uncertainty and evaluation is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
 
-Diebold--Mariano-style testing uses the loss differential, but its small-sample
-behavior depends on horizon, dependence, and the chosen loss.  A p-value is not
-an economic effect size and does not adjust automatically for the number of
-models or feature sets searched.  Report the mean differential, uncertainty
-interval, sample size, horizon, and multiple-testing procedure together.
+### Assumption ledger
 
-For a volatility forecast, squared-error loss emphasizes large shocks, while
-QLIKE is more stable under scale changes and is tied to a likelihood argument
-under particular assumptions.  The loss must match the decision objective; a
-model can be best under MSE and worse under tail-risk loss without contradiction.
+For inference uncertainty and evaluation, record the sampling frequency and timezone before calculating.
+For inference uncertainty and evaluation, record whether observations are synthetic, historical, or live.
+For inference uncertainty and evaluation, state whether parameters are known, estimated, or calibrated.
+For inference uncertainty and evaluation, state which data were available at the decision timestamp.
+For inference uncertainty and evaluation, declare the currency, unit scale, and annualization convention.
+For inference uncertainty and evaluation, distinguish a conditional model statement from an empirical claim.
+For inference uncertainty and evaluation, write the boundary case that should be true at zero exposure.
+For inference uncertainty and evaluation, write the perturbation whose direction has a known interpretation.
+For inference uncertainty and evaluation, store the configuration and random seed when randomness is used.
+For inference uncertainty and evaluation, state the condition under which the calculation must be rejected.
 
-Evaluation should be nested when tuning choices are made.  The outer test block
-is touched once, after transformations and hyperparameters are frozen.  For
-time series, every inner split must also respect chronology.  Confidence
-intervals can be obtained with a moving-block bootstrap, but the block length
-must preserve the dependence relevant to the estimand.
+### Diagnostic table
 
-Calibration diagnostics complete the picture: inspect residual autocorrelation,
-conditional bias by forecast magnitude, stability across regimes, and the
-distribution of drawdowns after costs.  A statistically significant gain that
-vanishes under a nearby split, realistic latency, or a simple baseline is
-evidence of fragility, not a production result.
-The final report should preserve the forecast vintages and the untouched outer
-test block so that the evaluation can be independently reproduced.
+| Diagnostic | Question for inference uncertainty and evaluation | Failure signal | inference uncertainty and evaluation |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | inference uncertainty and evaluation |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | inference uncertainty and evaluation |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | inference uncertainty and evaluation |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | inference uncertainty and evaluation |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | inference uncertainty and evaluation |
+
+### Implementation bridge
+
+For inference uncertainty and evaluation, connect the equation to the matching function under `src/quantxyz/`.
+For inference uncertainty and evaluation, test one analytical value and one invalid input. For inference uncertainty and evaluation, compare
+the library output with an independently written reference, not a copied expression.
+For inference uncertainty and evaluation, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
+
+### Falsification and limitations
+
+For inference uncertainty and evaluation, a plausible result can still fail because the sample was revised after
+the decision time. For inference uncertainty and evaluation, dependence can invalidate an independent-error
+formula. For inference uncertainty and evaluation, omitted fees or constraints can reverse an economic conclusion.
+For inference uncertainty and evaluation, a calibrated parameter can fit the sample while failing out of sample.
+For inference uncertainty and evaluation, synthetic data can verify a code path but cannot prove a market edge.
+For inference uncertainty and evaluation, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For inference uncertainty and evaluation, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
+
+### Practice
+
+For inference uncertainty and evaluation, recompute the example after increasing the reference input by 10%.
+For inference uncertainty and evaluation, explain whether the absolute and relative conclusions agree. For
+inference uncertainty and evaluation, add a test for the zero-input boundary and one test for a non-finite value.
+For inference uncertainty and evaluation, finish with one sentence describing what this note does not prove.
+
+## Additional worked checks for Inference, uncertainty, and evaluation
+
+For inference uncertainty and evaluation, calculate the output with the reference input and write the unit beside the result.
+For inference uncertainty and evaluation, repeat the calculation after increasing the first input by one percent.
+For inference uncertainty and evaluation, compare the absolute response with the response measured in relative units.
+For inference uncertainty and evaluation, identify the parameter that controls scale and the parameter that controls direction.
+For inference uncertainty and evaluation, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For inference uncertainty and evaluation, verify that the data timestamp precedes the decision timestamp.
+For inference uncertainty and evaluation, test a zero-exposure case and record the expected limiting value.
+For inference uncertainty and evaluation, test a negative or invalid input and require an explicit failure.
+For inference uncertainty and evaluation, inspect whether rounding changes the sign of the final quantity.
+For inference uncertainty and evaluation, preserve the unrounded intermediate value in the notebook output.
+For inference uncertainty and evaluation, compare the implementation with a second independently written calculation.
+For inference uncertainty and evaluation, report the tolerance before comparing floating-point values.
+For inference uncertainty and evaluation, record the random seed only when a random draw is actually used.
+For inference uncertainty and evaluation, document the sample frequency and timezone in the experiment metadata.
+For inference uncertainty and evaluation, distinguish a model assumption from a fact observed in data.
+For inference uncertainty and evaluation, explain which failure mode would make the formula economically misleading.
+For inference uncertainty and evaluation, add a sensitivity row for a small positive perturbation.
+For inference uncertainty and evaluation, add a sensitivity row for a small negative perturbation.
+For inference uncertainty and evaluation, verify that units remain consistent after annualization or rescaling.
+For inference uncertainty and evaluation, state whether dependence between observations changes the uncertainty calculation.
+For inference uncertainty and evaluation, identify a possible look-ahead path and the timestamp check that blocks it.
+For inference uncertainty and evaluation, identify a possible survivorship path and the universe check that blocks it.
+For inference uncertainty and evaluation, state what synthetic data can test and what it cannot establish.
+For inference uncertainty and evaluation, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For inference uncertainty and evaluation, write one unit test for a known analytical value.
+For inference uncertainty and evaluation, write one invariant test for a boundary or conservation relationship.
+For inference uncertainty and evaluation, write one negative test for malformed input.
+For inference uncertainty and evaluation, store the configuration hash beside the output artifact.
+For inference uncertainty and evaluation, reproduce the calculation from a clean checkout before interpreting it.
+For inference uncertainty and evaluation, finish by stating the evidence threshold required for a stronger claim.

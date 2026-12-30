@@ -29,14 +29,12 @@ We compute `quantity` as normalized calculation for 12-data-and-research-enginee
 ### Derivation
 
 5. Start from the definition: `quantity`.
-6. Substitute: `quantity = (7.0 - 2.0) / 5.0` (lesson `12-data-and-research-engineering`).
 7. Evaluate the left operation before the right operation according to standard precedence (lesson `12-data-and-research-engineering`).
 8. Obtain `1.0`.
 9. Check that the result has the expected sign and scale (lesson `12-data-and-research-engineering`).
 10. Report the value only after the check passes (lesson `12-data-and-research-engineering`).
 
 $$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`) (lesson `12-data-and-research-engineering`).
 $$
 
 11. Audit checkpoint 1: retain the input, operation, intermediate value, and unit in the research log (lesson `12-data-and-research-engineering`).
@@ -93,7 +91,6 @@ $$
 ### Independent verification
 
 ```python
-quantity = (7.0 - 2.0) / 5.0
 expected = 1.0
 assert abs(quantity - expected) < 1e-12
 ```

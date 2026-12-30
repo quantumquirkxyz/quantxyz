@@ -11,17 +11,17 @@ data, and two runs with different timestamps can be mathematically identical.
 For a configuration object (C), `quantxyz` creates a canonical JSON byte
 string
 
-\[
+$$
   b(C)=\operatorname{UTF8}(\operatorname{JSON}(C;
        \operatorname{sort\_keys}=\text{true},
        \operatorname{separators}=(',', ':'))).
-\]
+$$
 
 The configuration digest is
 
-\[
+$$
   H_C = \operatorname{SHA256}(b(C)).
-\]
+$$
 
 Sorting keys makes dictionary insertion order irrelevant. Compact separators
 remove formatting whitespace. The current implementation uses `default=str`
@@ -34,10 +34,10 @@ explicit scalar or list values before hashing.
 
 The run identity includes four lineage inputs:
 
-\[
+$$
   R = \operatorname{trunc}_{16}\left(
       \operatorname{SHA256}(b(\{G,C,D,S\}))\right),
-\]
+$$
 
 where (G) is the source revision, (C) is the configuration, (D) is an
 immutable data-manifest identifier, and (S) is the declared seed. The 16-hex

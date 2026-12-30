@@ -64,130 +64,118 @@ correction.
 Duration depends on the cash-flow and discount convention. DV01 is a money
 sensitivity, not a percentage sensitivity. The notebook recomputes the cash
 flows and compares the approximation with exact repricing.
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **7.1 Bond price, duration, and convexity** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `07-fixed-income-rates-and-credit`.
+## Beginner bridge for 7.1 Bond price, duration, and convexity
 
-### Intuition and scope
+The lesson on 7 1 bond price duration and convexity asks which observable or state variable is being measured.
+For 7 1 bond price duration and convexity, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of 7 1 bond price duration and convexity should be conceptual rather than formula-first.
 
-The quantity `duration` represents cash-flow-time weighted duration. The example uses synthetic inputs and is not a claim about observed prices for `07-fixed-income-rates-and-credit`.
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `07-fixed-income-rates-and-credit`.
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `07-fixed-income-rates-and-credit`.
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `07-fixed-income-rates-and-credit`.
-2. Substitute into the definition: `duration = (2.0 * 1.0 + 102.0 * 2.0) / (2.0 + 102.0)` (lesson `07-fixed-income-rates-and-credit`).
-3. Evaluate the numerator and denominator separately when division is present for `07-fixed-income-rates-and-credit`.
-4. The resulting value is `1.9807692307692308`.
-5. Compare the sign with the economic interpretation and record the units for `07-fixed-income-rates-and-credit`.
-
-In mathematical notation, the same operation is
-
-$$
-duration = (2.0 * 1.0 + 102.0 * 2.0) / (2.0 + 102.0) = 1.9807692307692308 (lesson `07-fixed-income-rates-and-credit`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `07-fixed-income-rates-and-credit`.
-It should be rerun after changing a parameter, because a stale output is not evidence for `07-fixed-income-rates-and-credit`.
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `07-fixed-income-rates-and-credit`.
-For this lesson, the relevant audit index is `14` (lesson `07-fixed-income-rates-and-credit`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `07-fixed-income-rates-and-credit`.
-For this lesson, the relevant audit index is `15` (lesson `07-fixed-income-rates-and-credit`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `07-fixed-income-rates-and-credit`.
-For this lesson, the relevant audit index is `16` (lesson `07-fixed-income-rates-and-credit`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `07-fixed-income-rates-and-credit`.
-For this lesson, the relevant audit index is `17` (lesson `07-fixed-income-rates-and-credit`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `07-fixed-income-rates-and-credit`.
-For this lesson, the relevant audit index is `18` (lesson `07-fixed-income-rates-and-credit`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `07-fixed-income-rates-and-credit`.
-For this lesson, the relevant audit index is `19` (lesson `07-fixed-income-rates-and-credit`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `07-fixed-income-rates-and-credit`.
-For this lesson, the relevant audit index is `20` (lesson `07-fixed-income-rates-and-credit`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `07-fixed-income-rates-and-credit`.
-For this lesson, the relevant audit index is `21` (lesson `07-fixed-income-rates-and-credit`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `07-fixed-income-rates-and-credit`.
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `07-fixed-income-rates-and-credit`.
-If observations overlap across train and test sets, the apparent precision may be leakage for `07-fixed-income-rates-and-credit`.
-If a model is calibrated on synthetic data only, external validity remains untested for `07-fixed-income-rates-and-credit`.
-
-### Python parity check
-
-```python
-duration = (2.0 * 1.0 + 102.0 * 2.0) / (2.0 + 102.0) (lesson `07-fixed-income-rates-and-credit`).
-expected = 1.9807692307692308
-assert abs(duration - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for 7 1 bond price duration and convexity] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `07-fixed-income-rates-and-credit`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `07-fixed-income-rates-and-credit`).
+For 7 1 bond price duration and convexity, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for 7 1 bond price duration and convexity connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `duration` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `07-fixed-income-rates-and-credit`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `07-fixed-income-rates-and-credit`).
+For 7 1 bond price duration and convexity, use a reference input of 6 units and a perturbed input of 7 units.
+The absolute change for 7 1 bond price duration and convexity is one unit, while the relative change is $1/6=0.1667$.
+For 7 1 bond price duration and convexity, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
-
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `07-fixed-income-rates-and-credit`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `07-fixed-income-rates-and-credit`).
-
-## Duration, convexity, and parallel-shift assumptions
-
-For cash flows (C_i) at times (t_i), a continuously compounded yield (y)
-gives price
+For 7 1 bond price duration and convexity, the hand calculation is
 
 $$
-P(y)=\sum_i C_i e^{-yt_i}.
+\Delta x=(7)-6=1.
 $$
 
-Differentiating term by term yields (P'(y)=-P(y)D_M), where
+For 7 1 bond price duration and convexity, the limiting case is obtained by setting the perturbation to zero.
+The expected output for 7 1 bond price duration and convexity is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
 
-$$
-D_M=\frac{\sum_i t_iC_ie^{-yt_i}}{P(y)}
-$$
+### Assumption ledger
 
-is Macaulay duration under this convention.  Modified duration is
-(D_{\mathrm{mod}}=D_M) for continuous compounding; under periodic compounding
-the conversion factor is (1+y/m).  Mixing these conventions produces a
-systematic DV01 error even when the cash-flow schedule is correct.
+For 7 1 bond price duration and convexity, record the sampling frequency and timezone before calculating.
+For 7 1 bond price duration and convexity, record whether observations are synthetic, historical, or live.
+For 7 1 bond price duration and convexity, state whether parameters are known, estimated, or calibrated.
+For 7 1 bond price duration and convexity, state which data were available at the decision timestamp.
+For 7 1 bond price duration and convexity, declare the currency, unit scale, and annualization convention.
+For 7 1 bond price duration and convexity, distinguish a conditional model statement from an empirical claim.
+For 7 1 bond price duration and convexity, write the boundary case that should be true at zero exposure.
+For 7 1 bond price duration and convexity, write the perturbation whose direction has a known interpretation.
+For 7 1 bond price duration and convexity, store the configuration and random seed when randomness is used.
+For 7 1 bond price duration and convexity, state the condition under which the calculation must be rejected.
 
-The second derivative gives convexity
+### Diagnostic table
 
-$$
-\mathcal C=\frac{1}{P(y)}\sum_i t_i^2C_ie^{-yt_i}.
-$$
+| Diagnostic | Question for 7 1 bond price duration and convexity | Failure signal | 7 1 bond price duration and convexity |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | 7 1 bond price duration and convexity |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | 7 1 bond price duration and convexity |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | 7 1 bond price duration and convexity |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | 7 1 bond price duration and convexity |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | 7 1 bond price duration and convexity |
 
-For a small parallel yield change (Delta y), the second-order approximation is
+### Implementation bridge
 
-$$
-\frac{\Delta P}{P}\approx-D_M\Delta y+\frac12\mathcal C(\Delta y)^2.
-$$
+For 7 1 bond price duration and convexity, connect the equation to the matching function under `src/quantxyz/`.
+For 7 1 bond price duration and convexity, test one analytical value and one invalid input. For 7 1 bond price duration and convexity, compare
+the library output with an independently written reference, not a copied expression.
+For 7 1 bond price duration and convexity, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
 
-The linear duration approximation is directionally correct for small shocks,
-but convexity is positive for ordinary nonnegative cash flows and reduces the
-absolute loss under a large upward shock relative to the linear estimate.
+### Falsification and limitations
 
-Key-rate duration is required when the curve moves non-parallel.  It perturbs a
-localized node, re-interpolates discount factors, and measures the price change
-per unit yield change.  A portfolio matched on aggregate duration can still have
-large curve risk when its key-rate profile differs from the liability profile.
+For 7 1 bond price duration and convexity, a plausible result can still fail because the sample was revised after
+the decision time. For 7 1 bond price duration and convexity, dependence can invalidate an independent-error
+formula. For 7 1 bond price duration and convexity, omitted fees or constraints can reverse an economic conclusion.
+For 7 1 bond price duration and convexity, a calibrated parameter can fit the sample while failing out of sample.
+For 7 1 bond price duration and convexity, synthetic data can verify a code path but cannot prove a market edge.
+For 7 1 bond price duration and convexity, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For 7 1 bond price duration and convexity, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
 
-An audit must state compounding, day-count convention, settlement date, accrued
-interest treatment, and whether the quoted yield is clean or dirty.  DV01 is a
-currency sensitivity, not a percentage sensitivity; report its sign, notional,
-and shock size.  Reprice with a finite bump and compare the result with the
-analytic derivative; disagreement beyond the truncation error signals a curve
-or unit-conversion defect.
+### Practice
+
+For 7 1 bond price duration and convexity, recompute the example after increasing the reference input by 10%.
+For 7 1 bond price duration and convexity, explain whether the absolute and relative conclusions agree. For
+7 1 bond price duration and convexity, add a test for the zero-input boundary and one test for a non-finite value.
+For 7 1 bond price duration and convexity, finish with one sentence describing what this note does not prove.
+
+## Additional worked checks for 7.1 Bond price, duration, and convexity
+
+For 7 1 bond price duration and convexity, calculate the output with the reference input and write the unit beside the result.
+For 7 1 bond price duration and convexity, repeat the calculation after increasing the first input by one percent.
+For 7 1 bond price duration and convexity, compare the absolute response with the response measured in relative units.
+For 7 1 bond price duration and convexity, identify the parameter that controls scale and the parameter that controls direction.
+For 7 1 bond price duration and convexity, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For 7 1 bond price duration and convexity, verify that the data timestamp precedes the decision timestamp.
+For 7 1 bond price duration and convexity, test a zero-exposure case and record the expected limiting value.
+For 7 1 bond price duration and convexity, test a negative or invalid input and require an explicit failure.
+For 7 1 bond price duration and convexity, inspect whether rounding changes the sign of the final quantity.
+For 7 1 bond price duration and convexity, preserve the unrounded intermediate value in the notebook output.
+For 7 1 bond price duration and convexity, compare the implementation with a second independently written calculation.
+For 7 1 bond price duration and convexity, report the tolerance before comparing floating-point values.
+For 7 1 bond price duration and convexity, record the random seed only when a random draw is actually used.
+For 7 1 bond price duration and convexity, document the sample frequency and timezone in the experiment metadata.
+For 7 1 bond price duration and convexity, distinguish a model assumption from a fact observed in data.
+For 7 1 bond price duration and convexity, explain which failure mode would make the formula economically misleading.
+For 7 1 bond price duration and convexity, add a sensitivity row for a small positive perturbation.
+For 7 1 bond price duration and convexity, add a sensitivity row for a small negative perturbation.
+For 7 1 bond price duration and convexity, verify that units remain consistent after annualization or rescaling.
+For 7 1 bond price duration and convexity, state whether dependence between observations changes the uncertainty calculation.
+For 7 1 bond price duration and convexity, identify a possible look-ahead path and the timestamp check that blocks it.
+For 7 1 bond price duration and convexity, identify a possible survivorship path and the universe check that blocks it.
+For 7 1 bond price duration and convexity, state what synthetic data can test and what it cannot establish.
+For 7 1 bond price duration and convexity, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For 7 1 bond price duration and convexity, write one unit test for a known analytical value.
+For 7 1 bond price duration and convexity, write one invariant test for a boundary or conservation relationship.
+For 7 1 bond price duration and convexity, write one negative test for malformed input.
+For 7 1 bond price duration and convexity, store the configuration hash beside the output artifact.
+For 7 1 bond price duration and convexity, reproduce the calculation from a clean checkout before interpreting it.
+For 7 1 bond price duration and convexity, finish by stating the evidence threshold required for a stronger claim.

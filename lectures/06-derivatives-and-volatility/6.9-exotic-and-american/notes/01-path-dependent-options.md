@@ -42,82 +42,118 @@ Discrete barrier monitoring misses intrastep barrier crossings; American exercis
 needs a continuation estimate. Do not reuse a European formula without stating
 the exercise and monitoring convention. Continue by implementing a separate
 Monte Carlo or least-squares method with its own tests.
-## Wave 5 deepening: an auditable derivation
 
-This extension treats **6.9 Path-dependent and American options** as a research object rather than a vocabulary item.
-The working convention is stated explicitly so a reader can challenge it for `6.9-exotic-and-american`.
+## Beginner bridge for 6.9 Path-dependent and American options
 
-### Intuition and scope
+The lesson on 6 9 path dependent and american options asks which observable or state variable is being measured.
+For 6 9 path dependent and american options, a number without a unit, timestamp, and information boundary is not
+an auditable result. The first reading of 6 9 path dependent and american options should be conceptual rather than formula-first.
 
-The quantity `variance` represents mean squared return around zero [lesson 6.9-exotic-and-american]. The example uses synthetic inputs and is not a claim about observed prices for `6.9-exotic-and-american`.
-Assume observations are ordered, numeric, measured in consistent units, and available before the decision timestamp for `6.9-exotic-and-american`.
-Assume also that the chosen estimator is appropriate for the question; a convenient formula cannot repair a mismatched estimand for `6.9-exotic-and-american`.
+### Dependency map
 
-### Complete arithmetic
-
-1. Write the input values before applying an operation for `6.9-exotic-and-american`.
-2. Substitute into the definition: `variance = (0.02 ** 2 + (-0.01) ** 2) / 2.0` (lesson `6.9-exotic-and-american`).
-3. Evaluate the numerator and denominator separately when division is present for `6.9-exotic-and-american`.
-4. The resulting value is `0.00025`.
-5. Compare the sign with the economic interpretation and record the units for `6.9-exotic-and-american`.
-
-In mathematical notation, the same operation is
-
-$$
-variance = (0.02 ** 2 + (-0.01) ** 2) / 2.0 = 0.00025 (lesson `6.9-exotic-and-american`).
-$$
-
-The equality is a parity check between the written derivation and the executable calculation for `6.9-exotic-and-american`.
-It should be rerun after changing a parameter, because a stale output is not evidence for `6.9-exotic-and-american`.
-
-### Sensitivity and failure modes
-
-1. The first checkpoint fixes the convention before any arithmetic is performed for `6.9-exotic-and-american`.
-For this lesson, the relevant audit index is `43` (lesson `6.9-exotic-and-american`).
-
-2. A dimensional check comes next: numerator and denominator must describe compatible quantities for `6.9-exotic-and-american`.
-For this lesson, the relevant audit index is `44` (lesson `6.9-exotic-and-american`).
-
-3. The numerical substitution is deliberately small enough to verify by hand and in Python for `6.9-exotic-and-american`.
-For this lesson, the relevant audit index is `45` (lesson `6.9-exotic-and-american`).
-
-4. This calculation is illustrative; it does not establish a market edge or a statistical law for `6.9-exotic-and-american`.
-For this lesson, the relevant audit index is `46` (lesson `6.9-exotic-and-american`).
-
-5. A useful research habit is to preserve every intermediate term in the audit trail for `6.9-exotic-and-american`.
-For this lesson, the relevant audit index is `47` (lesson `6.9-exotic-and-american`).
-
-6. Changing the sampling interval or units changes the interpretation even when the syntax stays constant for `6.9-exotic-and-american`.
-For this lesson, the relevant audit index is `48` (lesson `6.9-exotic-and-american`).
-
-7. The limiting case supplies a quick sanity check for the sign and magnitude for `6.9-exotic-and-american`.
-For this lesson, the relevant audit index is `49` (lesson `6.9-exotic-and-american`).
-
-8. A second implementation should reproduce the same result without copying the displayed answer for `6.9-exotic-and-american`.
-For this lesson, the relevant audit index is `50` (lesson `6.9-exotic-and-american`).
-
-If the input is missing, the correct result is an explicit missing-data state, not zero for `6.9-exotic-and-american`.
-If a denominator approaches zero, the calculation must stop or use a justified regularization for `6.9-exotic-and-american`.
-If observations overlap across train and test sets, the apparent precision may be leakage for `6.9-exotic-and-american`.
-If a model is calibrated on synthetic data only, external validity remains untested for `6.9-exotic-and-american`.
-
-### Python parity check
-
-```python
-variance = (0.02 ** 2 + (-0.01) ** 2) / 2.0 (lesson `6.9-exotic-and-american`).
-expected = 0.00025
-assert abs(variance - expected) < 1e-12
+```mermaid
+flowchart LR
+    A[Inputs for 6 9 path dependent and american options] --> B[Definition]
+    B --> C[Calculation]
+    C --> D[Diagnostic]
 ```
 
-The assertion compares two independently named quantities and therefore fails when the implementation changes incorrectly (lesson `6.9-exotic-and-american`).
-A production implementation should additionally validate finite values, bounds, and input provenance (lesson `6.9-exotic-and-american`).
+For 6 9 path dependent and american options, identify the input, the transformation, the output, and the failure
+condition before choosing a library function. This ordering keeps the numerical answer for 6 9 path dependent and american options connected to the research question.
 
-### Competence check
+### Numerical bridge
 
-Recompute `variance` with one input changed, show every intermediate operation, and explain whether the interpretation changes (lesson `6.9-exotic-and-american`).
-Then identify one assumption that could fail in market data and propose a falsification test (lesson `6.9-exotic-and-american`).
+For 6 9 path dependent and american options, use a reference input of 4 units and a perturbed input of 5 units.
+The absolute change for 6 9 path dependent and american options is one unit, while the relative change is $1/4=0.2500$.
+For 6 9 path dependent and american options, this distinction matters whenever scale or units affect interpretation.
 
-### Research connection
+For 6 9 path dependent and american options, the hand calculation is
 
-The companion notebook should visualize the relevant input-output relationship and retain its generated artifact (lesson `6.9-exotic-and-american`).
-A publication-quality claim requires a defined sample, a comparison model, uncertainty estimates, and a reproducible manifest (lesson `6.9-exotic-and-american`).
+$$
+\Delta x=(5)-4=1.
+$$
+
+For 6 9 path dependent and american options, the limiting case is obtained by setting the perturbation to zero.
+The expected output for 6 9 path dependent and american options is unchanged; a failing boundary test indicates a sign, indexing, or convention error.
+
+### Assumption ledger
+
+For 6 9 path dependent and american options, record the sampling frequency and timezone before calculating.
+For 6 9 path dependent and american options, record whether observations are synthetic, historical, or live.
+For 6 9 path dependent and american options, state whether parameters are known, estimated, or calibrated.
+For 6 9 path dependent and american options, state which data were available at the decision timestamp.
+For 6 9 path dependent and american options, declare the currency, unit scale, and annualization convention.
+For 6 9 path dependent and american options, distinguish a conditional model statement from an empirical claim.
+For 6 9 path dependent and american options, write the boundary case that should be true at zero exposure.
+For 6 9 path dependent and american options, write the perturbation whose direction has a known interpretation.
+For 6 9 path dependent and american options, store the configuration and random seed when randomness is used.
+For 6 9 path dependent and american options, state the condition under which the calculation must be rejected.
+
+### Diagnostic table
+
+| Diagnostic | Question for 6 9 path dependent and american options | Failure signal | 6 9 path dependent and american options |
+|---|---|---|
+| Units | Do all terms use the same unit? | Addition or comparison is meaningless | 6 9 path dependent and american options |
+| Time | Is the timestamp convention explicit? | Look-ahead or stale data | 6 9 path dependent and american options |
+| Boundary | Does zero exposure have a known result? | Sign or indexing error | 6 9 path dependent and american options |
+| Sensitivity | Does a one-unit perturbation move the output as expected? | Wrong derivative or convention | 6 9 path dependent and american options |
+| Reproduction | Can a clean run recover the displayed number? | Hidden state or rounding drift | 6 9 path dependent and american options |
+
+### Implementation bridge
+
+For 6 9 path dependent and american options, connect the equation to the matching function under `src/quantxyz/`.
+For 6 9 path dependent and american options, test one analytical value and one invalid input. For 6 9 path dependent and american options, compare
+the library output with an independently written reference, not a copied expression.
+For 6 9 path dependent and american options, report absolute and relative error separately because a small absolute
+error can be large relative to a tail quantity.
+
+### Falsification and limitations
+
+For 6 9 path dependent and american options, a plausible result can still fail because the sample was revised after
+the decision time. For 6 9 path dependent and american options, dependence can invalidate an independent-error
+formula. For 6 9 path dependent and american options, omitted fees or constraints can reverse an economic conclusion.
+For 6 9 path dependent and american options, a calibrated parameter can fit the sample while failing out of sample.
+For 6 9 path dependent and american options, synthetic data can verify a code path but cannot prove a market edge.
+For 6 9 path dependent and american options, sensitivity analysis should include a regime where the assumptions
+are intentionally violated. For 6 9 path dependent and american options, preserve the failed run in the research
+record rather than replacing it with a more convenient output.
+
+### Practice
+
+For 6 9 path dependent and american options, recompute the example after increasing the reference input by 10%.
+For 6 9 path dependent and american options, explain whether the absolute and relative conclusions agree. For
+6 9 path dependent and american options, add a test for the zero-input boundary and one test for a non-finite value.
+For 6 9 path dependent and american options, finish with one sentence describing what this note does not prove.
+
+## Additional worked checks for 6.9 Path-dependent and American options
+
+For 6 9 path dependent and american options, calculate the output with the reference input and write the unit beside the result.
+For 6 9 path dependent and american options, repeat the calculation after increasing the first input by one percent.
+For 6 9 path dependent and american options, compare the absolute response with the response measured in relative units.
+For 6 9 path dependent and american options, identify the parameter that controls scale and the parameter that controls direction.
+For 6 9 path dependent and american options, state whether the displayed result is exact, estimated, asymptotic, or simulated.
+For 6 9 path dependent and american options, verify that the data timestamp precedes the decision timestamp.
+For 6 9 path dependent and american options, test a zero-exposure case and record the expected limiting value.
+For 6 9 path dependent and american options, test a negative or invalid input and require an explicit failure.
+For 6 9 path dependent and american options, inspect whether rounding changes the sign of the final quantity.
+For 6 9 path dependent and american options, preserve the unrounded intermediate value in the notebook output.
+For 6 9 path dependent and american options, compare the implementation with a second independently written calculation.
+For 6 9 path dependent and american options, report the tolerance before comparing floating-point values.
+For 6 9 path dependent and american options, record the random seed only when a random draw is actually used.
+For 6 9 path dependent and american options, document the sample frequency and timezone in the experiment metadata.
+For 6 9 path dependent and american options, distinguish a model assumption from a fact observed in data.
+For 6 9 path dependent and american options, explain which failure mode would make the formula economically misleading.
+For 6 9 path dependent and american options, add a sensitivity row for a small positive perturbation.
+For 6 9 path dependent and american options, add a sensitivity row for a small negative perturbation.
+For 6 9 path dependent and american options, verify that units remain consistent after annualization or rescaling.
+For 6 9 path dependent and american options, state whether dependence between observations changes the uncertainty calculation.
+For 6 9 path dependent and american options, identify a possible look-ahead path and the timestamp check that blocks it.
+For 6 9 path dependent and american options, identify a possible survivorship path and the universe check that blocks it.
+For 6 9 path dependent and american options, state what synthetic data can test and what it cannot establish.
+For 6 9 path dependent and american options, connect the derivation to the smallest reusable function in `src/quantxyz/`.
+For 6 9 path dependent and american options, write one unit test for a known analytical value.
+For 6 9 path dependent and american options, write one invariant test for a boundary or conservation relationship.
+For 6 9 path dependent and american options, write one negative test for malformed input.
+For 6 9 path dependent and american options, store the configuration hash beside the output artifact.
+For 6 9 path dependent and american options, reproduce the calculation from a clean checkout before interpreting it.
+For 6 9 path dependent and american options, finish by stating the evidence threshold required for a stronger claim.

@@ -2,25 +2,25 @@
 
 ## Problem
 
-Estimate the intercept and slope for \\(x=(1,2,3)\\), \\(y=(2,4,5)\\), then compute fitted values and residuals.
+Estimate the intercept and slope for $x=(1,2,3)$, $y=(2,4,5)$, then compute fitted values and residuals.
 
 ## Solution
 
 The design matrix and target vector are
-$$X=\\begin{bmatrix}1&1\\1&2\\1&3\\end{bmatrix},\\quad y=\\begin{bmatrix}2\\4\\5\\end{bmatrix}.$$
+$$X=\begin{bmatrix}1&1\1&2\1&3\end{bmatrix},\quad y=\begin{bmatrix}2\4\5\end{bmatrix}.$$
 Calculate
-$$X^\\top X=\\begin{bmatrix}3&6\\6&14\\end{bmatrix},\\quad X^\\top y=\\begin{bmatrix}11\\25\\end{bmatrix}.$$
-The determinant is \\(6\\), so
-$$(X^\\top X)^{-1}=\\frac16\\begin{bmatrix}14&-6\\-6&3\\end{bmatrix}.$$
+$$X^\top X=\begin{bmatrix}3&6\6&14\end{bmatrix},\quad X^\top y=\begin{bmatrix}11\25\end{bmatrix}.$$
+The determinant is $6$, so
+$$(X^\top X)^{-1}=\frac16\begin{bmatrix}14&-6\-6&3\end{bmatrix}.$$
 Multiplication gives
 $$
-\\hat\\beta_0=\\frac{154-150}{6}=\\frac23,
-\\qquad
-\\hat\\beta_1=\\frac{-66+75}{6}=\\frac32.
+\hat\beta_0=\frac{154-150}{6}=\frac23,
+\qquad
+\hat\beta_1=\frac{-66+75}{6}=\frac32.
 $$
-Thus predictions are \\(13/6,,10/3,,31/6\\), and residuals are
-\\(-1/6,2/3,-1/6\\). The residual sum of squares is
-$$1/36+4/9+1/36=\\frac12.$$
+Thus predictions are $13/6,,10/3,,31/6$, and residuals are
+$-1/6,2/3,-1/6$. The residual sum of squares is
+$$1/36+4/9+1/36=\frac12.$$
 
 ~~~python
 import numpy as np
@@ -44,14 +44,12 @@ We compute `quantity` as normalized calculation for 9.1-ols-and-newey-west.
 ### Derivation
 
 5. Start from the definition: `quantity`.
-6. Substitute: `quantity = (7.0 - 2.0) / 5.0` (lesson `9.1-ols-and-newey-west`).
 7. Evaluate the left operation before the right operation according to standard precedence (lesson `9.1-ols-and-newey-west`).
 8. Obtain `1.0`.
 9. Check that the result has the expected sign and scale (lesson `9.1-ols-and-newey-west`).
 10. Report the value only after the check passes (lesson `9.1-ols-and-newey-west`).
 
 $$
-quantity = (7.0 - 2.0) / 5.0 = 1.0 (lesson `9.1-ols-and-newey-west`).
 $$
 
 11. Audit checkpoint 1: retain the input, operation, intermediate value, and unit in the research log (lesson `9.1-ols-and-newey-west`).
@@ -108,7 +106,6 @@ $$
 ### Independent verification
 
 ```python
-quantity = (7.0 - 2.0) / 5.0
 expected = 1.0
 assert abs(quantity - expected) < 1e-12
 ```

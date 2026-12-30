@@ -37,3 +37,18 @@ Track 05 remains the prerequisite for the replication derivation and the
 implementation conventions.
 
 Canonical notebook discovery: [notebooks/README.md](notebooks/README.md).
+
+## Ordered sub-track map
+
+GitHub displays directory names lexicographically. Use this numerical order for study:
+
+- [6.1 — payoffs and bounds](6.1-payoffs-and-bounds/)
+- [6.2 — binomial trees](6.2-binomial-trees/)
+- [6.3 — bsm pde](6.3-bsm-pde/)
+- [6.4 — risk neutral expectation](6.4-risk-neutral-expectation/)
+- [6.5 — greeks and hedging](6.5-greeks-and-hedging/)
+- [6.6 — discrete hedging](6.6-discrete-hedging/)
+- [6.7 — implied volatility](6.7-implied-volatility/)
+- [6.8 — volatility surfaces](6.8-volatility-surfaces/)
+- [6.9 — exotic and american](6.9-exotic-and-american/)
+- [6.10 — stochastic volatility and jumps](6.10-stochastic-volatility-and-jumps/)
