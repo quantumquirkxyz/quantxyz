@@ -1,0 +1,8 @@
+domain: 11-digital-assets-and-defi-quant
+title: Digital Assets and DeFi Quantitative Research
+subtracks:
+  - {id: 11.1, title: Crypto spot, perpetuals, and funding, difficulty: Intermediate, prerequisites: [5.1, 10.1], mastery_check: Compute funding cash flow with explicit contract units.}
+  - {id: 11.2, title: Basis, carry, arbitrage, margin, and liquidation, difficulty: Advanced, prerequisites: [11.1, 10.5], mastery_check: Produce a liquidation price under stated maintenance margin.}
+  - {id: 11.3, title: Constant-product AMMs and slippage, difficulty: Intermediate, prerequisites: [1.8, 5.4], mastery_check: Derive output amount and marginal price from x y = k.}
+  - {id: 11.4, title: Impermanent loss, LVR, and concentrated liquidity, difficulty: Research, prerequisites: [11.3, 10.5], mastery_check: Separate fee income from mark-to-market loss in a toy pool.}
+  - {id: 11.5, title: On-chain data, provenance, MEV, and protocol risk, difficulty: Research, prerequisites: [12.1, 12.2], mastery_check: Reproduce a metric from a pinned block range and checksum.}

@@ -1,0 +1,116 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,booktabs,geometry}
+\geometry{margin=1in}
+\title{Derivatives and Asset Pricing}
+\author{Quantitative Finance Research Lab}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section{Assumptions and payoffs}
+Let $S_t$ be spot, $K$ strike, $T$ maturity, $r$ the continuously compounded
+rate, $q$ a continuous dividend yield, and $\sigma>0$ constant volatility. A
+European call and put pay
+\[
+C_T=(S_T-K)^+,\qquad P_T=(K-S_T)^+.
+\]
+The model assumes a frictionless market, continuous trading, continuous paths,
+European exercise, and sufficient integrability for the stochastic integrals.
+
+\section{Replication and the PDE}
+Under the physical measure,
+\[
+dS_t=\mu S_t\,dt+\sigma S_t\,dW_t^{\mathbb P}.
+\]
+For an option value $V(t,S)$, Itô's lemma gives
+\[
+dV=\left(V_t+\mu SV_S+\frac12\sigma^2S^2V_{SS}\right)dt
+ +\sigma SV_SdW_t^{\mathbb P}.
+\]
+Short one option and hold $\Delta_t=V_S$ shares. Then
+\[
+\begin{aligned}
+d\Pi_t&=-dV+V_SdS\\
+&=\left(-V_t-\frac12\sigma^2S^2V_{SS}\right)dt.
+\end{aligned}
+\]
+Since the portfolio is locally riskless, $d\Pi_t=r(-V+SV_S)dt$. Hence
+\[
+\boxed{V_t+\frac12\sigma^2S^2V_{SS}+rSV_S-rV=0.}
+\]
+The drift $\mu$ cancels from the replication argument.
+
+\section{Risk-neutral solution}
+Under the pricing measure $\mathbb Q$,
+\[
+dS_t=(r-q)S_tdt+\sigma S_tdW_t^{\mathbb Q},
+\qquad
+S_T=S_0\exp\left((r-q-\tfrac12\sigma^2)T+\sigma\sqrt{T}Z\right),
+\]
+where $Z\sim N(0,1)$. Define
+\[
+d_1=\frac{\ln(S_0/K)+(r-q+\frac12\sigma^2)T}{\sigma\sqrt{T}},
+\qquad d_2=d_1-\sigma\sqrt{T}.
+\]
+Discounting the risk-neutral expectation gives
+\[
+C_0=S_0e^{-qT}N(d_1)-Ke^{-rT}N(d_2),
+\]
+\[
+P_0=Ke^{-rT}N(-d_2)-S_0e^{-qT}N(-d_1).
+\]
+
+\section{Worked calculation}
+For $S_0=K=100$, $r=0.05$, $q=0$, $\sigma=0.20$, and $T=1$,
+\[
+\ln(S_0/K)=0,\quad \tfrac12\sigma^2=0.020000,
+\quad d_1=\frac{0.070000}{0.200000}=0.350000,
+\quad d_2=0.150000.
+\]
+The numerical values are
+\[
+N(d_1)=0.6368306512,\quad N(d_2)=0.5596176924,
+\quad e^{-rT}=0.9512294245.
+\]
+Therefore
+\[
+\begin{aligned}
+C_0&=100(0.6368306512)-100(0.9512294245)(0.5596176924)\\
+&=63.68306512-53.23248155=10.45058357,
+\end{aligned}
+\]
+and
+\[
+P_0=100(0.9512294245)(0.4403823076)-100(0.3631693488)
+=41.88923644-36.31571042=5.57352602.
+\]
+Put--call parity is
+\[
+C_0-P_0=4.87705755=S_0-Ke^{-rT}.
+\]
+
+\section{Greeks and research boundary}
+For a call with $q=0$,
+\[
+\Delta=N(d_1),\quad \Gamma=\frac{\phi(d_1)}{S_0\sigma\sqrt{T}},
+\quad \mathrm{Vega}=S_0\phi(d_1)\sqrt{T},
+\]
+\[
+\Theta= -\frac{S_0\phi(d_1)\sigma}{2\sqrt{T}}-rKe^{-rT}N(d_2),
+\qquad \rho=KTe^{-rT}N(d_2).
+\]
+At $d_1=0.35$, $\phi(d_1)=0.3752403469$, so
+\[
+\Delta=0.6368306512,\quad \Gamma=0.0187620173,
+\quad \mathrm{Vega}=37.52403469,
+\quad \Theta=-6.41402755,\quad \rho=53.23248155.
+\]
+These formulas are conditional on BSM assumptions. Calibration requires quote
+conventions, bid--ask treatment, interpolation, and out-of-sample checks.
+
+\section*{References}
+Black, F., and Scholes, M. (1973). The pricing of options and corporate
+liabilities. \emph{Journal of Political Economy}, 81(3), 637--654.
+
+\end{document}

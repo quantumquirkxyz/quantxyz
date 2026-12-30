@@ -1,0 +1,15 @@
+track: T01
+title: Mathematical Foundations
+status: canonical
+prerequisites: []
+sequence:
+  - id: vectors-matrices
+    note: notes/01-linear-algebra-and-conditioning.md
+    notebook: notebooks/01-linear-algebra-and-conditioning.ipynb
+  - id: conditioning-and-error
+    note: notes/01-linear-algebra-and-conditioning.md
+    notebook: notebooks/01-linear-algebra-and-conditioning.ipynb
+worked_problems:
+  - worked-problems/01-conditioning-and-portfolio-variance.md
+references: references.md
+assets: assets/README.md

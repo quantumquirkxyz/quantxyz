@@ -1,0 +1,20 @@
+track: T06
+title: Econometrics and Machine Learning
+status: canonical
+prerequisites:
+  - T02
+  - T03
+sequence:
+  - id: data-generating-processes
+    note: notes/01-data-generating-processes.md
+    notebook: notebooks/forecasting-leakage-and-baselines.ipynb
+  - id: leakage-safe-validation
+    note: notes/02-leakage-safe-forecasting.md
+    notebook: notebooks/forecasting-leakage-and-baselines.ipynb
+  - id: inference-and-evaluation
+    note: notes/03-inference-and-evaluation.md
+    notebook: notebooks/forecasting-leakage-and-baselines.ipynb
+worked_problems:
+  - worked-problems/01-leakage-safe-forecasting.md
+references: references.md
+assets: assets/README.md

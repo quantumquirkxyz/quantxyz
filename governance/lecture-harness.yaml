@@ -1,0 +1,49 @@
+version: "1.0"
+name: lecture-curriculum-loop-harness
+purpose: "Coordinate bounded agents that convert the conceptual graph into auditable lecture notes and practical notebooks."
+
+loop:
+  stages:
+    - inventory
+    - specify
+    - implement
+    - validate
+    - review
+    - integrate
+    - regress
+  stop_conditions:
+    - "all tracks have a README, theory note, practical notebook, references, and competence check"
+    - "all lecture and notebook contracts pass"
+    - "repository quality gate passes"
+    - "remaining external dependencies are recorded"
+
+agent_graph:
+  nodes:
+    - id: curriculum-architect
+      role: "owns track taxonomy and cross-track prerequisites"
+    - id: theory-author
+      role: "writes complete Markdown derivations and source references"
+    - id: notebook-engineer
+      role: "implements calculations and visualizations"
+    - id: bibliography-reviewer
+      role: "checks references, URLs, editions, and licensing"
+    - id: pedagogy-reviewer
+      role: "checks accessibility, ordering, notation, and skipped steps"
+    - id: reproducibility-reviewer
+      role: "checks deterministic execution and artifact provenance"
+    - id: integration-reviewer
+      role: "runs harness checks and records decisions"
+  edges:
+    - [curriculum-architect, theory-author]
+    - [curriculum-architect, notebook-engineer]
+    - [theory-author, bibliography-reviewer]
+    - [notebook-engineer, reproducibility-reviewer]
+    - [bibliography-reviewer, pedagogy-reviewer]
+    - [reproducibility-reviewer, integration-reviewer]
+    - [pedagogy-reviewer, integration-reviewer]
+
+safety:
+  - "synthetic examples are not empirical evidence"
+  - "no live credentials, private keys, or order submission"
+  - "agents use disjoint write scopes"
+  - "every claim maps to a source, derivation, calculation, or explicit limitation"

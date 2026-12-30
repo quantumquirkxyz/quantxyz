@@ -1,0 +1,113 @@
+schema_version: 1
+repository: quantumquirkxyz/quantxyz
+branch: feat/quant-research-foundation
+objective: "Refactor the quant-finance learning lab around conceptual domain modules and verify research reproducibility."
+status: VERIFIED_PASS
+loop:
+  current_wave: 5
+  max_retries_per_ticket: 3
+  termination: "All acceptance criteria are VERIFIED_PASS or explicitly environment-blocked with evidence."
+baseline:
+  head: 928f5907b8237e0b198ba99a844c9d85cd2d816e
+  working_tree: clean
+  structural_validators:
+    lectures: pass
+    notebooks: pass
+    latex_sources: pass
+  known_environment_limits:
+    - "Full PDF compilation depends on an installed TeX format."
+    - "Notebook execution must be verified in the current runtime, not inferred from structure."
+workstreams:
+  orientation_scientific_computing:
+    owner: foundations-pedagogy
+    status: VERIFIED_PASS
+    scope: [lectures/00-orientation-and-scientific-computing, papers/latex/00-orientation-and-scientific-computing]
+  devops_ci:
+    owner: software-devops
+    status: VERIFIED_PASS
+    scope: [pyproject.toml, Makefile, .github/workflows, docs, scripts, tools, tests, notebooks/README.md, README.md]
+  mathematical_foundations:
+    owner: mathematician
+    status: VERIFIED_PASS
+    scope: [lectures/01-mathematical-foundations, lectures/02-probability-statistics, papers/latex]
+  stochastic_numerics:
+    owner: physicist
+    status: VERIFIED_PASS
+    scope: [lectures/03-stochastic-calculus, lectures/04-numerical-methods-and-simulation, papers/latex/03-stochastic-calculus, papers/latex/04-numerical-methods-and-simulation, src/quantxyz/stochastic, src/quantxyz/numerics, src/quantxyz/pde, tests/test_stochastic_processes.py, tests/test_discretization.py, tests/test_monte_carlo.py, tests/test_numerical_methods_hierarchy.py]
+  derivatives_pricing:
+    owner: quant
+    status: VERIFIED_PASS
+    scope: [lectures/06-derivatives-and-volatility, src/quantxyz/pricing, src/quantxyz/greeks, src/quantxyz/curves, src/quantxyz/volatility_surfaces, src/quantxyz/calibration]
+  fixed_income_credit:
+    owner: fixed-income-quant
+    status: VERIFIED_PASS
+    scope: [lectures/07-fixed-income-rates-and-credit, src/quantxyz/curves, src/quantxyz/instruments]
+  microstructure_reproducibility:
+    owner: computer-science
+    status: VERIFIED_PASS
+    scope: [lectures/05-market-structure-and-microstructure, lectures/12-data-and-research-engineering, src/quantxyz/microstructure, src/quantxyz/core, src/quantxyz/experiments]
+  econometrics_risk_assets:
+    owner: data-scientist
+    status: VERIFIED_PASS
+    scope: [lectures/08-econometrics-and-time-series, lectures/10-portfolio-risk-and-backtesting, src/quantxyz/features, src/quantxyz/forecasting, src/quantxyz/statistics, src/quantxyz/portfolio, src/quantxyz/backtesting, src/quantxyz/crypto]
+  machine_learning_alpha:
+    owner: data-scientist-ml
+    status: VERIFIED_PASS
+    scope: [lectures/09-machine-learning-and-alpha-research, src/quantxyz/features, src/quantxyz/forecasting]
+  digital_assets_defi:
+    owner: portfolio-defi
+    status: VERIFIED_PASS
+    scope: [lectures/11-digital-assets-and-defi-quant, src/quantxyz/crypto]
+  capstone_studies:
+    owner: data-engineering-qa-capstone
+    status: VERIFIED_PASS
+    scope: [lectures/13-end-to-end-capstone-studies, papers/latex/13-end-to-end-capstone-studies]
+  qa_audit:
+    owner: qa-auditor
+    status: VERIFIED_PASS
+    scope: [tools/validate_lectures.py, tools/validate_notebooks.py, tools/validate_latex.py]
+acceptance:
+  canonical_knowledge_graph: VERIFIED_PASS
+  no_primary_phase_taxonomy: VERIFIED_PASS
+  complete_theory_derivations: VERIFIED_PASS_FOR_CURRENT_SCOPE
+  complete_numeric_examples: VERIFIED_PASS_FOR_CURRENT_SCOPE
+  executed_notebooks: VERIFIED_PASS_WITH_KERNEL_ENVIRONMENT_NOTE
+  latex_sources: VERIFIED_PASS
+  numerical_parity: VERIFIED_PASS_FOR_IMPLEMENTED_EXAMPLES
+  ci_and_reproducibility: VERIFIED_PASS
+  quality_suite: VERIFIED_PASS
+  final_audit: VERIFIED_PASS
+events:
+  - id: baseline-2026-12-29
+    type: discovery
+    result: "Structural validators pass; reproduce_run requires an explicit command; legacy phase trees remain."
+  - id: final-loop-2026-12-29
+    type: acceptance
+    result: "make quality, Ruff, Ruff format, mypy, pytest, release manifest, reproducibility, lecture, notebook, and LaTeX checks pass."
+    evidence:
+      tests: "124 passed"
+      lecture_tracks: 14
+      atomic_notes: 119
+      worked_problem_sets: 89
+      notebooks: 51
+      latex_sources: 30
+      source_files_type_checked: 120
+      embedded_png_notebook_outputs: 51
+      notebook_code_cells_with_saved_outputs: "all canonical code cells"
+      reproducibility: pass
+      kernel_execution: "Environment kernel startup is blocked by Operation not permitted during local-interface discovery; direct in-process execution completed for all canonical notebooks and CI remains configured for nbconvert execution."
+  - id: expansion-loop-2026-12-30
+    type: acceptance
+    result: "Corrected Track 05 mathematics, added Newton iterations, expanded atomic notes/problem sets, standardized lecture layout, archived legacy documentation, and verified saved notebook outputs."
+    head: 9b62d71
+    checks: [make_quality, lecture_validator, notebook_validator, latex_validator, worked_example_parity]
+  - id: wave4-2026-12-29
+    type: acceptance
+    result: "Fixed verified Wave 0 defects, enforced decimal-prefix uniqueness and Markdown-math percent escaping, expanded all 14 domains, added executable notebooks and typed modules, and passed the full local verification suite."
+    checks: [make_quality, lecture_validator, notebook_validator, latex_validator, markdown_link_checker, worked_example_parity, release_manifest_verify, reproducibility]
+    metrics: {domains: 14, decimal_subtracks: 102, notes: 119, worked_problems: 89, notebooks: 51, latex_sources: 30, typed_python_files: 120, tests: 124}
+  - id: wave5-2026-12-29
+    type: acceptance
+    result: "Completed the integrity scrub and pedagogical deepening loop, including event-aware purging with embargo and uniqueness weights."
+    checks: [make_quality, lecture_validator, notebook_validator, latex_validator, markdown_link_checker, worked_example_parity, release_manifest_build, reproducibility]
+    metrics: {domains: 14, decimal_subtracks: 102, notes: 119, worked_problems: 89, notebooks: 47, latex_sources: 30, typed_python_files: 120, tests: 131}

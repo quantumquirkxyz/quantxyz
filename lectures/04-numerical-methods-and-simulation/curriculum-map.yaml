@@ -1,0 +1,74 @@
+domain: 04-numerical-methods-and-simulation
+title: Numerical Methods and Simulation
+status: canonical
+subtracks:
+  - id: 4.1
+    title: Floating-point arithmetic, cancellation, and stability
+    difficulty: Foundational
+    prerequisites: [0.3, 1.1]
+    mastery: Diagnose loss of significance and choose a numerically stable expression.
+    artifacts:
+      notes: [4.1-floating-point/notes/01-machine-epsilon-and-cancellation.md]
+      worked_problems: [4.1-floating-point/worked-problems/01-cancellation.md]
+  - id: 4.2
+    title: Bisection, Newton, secant, and Brent root finding
+    difficulty: Intermediate
+    prerequisites: [1.1]
+    mastery: Explain the convergence trade-off between a bracketed and derivative-based method.
+    artifacts:
+      notes: [notes/02-root-finding.md, 4.2-root-finding/notes/01-bracketing-and-newton.md]
+      worked_problems: [worked-problems/01-root-quadrature-and-error.md, 4.2-root-finding/worked-problems/01-bisection-vs-newton.md]
+  - id: 4.3
+    title: Finite differences and quadrature
+    difficulty: Intermediate
+    prerequisites: [1.2, 1.3]
+    mastery: Derive a truncation error and verify a quadrature rule against a known integral.
+    artifacts:
+      notes: [4.3-quadrature/notes/01-trapezoid-and-simpson.md]
+      worked_problems: [4.3-quadrature/worked-problems/01-simpson-polynomial.md]
+  - id: 4.4
+    title: Tridiagonal, conjugate-gradient, and sparse linear solvers
+    difficulty: Advanced
+    prerequisites: [1.5, 1.6]
+    mastery: Match a solver to symmetry, definiteness, sparsity, and conditioning.
+    artifacts:
+      notes: [4.4-linear-solvers/notes/01-tridiagonal-systems.md]
+      worked_problems: [4.4-linear-solvers/worked-problems/01-two-by-two-system.md]
+  - id: 4.5
+    title: Euler–Maruyama, Milstein, and SDE convergence
+    difficulty: Advanced
+    prerequisites: [3.5, 4.1]
+    mastery: Use shared increments and a log-log slope to measure discretization error.
+    artifacts: [notes/03-sde-convergence.md]
+  - id: 4.6
+    title: Monte Carlo integration and confidence intervals
+    difficulty: Intermediate
+    prerequisites: [2.2, 4.1]
+    mastery: Report an estimate, standard error, and interval rather than only a point estimate.
+    artifacts: [notes/04-monte-carlo-error.md]
+  - id: 4.7
+    title: Variance reduction and quasi-Monte Carlo
+    difficulty: Advanced
+    prerequisites: [4.6]
+    mastery: Compare variance empirically while preserving the estimator's target.
+    artifacts:
+      notes: [4.7-variance-reduction/notes/01-antithetic-pairs.md]
+      worked_problems: [4.7-variance-reduction/worked-problems/01-antithetic-linear.md]
+  - id: 4.8
+    title: Explicit, implicit, and Crank–Nicolson PDE solvers
+    difficulty: Research
+    prerequisites: [1.7, 4.4]
+    mastery: State a stability restriction and compare a grid solution with a pricing reference.
+    artifacts:
+      notes: [4.8-finite-difference-pdes/notes/01-explicit-heat-equation.md]
+      worked_problems: [4.8-finite-difference-pdes/worked-problems/01-stability-ratio.md]
+  - id: 4.9
+    title: Numerical optimization and model calibration
+    difficulty: Research
+    prerequisites: [1.8, 4.2]
+    mastery: Separate objective error, parameter error, and model misspecification.
+    artifacts:
+      notes: [4.9-calibration/notes/01-least-squares-calibration.md]
+      worked_problems: [4.9-calibration/worked-problems/01-linear-calibration.md]
+references: references.md
+assets: assets/README.md

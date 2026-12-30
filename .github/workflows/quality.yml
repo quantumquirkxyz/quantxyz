@@ -1,0 +1,25 @@
+name: quality
+
+on:
+  push:
+    branches: [main, "feat/**"]
+  pull_request:
+
+jobs:
+  python-quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - name: Install package
+        run: python -m pip install -e ".[dev]"
+      - name: Run quality checks
+        run: make quality
+      - name: Check internal Markdown links
+        run: python tools/check_markdown_links.py
+      - name: Verify release manifest and deterministic replay
+        run: |
+          python scripts/build_release_manifest.py build
+          python scripts/reproduce_run.py -- python -c "import quantxyz"

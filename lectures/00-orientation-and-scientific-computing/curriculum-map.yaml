@@ -1,0 +1,23 @@
+domain: 00-orientation-and-scientific-computing
+title: Orientation and Scientific Computing
+subtracks:
+  - id: 0.1
+    title: How quantitative finance works
+    difficulty: Foundational
+    prerequisites: []
+    mastery_check: Explain an asset, venue, position, return, and risk without jargon.
+  - id: 0.2
+    title: Arithmetic, algebra, logarithms, exponentials, and compounding
+    difficulty: Foundational
+    prerequisites: [0.1]
+    mastery_check: Convert between simple and continuously compounded returns.
+  - id: 0.3
+    title: Python for scientific computing
+    difficulty: Foundational
+    prerequisites: [0.2]
+    mastery_check: Vectorize a return calculation and quantify round-off error.
+  - id: 0.4
+    title: Data manipulation, visualization, and reproducible notebooks
+    difficulty: Foundational
+    prerequisites: [0.3]
+    mastery_check: Produce a seeded figure and a manifest containing its inputs.

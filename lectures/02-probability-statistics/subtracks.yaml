@@ -1,0 +1,13 @@
+# Decimal subtrack map
+subtracks:
+  - 2.1-counting-and-bayes
+  - 2.2-random-variables
+  - 2.3-core-distributions
+  - 2.4-joint-laws-and-covariance
+  - 2.5-mgf-cf-and-clt
+  - 2.6-measure-theoretic-probability
+  - 2.7-conditional-expectation
+  - 2.8-heavy-tails-evt-and-copulas
+  - 2.9-mle-and-fisher-information
+  - 2.10-testing-bootstrap-and-fdr
+  - 2.11-bayesian-kl-and-kelly

@@ -1,0 +1,3797 @@
+{
+  "file_count": 758,
+  "files": [
+    {
+      "path": ".github/workflows/quality.yml",
+      "sha256": "98c06b13ddd5afa16865df2b7ce51366b14de8c052f544f7e71e3f2083db3aca",
+      "size_bytes": 695
+    },
+    {
+      "path": ".github/workflows/reproducibility.yml",
+      "sha256": "6fbcaf5707e15e4c5f4a07fa2a3bd259909fc3ca1fc21c5da7b847ecaa73b518",
+      "size_bytes": 914
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "5a6b85c106d5d6aead2378907fbb373e9c752c3efbb7d538978384b9b908e350",
+      "size_bytes": 308
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "bc5131aa89f33a0becb5300df5530fcfb99c24e9682ee4c3ae7b9569bf6baab9",
+      "size_bytes": 1690
+    },
+    {
+      "path": "CITATION.cff",
+      "sha256": "8ae28aec168b5b4424df7df78d01ab76fdcf908ebe1f427037f6b17e7dd4f6fa",
+      "size_bytes": 334
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "cacd083ff423790f2db8cac8d6ef61d231441684275269e7e30dd9a1ecd4c404",
+      "size_bytes": 1265
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "80848966a7c674d36caf8b782c937ae18bd2565902133994638bcd675fd2a020",
+      "size_bytes": 1081
+    },
+    {
+      "path": "Makefile",
+      "sha256": "f3c73e137d900b933ab85b4fc308f238812039c803ae5a613abd46765e0c0101",
+      "size_bytes": 465
+    },
+    {
+      "path": "README.md",
+      "sha256": "0a21bef5f88a978687bf8ce154e226e7a0b6a05c23a2dd46f0f141a6421b8bb1",
+      "size_bytes": 9403
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "652d7b2f30f2f4f4d680a4ee8dbb148278c4ce867d458f496ebe3f8548207f67",
+      "size_bytes": 464
+    },
+    {
+      "path": "configs/research-default.yaml",
+      "sha256": "fcb8d3f81fa8d2418f1a75105c4f19a082367112d32122b18fc7a7a58b5394be",
+      "size_bytes": 293
+    },
+    {
+      "path": "curriculum/README.md",
+      "sha256": "cca55c4c55204579613a6d6f38ec23b3e46ae9a67f66db61271e760e2c779e6b",
+      "size_bytes": 1445
+    },
+    {
+      "path": "curriculum/roadmap.md",
+      "sha256": "ffa275e482c49fc850f69cd5813246a8371ebd0f507c1f89331cc51e1fd6e719",
+      "size_bytes": 1198
+    },
+    {
+      "path": "data/README.md",
+      "sha256": "b20d35ecf1995ec41d0e199795e39563d505893ee4011597efaa6857bd01a546",
+      "size_bytes": 672
+    },
+    {
+      "path": "data/manifests/README.md",
+      "sha256": "4dffdb802339637ea7e30530320489778f320d9c504eb94161e756fd5cadece5",
+      "size_bytes": 369
+    },
+    {
+      "path": "data/manifests/venue-template.yaml",
+      "sha256": "305f7b72a99b9962c4c6c5a63c527f676a168878d6d5bd8defe22e6d130e6aa5",
+      "size_bytes": 1213
+    },
+    {
+      "path": "docs/architecture.md",
+      "sha256": "c5d6bda1d8f43b9b64adf334f66935615e8c887334f73de31b7919c0bbab84e1",
+      "size_bytes": 782
+    },
+    {
+      "path": "docs/archive/legacy-phases/README.md",
+      "sha256": "28ed1ca4aff737fc372a96726087922fcb787bcabf84636b594dee023f126f2b",
+      "size_bytes": 717
+    },
+    {
+      "path": "docs/archive/legacy-phases/education/phase-01-foundations.md",
+      "sha256": "d9448892fcd2495f3fe25379a92eb923eb0ecf26089510aa55ebb2ca25ca63f2",
+      "size_bytes": 2267
+    },
+    {
+      "path": "docs/archive/legacy-phases/education/phase-02-stochastic.md",
+      "sha256": "51453d83960e9ae3589c1d82cf40768e7fe9a278ce3004c5a0e33e3084acb3fe",
+      "size_bytes": 1526
+    },
+    {
+      "path": "docs/archive/legacy-phases/education/phase-03-microstructure.md",
+      "sha256": "e4b94f7698ba1f1e4622302db75461164566a73592f40b9d958c9bda0da35b89",
+      "size_bytes": 1529
+    },
+    {
+      "path": "docs/archive/legacy-phases/education/phase-03/01-limit-order-book-events.md",
+      "sha256": "0ee929b2d1dd18040856ea9e7025ff26e28a0c3b6789052717c2a0881c438bc2",
+      "size_bytes": 5411
+    },
+    {
+      "path": "docs/archive/legacy-phases/education/phase-03/02-spread-imbalance-impact.md",
+      "sha256": "2abeaeb429d6a99bd1a876d73bfefe0d2e6c93f97f16d1ff8775c0530ee9e8ea",
+      "size_bytes": 4016
+    },
+    {
+      "path": "docs/archive/legacy-phases/education/phase-04-derivatives.md",
+      "sha256": "4c64264fdbcdd85317c00ea370cd1bd838af8d979d000a3c3050535e57acb403",
+      "size_bytes": 1455
+    },
+    {
+      "path": "docs/archive/legacy-phases/education/phase-04/01-black-scholes-and-implied-volatility.md",
+      "sha256": "ee6d5f35e34cee0523d835615707f8e8d49015b45d3ddec985f3bf7510a9c9a6",
+      "size_bytes": 3773
+    },
+    {
+      "path": "docs/archive/legacy-phases/education/phase-04/02-discrete-delta-hedging-error.md",
+      "sha256": "9bdf826c67b3bb30b7c0cfd985c70dbed59dc9571a496067db4e6bbb51bf82d0",
+      "size_bytes": 3787
+    },
+    {
+      "path": "docs/archive/legacy-phases/education/phase-05-econometrics-ml.md",
+      "sha256": "2b41514e933cefc555229505ab38b4fe4aaaf608276fccfc6f05b15a6c7e6a55",
+      "size_bytes": 1451
+    },
+    {
+      "path": "docs/archive/legacy-phases/education/phase-05/estimator-targets-and-inference.md",
+      "sha256": "615ed16d4669d4dc7c9b7969d1fd796b1dbf71fae7af77e9f116c5e8b8997981",
+      "size_bytes": 4755
+    },
+    {
+      "path": "docs/archive/legacy-phases/education/phase-05/leakage-safe-validation.md",
+      "sha256": "9939590c8a0dd2b8e5eba40fa9c4e4ce0c5ec3512ad9c1e2e8c5a18f0d164c49",
+      "size_bytes": 7581
+    },
+    {
+      "path": "docs/archive/legacy-phases/education/phase-06-risk-portfolios.md",
+      "sha256": "96e2bf1158734da83f264b42b64a05509bdfe0b5b3ae96dc8c3de6490952f192",
+      "size_bytes": 1495
+    },
+    {
+      "path": "docs/archive/legacy-phases/education/phase-06/portfolio-optimization-constraints.md",
+      "sha256": "0cb94d873f10c81b126b6e5b763428d557700bf31a0961ccc6a3bf4757ddb06e",
+      "size_bytes": 4724
+    },
+    {
+      "path": "docs/archive/legacy-phases/education/phase-06/risk-metrics-and-stress-testing.md",
+      "sha256": "3dc6998083d08a525a82e508d43725db1445fdbd0eb905f17d8727f0fc73b367",
+      "size_bytes": 4626
+    },
+    {
+      "path": "docs/archive/legacy-phases/education/phase-07-backtesting.md",
+      "sha256": "530d112490076fd053116c6711586dcbb4f13a27c9bc276ce9429caf8542ce62",
+      "size_bytes": 1387
+    },
+    {
+      "path": "docs/archive/legacy-phases/education/phase-08-production-publication.md",
+      "sha256": "629fa4792f1358a1db5983961d2cce3afbe1aad9c8723be097a8408e709a49eb",
+      "size_bytes": 1653
+    },
+    {
+      "path": "docs/archive/legacy-phases/education/phase-08/README.md",
+      "sha256": "365c788f4101bc675e3914254a61bd4a72b0080c3fd234a848f9e16f28fb679d",
+      "size_bytes": 2772
+    },
+    {
+      "path": "docs/archive/legacy-phases/education/phase-08/incident-runbook.md",
+      "sha256": "161144bdf859307a6dd36abbdeff6b2d902cd413abd595ac8cff7b13f8127ea8",
+      "size_bytes": 5160
+    },
+    {
+      "path": "docs/archive/legacy-phases/education/phase-08/monitoring-and-model-risk.md",
+      "sha256": "73aa3546657d1a6405c66d38f25247fc0a9de4f0e0f1d2dd9fe44f7549219347",
+      "size_bytes": 4219
+    },
+    {
+      "path": "docs/archive/legacy-phases/education/phase-08/publication-and-provenance.md",
+      "sha256": "c9dc654909f59d4915f63369b6b729b2e07767a0cf88895e5370e7076ade5c2d",
+      "size_bytes": 3700
+    },
+    {
+      "path": "docs/archive/legacy-phases/education/phase-08/reproducibility.md",
+      "sha256": "5625bf99b05f9754217c562ec2807d2cbb77f17c148f49839952b20a74c98d8e",
+      "size_bytes": 4292
+    },
+    {
+      "path": "docs/archive/legacy-phases/latex/phase-01/README.md",
+      "sha256": "db5971ef9e99fe5343a8aeb8468343570c4599156f4f42e8a820e59fa8c7639c",
+      "size_bytes": 1312
+    },
+    {
+      "path": "docs/archive/legacy-phases/latex/phase-01/phase-01-foundations.tex",
+      "sha256": "c2f17667045c706651d3e952bfde9146c15cf114e65cc376c7f84556cf03442e",
+      "size_bytes": 4540
+    },
+    {
+      "path": "docs/archive/legacy-phases/latex/phase-02/README.md",
+      "sha256": "183f4ddb2ad7085eda33671d0ea9e770d953116de2938c5bea392a59a53360d5",
+      "size_bytes": 1261
+    },
+    {
+      "path": "docs/archive/legacy-phases/latex/phase-02/phase-02-stochastic-computation.tex",
+      "sha256": "79438aa916d1bca1726eeb46d6712c8047e07e4d9747a6401b72a20fed0c133d",
+      "size_bytes": 3265
+    },
+    {
+      "path": "docs/archive/legacy-phases/phase-02-stochastic-modeling.md",
+      "sha256": "b294c40104d01818f260d4ad3d8d16c38530d993a554630d03bf3d85da4db004",
+      "size_bytes": 1792
+    },
+    {
+      "path": "docs/archive/legacy-phases/phase-03-markets-microstructure.md",
+      "sha256": "5df11bab8fe19a25d29417c3f24ee526d080a8aa6d9d7765a8521604e0405ce7",
+      "size_bytes": 2630
+    },
+    {
+      "path": "docs/archive/legacy-phases/phase-completion-matrix.md",
+      "sha256": "ea5090a8a9b4e1fab5c5ee3f830e95081e080a00967c4a82cbe91a44b8879976",
+      "size_bytes": 3680
+    },
+    {
+      "path": "docs/archive/legacy-phases/phases/phase-02-computational-finance.md",
+      "sha256": "d47169535bcb67ad378dc6d5894297acf6b8df8d9e86464aba36c64008b4d3d5",
+      "size_bytes": 2741
+    },
+    {
+      "path": "docs/archive/legacy-phases/phases/phase-02-stochastic-computation.md",
+      "sha256": "39c10e19265da110ae95a3719b41512d0de3753594a671112fdfba96d1d4c790",
+      "size_bytes": 648
+    },
+    {
+      "path": "docs/archive/legacy-phases/phases/phase-03-market-microstructure.md",
+      "sha256": "60d1f02ec7734277b2faa4284ae9187fd1f15c847365c4094e944c728dafc781",
+      "size_bytes": 616
+    },
+    {
+      "path": "docs/archive/legacy-phases/phases/phase-04-derivatives.md",
+      "sha256": "74d2fafc67b3cc3020d731457e056be1168323cd420f7540d80fc61c78c9e951",
+      "size_bytes": 599
+    },
+    {
+      "path": "docs/archive/legacy-phases/phases/phase-05-econometrics-ml.md",
+      "sha256": "5709cebfecc3706f10209dad535c90cc55953982ca51ea87d450661a780050f3",
+      "size_bytes": 613
+    },
+    {
+      "path": "docs/archive/legacy-phases/phases/phase-06-risk-portfolios.md",
+      "sha256": "5951c26f2f836a2c7f0b2f615f075882531282387cd1e23c0c75ea2786b0d104",
+      "size_bytes": 594
+    },
+    {
+      "path": "docs/archive/legacy-phases/phases/phase-07-backtesting-crypto.md",
+      "sha256": "f2f9c661b5b3d8278d300538d841ab432b9fbe4ccb9fd01b134c0496659486e6",
+      "size_bytes": 665
+    },
+    {
+      "path": "docs/archive/legacy-phases/phases/phase-08-production-publication.md",
+      "sha256": "70720f8246b8f89f561a212d4a70127a47b75113e5050fc7821b99e87e495315",
+      "size_bytes": 669
+    },
+    {
+      "path": "docs/domain-readiness-matrix.md",
+      "sha256": "c530294b2846afdb2c267fc9929f8d630e8ee34f52edf4eab7dda0bf59627231",
+      "size_bytes": 2423
+    },
+    {
+      "path": "docs/implementation-plan.md",
+      "sha256": "d623ae890bcff67733eb77146002a264bbd43ae69e0a2b157efa4a391a1127b5",
+      "size_bytes": 10925
+    },
+    {
+      "path": "docs/migration/legacy-phase-map.md",
+      "sha256": "a50f39e4b957055a763ba70b1a739c2177dcd3d606ca0c60c1bf3362b395bd9e",
+      "size_bytes": 3464
+    },
+    {
+      "path": "docs/migration/phase-debris-inventory.md",
+      "sha256": "6a87711f479e19419397c89ae71a47bdca861c40a2444b6867e224a1e66333c9",
+      "size_bytes": 2018
+    },
+    {
+      "path": "docs/quant-finance-roadmap.md",
+      "sha256": "e0a174ce1d7d966b9c7e99528c839664f857ee5c2e1044ae37e81eaadcfe854e",
+      "size_bytes": 57269
+    },
+    {
+      "path": "docs/research-lifecycle.md",
+      "sha256": "7f1da3a3d936845ceaeda95f8501dfb8ed1ccef9428df0b6d3c250f6e9af28e8",
+      "size_bytes": 658
+    },
+    {
+      "path": "docs/resources/README.md",
+      "sha256": "d31661f84a8aed0ea7188b9a6a5794074387974fde9274b4ebe6c73624c61518",
+      "size_bytes": 1142
+    },
+    {
+      "path": "docs/resources/digital-learning-resources.md",
+      "sha256": "2a94d0220685a41ff4013c310a53aa0d7fe02aca12d52bb86fcb8c911fd4d229",
+      "size_bytes": 5480
+    },
+    {
+      "path": "docs/resources/google-drive-inventory.md",
+      "sha256": "676c151f5309d943dcd8e702d09e912f51f735cf4c231f8b480355801444c95b",
+      "size_bytes": 38964
+    },
+    {
+      "path": "docs/resources/quant-finance-resources.md",
+      "sha256": "b74756f70a5ae3bb82f4e163514de880c4c6fdf2f1f72bc7cd1335f90971ff1c",
+      "size_bytes": 5345
+    },
+    {
+      "path": "docs/roadmap-implementation-assessment.md",
+      "sha256": "68f460db141f24f47087ec562167c023f4213741962701a28ca8b951bb9433f3",
+      "size_bytes": 6368
+    },
+    {
+      "path": "governance/README.md",
+      "sha256": "1a94e45b9d576fce1664aab661be0295a7db5a6d46b409bc73b2fe8c8539078a",
+      "size_bytes": 869
+    },
+    {
+      "path": "governance/curriculum-gates.yaml",
+      "sha256": "7914ffc55af87a68a06351c6cf053dd549fde0adb2ea92c01d65588ce44c2d97",
+      "size_bytes": 1804
+    },
+    {
+      "path": "governance/decision-log.md",
+      "sha256": "830d422906d178f124a6ef04dd22d8da5e1dfab3ee519f58549190c17d142132",
+      "size_bytes": 499
+    },
+    {
+      "path": "governance/evidence-registry.yaml",
+      "sha256": "0d2b2206646bd1530085c49007b08323f4d0e83330e3c8b3dcac9885471ad5fc",
+      "size_bytes": 1366
+    },
+    {
+      "path": "governance/lecture-harness.yaml",
+      "sha256": "502b3e03a317c7fbdfcfae8546d07ff32b58ef2bf6acf1cdcd8039c152dc9361",
+      "size_bytes": 1841
+    },
+    {
+      "path": "governance/swarm-completion-ledger.yaml",
+      "sha256": "804941a4d0ccacd06a53ff1dc391943a66de631201232c9b018f0879ac5658b5",
+      "size_bytes": 6406
+    },
+    {
+      "path": "governance/swarm-operating-model.md",
+      "sha256": "6d212bf2a22be5dee4343159e71dbdb2ebd5f2581dba1ee646a1c18f890b3d15",
+      "size_bytes": 3543
+    },
+    {
+      "path": "governance/wave5-integrity-audit.yaml",
+      "sha256": "6a21d892f17c05168d8f025d5aa1744dcc44ddb84b7750dc71eac4ceadec4713",
+      "size_bytes": 3073
+    },
+    {
+      "path": "governance/work-items.yaml",
+      "sha256": "f5636435cd63509697f8fa9b17bb8fd04246c3bd63d5573685d0dbb81d550782",
+      "size_bytes": 5275
+    },
+    {
+      "path": "lectures/00-orientation-and-scientific-computing/0.1-how-quant-finance-works/README.md",
+      "sha256": "4c26b5eec284c26242d4dc64aa6acd695e953b1a66a9ffb30856c06487b0352d",
+      "size_bytes": 438
+    },
+    {
+      "path": "lectures/00-orientation-and-scientific-computing/0.1-how-quant-finance-works/notes/01-market-map.md",
+      "sha256": "04ae5227eb1a333f88a967f60e233c68751095b7fbe7e4e3b31796f9dd55b5b0",
+      "size_bytes": 1528
+    },
+    {
+      "path": "lectures/00-orientation-and-scientific-computing/0.1-how-quant-finance-works/worked-problem.md",
+      "sha256": "7ddf2b4e49bba7730ff72595347f9b05f479d3be85d1973f5f4a7a7928b111e2",
+      "size_bytes": 993
+    },
+    {
+      "path": "lectures/00-orientation-and-scientific-computing/0.2-algebra-exponentials-logs-compounding/README.md",
+      "sha256": "77895c0096ec2324438e49368237bb0246746048943119f8880f09920ff9db42",
+      "size_bytes": 640
+    },
+    {
+      "path": "lectures/00-orientation-and-scientific-computing/0.2-algebra-exponentials-logs-compounding/notebooks/02-continuous-compounding.ipynb",
+      "sha256": "265bf6de23eeaeaa39c9d6c8112a921f1f16cd0c10508494882fb03571b9dfa6",
+      "size_bytes": 50266
+    },
+    {
+      "path": "lectures/00-orientation-and-scientific-computing/0.2-algebra-exponentials-logs-compounding/notes/01-continuous-compounding.md",
+      "sha256": "6310bf5e8b40370d5d009b5b51e259b062d79dc5a500e520a37587ce6752f561",
+      "size_bytes": 2573
+    },
+    {
+      "path": "lectures/00-orientation-and-scientific-computing/0.2-algebra-exponentials-logs-compounding/worked-problem.md",
+      "sha256": "0078a2f10fd7a7fcd1554ecf7d0acc834b7efa94635d54332198d54e96055485",
+      "size_bytes": 1284
+    },
+    {
+      "path": "lectures/00-orientation-and-scientific-computing/0.3-python-numpy-floating-point/README.md",
+      "sha256": "4d0229a72c4d82b851a55dacd93feba3b5319d09b49837b2c18a97909dbbaf64",
+      "size_bytes": 331
+    },
+    {
+      "path": "lectures/00-orientation-and-scientific-computing/0.3-python-numpy-floating-point/notes/01-vectorization-and-roundoff.md",
+      "sha256": "6fe9000e8e48efa0f3f08e30f9f4e21d824f48813c8be7d5e2e68dbfa6de5ab2",
+      "size_bytes": 1160
+    },
+    {
+      "path": "lectures/00-orientation-and-scientific-computing/0.3-python-numpy-floating-point/worked-problem.md",
+      "sha256": "7bc76b1f4866d800e5349ab030aac9b8e79b6808ed8c07dd67068ca300687013",
+      "size_bytes": 992
+    },
+    {
+      "path": "lectures/00-orientation-and-scientific-computing/0.4-pandas-plotting-research/README.md",
+      "sha256": "596bbe0dabb10f245e5768526b4e81e65d0470709a36fab574bfdb2c2da73dbb",
+      "size_bytes": 355
+    },
+    {
+      "path": "lectures/00-orientation-and-scientific-computing/0.4-pandas-plotting-research/notes/01-reproducible-figure.md",
+      "sha256": "242468121263978d51e74878b351b24d481a41aed055b4f9b04eed1b4f9cdb82",
+      "size_bytes": 1560
+    },
+    {
+      "path": "lectures/00-orientation-and-scientific-computing/0.4-pandas-plotting-research/worked-problem.md",
+      "sha256": "71954b9230a9cdd9e1c9bd06b6e62703a802ef7e8580c2425305a7234d3a6438",
+      "size_bytes": 1343
+    },
+    {
+      "path": "lectures/00-orientation-and-scientific-computing/README.md",
+      "sha256": "c7c7bf4b76eb3110e07e939a7717cbe3c55c5a440d5c3a5ef7908828920dd16c",
+      "size_bytes": 1582
+    },
+    {
+      "path": "lectures/00-orientation-and-scientific-computing/assets/README.md",
+      "sha256": "8ac32f7bfab552e3e4835a1e87cb8512acdfbb72824f0c965a837e01ed1d94d5",
+      "size_bytes": 82
+    },
+    {
+      "path": "lectures/00-orientation-and-scientific-computing/curriculum-map.yaml",
+      "sha256": "de513cdfe5baae28fae2a15d79fe5f0e5035b24b71208ad8780a23a085446b34",
+      "size_bytes": 922
+    },
+    {
+      "path": "lectures/00-orientation-and-scientific-computing/references.md",
+      "sha256": "8d0c0947cbc512f7b9fc033a2d0e17567f0ab1b55267283cc85420f9440f02f0",
+      "size_bytes": 239
+    },
+    {
+      "path": "lectures/00-orientation-and-scientific-computing/theory.md",
+      "sha256": "889d478fb878617adff825f22f9cc72266f1ffb4267603dc1ce8d375b21d4cf9",
+      "size_bytes": 1139
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.1-single-variable-calculus/README.md",
+      "sha256": "5b6410e26fa0ff5e6c216adc9e1886f115bf9ee5ae7854f355396b74fddd434a",
+      "size_bytes": 554
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.1-single-variable-calculus/notebooks/01-derivative.ipynb",
+      "sha256": "35be8f03a3efa37568204ffa7ba235548f8112a2f57c972a407d315586b91f11",
+      "size_bytes": 47866
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.1-single-variable-calculus/notes/01-single-variable-calculus.md",
+      "sha256": "ba32ef7b000defc7a782adedfae3e641b434bd3446a5da916681480ba9bd2731",
+      "size_bytes": 15912
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.1-single-variable-calculus/worked-problems/01-single-variable-calculus.md",
+      "sha256": "d1f28b7ec70563f560309fca7770f4c05b09f0ccc3593330446dae9f95b47f26",
+      "size_bytes": 7698
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.10-real-analysis-essentials/README.md",
+      "sha256": "af1391737a60066b40b6134542f393cfd73acc9c0b1f289d8742c962d0da4052",
+      "size_bytes": 555
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.10-real-analysis-essentials/notes/01-real-analysis-essentials.md",
+      "sha256": "29855c5ec0d57a1a8573f22062e671053d390ad789adcdef0092ca1de3681877",
+      "size_bytes": 16039
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.10-real-analysis-essentials/worked-problems/01-real-analysis-essentials.md",
+      "sha256": "bf0d0d9f831bb8fac3dfd651c87f2879463ac1bd2771f5a370468fd9c261d8b5",
+      "size_bytes": 7754
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.2-integration-and-gaussian-integrals/README.md",
+      "sha256": "4dfeb8ca842514f52cf098215bc4cad7c58aecb959a9a7b0195eb31913749333",
+      "size_bytes": 584
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.2-integration-and-gaussian-integrals/notes/01-integration-and-gaussian-integrals.md",
+      "sha256": "05cd9f18bc840144bcf9a5cc8807381e10ee722fd2e424b7944c0d836a29fd7d",
+      "size_bytes": 17685
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.2-integration-and-gaussian-integrals/worked-problems/01-integration-and-gaussian-integrals.md",
+      "sha256": "0485740627b724dd473e3bc0c771aff36ebfcd560eee10ba0217904d070c6e8f",
+      "size_bytes": 8478
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.3-taylor-series/README.md",
+      "sha256": "aa009384e0f1877e87328959b7f68579f8c14452ddd27362679cb3a3279e616d",
+      "size_bytes": 539
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.3-taylor-series/notes/01-taylor-series.md",
+      "sha256": "70802033e1aa5b283d85b99830337d22a9fab657ca71d236dc0210e30efdf9d1",
+      "size_bytes": 14231
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.3-taylor-series/worked-problems/01-taylor-series.md",
+      "sha256": "18144811eea281947d2f8048e313f7dd26f8bba9d79c235814bf5f4475a75831",
+      "size_bytes": 6944
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.4-vectors-norms-and-geometry/README.md",
+      "sha256": "e8dbe94c799ebd3244dc7665bd73412184d7eb5b32da6ad0ffbee05ce123320c",
+      "size_bytes": 562
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.4-vectors-norms-and-geometry/notes/01-vectors-norms-and-geometry.md",
+      "sha256": "c15988013b5749510eea7fd0b0011f678abf4395bd6db7c54d017083fa91cacc",
+      "size_bytes": 16245
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.4-vectors-norms-and-geometry/worked-problems/01-vectors-norms-and-geometry.md",
+      "sha256": "006bcd5a3d4e5c8201494bc0fbed2a5fd095e818fd3dfb88ce6b81f3deac464b",
+      "size_bytes": 7863
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.5-linear-systems-and-conditioning/README.md",
+      "sha256": "6bdb14c1c78b9c28326fffe9dacc2a7143fc5a14a4bd05dd3260becc291b9a2a",
+      "size_bytes": 575
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.5-linear-systems-and-conditioning/notes/01-linear-systems-and-conditioning.md",
+      "sha256": "dfcb9127946f5fd3b1a5f93474ddc587be3f8861d2184087b81e2d5f7cb37afc",
+      "size_bytes": 17081
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.5-linear-systems-and-conditioning/worked-problems/01-linear-systems-and-conditioning.md",
+      "sha256": "936570f3e7f086fa14f3e30d04be07f75353cdd1d8b7fb383c90ab8072a4f7a5",
+      "size_bytes": 8241
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.6-eigenvalues-svd-and-pca/README.md",
+      "sha256": "fb941ad892a50e68c69837e1407503e84e966ab96a4f0194e2c6dff46dbc114a",
+      "size_bytes": 553
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.6-eigenvalues-svd-and-pca/notebooks/01-pca.ipynb",
+      "sha256": "551fa0c7c190c97ef23aaebd981281acb8da5810be877c68947423af9eef3ed1",
+      "size_bytes": 46311
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.6-eigenvalues-svd-and-pca/notes/01-eigenvalues-svd-and-pca.md",
+      "sha256": "a891d0ecf4b377bbb59f76c95e80e0c820b79d36bde2a981390dd14706213a73",
+      "size_bytes": 15829
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.6-eigenvalues-svd-and-pca/worked-problems/01-eigenvalues-svd-and-pca.md",
+      "sha256": "deec2f8c2880c355c7b76f9ab7e9234bcdf5008bcb9ca81a770ccaa6134681b3",
+      "size_bytes": 7657
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.7-multivariable-and-matrix-calculus/README.md",
+      "sha256": "4ea32bb64875f2c4f54378a6f1f4a833e873adbe3a26a5fce73d5b01fa992ed1",
+      "size_bytes": 581
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.7-multivariable-and-matrix-calculus/notes/01-multivariable-and-matrix-calculus.md",
+      "sha256": "d1bd91c17eba3fac55e2024a420a5dcc2868fbc204e19670c79623fbde9ced01",
+      "size_bytes": 17413
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.7-multivariable-and-matrix-calculus/worked-problems/01-multivariable-and-matrix-calculus.md",
+      "sha256": "1aed5a5795d7df16d7f287aa602631cd5c8ca8e4c99a2abc740bd4cf20640123",
+      "size_bytes": 8379
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.8-convexity-and-kkt/README.md",
+      "sha256": "5850a4764286a6a9bec690695aee6efe21f5040da2bb2bb4d052f88df6a08742",
+      "size_bytes": 544
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.8-convexity-and-kkt/notebooks/01-convexity.ipynb",
+      "sha256": "d361ebf96de63bbab94d0293e6ed6ba210de6fbe79c416e30f690a2f78c1b4bc",
+      "size_bytes": 48051
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.8-convexity-and-kkt/notes/01-convexity-and-kkt.md",
+      "sha256": "15a39b38071f95a1c04ef1d053eaa85f5a392b67c91a631a60bc168f1bf488b9",
+      "size_bytes": 14824
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.8-convexity-and-kkt/worked-problems/01-convexity-and-kkt.md",
+      "sha256": "199f26f93bf5bd69ffc1f0654232bdc003d3191f4921dc2caaea87095b50b5a5",
+      "size_bytes": 7242
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.9-odes-and-dynamical-systems/README.md",
+      "sha256": "2b59cbd07514367df38638a4ecbd4f83b4356df3267a92171a185e60752f2b8a",
+      "size_bytes": 560
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.9-odes-and-dynamical-systems/notes/01-odes-and-dynamical-systems.md",
+      "sha256": "73ee037a7e7871116e5013fdf236bb0c4edf64ed3e82366c8232786a5c5d9cff",
+      "size_bytes": 16263
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/1.9-odes-and-dynamical-systems/worked-problems/01-odes-and-dynamical-systems.md",
+      "sha256": "6eb38961642a7c2a83d718cc2e0e0b40c7667c6a118fba94eae2561cc3f70998",
+      "size_bytes": 7875
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/README.md",
+      "sha256": "4c46347acca9b7a7ca1d5d2470413efa1a2314082e77924fac060d6cb5fd970a",
+      "size_bytes": 1532
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/assets/README.md",
+      "sha256": "63228dead13d873b971ee9cf86d7db0214b8b61d0f207c1dfa05cafcb18e92b5",
+      "size_bytes": 263
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/curriculum-map.yaml",
+      "sha256": "777a71e28a1e2b0d387e034baed5683cb5ea804e1096b858999d97925a035965",
+      "size_bytes": 513
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/notebooks/01-linear-algebra-and-conditioning.ipynb",
+      "sha256": "a2bf92a3cbaff7b3dfaf7b607efcf465854f02649c93b2dac62de1ab8ad7abb6",
+      "size_bytes": 56848
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/notes/01-linear-algebra-and-conditioning.md",
+      "sha256": "d45c94b9ff7d203827096fa1383bd7b8ab727a7dc90141a1027348c248650996",
+      "size_bytes": 14245
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/notes/02-convexity-and-kkt.md",
+      "sha256": "c67aac7e6870d1b10913cecb42f5da7161abfada32bd3d7db1304079cbe368ae",
+      "size_bytes": 13130
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/references.md",
+      "sha256": "1f4a8a7d261760cd5b4e7de1080e09a47169f0db245cf44ed4d5278e283a0b6d",
+      "size_bytes": 936
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/worked-problems/01-conditioning-and-portfolio-variance.md",
+      "sha256": "649d895c1931c132d18fd584776c7ce09b23ec92d41ecec87d90dcbd7c200e69",
+      "size_bytes": 7116
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/worked-problems/01-kkt-allocation.md",
+      "sha256": "4d411faa8e2447599403544be13709cdab9597f760d3b58be926dbd509933db6",
+      "size_bytes": 6390
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.1-counting-and-bayes/README.md",
+      "sha256": "3739d375a62693c67dc32a6d4074edec24546917b56147f5db5c68079774a16b",
+      "size_bytes": 542
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.1-counting-and-bayes/notebooks/01-bayes.ipynb",
+      "sha256": "6fa5f782ca774b546e66c0b3bc1f5d07a3cd18775a1fba6ab415e55fb8ae19db",
+      "size_bytes": 47254
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.1-counting-and-bayes/notes/01-counting-and-bayes.md",
+      "sha256": "9508c5d051f88972f6a6abe45e593323676e2519d7645249b9df13e5bde22419",
+      "size_bytes": 15133
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.1-counting-and-bayes/worked-problems/01-counting-and-bayes.md",
+      "sha256": "40b2a3ee444c8a7e9dd5d6b99ba6582ce6aade68f6e0a063a0db9b807df0e31e",
+      "size_bytes": 7327
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.10-testing-bootstrap-and-fdr/README.md",
+      "sha256": "083fc86164d594d6db1e77119dc6284fada6f046fd72317c94f332cf43ae9428",
+      "size_bytes": 560
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.10-testing-bootstrap-and-fdr/notes/01-testing-bootstrap-and-fdr.md",
+      "sha256": "b9ef851b1e30da78137a11297155c16d5c3a8b83178be9408acd4c9c3196694a",
+      "size_bytes": 16180
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.10-testing-bootstrap-and-fdr/worked-problems/01-testing-bootstrap-and-fdr.md",
+      "sha256": "cf922c1eb5946d2bccac97530b2354484a078433ade17335736da9556034770c",
+      "size_bytes": 7786
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.11-bayesian-kl-and-kelly/README.md",
+      "sha256": "f93e9595d67bed3416cf5bbf433b38764fe82f2f5743e34298f99eedc8d0b30a",
+      "size_bytes": 557
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.11-bayesian-kl-and-kelly/notes/01-bayesian-kl-and-kelly.md",
+      "sha256": "031fa9aee38e2fd56ae6cc2d1b4d8e3fbc7306599fb4d774107ee112db5a8160",
+      "size_bytes": 15616
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.11-bayesian-kl-and-kelly/worked-problems/01-bayesian-kl-and-kelly.md",
+      "sha256": "a8d4a3809710c3da5484b448ce2b089250e9ed571c98f1f48461f06dd74a73c7",
+      "size_bytes": 7540
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.2-random-variables/README.md",
+      "sha256": "3e893f674e806a5fea774f3cc0d3c57711962578a67e28de2660dc423c22ff6b",
+      "size_bytes": 557
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.2-random-variables/notes/01-random-variables.md",
+      "sha256": "ab9aee55de98783a94e342eaafb3c391f8b41fdf33da70645616ea7dc2d88a27",
+      "size_bytes": 14703
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.2-random-variables/worked-problems/01-random-variables.md",
+      "sha256": "915366fed184decef8dd3efc0f0d308d86e89e9d584ea2ad410ba29cf97e9784",
+      "size_bytes": 7139
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.3-core-distributions/README.md",
+      "sha256": "c182efbd890ff1e01c83982fca59a81ff34b241e415f1f4d7dca49cf0aa580eb",
+      "size_bytes": 536
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.3-core-distributions/notebooks/01-normal.ipynb",
+      "sha256": "3264385845a6e3dffc639508eab1ec07cbe8939f2db0d29fddba987fd3d1545c",
+      "size_bytes": 46775
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.3-core-distributions/notes/01-core-distributions.md",
+      "sha256": "9ca5796de9ad3dfa4e54f2adf30dd0b69f0cc40d455c9aa81199edfcc333da03",
+      "size_bytes": 14944
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.3-core-distributions/worked-problems/01-core-distributions.md",
+      "sha256": "6d22263d8f1acdcc95242992caf848dff3f2f0382bec7e3efa43cc81d1fb5ac6",
+      "size_bytes": 7240
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.4-joint-laws-and-covariance/README.md",
+      "sha256": "578b8d04fd11e6c22d464030b64090f86ef565e47f9903d4d50bf3df120bbfba",
+      "size_bytes": 557
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.4-joint-laws-and-covariance/notes/01-joint-laws-and-covariance.md",
+      "sha256": "d2a5d1970926e01c2e0256bdabb16732dc3d0fd7ea3b58c32cc8e1d18c5b0d5c",
+      "size_bytes": 16094
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.4-joint-laws-and-covariance/worked-problems/01-joint-laws-and-covariance.md",
+      "sha256": "97538573fe5697c3a9fe89f72f76161a0cc051ed1d1307f74e4c97313d9b1c84",
+      "size_bytes": 7768
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.5-mgf-cf-and-clt/README.md",
+      "sha256": "8b129afdcd21157b7284bf96b1f083915b186e39f53ca8dc9229285256b3775f",
+      "size_bytes": 549
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.5-mgf-cf-and-clt/notebooks/01-clt.ipynb",
+      "sha256": "b7249968d593bc3c722f7b402750d587eb1ba3994e22e4f9706bd30e5b10351c",
+      "size_bytes": 45684
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.5-mgf-cf-and-clt/notes/01-mgf-cf-and-clt.md",
+      "sha256": "edd493b21148f1a0141f152ae5265927477a527f0f986803b55caa41986a04b7",
+      "size_bytes": 14335
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.5-mgf-cf-and-clt/worked-problems/01-mgf-cf-and-clt.md",
+      "sha256": "c539830e37af8c9578a9f0147135c95660d3179b3e80f456ee3c6d8c6ac9f46a",
+      "size_bytes": 7009
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.6-measure-theoretic-probability/README.md",
+      "sha256": "42c446b9de58cab5e820e93146b6d8598250a6c5fb6246a110407caa7c082aa1",
+      "size_bytes": 569
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.6-measure-theoretic-probability/notes/01-measure-theoretic-probability.md",
+      "sha256": "d6e370479477fe7a6f8bb56d02a36c830608f24a7cbfca04fb40a3fe7b6476f5",
+      "size_bytes": 16698
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.6-measure-theoretic-probability/worked-problems/01-measure-theoretic-probability.md",
+      "sha256": "9cb56c5eb9e73b64311aaddff44f8080de6b1d8ac8b256b0b0d26e50913a2e2a",
+      "size_bytes": 8046
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.7-conditional-expectation/README.md",
+      "sha256": "16da71c9cd57887fca0c40039bf32e968d930d873c2c9d45f4ad5305cfe37af6",
+      "size_bytes": 569
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.7-conditional-expectation/notes/01-conditional-expectation.md",
+      "sha256": "c1bd6c3c1ed2c4c333c40ff4746e50427890c1bf559f5845b21442e116435f29",
+      "size_bytes": 15726
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.7-conditional-expectation/worked-problems/01-conditional-expectation.md",
+      "sha256": "8ceadeb9bf7196513cf1ce7358c4c8f1cba8b17fec24268bef5053be2a0d1378",
+      "size_bytes": 7588
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.8-heavy-tails-evt-and-copulas/README.md",
+      "sha256": "5e642d7e324d0f6926689b41a387bfbfbf5895e215beb4b608e616600b7ade41",
+      "size_bytes": 565
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.8-heavy-tails-evt-and-copulas/notes/01-heavy-tails-evt-and-copulas.md",
+      "sha256": "55a63dcc63f9d8899e20b2005063313a55281b37fffe4f4eb62ce1f3af592aa2",
+      "size_bytes": 16529
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.8-heavy-tails-evt-and-copulas/worked-problems/01-heavy-tails-evt-and-copulas.md",
+      "sha256": "85858749058e65bd678d146086948d40159f6d913c68e53863b9a294d010fefc",
+      "size_bytes": 7935
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.9-mle-and-fisher-information/README.md",
+      "sha256": "5e0b4216293b36bf594f2f5de708667e70b89e14e696330dc43024ab439e45e2",
+      "size_bytes": 560
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.9-mle-and-fisher-information/notes/01-mle-and-fisher-information.md",
+      "sha256": "796e394dfc82f25f34032657ceabf70a64a85f3915739eb74f8d74fe2acdeed5",
+      "size_bytes": 16204
+    },
+    {
+      "path": "lectures/02-probability-statistics/2.9-mle-and-fisher-information/worked-problems/01-mle-and-fisher-information.md",
+      "sha256": "da47e1da641e551bccbe5b5f443d25f8af7512260a802b48a43ea470a1987dbd",
+      "size_bytes": 7806
+    },
+    {
+      "path": "lectures/02-probability-statistics/README.md",
+      "sha256": "11c528810ca80f93f3fe6fc9cabb847c51d50412cf78cf8a2e9c5e4c6a2d0557",
+      "size_bytes": 815
+    },
+    {
+      "path": "lectures/02-probability-statistics/assets/README.md",
+      "sha256": "fac14765861f90d16a04ef93e7a4a040149b49c26e0bdf8c8b65a5ee5d62e221",
+      "size_bytes": 190
+    },
+    {
+      "path": "lectures/02-probability-statistics/curriculum-map.yaml",
+      "sha256": "28fcef79e6913889c42503a91b5d668f9334a2c7fd24b2ff0f13c45d974360e7",
+      "size_bytes": 527
+    },
+    {
+      "path": "lectures/02-probability-statistics/notebooks/01-expectation-covariance-bootstrap.ipynb",
+      "sha256": "60de690e7077a0ba85921cabfe3fa190bf20808d028376739e43804be9aea76d",
+      "size_bytes": 42608
+    },
+    {
+      "path": "lectures/02-probability-statistics/notes/01-expectation-covariance-bootstrap.md",
+      "sha256": "8748d81d8c26b805bbcdf481595d0c15bd77b9d44b5e87ce98ba969e91b1a37b",
+      "size_bytes": 14276
+    },
+    {
+      "path": "lectures/02-probability-statistics/notes/02-mle-and-fisher-information.md",
+      "sha256": "66de68eda6bac2580ff9da3de0e8e17e8bac6ace0ce72cbf67f0b564b9688762",
+      "size_bytes": 13817
+    },
+    {
+      "path": "lectures/02-probability-statistics/references.md",
+      "sha256": "55a3556ad99c7c2a4085688bd5d0f7da2dfc852df83b15637f655a2d7a0849f0",
+      "size_bytes": 868
+    },
+    {
+      "path": "lectures/02-probability-statistics/subtracks.yaml",
+      "sha256": "ace00c80b7e0885df241b8b50a0de2b3fc096b1d449a24989504a04d6eb940bf",
+      "size_bytes": 377
+    },
+    {
+      "path": "lectures/02-probability-statistics/worked-problems/01-bootstrap-mean-and-covariance.md",
+      "sha256": "7083b3f93895a7e16186b51a144ac4cb03e20702432acfc983f0b1e6d0b4880f",
+      "size_bytes": 6892
+    },
+    {
+      "path": "lectures/02-probability-statistics/worked-problems/01-gaussian-mle.md",
+      "sha256": "f17230f459cd1b81869fda6a5448778462d0b18725612df7e6bf91f2eb32d97b",
+      "size_bytes": 6299
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/3.1-discrete-processes/README.md",
+      "sha256": "b205818ab6ec5ef7f217301c71d06eee4ac0d0bdf51f7cfd56328ef262db517e",
+      "size_bytes": 261
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/3.1-discrete-processes/notes/01-random-walks-and-markov-chains.md",
+      "sha256": "2f4de392ce41df1bb394f276c449788707fbab87cf0eea101a70e6ea514eaac0",
+      "size_bytes": 6555
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/3.1-discrete-processes/worked-problems/01-random-walk-moments.md",
+      "sha256": "8e60fd829abd67e8df640f06a48cb506fde148779a18a7fd4837ebc9dff38340",
+      "size_bytes": 7797
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/3.2-discrete-martingales/README.md",
+      "sha256": "e29577ffe46c224867c6627f7345d89efb53dba08d33f6046a615d3cfd91b670",
+      "size_bytes": 411
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/3.3-brownian-motion/README.md",
+      "sha256": "c7c39497e48d241dcf19ba762483222e025c1b9b80978cb5ba894491c9a41050",
+      "size_bytes": 283
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/3.3-brownian-motion/notes/01-brownian-scaling-and-quadratic-variation.md",
+      "sha256": "90b1fd0d8194d57a28f9aa3713391fd81087c20bcefaa1f3eb7a3412c3c3ba3e",
+      "size_bytes": 6353
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/3.3-brownian-motion/worked-problems/01-brownian-increment.md",
+      "sha256": "c12931374414130e05184956a4db7ec20e0020c6984e855217294b6cc9a34d15",
+      "size_bytes": 7676
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/3.4-ito-integral/README.md",
+      "sha256": "ff584a09fcfdd70ad5acb652063ee4ed58e24bc50b32390dda4694e3246f7884",
+      "size_bytes": 273
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/3.4-ito-integral/notes/01-ito-isometry.md",
+      "sha256": "b00a45d511bc2fced56cd82653cb946e21bd790c8ad32eb86669f46de7eb1ffa",
+      "size_bytes": 6300
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/3.4-ito-integral/worked-problems/01-step-integral.md",
+      "sha256": "7bd8456518f427ca639e485e9764eed246e354c329f87032c6d245adbaba3589",
+      "size_bytes": 7545
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/3.5-ito-lemma/README.md",
+      "sha256": "62386b37d48e703d4f09dd0932f20f2e221a622df0f43b893c9725a9e0961aee",
+      "size_bytes": 204
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/3.5-ito-lemma/notes/01-log-transform.md",
+      "sha256": "3174840ca407aeed606aae654224ae6b1b09407e03795c09b93ccf14b4a0cd8b",
+      "size_bytes": 6193
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/3.5-ito-lemma/worked-problems/01-ito-log-step.md",
+      "sha256": "2869fcf84fe12037a8f9e16c65fb7ff5de2766fb97ea75655131f461848a5ad0",
+      "size_bytes": 7574
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/3.6-sdes/README.md",
+      "sha256": "1f3a66587621e74d887e1150183d53d92822932824a59d516424a908ef75d059",
+      "size_bytes": 270
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/3.7-girsanov/README.md",
+      "sha256": "5cfe077dbe90ac4b9b0b95947f51ac7b8dee3a4c7dc184165aa25bff615446ec",
+      "size_bytes": 274
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/3.7-girsanov/notes/01-density-process.md",
+      "sha256": "a5af23e48477543960d9b5f85fb5d6932f7dd073b4fb1774f43a92dc603bd27c",
+      "size_bytes": 6189
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/3.7-girsanov/worked-problems/01-market-price-of-risk.md",
+      "sha256": "bf0926d40b88ff5a39ae99925d1d56cd63bf2fcd698f5bb4061fd80317e3d7d8",
+      "size_bytes": 7355
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/3.8-feynman-kac/README.md",
+      "sha256": "b25f9ef839826d76a91111a6ad2d81b5a372ef6021a9a1f687341121ccfdecf9",
+      "size_bytes": 251
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/3.8-feynman-kac/notes/01-generator-and-pde.md",
+      "sha256": "e271e90e9ce941547873971ed5ee782c630539edddee7fe2df4bf51f13859d8c",
+      "size_bytes": 6281
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/3.8-feynman-kac/worked-problems/01-generator.md",
+      "sha256": "667b05ef0d661860b5427332e05d76a438d6e266bd0fe2b7adc42324273336b3",
+      "size_bytes": 7507
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/README.md",
+      "sha256": "07a63ea359cb5d6626a063c6d2a7f65faa6ebfb8c67149def2fb3a4730a03cc9",
+      "size_bytes": 1852
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/assets/README.md",
+      "sha256": "d4a09353b16a1934f8401ca98cf5d516fbe7705889c1867079186a234eba4274",
+      "size_bytes": 185
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/curriculum-map.yaml",
+      "sha256": "34f0fae1b8169e732603643bcb53426b0704a0a97458a3e623feddcc55715553",
+      "size_bytes": 3108
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/notebooks/01-gbm-euler-milstein.ipynb",
+      "sha256": "1c2eb541bcdb7a490ba07254802b44b3653dda94889b9ffba067032695c054c9",
+      "size_bytes": 114854
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/notebooks/02-stochastic-foundations.ipynb",
+      "sha256": "e0bcedaad5a2c16649b38b231a461d48a657f33a78a39f27339fee074151323e",
+      "size_bytes": 252132
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/notes/01-gbm-euler-milstein.md",
+      "sha256": "aa9ae7ec9d2c22f3f024a88351913c469e51d7b6b12988396a3d23b8295dc20c",
+      "size_bytes": 6817
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/notes/02-ornstein-uhlenbeck.md",
+      "sha256": "21478f16920b20f3a8f14f1396c0b3d4ea78d9191fb4193784f959290b6530e3",
+      "size_bytes": 7795
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/references.md",
+      "sha256": "740891a807130ec3193937ba3f8126ae161e1e71361b0094bf80cbb278873611",
+      "size_bytes": 1159
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/worked-problems/01-gbm-discretization-error.md",
+      "sha256": "ac9779697508d380791cf5fcea548c67740940ad61e9e0987e60c078f2acafda",
+      "size_bytes": 8569
+    },
+    {
+      "path": "lectures/03-stochastic-calculus/worked-problems/01-ou-moments.md",
+      "sha256": "953f347c3667a84fb32523402282f29768e13739bf70cc5f61cd99da348d796c",
+      "size_bytes": 8182
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.1-floating-point/README.md",
+      "sha256": "9df197b4f41c66c0c5275f5978b85646cb00b9688a7688701617e0d9efc6052e",
+      "size_bytes": 242
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.1-floating-point/notes/01-machine-epsilon-and-cancellation.md",
+      "sha256": "3593999948bd17a9015497ba80ed3e73c9651a9a3470d99daa93a3fe3e0839bb",
+      "size_bytes": 6350
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.1-floating-point/worked-problems/01-cancellation.md",
+      "sha256": "1cb0b98af94e7d4aa5951c24e7c4e76c8ccd8eb1b46680dd919a19a2869b195f",
+      "size_bytes": 7612
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.2-root-finding/README.md",
+      "sha256": "c54556e674a54babbca821a0dcf25eac641a5dcdc8deebb0ee74bbdc1a9eb173",
+      "size_bytes": 218
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.2-root-finding/notes/01-bracketing-and-newton.md",
+      "sha256": "880567af97a822eca3248365ed1aad0fed1221bc5d8b0db726a6472a7f022a06",
+      "size_bytes": 6172
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.2-root-finding/worked-problems/01-bisection-vs-newton.md",
+      "sha256": "65c9957ecc51b494f34e05d8675fd54d1c33a901d1558bf7778aa3ccafd47472",
+      "size_bytes": 7530
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.3-quadrature/README.md",
+      "sha256": "8eec2b5f3d3929d45ad19e89aed63f0cd716dd04b92259797a1a36829de4eccf",
+      "size_bytes": 246
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.3-quadrature/notes/01-trapezoid-and-simpson.md",
+      "sha256": "4e84863c474f8d009aa4432134a0ad250726a560f0dbf9bd985d306de037055b",
+      "size_bytes": 5967
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.3-quadrature/worked-problems/01-simpson-polynomial.md",
+      "sha256": "4884c95f4dddd7e607f45d21e0b63dd8b5b90b79304ebe864760338c07189b84",
+      "size_bytes": 7409
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.4-linear-solvers/README.md",
+      "sha256": "98267106b563bca17b4c4be095abb12f7c4af743fdd6b324ee7be2790a37230f",
+      "size_bytes": 262
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.4-linear-solvers/notes/01-tridiagonal-systems.md",
+      "sha256": "7a518957bd8894d1ef8ae3ee2cc39f056fb428c4251eb1647338caac6e8cd627",
+      "size_bytes": 6139
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.4-linear-solvers/worked-problems/01-two-by-two-system.md",
+      "sha256": "0f393d78b751d5845b0d7dcc847fae8ab030df6269e180b2372f9d0db7741ecd",
+      "size_bytes": 7440
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.5-sde-discretization/README.md",
+      "sha256": "e53442a60e8fd31ec1ad10a8576d0f87ba44f213e636870cf8a4e3daec6ef747",
+      "size_bytes": 230
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.6-monte-carlo/README.md",
+      "sha256": "101eaf4978f7f9d1d0807daf78c823118973ae2478e955315e2620d10da91b9a",
+      "size_bytes": 236
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.7-variance-reduction/README.md",
+      "sha256": "dbe062c7db829337ca1d8739607abfa721efe46d3e630d36b81b42fbab10a436",
+      "size_bytes": 233
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.7-variance-reduction/notes/01-antithetic-pairs.md",
+      "sha256": "351834c5ef690bc5e774fe3bfc5dec972dba773edd35f8e17d38a28ca02ff901",
+      "size_bytes": 6363
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.7-variance-reduction/worked-problems/01-antithetic-linear.md",
+      "sha256": "c8b764e56e245ae4e890719bed521c6640b9dc39919ac6441b7b5221b63c239f",
+      "size_bytes": 7632
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.8-finite-difference-pdes/README.md",
+      "sha256": "7597b8c261c3b4d2d0bbe09409d3b8b8d558b65f62a186d3720629cb5831d43e",
+      "size_bytes": 581
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.8-finite-difference-pdes/notes/01-explicit-heat-equation.md",
+      "sha256": "93e70f32af94ceebd680c40675f1565a723f251bf47e74d11dddb35dc2c8640b",
+      "size_bytes": 6401
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.8-finite-difference-pdes/worked-problems/01-stability-ratio.md",
+      "sha256": "d69dd5b29fea8da5061dc63af63b41c6576fb12594adcace3291709a43068379",
+      "size_bytes": 7731
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.9-calibration/README.md",
+      "sha256": "e0350c59632a679961a0a24b4de01ada0de5335b581bb529e473cffceae43eb7",
+      "size_bytes": 241
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.9-calibration/notes/01-least-squares-calibration.md",
+      "sha256": "3a51d232c638e8c3446bdf1b19ea6fc259be614639da20521a6f0fde4cca36cc",
+      "size_bytes": 6096
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/4.9-calibration/worked-problems/01-linear-calibration.md",
+      "sha256": "b122d75c0643730ba90948e4e501a3f4b77fd444e930e24b81f5498afa86701c",
+      "size_bytes": 7452
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/README.md",
+      "sha256": "a7b1c3cc020253a48f8b4cbc5250ffa851a90c25483fda9ca7af3e7b286d17e2",
+      "size_bytes": 1824
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/assets/README.md",
+      "sha256": "8135e393bbc5dbf1e6cc2c2b3d5afef9a24c6cecfe8f7adbefb35c727a013382",
+      "size_bytes": 332
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/curriculum-map.yaml",
+      "sha256": "5c4716f17771fb855100d15497be5cdcfe409bec516f4729f6698e69d87bcef4",
+      "size_bytes": 3463
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/notebooks/01-root-quadrature-and-convergence.ipynb",
+      "sha256": "a45f96b5c2e0325b1a3725c4ad57189e19e529a1910ce20dfaf5d99db773328b",
+      "size_bytes": 45832
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/notebooks/02-numerical-error-lab.ipynb",
+      "sha256": "a156185a6713baebcb0b47cd42f4752f20013b332de104e4c68c22d162d5c412",
+      "size_bytes": 60117
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/notebooks/README.md",
+      "sha256": "97433d993dcec784e2833242155b8bcaf814d238537214dd8241ca7eed4c49bc",
+      "size_bytes": 362
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/notes/01-floating-point-stability.md",
+      "sha256": "4d7fa1c05765248a74ee3603bce1773c6693564af7566ea0b18737502a5c45cd",
+      "size_bytes": 18789
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/notes/02-root-finding.md",
+      "sha256": "16feac94ae714404df6301507fb12f91eb38c16bf2571fb8297edf45e873d088",
+      "size_bytes": 18001
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/notes/03-sde-convergence.md",
+      "sha256": "b71565c1b006d7a665a99b5766c24df83367b44165a397d06e5ef659c07bfde9",
+      "size_bytes": 29267
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/notes/04-monte-carlo-error.md",
+      "sha256": "788ceb75b8096d04b656d63082ffd60f6313e6df0d2651ca5a3d391485cabeb7",
+      "size_bytes": 26804
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/references.md",
+      "sha256": "7dd084e132a6dbb075c7a5704f1ff4026360060de80cda68ceeb5c0ccbfc8a52",
+      "size_bytes": 955
+    },
+    {
+      "path": "lectures/04-numerical-methods-and-simulation/worked-problems/01-root-quadrature-and-error.md",
+      "sha256": "d9a3ce175d3eb78389f17c4a5b9f85e7315693e161aeac2cb2c355016f41e8b0",
+      "size_bytes": 8803
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/5.1-market-structure/notes.md",
+      "sha256": "f815fc49d1ed0e3b72f250bcccc883102b977c8f3d9666fa6bb6219b372eb1c0",
+      "size_bytes": 1486
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/5.1-market-structure/worked-problem.md",
+      "sha256": "ea85435e9859d2efeeca33d94281c92517fb2434eb88024d2161f90e3c7a88b4",
+      "size_bytes": 501
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/5.2-limit-order-books/notes.md",
+      "sha256": "4df9788effea109532b7022304507a24c264da27d353f53b214e8e42a28ec72e",
+      "size_bytes": 919
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/5.2-limit-order-books/worked-problem.md",
+      "sha256": "5a298cfd70ee34dcf7197d3742c87d0f0e857f90b2c7c31ab0c443908e49536a",
+      "size_bytes": 479
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/5.3-order-flow/notes.md",
+      "sha256": "0deb2af9040c0e702947285b2c52ae4b1b8f85dee899e522b0d22ed4a4f7c1b9",
+      "size_bytes": 920
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/5.3-order-flow/worked-problem.md",
+      "sha256": "aa88672685ab881e045f881fb50a5103f36ca9c29fb0d3d4cb0d0af5fe85a1bb",
+      "size_bytes": 428
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/5.4-liquidity-measurement/notes.md",
+      "sha256": "782fa3b0df2d10ab0e750b0c58e944642077e1dc7b1d9e6a564c39f6dbc1fd6b",
+      "size_bytes": 804
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/5.4-liquidity-measurement/worked-problem.md",
+      "sha256": "fab136605fd806350a8848b379e03894802df4ad4820b7df83347a17a3128e54",
+      "size_bytes": 495
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/5.5-price-impact/notes.md",
+      "sha256": "66e39116ae6e2b30d9e1928f7acf0fa268871677f675bd1daa75b0445b8153e7",
+      "size_bytes": 863
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/5.5-price-impact/worked-problem.md",
+      "sha256": "c16c25c6918f77328c0507cc040e3180cded959c0d4e93cd3287db02b828b89b",
+      "size_bytes": 466
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/5.6-execution-algorithms/notes.md",
+      "sha256": "0741f275f6158ecd88d4164a424bcd63919a68ccea489c89361a198478856701",
+      "size_bytes": 725
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/5.6-execution-algorithms/worked-problem.md",
+      "sha256": "3995eca2bf37dfda77ff0faae51db82919db7da332e37cbf71a6302920a0993f",
+      "size_bytes": 370
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/5.7-market-data-replay/notes.md",
+      "sha256": "acb5123e77b3abc814c91289aba768bd9d4a99ea7157aca88d0b14dd6ec3af46",
+      "size_bytes": 840
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/5.7-market-data-replay/worked-problem.md",
+      "sha256": "42cfff489dddf618d4a300989e4434eaadabb9b0123be3f34fcf3ce63e891213",
+      "size_bytes": 552
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/README.md",
+      "sha256": "5218d114bbe4df8e8fbbc3904608385f336d494507e3d024660002a2354dc85f",
+      "size_bytes": 1202
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/assets/README.md",
+      "sha256": "b4dcf63ad84b20901bb62450ab50d41aaa77129ee6c5615e30cbdb5f5cf02892",
+      "size_bytes": 348
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/assets/order-book-depth.svg",
+      "sha256": "bacce3ea421934889022df71b5aa8cbc617730a4411d5f62b1e1199b47a1ba77",
+      "size_bytes": 1039
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/curriculum-map.yaml",
+      "sha256": "835c59fc979395b1e71330d3135ae389e71aaaff77f8cf81f46ac290934b3b25",
+      "size_bytes": 1014
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/notebooks/microstructure-lab.ipynb",
+      "sha256": "03d9563eac3bcf832604e36adc35bdbd4c8f70d571ab994e5e99788d79606278",
+      "size_bytes": 36265
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/notebooks/synthetic_order_book.ipynb",
+      "sha256": "3a2944209b83c085b8b5b4261e70841bfd514c02aac6391290437e620c2a9b42",
+      "size_bytes": 51440
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/notes/01-market-microstructure.md",
+      "sha256": "7b421ee5b59240e1a13d605a6c6f900615522e29aecaf2192f418bf44da85810",
+      "size_bytes": 16882
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/notes/02-liquidity-metrics.md",
+      "sha256": "9c23acb6cf5095374074b5db01d95bf4fcff30a4dce50287ae426be83d342420",
+      "size_bytes": 27375
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/references.md",
+      "sha256": "0b4b142e28578215d406d6c88738dbf5d2e1f1acca980605eed77843b718f990",
+      "size_bytes": 1179
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/worked-problems/01-spread-imbalance-and-vwap.md",
+      "sha256": "72d2637df2837e86857ec1a338c3c93206b24df0dc737140934a55c6df18d598",
+      "size_bytes": 8600
+    },
+    {
+      "path": "lectures/05-market-structure-and-microstructure/worked-problems/01-vwap-and-imbalance.md",
+      "sha256": "3bf23146cc6bd46f497ef7a7af8e92c413579213900be4edbd6d4cba840b757a",
+      "size_bytes": 8491
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.1-payoffs-and-bounds/assets/README.md",
+      "sha256": "48f4fbb0e63899338cca22785c7d48817c5f5cd3d6987309c2a8b6cf2cae163a",
+      "size_bytes": 89
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.1-payoffs-and-bounds/notebooks/01-payoffs-and-bounds.ipynb",
+      "sha256": "9b052be15a01f6a0187784f3cf0781f26abef6129c7a2010632cc5b3e5d21497",
+      "size_bytes": 43885
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.1-payoffs-and-bounds/notes/01-payoffs-and-bounds.md",
+      "sha256": "78a0c3a922c4acbd48aa83208a71c64c3d3b67251efba801e588cb3b6331f872",
+      "size_bytes": 6636
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.1-payoffs-and-bounds/worked-problems/01-parity-bounds.md",
+      "sha256": "b46bdc7d914aa9a1c5a4be6a23672cd16847ba2098fdbf05f043b855a704e738",
+      "size_bytes": 7704
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.10-stochastic-volatility-and-jumps/assets/README.md",
+      "sha256": "8e81d6bbbdde5579e9247bbab6d0166979ea458c3e50cddcfe282a34515ab6c2",
+      "size_bytes": 90
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.10-stochastic-volatility-and-jumps/notebooks/01-stochastic-volatility-jumps.ipynb",
+      "sha256": "f55a983bf75b50ebb5282c597ed7679be355efb011b101502d271e27c7ff976e",
+      "size_bytes": 27303
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.10-stochastic-volatility-and-jumps/notes/01-stochastic-volatility-and-jumps.md",
+      "sha256": "392e1af7f6827fa5654f97f01b76ac851aa024f6ac8b0dd8eca65f8b4cd9def3",
+      "size_bytes": 7022
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.10-stochastic-volatility-and-jumps/worked-problems/01-variance-and-jump.md",
+      "sha256": "5c3c8252be08c3f7c2b0a16f7be8fdf761457e29a2c86ee6d7ce55b15ccc3fd4",
+      "size_bytes": 8208
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.2-binomial-trees/assets/README.md",
+      "sha256": "b782ae4ac7ab13d5a592146579c2f2eab64617e04603f4beec1cbf0f43fc12ee",
+      "size_bytes": 81
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.2-binomial-trees/notebooks/01-crr-tree.ipynb",
+      "sha256": "0a8dd003d589c4fd08d89864df8a8e4207a474fb6834976d5a1339654b0a4b1a",
+      "size_bytes": 31647
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.2-binomial-trees/notes/01-crr-tree.md",
+      "sha256": "13d7023e4b7a031780a7482f8c18f2f0ee44c8f31d12e81ffcfd268112ebdaf1",
+      "size_bytes": 6308
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.2-binomial-trees/worked-problems/01-one-step-crr.md",
+      "sha256": "2443cd7f397fd6f078ca6910f245ac7bdd9ecf0e31555350f62ea370bf9461da",
+      "size_bytes": 7551
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.3-bsm-pde/assets/README.md",
+      "sha256": "2691c435fd45629ba13163fceac83b797b103206059a7cfcde85b1816047ccb9",
+      "size_bytes": 95
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.3-bsm-pde/notebooks/01-bsm-pde.ipynb",
+      "sha256": "39341368f0aa3b825027c0708081937bc0a64b56de649c59606f652064072550",
+      "size_bytes": 33329
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.3-bsm-pde/notes/01-bsm-pde.md",
+      "sha256": "bfac1feedba9ac3574ac638e7b2673a3494f071b5d4864f0df641f1e2e184f44",
+      "size_bytes": 6405
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.3-bsm-pde/worked-problems/01-pde-residual.md",
+      "sha256": "c84beca101ff5aef94c78a97cd2049a949c7c4d8bfdbadccd6c56a386b81b59e",
+      "size_bytes": 7214
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.4-risk-neutral-expectation/assets/README.md",
+      "sha256": "79b9943945b87c560554219f4dd51d9097edf3f33bfea703f153f6af06550275",
+      "size_bytes": 91
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.4-risk-neutral-expectation/notebooks/01-risk-neutral-expectation.ipynb",
+      "sha256": "fc5a125b679d195a05f1cd0d8ae55a5cd0e052655696eedc55f01978ee897de6",
+      "size_bytes": 29172
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.4-risk-neutral-expectation/notes/01-risk-neutral-expectation.md",
+      "sha256": "1b2686a6bfaea6f010e9768474851f8e6d7930ae73f94f30897e5de15dc49817",
+      "size_bytes": 6795
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.4-risk-neutral-expectation/worked-problems/01-discounted-martingale.md",
+      "sha256": "0980dee1df50b8572ad952fdea1cefc6f9faf74b85d9fbdb2e10259ec19a0084",
+      "size_bytes": 7892
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.5-greeks-and-hedging/assets/README.md",
+      "sha256": "83a39b20d95582b40776ce9bcc2a4abad65c3d2a8301327fea0133eed48e94ae",
+      "size_bytes": 88
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.5-greeks-and-hedging/notebooks/01-greeks.ipynb",
+      "sha256": "d523fb39800ad3fc492232e8357917e28e1474ab2a4fb5de8f0318a67acbb06f",
+      "size_bytes": 33901
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.5-greeks-and-hedging/notes/01-greeks.md",
+      "sha256": "056acda87108f9e30301c225d4707ca95a3c3948a5498163bd790e03a59a411e",
+      "size_bytes": 6379
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.5-greeks-and-hedging/worked-problems/01-gamma-expansion.md",
+      "sha256": "fcf40c73bb26a4090b4df6587eceb2b4bf17702f2131107cee34e36868d279d0",
+      "size_bytes": 7716
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.6-discrete-hedging/assets/README.md",
+      "sha256": "a39b6b61771a805ac1bcdf940f22f936792606c168aeac54f879a45141cb070c",
+      "size_bytes": 77
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.6-discrete-hedging/notebooks/01-hedging-error.ipynb",
+      "sha256": "fa9a23d2db6d91912095b4070ba97580c43b7f5e27e3329ba052eb15e0e7ab8e",
+      "size_bytes": 40178
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.6-discrete-hedging/notes/01-discrete-hedging.md",
+      "sha256": "71406fe276e698f2cedbfbb4ea5a39a20b915168e20e15e287de8dcc0e9bed68",
+      "size_bytes": 6378
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.6-discrete-hedging/worked-problems/01-one-step-pnl.md",
+      "sha256": "f8b6f3689299c4636ce00ab0f15f7e905a964a379294a77439f29700c6882561",
+      "size_bytes": 7709
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.7-implied-volatility/assets/README.md",
+      "sha256": "a93759c602d1b9424d7ccb06b3295f5fed3cafde24a55b421738bfd656b3274d",
+      "size_bytes": 83
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.7-implied-volatility/notebooks/01-implied-volatility.ipynb",
+      "sha256": "218c0f4e45515543b7eef2c2aba6ad91bf84444eb3a9afddd9e5189e5a37427d",
+      "size_bytes": 30863
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.7-implied-volatility/notes/01-implied-volatility.md",
+      "sha256": "247a0cad9369ae9ba37afdc207fe108ee5549d16f159708652926e9ce8900838",
+      "size_bytes": 6398
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.7-implied-volatility/worked-problems/01-newton-iterations.md",
+      "sha256": "00b7b9d8952970aca9e448d45b9a42907d68ad488025f7854e7fe832e3621f8b",
+      "size_bytes": 7703
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.8-volatility-surfaces/assets/README.md",
+      "sha256": "d857cd883f31743f9d66996da21409a64cdeccba4a6c98564736054150b18b31",
+      "size_bytes": 94
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.8-volatility-surfaces/notebooks/01-svi-surface.ipynb",
+      "sha256": "51b0147fe25ced4dd7c8602a0b38a8e47abdc0563d4f62c9b7191e3eb457f7da",
+      "size_bytes": 41429
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.8-volatility-surfaces/notes/01-svi-and-surface-diagnostics.md",
+      "sha256": "3ff71e0e2fa2d2c91a57638bd09f42787ddb30b021165182ae27d4a3cbee6ebe",
+      "size_bytes": 6573
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.8-volatility-surfaces/worked-problems/01-svi-total-variance.md",
+      "sha256": "b716c0090bd311f8a5033489c406b309ade96e3ec3fde61f5dcaced2a4c9752f",
+      "size_bytes": 7696
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.9-exotic-and-american/assets/README.md",
+      "sha256": "29ad2b7a190571d6f029ccdb8ef7cf5271cfa7b70a102720c1495b9fa2c25d53",
+      "size_bytes": 92
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.9-exotic-and-american/notebooks/01-path-payoffs.ipynb",
+      "sha256": "d4e27eeb9a22ce84104ea99db6c77691d125d25a61b6eb15842ea62fca3e2d67",
+      "size_bytes": 42646
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.9-exotic-and-american/notes/01-path-dependent-options.md",
+      "sha256": "34f6d3d7a3223921ddcf4643a8ca68f00172fed1d8cc66183c1592bf1ee93276",
+      "size_bytes": 6561
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/6.9-exotic-and-american/worked-problems/01-path-payoff.md",
+      "sha256": "fe0170bc0d89da8a85112ece21f1cc907051ce5dc566e18a8a1d6e8dca5da9d6",
+      "size_bytes": 7692
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/README.md",
+      "sha256": "aa7bf6a95c70b975332c955af3037c7866c48e93742362a4f1ee76a18524f601",
+      "size_bytes": 1834
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/assets/README.md",
+      "sha256": "b5d2051f15c325a39d238a41f237b80748688a9d551e3c7fa1d475b33a0c239b",
+      "size_bytes": 283
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/curriculum-map.yaml",
+      "sha256": "c4b4dd6c3b2d63b1b739a1b317d9ddcc7545dedda0e76545faee18ab2a59cc98",
+      "size_bytes": 1363
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/notebooks/README.md",
+      "sha256": "4c4ef0cdaefd9daef3b10153b87d40d5926184c41e37427dfc584f68972ce9c9",
+      "size_bytes": 1173
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/notes/01-derivatives-volatility-overview.md",
+      "sha256": "0f20bbc32ee92c1ccceb0d07294fc5015ef3f4fefdcda207592918f8f928c126",
+      "size_bytes": 11530
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/references.md",
+      "sha256": "b229a8c3ff2f564c3a5247e125d7bcf089ef2064f3330892bcdf363764ee9755",
+      "size_bytes": 1068
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/worked-problems/01-black-scholes-parity.md",
+      "sha256": "24161fe8b06546b4103ef13d267714d5b368d4967e7bba1e695c88289e99343c",
+      "size_bytes": 2433
+    },
+    {
+      "path": "lectures/06-derivatives-and-volatility/worked-problems/01-bsm-parity-and-implied-volatility.md",
+      "sha256": "3df4b6c986852b34435e4527cf9f200bd7333f7f57f9404a4ca0391bcc84067d",
+      "size_bytes": 3476
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/7.1-time-value-cashflows/README.md",
+      "sha256": "833dc89f2a5e814103866f2b521bbd95a1404620843c8d9be1d1c045eb076db0",
+      "size_bytes": 201
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/7.1-time-value-cashflows/notebooks/01-cashflows.ipynb",
+      "sha256": "14b6a9c06c60741a6c2a0522a7c95d7c7c412cec3eb0e0dbbd7b01066e15f42e",
+      "size_bytes": 48106
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/7.1-time-value-cashflows/worked-problem.md",
+      "sha256": "327748a2e712de99ce5bf00060ba6c47f726f61119a2492f8475068bdc1184fb",
+      "size_bytes": 246
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/7.2-duration-convexity-dv01/README.md",
+      "sha256": "cf20d15564814be0ce2047678e39cfd562f13de7879826d573de8f6498bf266a",
+      "size_bytes": 168
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/7.2-duration-convexity-dv01/notebooks/01-duration.ipynb",
+      "sha256": "63715aab72a2025ba7ca4612281230bd8f1012ab4fd9e06599da1efe53ae0f01",
+      "size_bytes": 47174
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/7.2-duration-convexity-dv01/notes/01-risk-sensitivities.md",
+      "sha256": "89f8bb47a1fea43833afe7a355e2ef81274cdcb7e72cca4d11f768c291d36d06",
+      "size_bytes": 11665
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/7.2-duration-convexity-dv01/worked-problem.md",
+      "sha256": "843aa0ebaed2f2b5775919e7d12700a906c07d927418fc208019fe80238cdc9d",
+      "size_bytes": 223
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/7.3-yield-curve-bootstrapping/README.md",
+      "sha256": "32ed075de64d92833d7694b2429b5084b1552f5cdb76cd4426fdd82408a730a7",
+      "size_bytes": 148
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/7.3-yield-curve-bootstrapping/notebooks/01-curve.ipynb",
+      "sha256": "9028ea80aea6ac98f3c590814057a7767be50731334eae49da68cd521d8e88ad",
+      "size_bytes": 46649
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/7.3-yield-curve-bootstrapping/notes/01-par-and-spot-curves.md",
+      "sha256": "a63a339d453344035b181404510970495b04b2ecde4e2a435938c150e2391033",
+      "size_bytes": 6467
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/7.3-yield-curve-bootstrapping/worked-problem.md",
+      "sha256": "7ad073829ea1be6a1f6fd0005574fc4e5f1f5702cdedec7a76c70dc72e52d3a6",
+      "size_bytes": 308
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/7.4-parametric-curves-swaps/README.md",
+      "sha256": "3ebf873beebd85135a161c86ffa229b76950733740889639395fccfb3a2f224f",
+      "size_bytes": 181
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/7.4-parametric-curves-swaps/notes/01-nelson-siegel-and-swap-rate.md",
+      "sha256": "173c36e65b41c3d24551df858a311842d78fb387a0410544160b5f34274ecfa2",
+      "size_bytes": 6227
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/7.4-parametric-curves-swaps/worked-problem.md",
+      "sha256": "266577a731ea2a985b6fcb3398fa4eed0816ddfcf7449875ef536a20630a797f",
+      "size_bytes": 240
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/7.5-short-rate-models/README.md",
+      "sha256": "1dac0522771496b2e6fae623d0dd37f9bec855dfb3dc94f3a5e631c29fa27144",
+      "size_bytes": 178
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/7.5-short-rate-models/notes/01-vasicek-bond-price.md",
+      "sha256": "c2124329a51f71887cf0ba105bae0bd1ad92beb1748847213d728c4040f7cfa3",
+      "size_bytes": 10540
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/7.5-short-rate-models/worked-problem.md",
+      "sha256": "704e0ac39e82b27a253db16d75f25ce8a5b489c6772ec260853917b007c597d2",
+      "size_bytes": 248
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/7.6-credit-risk/README.md",
+      "sha256": "7b25e03989b7f8e665fef8df50f7a83e8b5a2a710efe754877c5aed19e6ff22b",
+      "size_bytes": 190
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/7.6-credit-risk/notebooks/01-survival.ipynb",
+      "sha256": "90797f6bb4613e2f05646ee5a99f41a39188116caad55067c3ca08c00d2f929b",
+      "size_bytes": 47006
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/7.6-credit-risk/notes/01-hazard-and-survival.md",
+      "sha256": "b9e5c00f21368570e9dcee7836de3a9eaedb9bc9ad0d21c2bf220480638b8e8a",
+      "size_bytes": 10147
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/7.6-credit-risk/worked-problem.md",
+      "sha256": "f15a25a466f889e43f48bffd4c828ea988afb46250394ced867ae613b8e6bb6a",
+      "size_bytes": 249
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/README.md",
+      "sha256": "e012a5754139791434f9bcd02d08b5f2deb446f080cde6e088eafb45865d4615",
+      "size_bytes": 275
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/assets/README.md",
+      "sha256": "0cb94881a1c9fba6d8894bf5f2dadfa55c3033f2b507051e8c0c7f6ea8dffb8f",
+      "size_bytes": 86
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/curriculum-map.yaml",
+      "sha256": "eabe44b9d703f8d9997829ae4b341b7d56400c2f8e54a7b83e5bc1cf27e7fbd2",
+      "size_bytes": 1161
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/notebooks/01-bond-duration.ipynb",
+      "sha256": "9f1db40623ea750a347e12e8fdd7c544a08ccfcf084072b9aeadcc44a2589a0b",
+      "size_bytes": 50564
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/notebooks/README.md",
+      "sha256": "f02f9644871c0a79f3b0c6c41601a545f9304b8853d88af8cf4e9dc8f564389c",
+      "size_bytes": 353
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/notes/01-bond-duration.md",
+      "sha256": "84d2bf97246e04c4c46d5b74bc921706484c32cf1aa2b49eb111aa5258b3a517",
+      "size_bytes": 8672
+    },
+    {
+      "path": "lectures/07-fixed-income-rates-and-credit/references.md",
+      "sha256": "3cfbdac53f7f6e9c8a0aea0143d5a406b31c317749c26f91e9479b71fe85df1f",
+      "size_bytes": 228
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.1-returns-and-stylized-facts/README.md",
+      "sha256": "8f79c241dafb65aeab437ed34a5b89ee91ccce9f6874cc9f5f0a8799c2685668",
+      "size_bytes": 560
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.1-returns-and-stylized-facts/notebooks/01-returns.ipynb",
+      "sha256": "f6dd7f877022f7a166e7244cae8fc6854c77dda2e7bdac2dc613517b7f90d396",
+      "size_bytes": 46788
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.1-returns-and-stylized-facts/notes/01-returns-and-stylized-facts.md",
+      "sha256": "dc888976fe56bee16782b9c3360e711608b9878e3cc808ea55c92bd8e78ad9a9",
+      "size_bytes": 7244
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.1-returns-and-stylized-facts/worked-problems/01-returns-and-stylized-facts.md",
+      "sha256": "e699f3d8a9bfec3a08ad089edb407c6626b0245d4c1c2cf2a3ee036b27127328",
+      "size_bytes": 9227
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.2-stationarity-acf-and-ljung-box/README.md",
+      "sha256": "73a23c2ae22297a4f6d28eabb03e329942bebdb76cd0b8e62da77afcdfa25b21",
+      "size_bytes": 574
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.2-stationarity-acf-and-ljung-box/notebooks/01-acf.ipynb",
+      "sha256": "a538c338a205d2658aaffa52cedf6153141e56668c7043977251c54bb7b59973",
+      "size_bytes": 46112
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.2-stationarity-acf-and-ljung-box/notes/01-stationarity-acf-and-ljung-box.md",
+      "sha256": "cba59a2ee08d963e8bfe9e80939e4be91a94ff15e0506f2dcb65df84cac0d3ad",
+      "size_bytes": 7613
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.2-stationarity-acf-and-ljung-box/worked-problems/01-stationarity-acf-and-ljung-box.md",
+      "sha256": "2679a5d1cf1ae78e5d56575ef0f76763ba628060653514f75fe44be01e207406",
+      "size_bytes": 9488
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.3-arma-and-arima/README.md",
+      "sha256": "47744be347584d5700f4ce5858948225d573ab4d749fc4e516f6c0743e920c91",
+      "size_bytes": 524
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.3-arma-and-arima/notes/01-arma-and-arima.md",
+      "sha256": "0cfcb23ec5da1ccb68ab5fc397f08fed8d934f7b6e7a30dd7d1d40bf9d7f00e5",
+      "size_bytes": 6720
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.3-arma-and-arima/worked-problems/01-arma-and-arima.md",
+      "sha256": "a9f6ebf02bb1e9c401f4a08137412383884df3e6af6c470d099941def417ee62",
+      "size_bytes": 8752
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.4-unit-roots-adf-kpss/README.md",
+      "sha256": "96452c39cbce0bfda88bd14f850af09531fd07c79f52e100bbf15d1915945070",
+      "size_bytes": 545
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.4-unit-roots-adf-kpss/notes/01-unit-roots-adf-kpss.md",
+      "sha256": "ba946a57a982320cffbe79a26ef6c3b63084a01447756e9c61fce9bc60799cee",
+      "size_bytes": 7115
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.4-unit-roots-adf-kpss/worked-problems/01-unit-roots-adf-kpss.md",
+      "sha256": "819ac08b31aa0f147d25847afafae4b885d17bfb89955493d982fd7937c100de",
+      "size_bytes": 9077
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.5-arch-garch-and-realized-volatility/README.md",
+      "sha256": "81b9717242605c119771dcc06861e034307e650363ef19e25554d2f22126231d",
+      "size_bytes": 586
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.5-arch-garch-and-realized-volatility/notebooks/01-volatility.ipynb",
+      "sha256": "d47469c640f6def00a5f488004c9f4d78c5f337cb8d29eea7bfc6b722a12b97b",
+      "size_bytes": 47388
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.5-arch-garch-and-realized-volatility/notes/01-arch-garch-and-realized-volatility.md",
+      "sha256": "0ab6fefc503be094ebc9e5b19147d47663f39061707de0fc67d90baf7dddbc32",
+      "size_bytes": 7967
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.5-arch-garch-and-realized-volatility/worked-problems/01-arch-garch-and-realized-volatility.md",
+      "sha256": "7fac0bea6f5364e0de6111dd7f07ddeadaf8b79875b672aabbc6a5cafcdf0683",
+      "size_bytes": 9866
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.6-var-granger-and-cointegration/README.md",
+      "sha256": "5c0c2312078e4a9f2a2f74cafa02cb9c46c6dc195a8be71a0554ad086ebdbfe4",
+      "size_bytes": 581
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.6-var-granger-and-cointegration/notes/01-var-granger-and-cointegration.md",
+      "sha256": "77eef81f12f7e02dd654692f5054ca07440692a750bb60bb73f00d9b322de675",
+      "size_bytes": 7230
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.6-var-granger-and-cointegration/worked-problems/01-var-granger-and-cointegration.md",
+      "sha256": "5b7cc34f289aea6846401a523cd69dbac3a48e85a4bc7a78e5fe2f0cf1f9b2a0",
+      "size_bytes": 9518
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.7-pairs-trading-and-ornstein-uhlenbeck/README.md",
+      "sha256": "9c049da0d3a4819f9e0460ce0eb81dd5dcc2d6761554d75f185686f2007db609",
+      "size_bytes": 590
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.7-pairs-trading-and-ornstein-uhlenbeck/notes/01-pairs-trading-and-ornstein-uhlenbeck.md",
+      "sha256": "67e18411de5f6b62030a6845232d4a537fbd36c9b623e0f26438503fbd27b1d7",
+      "size_bytes": 7931
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/8.7-pairs-trading-and-ornstein-uhlenbeck/worked-problems/01-pairs-trading-and-ornstein-uhlenbeck.md",
+      "sha256": "3ffe55b482fe8f5f6ed0877bd015f3dd017d55a9e65330eda33b85db0e144fac",
+      "size_bytes": 9823
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/README.md",
+      "sha256": "52bd2b24b8942852b1aa5b63be6f612042abdcdd3d847177c75cf2d942e1898c",
+      "size_bytes": 1770
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/assets/README.md",
+      "sha256": "b0519377cc799c0d180c7a50b2bb478eef4478118a3db94a5987d75400a3c86b",
+      "size_bytes": 214
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/curriculum-map.yaml",
+      "sha256": "479f81e1dd49152bef396bcd32786dfdf472893cd2384f72213a88cecad6181e",
+      "size_bytes": 663
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/notebooks/forecasting-leakage-and-baselines.ipynb",
+      "sha256": "8c0948b573b41669ac8169c1722646af7a4006e2b599b698593aaf54d05fe960",
+      "size_bytes": 203604
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/notes/01-data-generating-processes.md",
+      "sha256": "33a370c2eeec6f70651a41eb25d199d7b993df4fabfe8caa35001dc87d66f11f",
+      "size_bytes": 18073
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/notes/02-leakage-safe-forecasting.md",
+      "sha256": "5b27e9870a7c9f4b0483cd480fef1082de107e0f94b7136db2546526fc10e982",
+      "size_bytes": 18516
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/notes/03-inference-and-evaluation.md",
+      "sha256": "cc6cd0e008c96e69dc04dd5b662343c7758e14e60c252de451b1b32bb4f6e99b",
+      "size_bytes": 18233
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/notes/04-garch-one-one.md",
+      "sha256": "d6dee03a1d9b47d7aa43c9a205d2a81600012df6000b1134fa64258f45547f2b",
+      "size_bytes": 27878
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/references.md",
+      "sha256": "1d3a169c7805c589fa21db3c1c93b435f659187ecaa63c40db9a90a53c85abcf",
+      "size_bytes": 1851
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/subtracks.yaml",
+      "sha256": "3aa88722717d3e7c7e04aba4f15491044b0a1eafd53f082ad5591757b25cdffb",
+      "size_bytes": 285
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/worked-problems/01-garch-step.md",
+      "sha256": "49c7fc81d5e55a445febcee5ba2394c2da4c1472238a93cb04346593de674566",
+      "size_bytes": 7992
+    },
+    {
+      "path": "lectures/08-econometrics-and-time-series/worked-problems/01-leakage-safe-forecasting.md",
+      "sha256": "918e4e71c06a5caa1e5ce238ad8bc770b1bcd9c774bab3fe9cd13ac1823b4c25",
+      "size_bytes": 8366
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.1-ols-and-newey-west/README.md",
+      "sha256": "14e9474373692f1507bebabbf7f0b668eb3d313ea6f448b8e7e0d8e2e0dcfe61",
+      "size_bytes": 496
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.1-ols-and-newey-west/notebooks/01-ols.ipynb",
+      "sha256": "fa3a4394ffb82aae70fc29fec0efb9c8e48fbd06881e4fe3fb8192693e0a49a9",
+      "size_bytes": 46134
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.1-ols-and-newey-west/notes/01-ols-and-newey-west.md",
+      "sha256": "65cdfe45066922183df024c1656ed813714c6e78687493955ac1b8bdc31b70ec",
+      "size_bytes": 7233
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.1-ols-and-newey-west/worked-problems/01-ols-and-newey-west.md",
+      "sha256": "4774049478aa84c5182cf6772fdcc649767a86b4b2460d90e8576e8687c23cb7",
+      "size_bytes": 8303
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.2-regularization-and-bias-variance/README.md",
+      "sha256": "5b60a79b7aceba4dda318d832da873a1befbb1c4d1901fb0a49ca2dc83578dcb",
+      "size_bytes": 512
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.2-regularization-and-bias-variance/notebooks/01-ridge.ipynb",
+      "sha256": "b43f39f519fe4934672624f9e054e001cf0d5dc8a3e74ac878072e9b426d50df",
+      "size_bytes": 46854
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.2-regularization-and-bias-variance/notes/01-regularization-and-bias-variance.md",
+      "sha256": "9045ad659e80151cf50294350a5009e6775e125905f4a1a0bba454c06d0b6d0f",
+      "size_bytes": 7080
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.2-regularization-and-bias-variance/worked-problems/01-regularization-and-bias-variance.md",
+      "sha256": "7a8836f1241a958a9a878bae8d3f3a4b7ac36dd66e2534a555ab684fd437dc0f",
+      "size_bytes": 8528
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.3-factor-models-and-attribution/README.md",
+      "sha256": "3e1fcb7fb7a242380ef566f62829c5fc913e8b10118888197a71f29d74295b53",
+      "size_bytes": 491
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.3-factor-models-and-attribution/notes/01-factor-models-and-attribution.md",
+      "sha256": "613951484458ff8a17d59516c241a4268709fdc0a502ba492c43c2f2e4357ad5",
+      "size_bytes": 7236
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.3-factor-models-and-attribution/worked-problems/01-factor-models-and-attribution.md",
+      "sha256": "eeba911a928e4be11a919d18d90fa0ee6f4bb8b5d90a69eb068b314f4e704246",
+      "size_bytes": 8477
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.4-covariance-shrinkage-and-rmt/README.md",
+      "sha256": "02d7b313e4c0645f30cb95379f03dca2010400c00299999f6821bfcca541dc1f",
+      "size_bytes": 511
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.4-covariance-shrinkage-and-rmt/notes/01-covariance-shrinkage-and-rmt.md",
+      "sha256": "bbe0918cb9c106e553c9f76eb12e8a3748769a5b39119592eb3eb9cb51aba08e",
+      "size_bytes": 7114
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.4-covariance-shrinkage-and-rmt/worked-problems/01-covariance-shrinkage-and-rmt.md",
+      "sha256": "5664cc99296ecdcec75b162d44f3cf6141c493a6d56f4af92289a0c120a4bd81",
+      "size_bytes": 8455
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.5-features-fractional-diff-and-labels/README.md",
+      "sha256": "0ae02858209b11ffc2234d8e88a4a17e6fc0a7e27e8aed91ffb0dce061d8bc35",
+      "size_bytes": 533
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.5-features-fractional-diff-and-labels/notes/01-features-fractional-diff-and-labels.md",
+      "sha256": "cf53c180e36e9762ae448e550002ac582b4d8eef84c2a2dfa0b8aa55a62e4492",
+      "size_bytes": 7373
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.5-features-fractional-diff-and-labels/worked-problems/01-features-fractional-diff-and-labels.md",
+      "sha256": "9857992228b16e77ab1bffd4add1f90d04ad7a4e5f7010d4cc768b00bfbc79e9",
+      "size_bytes": 8815
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.6-purged-validation-and-meta-labeling/README.md",
+      "sha256": "b2c8e10224140e3fe643107dbaafe1f971091a7f81df531a1c4f9e8f5e8913f0",
+      "size_bytes": 514
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.6-purged-validation-and-meta-labeling/notebooks/01-purged.ipynb",
+      "sha256": "286f008f1e2bc82a093ddb3de65ce06244d855a043be120a52cb25e39026f7cf",
+      "size_bytes": 47370
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.6-purged-validation-and-meta-labeling/notes/01-purged-validation-and-meta-labeling.md",
+      "sha256": "5ff8b7c816be4ffba372e26f385912a5e8672e60ba13c1ca838d96b0343439fb",
+      "size_bytes": 8110
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.6-purged-validation-and-meta-labeling/worked-problems/01-purged-validation-and-meta-labeling.md",
+      "sha256": "084d1bf75affd6b2e2ff38f0afcac5db4869c1e2c0cf6f84a502c0931c8669c8",
+      "size_bytes": 9153
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.7-tree-ensembles-and-calibration/README.md",
+      "sha256": "6dc9fad7d5b77c3d10ebbecffb2641b4861198b2b2315ffba03b7dc323803661",
+      "size_bytes": 499
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.7-tree-ensembles-and-calibration/notes/01-tree-ensembles-and-calibration.md",
+      "sha256": "05f848db17ddbd95b738fec89e657ee93abf9aba81294e868721323225df27de",
+      "size_bytes": 7143
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.7-tree-ensembles-and-calibration/worked-problems/01-tree-ensembles-and-calibration.md",
+      "sha256": "1a201088b2cd1661ba6f89d78d7ba728e8c6d3df201d8d1ecdd724de1b76426e",
+      "size_bytes": 8369
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.8-sequence-modeling-and-honest-baselines/README.md",
+      "sha256": "0463ceb6615dd03a66d93af4d39c3753b6713a9d3e8b8885fb0daa77ce2b1bd7",
+      "size_bytes": 518
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.8-sequence-modeling-and-honest-baselines/notes/01-sequence-modeling-and-honest-baselines.md",
+      "sha256": "3bbb9923c4ed88c47bf71f891bd75415a706e475c909be41fc21d4180884e689",
+      "size_bytes": 7348
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/9.8-sequence-modeling-and-honest-baselines/worked-problems/01-sequence-modeling-and-honest-baselines.md",
+      "sha256": "a96d709c2e62bb282391e37b3b68f1550ccec57a1fd4dde0c1860a3343aa959e",
+      "size_bytes": 8599
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/README.md",
+      "sha256": "5c4588021e19cc6cf04f286c1b8c672fffff48071a808dd60514fd2f0a030cb4",
+      "size_bytes": 284
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/assets/README.md",
+      "sha256": "31ed988a84b7f1b50efbefc259f0a4ac8b6c9570bdd667e8a1ec06bc246cc618",
+      "size_bytes": 82
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/curriculum-map.yaml",
+      "sha256": "817e76c3343fb1aeb5f05200dc54a518537e1bdafbec0917df5a841afc30e1f0",
+      "size_bytes": 1497
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/notebooks/01-leakage-safe-mse.ipynb",
+      "sha256": "e868931fbbaf4248987d983910a7f86256a405c00b4efea1489265fdb14df377",
+      "size_bytes": 56751
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/notebooks/README.md",
+      "sha256": "9ff6de9cb87cf564757932e38a9d9f10471983a9d65ac7fa73e6cb44e2ae2438",
+      "size_bytes": 307
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/notes/01-leakage-safe-validation.md",
+      "sha256": "55f11d081683ec8a1f1bb6a6812244cfd2098fc368dde78c2a4828c0089bd9be",
+      "size_bytes": 9296
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/references.md",
+      "sha256": "f21a055e8607d1933d67e33416aa14cc91cbfde69ef718337e6c70cc71c16fac",
+      "size_bytes": 251
+    },
+    {
+      "path": "lectures/09-machine-learning-and-alpha-research/subtracks.yaml",
+      "sha256": "716440f8b1f91b272d3fc6a0cea96086423f0bab9b022c02cc13f956d9183c1e",
+      "size_bytes": 351
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.1-diversification-math/README.md",
+      "sha256": "21d471f354eac322074d6bb3cb826be1d29d43533b82acc9af7ea065a6d6f33f",
+      "size_bytes": 550
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.1-diversification-math/notebooks/01-portfolio.ipynb",
+      "sha256": "5984656b846316466acfe8758e44d99675bce973f61c27498060b8e92fe724fb",
+      "size_bytes": 47279
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.1-diversification-math/notes/01-diversification-math.md",
+      "sha256": "debd0cd11d6a509077f6beae5832032ee7897f03f7e05f2084df2ee77d97c4a3",
+      "size_bytes": 24666
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.1-diversification-math/worked-problems/01-diversification-math.md",
+      "sha256": "e63367a8858bcb63e7b719580c302dbf1f51a659ac57ca81c2442015d294b393",
+      "size_bytes": 7848
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.2-markowitz-kkt-and-tangency/README.md",
+      "sha256": "cffceb20aa7fdc8fe0d1d524998993a2ec4d768a54fcc6ec78f7e469942acdc4",
+      "size_bytes": 573
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.2-markowitz-kkt-and-tangency/notes/01-markowitz-kkt-and-tangency.md",
+      "sha256": "0fd4ec539807edd90cbb96ac051d4806ff3ffc3292e90e538aa8b0470595b212",
+      "size_bytes": 23831
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.2-markowitz-kkt-and-tangency/worked-problems/01-markowitz-kkt-and-tangency.md",
+      "sha256": "b466aa295d9dbe86b4a798b53ff3efce3845eaf4f070db13708f148998d5edd4",
+      "size_bytes": 8177
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.3-black-litterman-erc-and-hrp/README.md",
+      "sha256": "21a2a09fa7dcefd15efc0fbb3749b72fe17d30781b07907f0fa3fa60c81e7027",
+      "size_bytes": 566
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.3-black-litterman-erc-and-hrp/notes/01-black-litterman-erc-and-hrp.md",
+      "sha256": "7aca925c8dc52376fb107068705087cf1b563e705f428510804d695fa8a2e1d8",
+      "size_bytes": 24087
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.3-black-litterman-erc-and-hrp/worked-problems/01-black-litterman-erc-and-hrp.md",
+      "sha256": "c469a81438d400b61ac338499c1bfa532f59a2e6d670dd21e19bec049e101574",
+      "size_bytes": 8270
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.4-kelly-and-fractional-kelly/README.md",
+      "sha256": "c5223f6ad173ede3b680a19a4bf46acce6cf62276ff4e0ef51679b2426b9e1e2",
+      "size_bytes": 561
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.4-kelly-and-fractional-kelly/notes/01-kelly-and-fractional-kelly.md",
+      "sha256": "4f6e9594941f9a83cb84c54382c0a07137b6637c7d801c0f4566addc71a096ef",
+      "size_bytes": 23317
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.4-kelly-and-fractional-kelly/worked-problems/01-kelly-and-fractional-kelly.md",
+      "sha256": "c1590fd54e524f4f3f714665b7b1cf21dfb192c94470eb70d95c80dc00245f78",
+      "size_bytes": 8110
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.5-var-cvar-drawdowns-and-stress/README.md",
+      "sha256": "814c572e32b0b6d710dac4c5e78efe69502fbeed8495ce2059bda16f1f274d49",
+      "size_bytes": 573
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.5-var-cvar-drawdowns-and-stress/notebooks/01-risk.ipynb",
+      "sha256": "2ba94dc4599f05e07882c6ca5cd808619f76f7e64ebf1220bd2c95b0a7343e80",
+      "size_bytes": 46145
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.5-var-cvar-drawdowns-and-stress/notes/01-var-cvar-drawdowns-and-stress.md",
+      "sha256": "674fd303055f2b7c51ac79e378406486bdc201f7f5e36dc3f9802a25de155355",
+      "size_bytes": 23653
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.5-var-cvar-drawdowns-and-stress/worked-problems/01-var-cvar-drawdowns-and-stress.md",
+      "sha256": "e66ee60d89821880130cb8ff092632a08d202d796f73d7af737887edd44a8ae4",
+      "size_bytes": 8302
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.6-event-ledger-latency-and-fees/README.md",
+      "sha256": "3e819741b20713cde0686f341d5fdaf408f4754e4e7095ca2027339bd3a95f9e",
+      "size_bytes": 573
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.6-event-ledger-latency-and-fees/notes/01-event-ledger-latency-and-fees.md",
+      "sha256": "fac296c02b2ec097abf52b1b5a9cf93423baf3e87073f9ab772b609f637c9557",
+      "size_bytes": 23670
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.6-event-ledger-latency-and-fees/worked-problems/01-event-ledger-latency-and-fees.md",
+      "sha256": "41f3f1ecc9809f30b090a304cba23592287db6be202679c96948d7268aecce88",
+      "size_bytes": 8335
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.7-sharpe-psr-dsr-pbo-and-capacity/README.md",
+      "sha256": "48e23359257083cf62108f8cef51f7a7389a49af02eaeb4fe0dfb0e3af8c8dee",
+      "size_bytes": 580
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.7-sharpe-psr-dsr-pbo-and-capacity/notebooks/01-sharpe.ipynb",
+      "sha256": "fa8ff9246cc94b472922ae0f9670484932cbdde2f6f8eb0a5529d68c560b49c6",
+      "size_bytes": 47273
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.7-sharpe-psr-dsr-pbo-and-capacity/notes/01-sharpe-psr-dsr-pbo-and-capacity.md",
+      "sha256": "a3d22e13837d314d85d09dcd7f935670f3662ee65163ef1e3cfd3e12b9489564",
+      "size_bytes": 24980
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/10.7-sharpe-psr-dsr-pbo-and-capacity/worked-problems/01-sharpe-psr-dsr-pbo-and-capacity.md",
+      "sha256": "129e6eafe7acf450fd1bed8a85402f16a4ddb62d2b15628b54778918b88740af",
+      "size_bytes": 8440
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/README.md",
+      "sha256": "8276b6fe2965664f3309951bbe9cb3df60e4cb2df9a8fea4ebb8b501e5cdadd9",
+      "size_bytes": 1528
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/assets/README.md",
+      "sha256": "73d8e3241194d4dbf1f34197a880b9aa2a4c3ac695cb0d298ab171d02e5d5778",
+      "size_bytes": 197
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/curriculum-map.yaml",
+      "sha256": "2ddb38b93e6e0e4116d7f15a1c85a935e360a219b28ca9bddd86f2d48d778a1e",
+      "size_bytes": 674
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/notebooks/portfolio-risk-execution-and-defi.ipynb",
+      "sha256": "81eeb2f2d9ab5438b971e79532a09a33c31b05ed0397fe06d3fef0634e3312f7",
+      "size_bytes": 161141
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/notes/01-portfolio-risk-mathematics.md",
+      "sha256": "8fda0161f36fbe3d618729f477939f1b1de31d19d927a204a1ca66b77d6ff30a",
+      "size_bytes": 29229
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/notes/02-execution-and-transaction-costs.md",
+      "sha256": "881f69e8a423ebad6c8a871b402e85e704ca5a53c08f63d0864efacc5db103a5",
+      "size_bytes": 30125
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/notes/03-crypto-and-defi-risk.md",
+      "sha256": "1af2a3ef1613f355c9b228e2c01a37a054c86c3ec6dad9bb595e592a98cc8feb",
+      "size_bytes": 31396
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/notes/04-markowitz-kkt.md",
+      "sha256": "e14bb2eec57b4f42779de4062fda6804fe7f46ee2c6b1a95a4c522b08c652d91",
+      "size_bytes": 27448
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/references.md",
+      "sha256": "63ce58f13bd73e2fe04414e206b2a13dd5aa8290288f72f1bb2a7e32260c1101",
+      "size_bytes": 1955
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/subtracks.yaml",
+      "sha256": "e6d93226f02162c51c4459cc906a395bc342523515de8e11c22a0813075be87f",
+      "size_bytes": 292
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/worked-problems/01-portfolio-risk-and-transaction-costs.md",
+      "sha256": "9488fd96410a47cb0d81759bfb7f9d38ea5bc60d2a8866ad6a25bda0edb1dd7a",
+      "size_bytes": 8336
+    },
+    {
+      "path": "lectures/10-portfolio-risk-and-backtesting/worked-problems/01-two-asset-risk.md",
+      "sha256": "9889e1bcd31fad9a0960e004e6d122922218f2aa7381522e246057631174fe6e",
+      "size_bytes": 8141
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/11.1-spot-perpetual-funding/README.md",
+      "sha256": "65605d6c1a7c18d16cf2aed5bd75b8c355238faf72f187ae5005f9a834605d43",
+      "size_bytes": 169
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/11.1-spot-perpetual-funding/notebooks/01-funding.ipynb",
+      "sha256": "2bc36d54b4ba5b709029d8a02806430916f8a568a3d21f42990936703e8d7840",
+      "size_bytes": 46617
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/11.1-spot-perpetual-funding/notes/01-funding-mechanics.md",
+      "sha256": "c81214dc437a64df1dcdd597214cef1345735f6731dab1bf86e755c5b5c4af5c",
+      "size_bytes": 23930
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/11.1-spot-perpetual-funding/worked-problem.md",
+      "sha256": "4e5e5ddf8272395bf4dfc71e6e3a847d379b032b319d060e55f20c8014a9888a",
+      "size_bytes": 11837
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/11.2-basis-arbitrage-liquidation/README.md",
+      "sha256": "687afe636792d510c598e996d865894adc601f72a669b9f41d22e2ad16b19d5c",
+      "size_bytes": 164
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/11.2-basis-arbitrage-liquidation/notes/01-basis-and-liquidation.md",
+      "sha256": "a80ffc9229fda04ad2405c07cf50ab7a50be62437f0ebb57cad453ec2445c550",
+      "size_bytes": 24521
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/11.2-basis-arbitrage-liquidation/worked-problem.md",
+      "sha256": "fb3d02e484848ac38ef66b4af8acad25d371e6673549f77179a1c788a6fcb676",
+      "size_bytes": 12273
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/11.3-constant-product-amms/README.md",
+      "sha256": "95e5f62746193fda5421feb16a7853d5671b82c4c24f8ee50e9f9b17519afa8a",
+      "size_bytes": 167
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/11.3-constant-product-amms/notebooks/01-amm.ipynb",
+      "sha256": "8fc8f29ef3d463d095675f15e2450f04ec66ff02b63cb72f49dfe3be8808f7f0",
+      "size_bytes": 46218
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/11.3-constant-product-amms/notes/01-swap-output-and-impact.md",
+      "sha256": "73e03293ef08a15a4f3e8cd88920bb438fb59e82e349d43f0b8577f3cf9b9e02",
+      "size_bytes": 24433
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/11.3-constant-product-amms/worked-problem.md",
+      "sha256": "bd41694394378207ba572ff8ad46e11befb903f4be3b1c898757bbd217ea0f7e",
+      "size_bytes": 12114
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/11.4-impermanent-loss-lvr-concentrated-liquidity/README.md",
+      "sha256": "4e366aa7a994efef3353501077ae447aede8c3c41ca3d10a54619e47e8c37c50",
+      "size_bytes": 202
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/11.4-impermanent-loss-lvr-concentrated-liquidity/notes/01-impermanent-loss.md",
+      "sha256": "500865a411849648c96e8caf10bbdf5f5c121f625ec194c932e94191ce022b98",
+      "size_bytes": 23640
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/11.4-impermanent-loss-lvr-concentrated-liquidity/worked-problem.md",
+      "sha256": "46821d37b702460411281c22edb7818a2243052e0bf1a91d735332db39da3b04",
+      "size_bytes": 11447
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/11.5-onchain-provenance-mev-protocol-risk/README.md",
+      "sha256": "5e5627ed37084908ff9e188f7c6c758cbd0ce1494d23905fdb48cdbbd0908bb7",
+      "size_bytes": 192
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/11.5-onchain-provenance-mev-protocol-risk/notes/01-provenance-and-risk.md",
+      "sha256": "b8f5285cf05e4ee2b306058346087bb7ec3c49a7f131afa537f570983ec97d4e",
+      "size_bytes": 24858
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/11.5-onchain-provenance-mev-protocol-risk/worked-problem.md",
+      "sha256": "96b758267dca0876fc0fc98c6a99a444bd358d1ad73c85230028759546ce3f94",
+      "size_bytes": 12477
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/README.md",
+      "sha256": "3e24131469fca0a2be49c4d35d13d35270b2fa13eee8d7aca06be2ef40a2c578",
+      "size_bytes": 668
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/assets/README.md",
+      "sha256": "15fe6680918594fdd63559c301ea20c9d15c1413cb495e4a19513b504f2311ed",
+      "size_bytes": 91
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/curriculum-map.yaml",
+      "sha256": "515e8a8478cc97f0748bf4ddb3cef673dbd9849ceb566b0d1f9b25de923c2093",
+      "size_bytes": 1071
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/notebooks/01-amm-invariant.ipynb",
+      "sha256": "d7638ba7b38a46718c7df5595fc9ce10dd9ca16a0c2a6ee793499d63125998f0",
+      "size_bytes": 44537
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/notebooks/README.md",
+      "sha256": "874e8fa7c1eab6c58a39b7018c513bf165c655abd88012960bca699e30f7d923",
+      "size_bytes": 220
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/notes/01-constant-product-amm.md",
+      "sha256": "6be0a538e3541277f88f85121bb091c8bb059a1d0538013b6db0591cd35b8ccc",
+      "size_bytes": 18933
+    },
+    {
+      "path": "lectures/11-digital-assets-and-defi-quant/references.md",
+      "sha256": "ee8b69c2d0b9a8100eac92f0a60da8c92dc0a91a2a9426efa5a361df72b57c42",
+      "size_bytes": 339
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/12.1-point-in-time-and-survivorship/README.md",
+      "sha256": "d7ea24b9dd8f8e309fceabc15b1aea686a89938fd2728d666a32135272c82ff5",
+      "size_bytes": 581
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/12.1-point-in-time-and-survivorship/notes/01-point-in-time-and-survivorship.md",
+      "sha256": "18353c3c10ed98945819b61c99b901f0bca2e1d7a355cb44335e014158ce2438",
+      "size_bytes": 7885
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/12.1-point-in-time-and-survivorship/worked-problems/01-point-in-time-and-survivorship.md",
+      "sha256": "390111051203625c789bfff1600e84673ba7d2e33a6b5d8d45b149965ce65a03",
+      "size_bytes": 9626
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/12.2-manifests-hashes-and-partitioned-storage/README.md",
+      "sha256": "5587d21c083d969f24d4bfe159fab896333adabfbb6219601a8fcda361bee337",
+      "size_bytes": 605
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/12.2-manifests-hashes-and-partitioned-storage/notes/01-manifests-hashes-and-partitioned-storage.md",
+      "sha256": "e442c5c644f1873734c8b14f0e1d1ccfd1d91c4d14a5c57ca6d3f1455bbaeb49",
+      "size_bytes": 10842
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/12.2-manifests-hashes-and-partitioned-storage/worked-problems/01-manifests-hashes-and-partitioned-storage.md",
+      "sha256": "08687e731a46906065d6f6ae74cdf01671c89f48fae3b81654d337e0b3656cc2",
+      "size_bytes": 10040
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/12.3-preregistration-and-falsification/README.md",
+      "sha256": "5321bb054a45ad42fbcfd6a69aed14b87fe6a1678fa15ae090ce5051e9c2bfab",
+      "size_bytes": 592
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/12.3-preregistration-and-falsification/notes/01-preregistration-and-falsification.md",
+      "sha256": "0ad94c9cbe3e217c2706f361aad657b45a17097dec36416878bcf07afb180100",
+      "size_bytes": 10230
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/12.3-preregistration-and-falsification/worked-problems/01-preregistration-and-falsification.md",
+      "sha256": "3c82fad50370bff24d4724ddb39bd27759bbce65a9426f86b8525a34af5c54cd",
+      "size_bytes": 9749
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/12.4-typed-python-and-property-testing/README.md",
+      "sha256": "67b8e9b94fd373555eac7a6ccd9a9a16522365ac6765995a4176f6d734c00d0a",
+      "size_bytes": 588
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/12.4-typed-python-and-property-testing/notes/01-typed-python-and-property-testing.md",
+      "sha256": "234ea767ceda9a98bb344fc9fb2a73a5a2cde1f16b254272b8bb3e83b151c726",
+      "size_bytes": 10410
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/12.4-typed-python-and-property-testing/worked-problems/01-typed-python-and-property-testing.md",
+      "sha256": "27983325b792834caf876926f3640c6d1bae7cc8c2d7cb9425415d75eb038f00",
+      "size_bytes": 9780
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/12.5-deterministic-replay/README.md",
+      "sha256": "61c30353475a8fb64eaa4a4e4b7db03e51b06abc8287262e725fa7b33a0b46c6",
+      "size_bytes": 554
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/12.5-deterministic-replay/notes/01-deterministic-replay.md",
+      "sha256": "f0c2fbe35fe99b20aefffec0e261630413873742a23ede44e74bfb2a723f5ff5",
+      "size_bytes": 9458
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/12.5-deterministic-replay/worked-problems/01-deterministic-replay.md",
+      "sha256": "4deb2c7b8a159c838d547cd49062b716dd31ed4479ee0e20566a81dee0e7ab9b",
+      "size_bytes": 9116
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/12.6-model-cards-and-latex-publication/README.md",
+      "sha256": "89262e8087196ec5ab2c4e3826ae094d762987f683524aa311a9c576cdba656f",
+      "size_bytes": 592
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/12.6-model-cards-and-latex-publication/notes/01-model-cards-and-latex-publication.md",
+      "sha256": "2bae6f9e542ddceabc024403ca4c4009878b888aa35ce56c29c2554053f375c6",
+      "size_bytes": 10180
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/12.6-model-cards-and-latex-publication/worked-problems/01-model-cards-and-latex-publication.md",
+      "sha256": "34705f4e7cc90db95840c22e96d53ec5a241bc1701a5b5cd6ad85597100224e6",
+      "size_bytes": 9733
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/README.md",
+      "sha256": "9d3d2e9bcd26d4d430e6c3c3bd3d4d1b7a5b516f776421d5955dd3ac720cbde9",
+      "size_bytes": 1621
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/assets/README.md",
+      "sha256": "9c58640babc1caf959d969ecce09e22f0da1ea1827c5aa1c8ae3d54654e000e4",
+      "size_bytes": 224
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/curriculum-map.yaml",
+      "sha256": "5689c84d7e9a51597cb0d7161432a0520b28fc24181c2466e5aa14767a3184c7",
+      "size_bytes": 687
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/notebooks/reproducibility-and-publication.ipynb",
+      "sha256": "20201ab8074c4d5e9da6086ce9978752cc73247305e6a053f0ef5bef4fb05909",
+      "size_bytes": 121612
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/notes/01-protocols-estimands-and-falsification.md",
+      "sha256": "2d2951e8a3a6a0bc2768012ed2436651779c8a019528722dc1486a46cad29a4d",
+      "size_bytes": 18287
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/notes/02-reproducibility-and-provenance.md",
+      "sha256": "b03de5fe193f94d83ba05f31ee4f7532fecd05602c4f100569571711a54d2916",
+      "size_bytes": 18549
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/notes/03-model-cards-and-publication.md",
+      "sha256": "1fa581f03328cd37d432e441181febb6cc5ca7fc406d482c6d5a9e5b30a704b9",
+      "size_bytes": 18278
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/notes/04-independent-reproduction.md",
+      "sha256": "6d189da3a44d4290c6768a58642fe16553ba1d912b006297d49abe319b93c363",
+      "size_bytes": 27287
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/references.md",
+      "sha256": "e03258d22eae006b339f6ab459c01cd4bdffdacdc9175e5ff6a6bd64051f1011",
+      "size_bytes": 1704
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/subtracks.yaml",
+      "sha256": "620032ffb40a68a1187ba8103195457ec8be6b5a786c629eaf5a38879b7baa4c",
+      "size_bytes": 283
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/worked-problems/01-provenance-check.md",
+      "sha256": "76b1362f5bc3b1afb65093e453755c421eb5615461bf6d563e418aaa569ded39",
+      "size_bytes": 8454
+    },
+    {
+      "path": "lectures/12-data-and-research-engineering/worked-problems/01-reproducible-research-record.md",
+      "sha256": "13e5bd4cbaf3e0f7c96e194e1c14a8b71cbaba4eb316caf558c719475e558ec4",
+      "size_bytes": 8453
+    },
+    {
+      "path": "lectures/13-end-to-end-capstone-studies/13.1-options-surface-delta-hedging/README.md",
+      "sha256": "57f3cb8f5c00946335c7d98867e42f0b3ec1cd980414a61150b587806ef3a18d",
+      "size_bytes": 199
+    },
+    {
+      "path": "lectures/13-end-to-end-capstone-studies/13.1-options-surface-delta-hedging/notes/01-capstone-contract.md",
+      "sha256": "293d2e1c3f2abf7bd09fa098ffdbf4cabd12ddde4ed96ef99fd21a784738721b",
+      "size_bytes": 11578
+    },
+    {
+      "path": "lectures/13-end-to-end-capstone-studies/13.1-options-surface-delta-hedging/worked-problem.md",
+      "sha256": "67b5c7443eacdfd027713fcf38907b6d666a893c880b3ed4f0b82b6f7172eecc",
+      "size_bytes": 2878
+    },
+    {
+      "path": "lectures/13-end-to-end-capstone-studies/13.2-yield-curve-immunization/README.md",
+      "sha256": "6cf4033f58c042f7a1c38279e2e5de5d71201694c2129cdf6c126a383009fd99",
+      "size_bytes": 147
+    },
+    {
+      "path": "lectures/13-end-to-end-capstone-studies/13.2-yield-curve-immunization/notes/01-capstone-contract.md",
+      "sha256": "3ccb076d96ac8e3a2559f0bc755f553f57af848ee0223077ce0e9c9de611484a",
+      "size_bytes": 11259
+    },
+    {
+      "path": "lectures/13-end-to-end-capstone-studies/13.2-yield-curve-immunization/worked-problem.md",
+      "sha256": "246171e9d8724e7066a775ff2108905072834b5fa5c11b63371f06236220122f",
+      "size_bytes": 2884
+    },
+    {
+      "path": "lectures/13-end-to-end-capstone-studies/13.3-factor-risk-parity-pipeline/README.md",
+      "sha256": "7cf612e516ad4ce9c76f6a609202576e51483ebf00c62e9f12114865d19b1e52",
+      "size_bytes": 174
+    },
+    {
+      "path": "lectures/13-end-to-end-capstone-studies/13.3-factor-risk-parity-pipeline/notes/01-capstone-contract.md",
+      "sha256": "e23816e6ea4842857f650b47862fb60d316a46e2940baa25a9713a7e0fce84df",
+      "size_bytes": 11360
+    },
+    {
+      "path": "lectures/13-end-to-end-capstone-studies/13.3-factor-risk-parity-pipeline/worked-problem.md",
+      "sha256": "45a6baf433ace07354d6cc6d20b25e8c724ba00e7fefe665bb6059acfe8fe455",
+      "size_bytes": 2854
+    },
+    {
+      "path": "lectures/13-end-to-end-capstone-studies/13.4-lob-impact-execution-benchmark/README.md",
+      "sha256": "fff0b1597b05209f754e830c8f28475931947e607cdb85249c0d30e6eb8c1ac1",
+      "size_bytes": 225
+    },
+    {
+      "path": "lectures/13-end-to-end-capstone-studies/13.4-lob-impact-execution-benchmark/notes/01-capstone-contract.md",
+      "sha256": "03b1cc087bbf90ce080bd45231a9753ac34b1fe4095a912edd322195a69f3eb2",
+      "size_bytes": 11556
+    },
+    {
+      "path": "lectures/13-end-to-end-capstone-studies/13.4-lob-impact-execution-benchmark/worked-problem.md",
+      "sha256": "07ce9cd29aec170ac4ba2f6d576f3c8ba73226ed47b188d07ee75e1897cca8ab",
+      "size_bytes": 3044
+    },
+    {
+      "path": "lectures/13-end-to-end-capstone-studies/README.md",
+      "sha256": "f8ea13957d70695a148875fd2f6bdd832813adfca207bdc69c8ef7df897bdd62",
+      "size_bytes": 838
+    },
+    {
+      "path": "lectures/13-end-to-end-capstone-studies/assets/README.md",
+      "sha256": "cf0c6e13c45d9a649c28378fb362ecb3765388819f08f0f47cd8debb9e3e7461",
+      "size_bytes": 101
+    },
+    {
+      "path": "lectures/13-end-to-end-capstone-studies/curriculum-map.yaml",
+      "sha256": "8bb4513525cdf995cde94a321e3ee8a983eac5bcfcd3f0a42a52f339b5d4136a",
+      "size_bytes": 626
+    },
+    {
+      "path": "lectures/13-end-to-end-capstone-studies/notebooks/01-protocol-checksum.ipynb",
+      "sha256": "bab373b2750f24ee9d8f6eb79881c581c943742edd26b3c68bd683ed9efdcee2",
+      "size_bytes": 39410
+    },
+    {
+      "path": "lectures/13-end-to-end-capstone-studies/notebooks/README.md",
+      "sha256": "b79daa0294af6b2000afbbeca327744e6c0835bf681982fdc734427b774deca2",
+      "size_bytes": 211
+    },
+    {
+      "path": "lectures/13-end-to-end-capstone-studies/notes/01-reproducible-capstone-protocol.md",
+      "sha256": "d43b1c0ca7b9087191709df2a9f27324f89950ca0036585b5bacdbc675346a26",
+      "size_bytes": 11537
+    },
+    {
+      "path": "lectures/13-end-to-end-capstone-studies/references.md",
+      "sha256": "f3216537bde2b9e0b2f318ba30429e04b1b32bf57d0acd90adb36e552c8c4f70",
+      "size_bytes": 283
+    },
+    {
+      "path": "lectures/README.md",
+      "sha256": "558b5fd4bb4801015668b8cb81f52c2b95db6d53fca1495295970b84433808ba",
+      "size_bytes": 4282
+    },
+    {
+      "path": "lectures/learning-graph.yaml",
+      "sha256": "d3398325a943b98f6e24e5ca1e46297bfe2892baebc429801638adbe308bc359",
+      "size_bytes": 7585
+    },
+    {
+      "path": "notebooks/README.md",
+      "sha256": "018d72e883828002c450bfebcf9a6911346c95c22493dabe1702547faf0fd71f",
+      "size_bytes": 2233
+    },
+    {
+      "path": "papers/README.md",
+      "sha256": "f76233bba7895974357af77ac10acc9db3f62a9e539297d6cfea8dd55d6e9f0a",
+      "size_bytes": 1093
+    },
+    {
+      "path": "papers/latex/00-orientation-and-scientific-computing/orientation-and-scientific-computing.tex",
+      "sha256": "1b220ce1161ed3c970ed43ce292fb45806aa29bb74e7accc4bac701e9dc98ea5",
+      "size_bytes": 4396
+    },
+    {
+      "path": "papers/latex/01-mathematical-foundations/decimal-subtracks.tex",
+      "sha256": "92faed9d90e62f3177d1f1adb13466344c947d12c99ae8a2f55d6e3856e3a4ab",
+      "size_bytes": 22675
+    },
+    {
+      "path": "papers/latex/01-mathematical-foundations/mathematical-foundations.tex",
+      "sha256": "d7f023c4315536f9f1d5ed60051cc1973836740b3cba81b62347bc2c7bac9f02",
+      "size_bytes": 23806
+    },
+    {
+      "path": "papers/latex/02-probability-statistics/decimal-subtracks.tex",
+      "sha256": "481b13622c94037f17944f36151e196f2b0b30175d76007b5fe0f7e81bdc71c8",
+      "size_bytes": 22737
+    },
+    {
+      "path": "papers/latex/02-probability-statistics/probability-statistics.tex",
+      "sha256": "b66c36863e4299077eac0ea08ce6b40b36afdc155b533891181e731e77a0c5ba",
+      "size_bytes": 23339
+    },
+    {
+      "path": "papers/latex/03-stochastic-calculus/stochastic-calculus-and-numerics.tex",
+      "sha256": "efe8d4764b6d3c8e9be9bb9527f14ba36b4d922380f37ebddb18a7c8df6b9b81",
+      "size_bytes": 11088
+    },
+    {
+      "path": "papers/latex/03-stochastic-calculus/stochastic-processes-and-measure-change.tex",
+      "sha256": "21db8db5edbef219d5378554394a091020ea24b550720dd43f5e2e87bda22392",
+      "size_bytes": 7009
+    },
+    {
+      "path": "papers/latex/03-stochastic-calculus/stochastic-processes-wave4.tex",
+      "sha256": "871376f52b7f3674b6e2af94d33fc7a7cdbc82e287d636d5ecdc955d18e785fd",
+      "size_bytes": 11114
+    },
+    {
+      "path": "papers/latex/04-numerical-methods-and-simulation/numerical-methods-and-simulation.tex",
+      "sha256": "3e526ff5261c8052c6cf9ba52a207c8fc8a619793855e8e41ebdbd66b3a4aecd",
+      "size_bytes": 7171
+    },
+    {
+      "path": "papers/latex/04-numerical-methods-and-simulation/numerical-stability-wave4.tex",
+      "sha256": "b9fe49b599488c2066bcd98b7c12f308e07532258e858fec6a57d1ccaffba1f4",
+      "size_bytes": 11080
+    },
+    {
+      "path": "papers/latex/05-market-structure-and-microstructure/market-structure-and-microstructure.tex",
+      "sha256": "9a11b5e60f97c02edb2b371b97ca3cb74524aca42c21757e3a22ee46ef5860f9",
+      "size_bytes": 12214
+    },
+    {
+      "path": "papers/latex/05-market-structure-and-microstructure/microstructure-wave4.tex",
+      "sha256": "2322f5cdbeaa503254a21fda80371e7c90d8476eac2e315058749e3521358f53",
+      "size_bytes": 10985
+    },
+    {
+      "path": "papers/latex/06-derivatives-and-volatility/README.md",
+      "sha256": "f04fb14f01745077fca4365a298b9b3ac1c87661d89797209291abc57aeb4698",
+      "size_bytes": 221
+    },
+    {
+      "path": "papers/latex/06-derivatives-and-volatility/derivatives-asset-pricing.tex",
+      "sha256": "092aa59ace9aef66f84ac229635453765170da3a8d2585f190f171163dee3068",
+      "size_bytes": 3082
+    },
+    {
+      "path": "papers/latex/06-derivatives-and-volatility/hedging-wave4.tex",
+      "sha256": "f393d9dd56d6ef2de2681d7e2d765ac0c33cde75686502f298352d16ed706184",
+      "size_bytes": 11118
+    },
+    {
+      "path": "papers/latex/06-derivatives-and-volatility/volatility-hierarchy.tex",
+      "sha256": "c2856bf040b653ec4748c2c0c422adef8ef0fc5c2cc9ed448c8f0fcef7234332",
+      "size_bytes": 7742
+    },
+    {
+      "path": "papers/latex/07-fixed-income-rates-and-credit/credit-wave4.tex",
+      "sha256": "1c13e25ba5687578fe77ccd01f39e30160114c186ee610cec08982c8a2063ac6",
+      "size_bytes": 11022
+    },
+    {
+      "path": "papers/latex/07-fixed-income-rates-and-credit/fixed-income-and-credit.tex",
+      "sha256": "483f30d4055c9f1223e4ab2c3a604926edfdafffbe3be19a36d88891234393e6",
+      "size_bytes": 11323
+    },
+    {
+      "path": "papers/latex/07-fixed-income-rates-and-credit/fixed-income-wave4-notes.tex",
+      "sha256": "96622fe77f1761ca01e3e537197379d72475a003bd9863453d0c2e70646b0fc4",
+      "size_bytes": 11451
+    },
+    {
+      "path": "papers/latex/08-econometrics-and-time-series/decimal-subtracks.tex",
+      "sha256": "d7e2f4c51e1621b3897cb55bba3c150e6c811d64f6084ce465661a10d33d77ad",
+      "size_bytes": 11235
+    },
+    {
+      "path": "papers/latex/08-econometrics-and-time-series/econometrics-and-machine-learning.tex",
+      "sha256": "b4ccc1b7fa8fa6c50743f5a1f8faef390a580d38221c358b7ed307ba844705ab",
+      "size_bytes": 11194
+    },
+    {
+      "path": "papers/latex/09-machine-learning-and-alpha-research/decimal-subtracks.tex",
+      "sha256": "6310beac1c12ba0005c37c948c3ec9c408fa2366bd63ede789f219e5446470fb",
+      "size_bytes": 11257
+    },
+    {
+      "path": "papers/latex/09-machine-learning-and-alpha-research/machine-learning-and-alpha.tex",
+      "sha256": "adceca2bbad1946b4db1fbc029d1d00f66407761d579f3a3cef0c2784277a98c",
+      "size_bytes": 11261
+    },
+    {
+      "path": "papers/latex/10-portfolio-risk-and-backtesting/decimal-subtracks.tex",
+      "sha256": "315e6e62ffca08d3a211719b22b798cd034105210b291ea8359c25ecf13cb064",
+      "size_bytes": 11294
+    },
+    {
+      "path": "papers/latex/10-portfolio-risk-and-backtesting/risk-portfolios-execution-digital-assets.tex",
+      "sha256": "6bb0f30a3798879f3d2db7df90b7ec12a7a2199a4406bb97bb9ebd8c61159912",
+      "size_bytes": 11062
+    },
+    {
+      "path": "papers/latex/11-digital-assets-and-defi-quant/digital-assets-and-defi.tex",
+      "sha256": "11ef57911d2661d006e69633a0a6dc29a8a1cca9221bd6b63608bf137ba6efce",
+      "size_bytes": 11233
+    },
+    {
+      "path": "papers/latex/11-digital-assets-and-defi-quant/digital-assets-wave4-notes.tex",
+      "sha256": "7b6f7480a46aa9679fdc1ff32dba6edd9af28f958054e9e7c65118e9328f6211",
+      "size_bytes": 11335
+    },
+    {
+      "path": "papers/latex/12-data-and-research-engineering/decimal-subtracks.tex",
+      "sha256": "0c19d1732b0e626c67df612d0051ac964911e2914a5d22eea6e3d66050c39470",
+      "size_bytes": 11925
+    },
+    {
+      "path": "papers/latex/12-data-and-research-engineering/research-engineering-and-reproducibility.tex",
+      "sha256": "85bac8fb09234add6e0b0679cbadce61644dcf9c6756919a544a30cb8c1702e9",
+      "size_bytes": 12546
+    },
+    {
+      "path": "papers/latex/13-end-to-end-capstone-studies/capstone-protocol.tex",
+      "sha256": "ef836e2e20e0966826d0987b484ceac19532f37e27f61ab3bde700f2db6a43ce",
+      "size_bytes": 11986
+    },
+    {
+      "path": "papers/latex/13-end-to-end-capstone-studies/capstone-wave4-protocols.tex",
+      "sha256": "1191c40c34c7506ac02ca3ecdb16885bdf3ea4ec01ca6e27f6c02cb1979918b4",
+      "size_bytes": 12333
+    },
+    {
+      "path": "papers/latex/README.md",
+      "sha256": "da0ace9b70e328702e9a4326715b892b725b078be3b405f4b98372a0d0ba6ff3",
+      "size_bytes": 2773
+    },
+    {
+      "path": "papers/templates/paper-outline.md",
+      "sha256": "d473afb1fffa4e98b4708fa0dacff346f01d2006334dab7c5451517a350b46cd",
+      "size_bytes": 360
+    },
+    {
+      "path": "papers/templates/research-protocol.md",
+      "sha256": "4146e5c681a7c29f9be28843b44044d92b946d44a0ab667efec9644f8fd2038d",
+      "size_bytes": 750
+    },
+    {
+      "path": "projects/README.md",
+      "sha256": "e36fb174093998d3abe585946111a2d691e923bc3df21b2e00eab5931ebf178f",
+      "size_bytes": 643
+    },
+    {
+      "path": "projects/foundations-study/README.md",
+      "sha256": "f42a002f39d1a70c348783c4cb88aa7eae2510ffd4e0ad2f441af99bb7eac50e",
+      "size_bytes": 1249
+    },
+    {
+      "path": "projects/foundations-study/execution-spec.md",
+      "sha256": "028fd6014dc83d386deb3c9c17699610ff2c1a9fdea24264a23bbcd4d0663ff0",
+      "size_bytes": 2384
+    },
+    {
+      "path": "projects/foundations-study/notebooks/monte_carlo_convergence.py",
+      "sha256": "786ed8109dd39265c31f49662e744ac1236ffece2db43e4d9714f169299599f0",
+      "size_bytes": 970
+    },
+    {
+      "path": "projects/foundations-study/protocol.md",
+      "sha256": "509c9c36e84ba25e4f107305146e7386e617986b8dedff36fd60f08d077d2dd7",
+      "size_bytes": 1377
+    },
+    {
+      "path": "projects/foundations-study/reports/monte-carlo-convergence-run.md",
+      "sha256": "5b7f1b8174435c0ad1d8f1c9ea367f1a29ba4f675a0242161e7e7d35468267ba",
+      "size_bytes": 1231
+    },
+    {
+      "path": "projects/foundations-study/reports/numerical-error-report.md",
+      "sha256": "868662dd06ec1d887b882476fe3fd22847aa1eac6c2d433e2bd36522b7c803b4",
+      "size_bytes": 3102
+    },
+    {
+      "path": "projects/foundations-study/reports/phase01-study-report.md",
+      "sha256": "8a505930020cf9564bacc31aca5a8510d595eddfeb4049b70801a30cc6aecdbb",
+      "size_bytes": 3628
+    },
+    {
+      "path": "projects/foundations-study/research-question.md",
+      "sha256": "576619d4ec01805270079db4d3710ff2e6755f5e354beb55280fc08e8f0b68e7",
+      "size_bytes": 1401
+    },
+    {
+      "path": "projects/foundations-study/results/README.md",
+      "sha256": "c4f5475134ba927ba8bcc9530bb02b4249da8bf2f1a2c92b468842c2817b32f8",
+      "size_bytes": 630
+    },
+    {
+      "path": "projects/foundations-study/results/phase01-study.json",
+      "sha256": "0bb6557a7074d1770bee3eda3924a8dd35547c45708b216d9183d7d590c395ac",
+      "size_bytes": 9225
+    },
+    {
+      "path": "projects/foundations-study/run_demo.py",
+      "sha256": "252fd717c640a503670c2a92d2caf7540ed5c24c6a1ef7f73d748f478ec15b58",
+      "size_bytes": 4574
+    },
+    {
+      "path": "projects/foundations-study/run_experiment.py",
+      "sha256": "a26ea436f7976e03ca406c1f3cf29226df530e1115cd1d8f67b1b8f28e0c03dc",
+      "size_bytes": 489
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "7c14f8d22d2067ee1648d90b3ae23b14d018ca36bf8fcbb42d2486b4f9bcada9",
+      "size_bytes": 949
+    },
+    {
+      "path": "research/README.md",
+      "sha256": "db921a7753419ec40e7cfa07bf9c348d6e4e250e39ce6313218af6fe1ea71257",
+      "size_bytes": 908
+    },
+    {
+      "path": "research/archive/legacy-phases/phase-08-template.md",
+      "sha256": "b7fd42169469c0b1ed2bd7d8b88a58e2504cb3c5ded3a4502b17bdf4ddea019c",
+      "size_bytes": 2341
+    },
+    {
+      "path": "research/archive/legacy-phases/phase-08.md",
+      "sha256": "6cd918f6b0ddea30a0e4993b881c1e07e6165d2bb2b35d002da4799dee639a3e",
+      "size_bytes": 5955
+    },
+    {
+      "path": "research/backtests/README.md",
+      "sha256": "d79aa460ea59c848c0c53a4818b004e9c1e085fd5f3839c1bc16eccb466fc9a0",
+      "size_bytes": 2729
+    },
+    {
+      "path": "research/derivatives/README.md",
+      "sha256": "c1c3aafd5ff574f5268bf034727ab709472bbb45442a1c23c24526c8b92ed4e4",
+      "size_bytes": 1803
+    },
+    {
+      "path": "research/forecasting/README.md",
+      "sha256": "7e1e835b6b321e0c3dc68e11af903222ec9bbc637cb3fc6f599db112b6623aaa",
+      "size_bytes": 1335
+    },
+    {
+      "path": "research/forecasting/synthetic-baseline-protocol.md",
+      "sha256": "7b80c37551539fb55410b783122d3f6bac91569dc36fee58e5678b249c0c7d77",
+      "size_bytes": 1623
+    },
+    {
+      "path": "research/microstructure/README.md",
+      "sha256": "071475bb1a181f8a57e9fd930c8b4a6e788483c158c096051834aaf6e85d38fb",
+      "size_bytes": 1959
+    },
+    {
+      "path": "research/model-cards/README.md",
+      "sha256": "80dd54d651d773df076cef6a5b9b36df690f52a98891b19c49aee9821d2620b1",
+      "size_bytes": 345
+    },
+    {
+      "path": "research/portfolio/README.md",
+      "sha256": "1a4c4f6f173ff7991b25377fa9277c5488c9865e41d427eb6fea8a67c5577990",
+      "size_bytes": 3091
+    },
+    {
+      "path": "research/protocols/README.md",
+      "sha256": "10b15c92af6e34177d96be4e0dc93575a46bafcea49c67d36cf0f92dfb8a8fe0",
+      "size_bytes": 393
+    },
+    {
+      "path": "research/protocols/domain-study-matrix.md",
+      "sha256": "9baecd278d0be828a2796591e2d44b92fac98103851d021170d1d003e4c7b0c2",
+      "size_bytes": 4843
+    },
+    {
+      "path": "research/questions/README.md",
+      "sha256": "82ae16e0e07b73f3dd52598144a8807bf9f47918a0062ec0731e00f6c3056b00",
+      "size_bytes": 385
+    },
+    {
+      "path": "research/releases/README.md",
+      "sha256": "fa3fda01828738d12a609a74f21d2882a3d3f300aad4e8a96f5b1cf2d334bff7",
+      "size_bytes": 1589
+    },
+    {
+      "path": "research/risk-reports/README.md",
+      "sha256": "617fcf7bbeb213bb0a2b356b1c1965c79cb2115f6b0b24d177aefe1d39c5c847",
+      "size_bytes": 337
+    },
+    {
+      "path": "scripts/__init__.py",
+      "sha256": "090e5cf0ec9031359e4b13e7b6e5855209812f04743d24ee33f2dab0a3358879",
+      "size_bytes": 69
+    },
+    {
+      "path": "scripts/add_notebook_math_contracts.py",
+      "sha256": "6918f414b280549b88374f7609d52b13ac5a9397c5c64a4645b3cc4c21646750",
+      "size_bytes": 1334
+    },
+    {
+      "path": "scripts/build_release_manifest.py",
+      "sha256": "e1a667149afe0103fce8106e7e61d22464cbcff9b8f6febdc682fd37df5cabc4",
+      "size_bytes": 5074
+    },
+    {
+      "path": "scripts/deepen_wave5_docs.py",
+      "sha256": "dc6af0210da1fbf065a6916a81159a0300c16f82a7a9233deec28f7c8fab9e6c",
+      "size_bytes": 13538
+    },
+    {
+      "path": "scripts/reproduce_run.py",
+      "sha256": "8b1cbb68f27cc1384dff4efaebd92ed9ab834d3321444b8bd5a658a69d1206f2",
+      "size_bytes": 3349
+    },
+    {
+      "path": "scripts/uniquify_curriculum_prose.py",
+      "sha256": "3fee1f85202337d271d32f31d6126245cd312b19ea7d3f4394ec4adfe40a212a",
+      "size_bytes": 4483
+    },
+    {
+      "path": "scripts/uniquify_notebook_prose.py",
+      "sha256": "62ae9168a88f9f693310902251bef1aa628ce4c580a7913f34fdc3a03b58aaba",
+      "size_bytes": 1513
+    },
+    {
+      "path": "src/quantxyz/__init__.py",
+      "sha256": "66daa420df933a0b67c22980a8661426ad781c82699d64fcd6f0cbc1c38585ef",
+      "size_bytes": 106
+    },
+    {
+      "path": "src/quantxyz/backtesting/__init__.py",
+      "sha256": "943f55d4cb640d62a25c11f1a9838d6ac1595e3d40ec6884116e8f03178bd579",
+      "size_bytes": 1051
+    },
+    {
+      "path": "src/quantxyz/backtesting/costs.py",
+      "sha256": "8674dcaacede673ac7c30243771be852c0329233f1acaba260b5175f23e489f8",
+      "size_bytes": 2515
+    },
+    {
+      "path": "src/quantxyz/backtesting/engine.py",
+      "sha256": "e23ecd3f26a109cf36ede37c3e8c98328b8f8a0834de6d5c1940fab23846d6f1",
+      "size_bytes": 3239
+    },
+    {
+      "path": "src/quantxyz/backtesting/fills.py",
+      "sha256": "44f9a3d3966458e994cac1d662b27956e53987a5d4f603d2c401f03c8a61c5c2",
+      "size_bytes": 1882
+    },
+    {
+      "path": "src/quantxyz/backtesting/kill_switch.py",
+      "sha256": "1fa2c1f4fd3903eee7bce8c993602fdf92a88a5bb56d832c37e09e906d8ca86a",
+      "size_bytes": 1388
+    },
+    {
+      "path": "src/quantxyz/backtesting/ledger.py",
+      "sha256": "2269c4a6bdfd6c7ea7a8283073545c78236b7e401d13b8d06c83a2b9088addb8",
+      "size_bytes": 6315
+    },
+    {
+      "path": "src/quantxyz/backtesting/orders.py",
+      "sha256": "0e0d1898ab43ae8a60cb85a7c2b25d391922fa617c66764e6bba060c8d7f0756",
+      "size_bytes": 2080
+    },
+    {
+      "path": "src/quantxyz/backtesting/positions.py",
+      "sha256": "74f888a72234c1c6e2eec09e400231c1ebd470fa56f8ecf5efb5856a4401e46a",
+      "size_bytes": 3311
+    },
+    {
+      "path": "src/quantxyz/backtesting/walk_forward.py",
+      "sha256": "e26675826737ec0d640a1f8351cd4d546587224dd3dc8548340d8020458d87e4",
+      "size_bytes": 2528
+    },
+    {
+      "path": "src/quantxyz/calibration/__init__.py",
+      "sha256": "c57ec0945aeccd3f462dcf1e84628417063d5b249ac44a53ef2d4b3fa7708ce1",
+      "size_bytes": 344
+    },
+    {
+      "path": "src/quantxyz/calibration/diagnostics.py",
+      "sha256": "327e70b4ab860b2d574938c8371a18bd9e1379651c5680498b1b710c72ac62d4",
+      "size_bytes": 3327
+    },
+    {
+      "path": "src/quantxyz/calibration/svi.py",
+      "sha256": "a96a569ed10828bd0a38d55045fe5359c7e2a6b69c9c0ba339e76fb0e87d6787",
+      "size_bytes": 2273
+    },
+    {
+      "path": "src/quantxyz/capstone/__init__.py",
+      "sha256": "c77175076f12c127c4eab0b3f5ff1911013130f3bbe2bfba11977105188fb354",
+      "size_bytes": 49
+    },
+    {
+      "path": "src/quantxyz/capstone/protocol.py",
+      "sha256": "d9b0dea2ff02a2d07e088fd408e1ccee6393d4ae479d12f5715344684469a0bf",
+      "size_bytes": 1083
+    },
+    {
+      "path": "src/quantxyz/core/__init__.py",
+      "sha256": "80a35071f9b55cc481bcd8a78a97361dd1b719f6e42fca5c50cc6f7872d6e8b0",
+      "size_bytes": 338
+    },
+    {
+      "path": "src/quantxyz/core/monitoring.py",
+      "sha256": "21ba02c10d5a85dc5c3cd8700cfc59111f4ecba28dde39b70ac5228eacd18b66",
+      "size_bytes": 1171
+    },
+    {
+      "path": "src/quantxyz/core/reproducibility.py",
+      "sha256": "df7da6196e3d3753248104ed141ff4de4509185635247cb3e32cac06197f9f65",
+      "size_bytes": 1093
+    },
+    {
+      "path": "src/quantxyz/crypto/__init__.py",
+      "sha256": "ae298cc005fea8e3ae22d6ab1b9efa4c28f2cde3b31eeef8a1f3e41eabff5a8e",
+      "size_bytes": 231
+    },
+    {
+      "path": "src/quantxyz/crypto/amm.py",
+      "sha256": "996c5ee0079ddcddfe0a2721ce78b0b5722ba36c8fcf377ebb6beeab9b0f2df7",
+      "size_bytes": 1153
+    },
+    {
+      "path": "src/quantxyz/crypto/liquidation.py",
+      "sha256": "5ea244745c2005d3aa44cfe5bde8401055e1cf62454097e1b44af2df8d2187d2",
+      "size_bytes": 557
+    },
+    {
+      "path": "src/quantxyz/crypto/lvr.py",
+      "sha256": "cf934e35837d4c540c1852e834c20cdc3f1a0f43727be3901b397f167e723c5f",
+      "size_bytes": 539
+    },
+    {
+      "path": "src/quantxyz/crypto/oracle.py",
+      "sha256": "1a20f1b0ad5cf714949e13d552f02bc9283f7eb5a43cc8b7e6067c8621a4906f",
+      "size_bytes": 417
+    },
+    {
+      "path": "src/quantxyz/crypto/perpetuals.py",
+      "sha256": "010ec9fd060b6e36c19d063bfc698ca25dfa529e799602ad2d17a2c8690d32d1",
+      "size_bytes": 699
+    },
+    {
+      "path": "src/quantxyz/crypto/risk.py",
+      "sha256": "c8fc7d7d2efa888b85b902b295e5c1558e8593ea1a888cae0dc4033c454052d7",
+      "size_bytes": 2082
+    },
+    {
+      "path": "src/quantxyz/curves/__init__.py",
+      "sha256": "d0682b435f6c5b9bc76e9cb8e63a929d06d3027e83b73154b05006286eecaf3f",
+      "size_bytes": 175
+    },
+    {
+      "path": "src/quantxyz/curves/bootstrapping.py",
+      "sha256": "e731d2f40e70555412ba51bb12406a163896eb595252ed781499cc2b2e04209f",
+      "size_bytes": 1256
+    },
+    {
+      "path": "src/quantxyz/curves/discount.py",
+      "sha256": "7c05d058db31fda167482c84fc30a5ffcf8fa0dcba5bf732a14a634076915894",
+      "size_bytes": 1222
+    },
+    {
+      "path": "src/quantxyz/curves/short_rate.py",
+      "sha256": "6a44685be044dda7744cec76cf00baa130fa1cf784e076aefaa8655f36d0d09f",
+      "size_bytes": 957
+    },
+    {
+      "path": "src/quantxyz/data_engineering/__init__.py",
+      "sha256": "859bd0378e8163c904108a1128e03742dad4f2f994c1d2c71ff5312222ed1739",
+      "size_bytes": 234
+    },
+    {
+      "path": "src/quantxyz/data_engineering/point_in_time.py",
+      "sha256": "f788177c923de2356c0809dcc24e27560d4aa51d8fc996784899f436c891f021",
+      "size_bytes": 712
+    },
+    {
+      "path": "src/quantxyz/data_engineering/provenance.py",
+      "sha256": "ba4aa6b6d1d69d7806add84593806b4f49768e751fe5c0cfdfa957d4a7f30f88",
+      "size_bytes": 261
+    },
+    {
+      "path": "src/quantxyz/data_engineering/replay.py",
+      "sha256": "0b1fca1ef774f410abbdd62a45c22e816d374d9c3d4ab413f7d4599bdc946c26",
+      "size_bytes": 432
+    },
+    {
+      "path": "src/quantxyz/econometrics/__init__.py",
+      "sha256": "811efa8541ef91daabf38d3e1d4189096ed59f5df3d17a6b6a5b5bd5626c6c48",
+      "size_bytes": 228
+    },
+    {
+      "path": "src/quantxyz/econometrics/arima.py",
+      "sha256": "dfb50d7e729ae9676d6911970dd21eb4dfa5f454ae01363d072d01d36c87a35f",
+      "size_bytes": 1317
+    },
+    {
+      "path": "src/quantxyz/econometrics/cointegration.py",
+      "sha256": "2711a6c1feb9f446cd09ebfd7b1ee718ea5f38da3d3547ae23a2e79b4637749c",
+      "size_bytes": 1425
+    },
+    {
+      "path": "src/quantxyz/econometrics/garch.py",
+      "sha256": "7540868f87d2d32b756a66d674da0e978c8b31f27b01032dcfe33a74f893c2ea",
+      "size_bytes": 498
+    },
+    {
+      "path": "src/quantxyz/econometrics/regression.py",
+      "sha256": "e4a7ee1d32e3cd7679b095d131d3f8d74265168cff138c3532aa2dd80680e03f",
+      "size_bytes": 957
+    },
+    {
+      "path": "src/quantxyz/econometrics/stationarity.py",
+      "sha256": "33f17ce8ddb2f24ef167f191de3a24bb619d0ebfdc366b6a985d253e28c28a56",
+      "size_bytes": 764
+    },
+    {
+      "path": "src/quantxyz/econometrics/volatility.py",
+      "sha256": "33e472e593f6463570f92c149e29e2fab71902a8f6a1247434b3c1cad8d333e4",
+      "size_bytes": 641
+    },
+    {
+      "path": "src/quantxyz/experiments/__init__.py",
+      "sha256": "257bae3c4b8dbfdb209b69b82a5be79cba073710ad8e005a8bb395363a10e21b",
+      "size_bytes": 163
+    },
+    {
+      "path": "src/quantxyz/experiments/phase01.py",
+      "sha256": "ba27047c2c2febaa069b6221f68ae84103690cc6f3bb77db298693983c592233",
+      "size_bytes": 8399
+    },
+    {
+      "path": "src/quantxyz/features/__init__.py",
+      "sha256": "c203b39ba50a8e608b293f355cab627bea090abf8cba560f3a3df84697084609",
+      "size_bytes": 256
+    },
+    {
+      "path": "src/quantxyz/features/builders.py",
+      "sha256": "6b76cacff166e4f6dd366325c1f68ee0a95967c27615c568a1f3ed1cdcd4507d",
+      "size_bytes": 3856
+    },
+    {
+      "path": "src/quantxyz/forecasting/__init__.py",
+      "sha256": "6c75ea27cbaa01a5564bd6cc90219cd9eef48e62d1747de4394bfcf3f1dc3b9b",
+      "size_bytes": 859
+    },
+    {
+      "path": "src/quantxyz/forecasting/baselines.py",
+      "sha256": "1fc80f7b5bcef3c063df0f68fe9b97eb8bdee612e36b717902eae3b243ec2e2b",
+      "size_bytes": 3034
+    },
+    {
+      "path": "src/quantxyz/forecasting/metrics.py",
+      "sha256": "7e16df6dd4a7323f8f9c0909064e3878b837d8e046a8242b96d8ecb90a725951",
+      "size_bytes": 4764
+    },
+    {
+      "path": "src/quantxyz/forecasting/targets.py",
+      "sha256": "07da6e44645b4f4d4328ce883feb6427bd8a8a241084b77622f191aaba629e0e",
+      "size_bytes": 1644
+    },
+    {
+      "path": "src/quantxyz/forecasting/validation.py",
+      "sha256": "1447a50560d11cdda47b257322749deeae87391961bfd1a08de4dae5898e98ff",
+      "size_bytes": 4072
+    },
+    {
+      "path": "src/quantxyz/greeks/__init__.py",
+      "sha256": "fd4ddd22b4e2d111471462c75b05d9072ddb051d5b7049666ca3028df8d7afa3",
+      "size_bytes": 428
+    },
+    {
+      "path": "src/quantxyz/greeks/analytic.py",
+      "sha256": "1aac9faf0580b9ec0678974395920c904650e7dda22e38e4a002cb42b5fd1623",
+      "size_bytes": 1955
+    },
+    {
+      "path": "src/quantxyz/greeks/extended.py",
+      "sha256": "f62ff0588452c4fa1ce5f7b6d08902a124cc7f9f73ee47ca806719b9de749944",
+      "size_bytes": 1176
+    },
+    {
+      "path": "src/quantxyz/greeks/finite_difference.py",
+      "sha256": "e204f658c2be377d14598462c8276a81ac7d0c73914fbef558cdf6370fd79d81",
+      "size_bytes": 2270
+    },
+    {
+      "path": "src/quantxyz/instruments/__init__.py",
+      "sha256": "8d574364ff40328e58678e0b6dd5ca048008b2293580376851473504f9be589a",
+      "size_bytes": 171
+    },
+    {
+      "path": "src/quantxyz/instruments/bonds.py",
+      "sha256": "a80237a2e52eaab727a9d582152772a267649fc2d6b4b861eacb3cc0e5178e08",
+      "size_bytes": 1484
+    },
+    {
+      "path": "src/quantxyz/instruments/credit.py",
+      "sha256": "8ed8a0c05acd47f4f7bc5478a393687d287e182d4b42c0ead2a1a3bbc42e6c2c",
+      "size_bytes": 981
+    },
+    {
+      "path": "src/quantxyz/instruments/duration.py",
+      "sha256": "22e11eeeec6716696270b959d071d90b814d1ff2e252e455b0b951f5a282b128",
+      "size_bytes": 1453
+    },
+    {
+      "path": "src/quantxyz/instruments/european_option.py",
+      "sha256": "5626f3d670ff1b7cd033444e985949f705a74f2672da8c1a550fdc1a2e6aa70f",
+      "size_bytes": 1461
+    },
+    {
+      "path": "src/quantxyz/instruments/swaps.py",
+      "sha256": "4a3ff89530aa0af19dae91da60e0940c8897f0a469a1557c7618ede81e1da7f2",
+      "size_bytes": 1136
+    },
+    {
+      "path": "src/quantxyz/math/__init__.py",
+      "sha256": "30a28513b49a8da4adda629c715e616c8fdd087c8d9e7d7c7d55622689e21371",
+      "size_bytes": 215
+    },
+    {
+      "path": "src/quantxyz/math/calculus.py",
+      "sha256": "5ca52c37f7571349a4ff057e0b9236e439aa8681c8f0ac9c46322b27a686b447",
+      "size_bytes": 972
+    },
+    {
+      "path": "src/quantxyz/math/decompositions.py",
+      "sha256": "ad0de342b9c927629e131695b0c9d3ac18e33488cef30e09f007428cf48114b9",
+      "size_bytes": 1241
+    },
+    {
+      "path": "src/quantxyz/microstructure/__init__.py",
+      "sha256": "11316c2811d4d1883d0cd1187c3f8f9de5a9fff56f20613fcbec1bf28bbab7e5",
+      "size_bytes": 1013
+    },
+    {
+      "path": "src/quantxyz/microstructure/execution.py",
+      "sha256": "78c2cf9f128eea0c48117d55f42b8853b985a22cb54ee7890d0ba003b13d4f87",
+      "size_bytes": 2326
+    },
+    {
+      "path": "src/quantxyz/microstructure/metrics.py",
+      "sha256": "2fe931239196b8f703d0fd9abd8e6273cdb591163cabe1763275f3cb16ce0e56",
+      "size_bytes": 3490
+    },
+    {
+      "path": "src/quantxyz/microstructure/order_book.py",
+      "sha256": "7d43f3bfaf529fcbe3a8f4e8915ad02b261126a6363fd1ede0658117164cff03",
+      "size_bytes": 5793
+    },
+    {
+      "path": "src/quantxyz/microstructure/order_flow.py",
+      "sha256": "6dfa9472507a91fef7dc53415cd5d456f7e79543d460db83b90d0439e3329665",
+      "size_bytes": 2291
+    },
+    {
+      "path": "src/quantxyz/microstructure/ordering.py",
+      "sha256": "979ce1abe3818ddc5212670c8560f3c842543006b2c7ab78c41bd88fa2984502",
+      "size_bytes": 1127
+    },
+    {
+      "path": "src/quantxyz/microstructure/records.py",
+      "sha256": "4f7eac0fb0f51dfd63fb6bd6ab2931d45f65719257a63e9715369e2d5105ac64",
+      "size_bytes": 2805
+    },
+    {
+      "path": "src/quantxyz/microstructure/replay.py",
+      "sha256": "f7ec0b2534066661899728584236f824ba6d78b7686f2bff5ae3d2665cf1fbd9",
+      "size_bytes": 5892
+    },
+    {
+      "path": "src/quantxyz/microstructure/tests/test_decimal_subtracks.py",
+      "sha256": "8f2e977407f0efd6904bf7d1b900d245bfe2708899c7f233e686ec8bf45006b5",
+      "size_bytes": 2255
+    },
+    {
+      "path": "src/quantxyz/ml/__init__.py",
+      "sha256": "a7d97b2dab13ce59813d375507f3c1c80b04a3c52fe2d865e5a4cb4af071063b",
+      "size_bytes": 419
+    },
+    {
+      "path": "src/quantxyz/ml/calibration.py",
+      "sha256": "64ea8d9b24d5671729c35f0708036a43cf5e0d5640f84c5ef614f0ba7be354ef",
+      "size_bytes": 1391
+    },
+    {
+      "path": "src/quantxyz/ml/labeling.py",
+      "sha256": "1c9983c9bcae46eb4ae68eba30b9ddaa63dee1f0a7b0a6eab9034f36e885b4e7",
+      "size_bytes": 574
+    },
+    {
+      "path": "src/quantxyz/ml/purged_cv.py",
+      "sha256": "846a6fa2cb2ac0afb90e7191d94ee02bf619fffa4d1ef1982cfb51b0ae2720a5",
+      "size_bytes": 6260
+    },
+    {
+      "path": "src/quantxyz/ml/regularization.py",
+      "sha256": "f861eadb9120d4195a254a435312a67999713896f7e30dd2b6ce4946f3a02358",
+      "size_bytes": 856
+    },
+    {
+      "path": "src/quantxyz/ml/shrinkage.py",
+      "sha256": "5b15a090db1d1a7fefcea8e84822e14b18130f5b7952b6fe75f4b3c384e1c549",
+      "size_bytes": 806
+    },
+    {
+      "path": "src/quantxyz/numerics/__init__.py",
+      "sha256": "160c917998ebedb9be133ea1eb9ea3be739fadf354d7a239c6a0f189167c06bf",
+      "size_bytes": 1062
+    },
+    {
+      "path": "src/quantxyz/numerics/linear_algebra.py",
+      "sha256": "cd8239059dcbc9c183c8abdbbbd027cce8ed0c5d3f4cbe3d733dbf09b5a97a3d",
+      "size_bytes": 1677
+    },
+    {
+      "path": "src/quantxyz/numerics/linear_systems.py",
+      "sha256": "594be337e946d7571b28d1731658b26de64f72569dafce276e7475b7c4e4643e",
+      "size_bytes": 2227
+    },
+    {
+      "path": "src/quantxyz/numerics/monte_carlo.py",
+      "sha256": "32294ad546f578be15b09dd195b1b0b4546d156f296501e88e883448127bd1be",
+      "size_bytes": 2192
+    },
+    {
+      "path": "src/quantxyz/numerics/optimization.py",
+      "sha256": "57c0adad4eeac0c59230d3f7142786532abfe746a520217995dff3de0996c443",
+      "size_bytes": 3316
+    },
+    {
+      "path": "src/quantxyz/numerics/quadrature.py",
+      "sha256": "188f5294b86585985ed6109d5899bc616892b09c6ae144982ab9a0a9430584cf",
+      "size_bytes": 1270
+    },
+    {
+      "path": "src/quantxyz/numerics/root_finding.py",
+      "sha256": "a5bee8dffdea15ac6f20358e33faa9e95ed25a9f569c6b88916093e250523e55",
+      "size_bytes": 2421
+    },
+    {
+      "path": "src/quantxyz/numerics/sde_diagnostics.py",
+      "sha256": "69b0ad77fe6dfd4d824081af52e419d03a2a13c562f6233226b23080d9d43690",
+      "size_bytes": 1104
+    },
+    {
+      "path": "src/quantxyz/pde/__init__.py",
+      "sha256": "3e15f5e1ea11ff41f207125676427c91634ba7478437fcb895c8199a980da796",
+      "size_bytes": 183
+    },
+    {
+      "path": "src/quantxyz/pde/black_scholes.py",
+      "sha256": "8e37c8c56a91cbfdd7d8215b2bbb18622ace5917fc28d0ac8527940e3ca760bd",
+      "size_bytes": 4227
+    },
+    {
+      "path": "src/quantxyz/portfolio/__init__.py",
+      "sha256": "d2081193c62655e23c86986ad57a32946e538616c83c1adc62719f4b9570b2aa",
+      "size_bytes": 1303
+    },
+    {
+      "path": "src/quantxyz/portfolio/attribution.py",
+      "sha256": "a85fa585aaac6c5e9e96f17f3747d2418e62da0bf5d6d8331756faacd246d619",
+      "size_bytes": 3224
+    },
+    {
+      "path": "src/quantxyz/portfolio/capacity.py",
+      "sha256": "d81ba93d3ec8b85ae48e6152fe30777d40cfa5f7dec4713988e5b90c94b1ad19",
+      "size_bytes": 1898
+    },
+    {
+      "path": "src/quantxyz/portfolio/constraints.py",
+      "sha256": "5714613749b0685f501b493e182c8a3093b4f9c9994c8da2c4a8b7d2690242d6",
+      "size_bytes": 1265
+    },
+    {
+      "path": "src/quantxyz/portfolio/covariance.py",
+      "sha256": "f2ed0512a9b8e672603f82a9f7fd92a1de27dd3b20a5a31438c43466759a2438",
+      "size_bytes": 2469
+    },
+    {
+      "path": "src/quantxyz/portfolio/factors.py",
+      "sha256": "e76fd199ded93b594b4c142e7e24a9ff10352de22e415bdfb5d3e6b5461fb1c3",
+      "size_bytes": 3158
+    },
+    {
+      "path": "src/quantxyz/portfolio/hrp.py",
+      "sha256": "1827fcdac35a70ed3a26c18a22f6e06e31316fb00bc5d0a42d648eea54fb0771",
+      "size_bytes": 520
+    },
+    {
+      "path": "src/quantxyz/portfolio/kelly.py",
+      "sha256": "26d1a5ec996acbcc5bf324e16f1ef218046471425e7d713c7f61756ccf442898",
+      "size_bytes": 489
+    },
+    {
+      "path": "src/quantxyz/portfolio/risk.py",
+      "sha256": "5cc060b9664b12e524aa1aa93470a78e49c281b0078e98df1d20bcd4df74d889",
+      "size_bytes": 1796
+    },
+    {
+      "path": "src/quantxyz/portfolio/risk_metrics.py",
+      "sha256": "782eddb947b6cc13002a14542fc8ff7ffacf881e3ce1a6a99859fb9c892ba963",
+      "size_bytes": 996
+    },
+    {
+      "path": "src/quantxyz/portfolio/weights.py",
+      "sha256": "91740554ea6a9148ae2148ef8919787d39b7a0b66af248a2ddbcd6245e6cf396",
+      "size_bytes": 1855
+    },
+    {
+      "path": "src/quantxyz/pricing/__init__.py",
+      "sha256": "9c8134c8405c497fe8bf6dc7ca053b7e7fbe4d4d3c7057131cfc552f5990e1ad",
+      "size_bytes": 515
+    },
+    {
+      "path": "src/quantxyz/pricing/binomial.py",
+      "sha256": "9b932772e3832146feee20cd732f641a8b8f5b8ed7ecc6f672b1fbc040e87b61",
+      "size_bytes": 1918
+    },
+    {
+      "path": "src/quantxyz/pricing/black_scholes.py",
+      "sha256": "60fa8d48fd2ee818366af10c407e2bebd583ba38d61ffc850ee7053b1b7575ae",
+      "size_bytes": 3598
+    },
+    {
+      "path": "src/quantxyz/pricing/hedging.py",
+      "sha256": "0263952ba45bf7fbf051c196970cc67d5cbad08135935d7f34746dcdadc471a1",
+      "size_bytes": 1145
+    },
+    {
+      "path": "src/quantxyz/pricing/volatility.py",
+      "sha256": "5493af4d277f32cfc9984f7c9d586980c78ac3c9760e41baf0f49918bcddca6b",
+      "size_bytes": 4219
+    },
+    {
+      "path": "src/quantxyz/statistics/__init__.py",
+      "sha256": "e9857156370dcba40117c51a8b8985dcf0180b5afb5e169bc91c74c818500e9b",
+      "size_bytes": 265
+    },
+    {
+      "path": "src/quantxyz/statistics/bootstrap.py",
+      "sha256": "79385633941f33a991201ce5705d1169820ba3d72f2cc8cb165234840fc81afc",
+      "size_bytes": 861
+    },
+    {
+      "path": "src/quantxyz/statistics/copulas.py",
+      "sha256": "3ac039e033d67f81085d51861d8566bb97ac77c3b8c8d620e2fd1837444ccdf0",
+      "size_bytes": 671
+    },
+    {
+      "path": "src/quantxyz/statistics/estimators.py",
+      "sha256": "466fbf844b66f74456a140f31f6aae1535f000ea8552da086da335b1a5c5d375",
+      "size_bytes": 1282
+    },
+    {
+      "path": "src/quantxyz/statistics/extreme_value.py",
+      "sha256": "da9086bcc0201a97c9f072bfeff4088e718daa498008e14307ab8ddd70253378",
+      "size_bytes": 423
+    },
+    {
+      "path": "src/quantxyz/statistics/multiple_testing.py",
+      "sha256": "cd31eb510dba7c3ceecbbaed18d2c93d7b33de79870fd843aad994ff860b12a6",
+      "size_bytes": 735
+    },
+    {
+      "path": "src/quantxyz/statistics/probability.py",
+      "sha256": "fcc852a474898890662987d17c2d2876ea55dc037ad73ee3bb5fdd0eab9d639e",
+      "size_bytes": 863
+    },
+    {
+      "path": "src/quantxyz/stochastic/__init__.py",
+      "sha256": "5a3e5fe293bc6ba547ca75994750bdbd85c6e7de15e3abb557efaa02b1192085",
+      "size_bytes": 520
+    },
+    {
+      "path": "src/quantxyz/stochastic/discretization.py",
+      "sha256": "5baad19d9cc3c3bc1b4511b1eeb08bd924fec99341599c55d876cac8a9a7fa3c",
+      "size_bytes": 1719
+    },
+    {
+      "path": "src/quantxyz/stochastic/mean_reversion.py",
+      "sha256": "ffe9c5e64e93ee762720975af8fc912d5ddf4b7914b68144ff8d859ff3288b57",
+      "size_bytes": 1034
+    },
+    {
+      "path": "src/quantxyz/stochastic/measure_change.py",
+      "sha256": "3bf523f216fe516da514f696496b6c09e2e4fb88a4f4de99d10de270c779e882",
+      "size_bytes": 762
+    },
+    {
+      "path": "src/quantxyz/stochastic/processes.py",
+      "sha256": "c36d3d071431782f439d9d5860a8e17614b2adf8d79cd437bc672cdbeff1f2f5",
+      "size_bytes": 4813
+    },
+    {
+      "path": "src/quantxyz/variance_reduction/__init__.py",
+      "sha256": "43f0bec89d5470d6ee0932c5ac828796082384441c1aba2709646aae5ee981eb",
+      "size_bytes": 276
+    },
+    {
+      "path": "src/quantxyz/variance_reduction/estimators.py",
+      "sha256": "93753368cb1fdd3d1f7169fcf5ca1abbc3fd6fc645e0d6e8b1e8ffa886e93b70",
+      "size_bytes": 3094
+    },
+    {
+      "path": "src/quantxyz/volatility_surfaces/__init__.py",
+      "sha256": "bbd3d592cf8a6c4545e93200261b35db8cbcb29ab5cd867f234007b1caf24ce4",
+      "size_bytes": 335
+    },
+    {
+      "path": "src/quantxyz/volatility_surfaces/diagnostics.py",
+      "sha256": "0d9945d6a0a8a79b6408f2e26fbf8838525043b88ac3be9251fc813896f72f0c",
+      "size_bytes": 2711
+    },
+    {
+      "path": "src/quantxyz/volatility_surfaces/surface.py",
+      "sha256": "82ef3c864a069679d17da3de741abe90803d92053ca239551444d37735847014",
+      "size_bytes": 3030
+    },
+    {
+      "path": "tests/test_backtesting_ledger.py",
+      "sha256": "9056a7874e701738cb87813d0af76c1c20195757cf0fe4c870180b064a207025",
+      "size_bytes": 2364
+    },
+    {
+      "path": "tests/test_black_scholes.py",
+      "sha256": "4a354ad727b489ac2436dafdd699d726319c2473ae3be9b7885759778f588695",
+      "size_bytes": 1429
+    },
+    {
+      "path": "tests/test_curriculum_interfaces.py",
+      "sha256": "65c90ca327620f6c0ed46f12f713f848e2ef0961e73c5b02a7ab4a69ebbbdb7e",
+      "size_bytes": 1191
+    },
+    {
+      "path": "tests/test_derivatives.py",
+      "sha256": "9ad83be30220ca9b2568b82cac509d4415b3bae53739b0236126f822af7e75d7",
+      "size_bytes": 1531
+    },
+    {
+      "path": "tests/test_derivatives_hierarchy.py",
+      "sha256": "c0a9bddb40dba33a8bfed6ca264dcd54bb0541b1ea0c71cd4e907fccc885b1ee",
+      "size_bytes": 2250
+    },
+    {
+      "path": "tests/test_discretization.py",
+      "sha256": "9153f0602442e9895daaadcecd6d401b371a6fef6e3a8180bb4dc333cf22710e",
+      "size_bytes": 761
+    },
+    {
+      "path": "tests/test_econometrics_forecasting.py",
+      "sha256": "0f7fdf339a30603c51b37fbda25b442a4c296516e75a60a28fbf4d9aff8b963f",
+      "size_bytes": 2688
+    },
+    {
+      "path": "tests/test_event_backtesting.py",
+      "sha256": "2072176751cda35138f8b03d367ce131cb4622d36ae7c517997e055bad720110",
+      "size_bytes": 2305
+    },
+    {
+      "path": "tests/test_foundations.py",
+      "sha256": "1b861b4f6e172ed564707742382d5bc6834363dae16ca3a594ffffbe2ab91e45",
+      "size_bytes": 1408
+    },
+    {
+      "path": "tests/test_foundations_experiment.py",
+      "sha256": "0d81122e00505f66be28f07821ecc824042afb89bd7cc8e341b7b58d14d417a7",
+      "size_bytes": 2151
+    },
+    {
+      "path": "tests/test_hedging.py",
+      "sha256": "459ee930b513b8effbd2085a3d71689f62d8c983597dac9a1cb285b8a8df8ca0",
+      "size_bytes": 401
+    },
+    {
+      "path": "tests/test_implied_volatility.py",
+      "sha256": "f138fdbc804bcf63c454040517b6abaaf207ec4f3be3a4776b67d714dd806a97",
+      "size_bytes": 511
+    },
+    {
+      "path": "tests/test_ledger.py",
+      "sha256": "370a17c1ff27e38d2f75405148633c2d0253d72726b998f2edc671fc1aadffc8",
+      "size_bytes": 705
+    },
+    {
+      "path": "tests/test_microstructure.py",
+      "sha256": "e4b82211951cb127d93a20826a75bf63c46aedbf0c99145a8db998a7b19768ae",
+      "size_bytes": 3153
+    },
+    {
+      "path": "tests/test_ml_purged_cv.py",
+      "sha256": "b83cc51d8ac8b765600d70306837e057c36e3a8e6cf0c2fee9e31da427bd60de",
+      "size_bytes": 1772
+    },
+    {
+      "path": "tests/test_monte_carlo.py",
+      "sha256": "4c3ee3861a8febde6dd180bceba0105dc697049198b288207f9c59fddca4b5f3",
+      "size_bytes": 975
+    },
+    {
+      "path": "tests/test_numerical_methods_expansion.py",
+      "sha256": "d2cb4aeb97e7218f3097b449df1fac897247740ad6d64aa44d57f12f58721ed1",
+      "size_bytes": 764
+    },
+    {
+      "path": "tests/test_numerical_methods_hierarchy.py",
+      "sha256": "6af53e1df78e410ef5eca0c88338cbb1168419d3b97ce6e55d4747a6fd37fa91",
+      "size_bytes": 1946
+    },
+    {
+      "path": "tests/test_order_book_replay.py",
+      "sha256": "e5977717230c28600debc81a4f476ee369acea4f2f8278591fee7b7414d25b37",
+      "size_bytes": 2980
+    },
+    {
+      "path": "tests/test_package.py",
+      "sha256": "e49e576f6c3506ac1f084fad7aef43fae013f3c31e44ab4dad3c7e504cf172b3",
+      "size_bytes": 116
+    },
+    {
+      "path": "tests/test_portfolio_risk_engineering.py",
+      "sha256": "220db2d35c3d7901959870a66810ded8e59901ee4d0f231099890119544c6e54",
+      "size_bytes": 3713
+    },
+    {
+      "path": "tests/test_research_reproducibility.py",
+      "sha256": "70341d0159e5eb7913fa31a6c26cfc44b7ca58fc757e64023adf8d90bb50f3be",
+      "size_bytes": 1773
+    },
+    {
+      "path": "tests/test_stochastic_calculus_expansion.py",
+      "sha256": "d88c6071d2363397555a047f163fc378ad548fca03e9ee74a3cf12c4ef262fd8",
+      "size_bytes": 938
+    },
+    {
+      "path": "tests/test_stochastic_numerics.py",
+      "sha256": "2f68ec5ffc03db9a9e3dd40055e6200bb5b1d2c3767b28c777d3405d4b38e259",
+      "size_bytes": 2129
+    },
+    {
+      "path": "tests/test_stochastic_processes.py",
+      "sha256": "8060f2d185c9f656659160437e2b57415c65abdfc90309377e4468f9dfa079d0",
+      "size_bytes": 3728
+    },
+    {
+      "path": "tests/test_track_slice.py",
+      "sha256": "0c05f299c18c027ed0b99cf03fbb464dba3b61a020f192e4beac25603cd4962e",
+      "size_bytes": 2385
+    },
+    {
+      "path": "tests/test_validation_tools.py",
+      "sha256": "6c127ffbf04495a75ac3a21102687a60cd581d9d28c264bdb11aef39d928fe33",
+      "size_bytes": 3230
+    },
+    {
+      "path": "tests/test_wave4_scoped.py",
+      "sha256": "29307a337bc9f2be33c61139d43a70a476ffd02059f4c4019af94e672c182b97",
+      "size_bytes": 1742
+    },
+    {
+      "path": "tests/test_wave4_subtrack_modules.py",
+      "sha256": "cfa850ac7186d6bee9065325f83f8008dee4755e8a81a19e22ba801d431f8fec",
+      "size_bytes": 2088
+    },
+    {
+      "path": "tools/check_markdown_links.py",
+      "sha256": "3f4c02688d2e87529abf6b59b5d52430b58a9b3f1495bbcb54135f35482cf7ad",
+      "size_bytes": 1203
+    },
+    {
+      "path": "tools/create_hierarchical_examples.py",
+      "sha256": "f76fa074d318ac9d18bea53cf22031753ae6fed05eccc543ad04a35ca4efa74a",
+      "size_bytes": 5901
+    },
+    {
+      "path": "tools/generate_wave4_notebooks.py",
+      "sha256": "b620d3f4f693b6dc19680ece865c784aafd348d5bbc2d4819faece336074e68f",
+      "size_bytes": 4793
+    },
+    {
+      "path": "tools/prepare_lecture_notebooks.py",
+      "sha256": "b602bdba687e0e20474a001ab564541d1dbc6dee3674e5030467110a5c3d9375",
+      "size_bytes": 10025
+    },
+    {
+      "path": "tools/validate_latex.py",
+      "sha256": "bdd019c2684c7e38ef92f525c6ea02c7aad422069f0098d4cae81d2ab3a2918c",
+      "size_bytes": 7044
+    },
+    {
+      "path": "tools/validate_lectures.py",
+      "sha256": "288499b905e7d2c0ba25374d5091d5833c6f1a199ad78931ce60c5e563f084de",
+      "size_bytes": 22765
+    },
+    {
+      "path": "tools/validate_notebooks.py",
+      "sha256": "cb2eb63241528a92033185a36cbe5e7d58890666fb47c419aaaf31cfbd358609",
+      "size_bytes": 7882
+    },
+    {
+      "path": "tools/verify_worked_examples.py",
+      "sha256": "39e1d8a8a6150ffbbaec294b21c53bc03c943f645d08f94bcc3a5d56be4ee8ab",
+      "size_bytes": 2322
+    },
+    {
+      "path": "uv.lock",
+      "sha256": "287967c8b838da81e0440b1d0550339757a720882017770c317d8991d794d913",
+      "size_bytes": 765312
+    }
+  ],
+  "schema": "quantxyz.release-manifest.v1",
+  "source_revision": "0f002483d80422c199ad5a38db7b9a254c57f318"
+}

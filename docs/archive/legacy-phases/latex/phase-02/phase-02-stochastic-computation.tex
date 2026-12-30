@@ -1,0 +1,111 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,geometry}
+\geometry{margin=1in}
+\title{Phase 2 Stochastic Computation and Computational Finance}
+\author{quantxyz research laboratory}
+\begin{document}
+\maketitle
+
+\section{Scope}
+These are formal derivations, not empirical results. Numerical claims require an
+executed experiment with a declared configuration, seed, data provenance, and review.
+
+\section{Geometric Brownian motion}
+Let
+\[
+dS_t=\mu S_t\,dt+\sigma S_t\,dW_t,\qquad S_0>0.
+\]
+For $f(s)=\log s$, Itô's formula and $(dW_t)^2=dt$ give
+\[
+d\log S_t=(\mu-\tfrac12\sigma^2)dt+\sigma dW_t.
+\]
+Therefore
+\[
+S_t=S_0\exp\left((\mu-\tfrac12\sigma^2)t+\sigma W_t\right),
+\]
+so
+\[
+\log S_t\sim N\left(\log S_0+(\mu-\tfrac12\sigma^2)t,\sigma^2t\right),
+\quad
+\E[S_t]=S_0e^{\mu t}.
+\]
+
+\section{Euler--Maruyama and Milstein}
+For $dX_t=a(X_t)dt+b(X_t)dW_t$, with
+$\Delta W_n\sim N(0,\Delta t)$:
+\[
+X_{n+1}^{\rm EM}=X_n+a(X_n)\Delta t+b(X_n)\Delta W_n.
+\]
+Milstein adds
+\[
+X_{n+1}^{\rm Mil}=X_n+a(X_n)\Delta t+b(X_n)\Delta W_n
++\tfrac12b(X_n)b'(X_n)((\Delta W_n)^2-\Delta t).
+\]
+For GBM, $b(s)=\sigma s$, giving
+\[
+S_{n+1}^{\rm Mil}=S_n^{\rm Mil}
+[1+\mu\Delta t+\sigma\Delta W_n+
+\tfrac12\sigma^2((\Delta W_n)^2-\Delta t)].
+\]
+Strong and weak errors are respectively
+\[
+e_s=\left(\E|X_T-X_T^{\Delta t}|^2\right)^{1/2},
+\qquad
+e_w=|\E[\varphi(X_T)]-\E[\varphi(X_T^{\Delta t})]|.
+\]
+Orders such as $O((\Delta t)^p)$ require regularity assumptions and a declared grid
+study; a fitted finite-sample slope is not a theorem.
+
+\section{Finite-difference Black--Scholes}
+With $\tau=T-t$ and $u(S,\tau)=V(S,T-\tau)$:
+\[
+u_\tau=\tfrac12\sigma^2S^2u_{SS}+rSu_S-ru,
+\qquad u(S,0)=\Phi(S).
+\]
+For $S_i=i\Delta S$ and $\tau_n=n\Delta\tau$:
+\[
+u_S\approx\frac{u_{i+1}^n-u_{i-1}^n}{2\Delta S},\qquad
+u_{SS}\approx\frac{u_{i+1}^n-2u_i^n+u_{i-1}^n}{(\Delta S)^2}.
+\]
+Thus the explicit update is
+\[
+u_i^{n+1}=u_i^n+\Delta\tau[
+\tfrac12\sigma^2S_i^2u_{SS}^n+rS_iu_S^n-ru_i^n].
+\]
+Boundary conditions and stability restrictions are part of the numerical method, not
+afterthoughts. For a call on a truncated domain, $u(0,\tau)=0$ and the large-$S$
+condition must be stated as an approximation tied to $S_{\max}$.
+
+\section{Variance reduction}
+For $Z\sim N(0,1)$ and payoff $g$, antithetic sampling uses
+$Y^+=g(Z)$, $Y^-=g(-Z)$, and $\widetilde Y=(Y^++Y^-)/2$. Then
+\[
+\E[\widetilde Y]=\E[g(Z)],
+\quad
+\Var(\widetilde Y)=\tfrac14[
+\Var(Y^+)+\Var(Y^-)+2\Cov(Y^+,Y^-)].
+\]
+For a control variate $C$ with known mean $c$:
+\[
+Y_\lambda=Y-\lambda(C-c),\qquad \E[Y_\lambda]=\E[Y].
+\]
+Minimizing its variance gives
+\[
+\lambda^*=\frac{\Cov(Y,C)}{\Var(C)},\qquad
+\Var(Y_{\lambda^*})=\Var(Y)(1-\rho_{YC}^2).
+\]
+The last identity is a population result; estimating $\lambda^*$ from data creates an
+additional estimation issue.
+
+\section{Error decomposition}
+A computed price can be analyzed conceptually as
+\[
+\widehat V-V=e_{\mathrm{MC}}+e_{\mathrm{time}}+e_{\mathrm{space}}
++e_{\mathrm{round}}+e_{\mathrm{model}}.
+\]
+Each term needs a controlled comparison before receiving a numerical estimate.
+
+\section*{References}
+Glasserman, \emph{Monte Carlo Methods in Financial Engineering}; Higham,
+\emph{Accuracy and Stability of Numerical Algorithms}; repository Phase 2 protocol.
+\end{document}

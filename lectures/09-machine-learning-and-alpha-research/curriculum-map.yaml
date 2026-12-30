@@ -1,0 +1,11 @@
+domain: 09-machine-learning-and-alpha-research
+title: Machine Learning and Alpha Research
+subtracks:
+  - {id: 9.1, title: Linear regression and robust inference, difficulty: Intermediate, prerequisites: [2.9], mastery_check: Diagnose heteroskedastic residuals and use HAC inference.}
+  - {id: 9.2, title: Ridge, Lasso, and elastic net, difficulty: Intermediate, prerequisites: [9.1], mastery_check: Compare regularization paths without leaking the test set.}
+  - {id: 9.3, title: Factor models and attribution, difficulty: Advanced, prerequisites: [9.1], mastery_check: Decompose a return into factor exposure and residual.}
+  - {id: 9.4, title: Covariance shrinkage and random matrix denoising, difficulty: Research, prerequisites: [1.6, 2.4], mastery_check: Compare eigenvalue spectra before and after shrinkage.}
+  - {id: 9.5, title: Features, fractional differentiation, and labels, difficulty: Advanced, prerequisites: [8.1], mastery_check: Demonstrate label timing on a toy price path.}
+  - {id: 9.6, title: Leakage-safe validation, difficulty: Advanced, prerequisites: [8.2, 9.1], mastery_check: Show why purging and embargo alter the split.}
+  - {id: 9.7, title: Tree ensembles and probabilistic metrics, difficulty: Advanced, prerequisites: [9.6], mastery_check: Report calibration and a time-ordered baseline.}
+  - {id: 9.8, title: Deep learning for sequences, difficulty: Research, prerequisites: [9.6, 0.3], mastery_check: Beat no simpler baseline only under a predeclared criterion.}

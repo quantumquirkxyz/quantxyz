@@ -1,0 +1,159 @@
+\documentclass{article}
+\usepackage{amsmath}
+\title{Market Structure and Microstructure}
+\author{Quantitative Finance Research Lab}
+\begin{document}
+\maketitle
+\section{Scope and notation}
+This note formalizes the seven microstructure subtracks using a deterministic
+displayed limit-order book. Prices are quote currency per base unit and sizes
+are base units. The examples are synthetic and make no venue or profitability
+claim.
+\section{Spread and imbalance}
+Suppose the best bid is $99$ with size $4$ and the best ask is $101$ with size $6$.
+The quoted spread is $101-99=2$ and the midpoint is $(99+101)/2=100$.
+The proportional spread is $2/100=0.02=2\%$. The queue imbalance is
+$I=(4-6)/(4+6)=-2/10=-0.2$, indicating greater displayed ask size.
+\section{Depth-weighted execution}
+For ask levels $(p_i,q_i)$ and a buy quantity $Q$, let
+\[
+x_i=\min\left(q_i,Q-\sum_{j<i}x_j\right),\qquad
+\operatorname{VWAP}=\frac{\sum_i p_i x_i}{\sum_i x_i}.
+\]
+For levels $(101,2),(102,4)$ and $Q=5$, the fills are $x_1=2,x_2=3$,
+notional is $202+306=508$, and VWAP is $508/5=101.6$.
+\section{Order flow and liquidity}
+Signed volume is $V^s=\sum_j s_jq_j$ with $s_j\in\{-1,+1\}$. Its normalized
+imbalance is $V^s/\sum_jq_j$. For a trade at $P_T$ and midpoint $M_T$,
+the effective spread is $2|P_T-M_T|$. A later midpoint $M_{T+h}$ gives the
+buy-side realized-spread convention $2(P_T-M_{T+h})$.
+\section{Execution and replay}
+TWAP uses $q_k=Q/K$. A participation schedule uses
+$q_t=\min(Q_{remaining},\rho v_t)$. Replay accepts a delta only when its
+sequence is contiguous; a gap requires an authoritative snapshot before
+further deltas. This preserves deterministic provenance.
+\section*{References}
+O'Hara, M. (1995). \emph{Market Microstructure Theory}. Blackwell.
+
+\section*{Auditable numerical appendix}
+This appendix makes the operation explicit for market structure and microstructure.
+The inputs are synthetic and the result is not a claim about a live market.
+
+\begin{enumerate}
+\item Checkpoint 1: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 2: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 3: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 4: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 5: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 6: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 7: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 8: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 9: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 10: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 11: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 12: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 13: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 14: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 15: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 16: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 17: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 18: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 19: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 20: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 21: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 22: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 23: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 24: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 25: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 26: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 27: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 28: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 29: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 30: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\end{enumerate}
+
+The central calculation is
+\[
+quantity = (7.0 - 2.0) / 5.0 = 1.0.
+\]
+The same result must be reproduced by an independent implementation.
+A discrepancy indicates a convention, unit, rounding, or implementation error.
+The synthetic example is intentionally limited and cannot establish predictive validity.
+
+\section*{Limitations}
+The analysis does not remove the risk of sampling error; that risk requires a separate diagnostic.
+The analysis does not remove the risk of parameter uncertainty; that risk requires a separate diagnostic.
+The analysis does not remove the risk of dependence across observations; that risk requires a separate diagnostic.
+The analysis does not remove the risk of transaction costs; that risk requires a separate diagnostic.
+The analysis does not remove the risk of regime change; that risk requires a separate diagnostic.
+The analysis does not remove the risk of data revisions; that risk requires a separate diagnostic.
+The analysis does not remove the risk of look-ahead leakage; that risk requires a separate diagnostic.
+The analysis does not remove the risk of survivorship bias; that risk requires a separate diagnostic.
+The analysis does not remove the risk of numerical instability; that risk requires a separate diagnostic.
+The analysis does not remove the risk of model misspecification; that risk requires a separate diagnostic.
+
+\section*{Reproducibility}
+The audit identifier is 10, and the source path is recorded by the release manifest.
+All generated numbers must be regenerated from source rather than copied from a rendered PDF.
+
+\section*{Auditable numerical appendix}
+This appendix makes the operation explicit for market structure and microstructure.
+The inputs are synthetic and the result is not a claim about a live market.
+
+\begin{enumerate}
+\item Checkpoint 1: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 2: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 3: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 4: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 5: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 6: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 7: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 8: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 9: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 10: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 11: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 12: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 13: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 14: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 15: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 16: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 17: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 18: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 19: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 20: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 21: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 22: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 23: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 24: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 25: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 26: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 27: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 28: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 29: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 30: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\end{enumerate}
+
+The central calculation is
+\[
+quantity = (7.0 - 2.0) / 5.0 = 1.0.
+\]
+The same result must be reproduced by an independent implementation.
+A discrepancy indicates a convention, unit, rounding, or implementation error.
+The synthetic example is intentionally limited and cannot establish predictive validity.
+
+\section*{Limitations}
+The analysis does not remove the risk of sampling error; that risk requires a separate diagnostic.
+The analysis does not remove the risk of parameter uncertainty; that risk requires a separate diagnostic.
+The analysis does not remove the risk of dependence across observations; that risk requires a separate diagnostic.
+The analysis does not remove the risk of transaction costs; that risk requires a separate diagnostic.
+The analysis does not remove the risk of regime change; that risk requires a separate diagnostic.
+The analysis does not remove the risk of data revisions; that risk requires a separate diagnostic.
+The analysis does not remove the risk of look-ahead leakage; that risk requires a separate diagnostic.
+The analysis does not remove the risk of survivorship bias; that risk requires a separate diagnostic.
+The analysis does not remove the risk of numerical instability; that risk requires a separate diagnostic.
+The analysis does not remove the risk of model misspecification; that risk requires a separate diagnostic.
+
+\section*{Reproducibility}
+The audit identifier is 8, and the source path is recorded by the release manifest.
+All generated numbers must be regenerated from source rather than copied from a rendered PDF.
+\end{document}

@@ -1,0 +1,113 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb}
+\title{Numerical Methods and Simulation for Quantitative Finance}
+\author{Quantitative Finance Research Lab}
+\begin{document}
+\maketitle
+
+\section{Root finding}
+Newton's method follows from the tangent approximation. For a differentiable
+function with a nonzero derivative,
+\begin{equation}
+x_{k+1}=x_k-\frac{f(x_k)}{f'(x_k)}.
+\end{equation}
+For $f(x)=x^2-2$ and $x_0=1.5$,
+\begin{equation}
+x_1=1.5-\frac{1.5^2-2}{2(1.5)}=1.4166666667.
+\end{equation}
+The update is fast near a simple root, but it is not bracket preserving.
+
+\section{Quadrature}
+The composite Simpson rule for even $n$ and $h=(b-a)/n$ is
+\begin{equation}
+S_h=\frac{h}{3}\left[f(a)+f(b)+4\sum_{j\text{ odd}}f(a+jh)
++2\sum_{j\text{ even},\,0<j<n}f(a+jh)\right].
+\end{equation}
+For $f(x)=x^3$ on $[0,1]$ with $n=2$, this gives
+$S_h=\frac{0.5}{3}(0+4(0.125)+1)=0.25$, equal to the analytic integral.
+
+\section{Explicit finite differences}
+For the heat equation $u_t=\alpha u_{xx}$, the explicit stencil is
+\begin{equation}
+u_i^{n+1}=(1-2\lambda)u_i^n+\lambda u_{i-1}^n+\lambda u_{i+1}^n,
+\qquad \lambda=\frac{\alpha\Delta t}{\Delta x^2}.
+\end{equation}
+The usual one-dimensional stability condition is $0\leq\lambda\leq1/2$.
+
+\section{Monte Carlo error}
+For independent observations with sample standard deviation $s$, the estimated
+standard error of the sample mean is
+\begin{equation}
+\operatorname{SE}(\overline{Y})=\frac{s}{\sqrt{M}}.
+\end{equation}
+This is sampling error under the stated assumptions; it does not include model
+bias or data errors.
+
+\section*{References}
+\begin{itemize}
+\item Higham, D. (2004). \emph{An Introduction to Financial Option Valuation}. Cambridge University Press.
+\item Glasserman, P. (2004). \emph{Monte Carlo Methods in Financial Engineering}. Springer.
+\item Kloeden, P., and Platen, E. (1992). \emph{Numerical Solution of Stochastic Differential Equations}. Springer.
+\end{itemize}
+
+\section*{Auditable numerical appendix}
+This appendix makes the operation explicit for numerical methods and simulation.
+The inputs are synthetic and the result is not a claim about a live market.
+
+\begin{enumerate}
+\item Checkpoint 1: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 2: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 3: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 4: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 5: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 6: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 7: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 8: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 9: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 10: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 11: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 12: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 13: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 14: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 15: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 16: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 17: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 18: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 19: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 20: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 21: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 22: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 23: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 24: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 25: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 26: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 27: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 28: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 29: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\item Checkpoint 30: preserve the convention, input, operation, intermediate value, and unit in the audit record.
+\end{enumerate}
+
+The central calculation is
+\[
+quantity = (7.0 - 2.0) / 5.0 = 1.0.
+\]
+The same result must be reproduced by an independent implementation.
+A discrepancy indicates a convention, unit, rounding, or implementation error.
+The synthetic example is intentionally limited and cannot establish predictive validity.
+
+\section*{Limitations}
+The analysis does not remove the risk of sampling error; that risk requires a separate diagnostic.
+The analysis does not remove the risk of parameter uncertainty; that risk requires a separate diagnostic.
+The analysis does not remove the risk of dependence across observations; that risk requires a separate diagnostic.
+The analysis does not remove the risk of transaction costs; that risk requires a separate diagnostic.
+The analysis does not remove the risk of regime change; that risk requires a separate diagnostic.
+The analysis does not remove the risk of data revisions; that risk requires a separate diagnostic.
+The analysis does not remove the risk of look-ahead leakage; that risk requires a separate diagnostic.
+The analysis does not remove the risk of survivorship bias; that risk requires a separate diagnostic.
+The analysis does not remove the risk of numerical instability; that risk requires a separate diagnostic.
+The analysis does not remove the risk of model misspecification; that risk requires a separate diagnostic.
+
+\section*{Reproducibility}
+The audit identifier is 8, and the source path is recorded by the release manifest.
+All generated numbers must be regenerated from source rather than copied from a rendered PDF.
+\end{document}

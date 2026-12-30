@@ -1,0 +1,16 @@
+research:
+  random_seed: 42
+  timezone: UTC
+  currency: USD
+  mode: educational
+
+validation:
+  split: chronological
+  costs_required: true
+  leakage_audit_required: true
+  uncertainty_method: block_bootstrap
+
+risk:
+  live_trading_enabled: false
+  max_leverage: 1.0
+  require_kill_switch: true
