@@ -23,7 +23,6 @@ flowchart TD
 If $dX_t=a(X_t,t)\,dt+b(X_t,t)\,dW_t$, then
 
 $$
-
 df(X_t,t)=\left(f_t+af_x+\frac12b^2f_{xx}\right)\,dt+b f_x\,dW_t.
 
 $$
@@ -37,7 +36,6 @@ For GBM, $a=\mu S_t$ and $b=\sigma S_t$. Since
 $f_s=1/S_t$ and $f_{ss}=-1/S_t^2$,
 
 $$
-
 \begin{aligned}
 d\ln(S_t)
 &=\frac{1}{S_t}(\mu S_t\,dt+\sigma S_t\,dW_t)
@@ -53,7 +51,6 @@ For $\mu=0.08$, $\sigma=0.30$, and $dt=0.25$, the deterministic log-return
 component is
 
 $$
-
 (0.08-0.5(0.30)^2)(0.25)=(0.08-0.045)(0.25)=0.00875.
 
 $$
@@ -97,7 +94,6 @@ For 3 5 it s lemma the logarithm of gbm, this distinction matters whenever scale
 For 3 5 it s lemma the logarithm of gbm, the hand calculation is
 
 $$
-
 \Delta x=(10)-9=1.
 
 $$
