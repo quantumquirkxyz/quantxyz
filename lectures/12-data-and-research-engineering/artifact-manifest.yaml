@@ -12,7 +12,9 @@ notebook: null
 worked_problems: []
 references:
 - path: lectures/12-data-and-research-engineering/references.md
-figures: []
+figures:
+- path: assets/figures/pit-lineage.svg
+  generated_by: scripts/generate_figures.py
 modules:
 - id: T12.01
   path: lectures/12-data-and-research-engineering/12.1-point-in-time-and-survivorship
