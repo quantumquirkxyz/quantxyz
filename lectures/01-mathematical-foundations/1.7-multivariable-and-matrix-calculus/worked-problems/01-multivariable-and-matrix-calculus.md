@@ -19,6 +19,7 @@ Let the input be valid and use tolerance $10^{-10}$ without rounding during alge
 $$
 z_i=g(x,y)=x^2y+\sin(xy),
 $$
+
 5. Evaluate the final expression without changing the convention.
 
 $$
@@ -48,6 +49,7 @@ Let the input be valid and use tolerance $10^{-10}$ without rounding during alge
 $$
 z_i=\nabla g=(g_x,g_y)^\top,
 $$
+
 5. Evaluate the final expression without changing the convention.
 
 $$
@@ -77,6 +79,7 @@ Let the input be valid and use tolerance $10^{-10}$ without rounding during alge
 $$
 z_i=\nabla g=(g_x,g_y)^\top,
 $$
+
 5. Evaluate the final expression without changing the convention.
 
 $$
@@ -106,6 +109,7 @@ Let the input be valid and use tolerance $10^{-10}$ without rounding during alge
 $$
 z_i=\nabla g=(g_x,g_y)^\top,
 $$
+
 5. Evaluate the final expression without changing the convention.
 
 $$
@@ -135,6 +139,7 @@ Let the input be valid and use tolerance $10^{-10}$ without rounding during alge
 $$
 z_i=\nabla g=(g_x,g_y)^\top,
 $$
+
 5. Evaluate the final expression without changing the convention.
 
 $$
