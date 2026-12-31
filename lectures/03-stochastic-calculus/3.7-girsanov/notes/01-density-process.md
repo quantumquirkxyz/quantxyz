@@ -23,7 +23,9 @@ flowchart LR
 For constant market price of risk $\lambda$ over horizon $T$, define
 
 $$
+
 Z_T=\exp\left(-\lambda W_T-\frac12\lambda^2T\right).
+
 $$
 
 When the stochastic exponential is a true martingale and $\mathbb E_P[Z_T]=1$,
@@ -34,13 +36,17 @@ set $dQ=Z_TdP$. Then $W_t^Q=W_t+\lambda t$ is Brownian under $Q$.
 Suppose under $P$,
 
 $$
-dS_t=\mu S_tdt+\sigma S_tdW_t.
+
+dS_t=\mu S_t\,dt+\sigma S_t\,dW_t.
+
 $$
 
 Since $dW_t=dW_t^Q-\lambda dt$,
 
 $$
-dS_t=(\mu-\sigma\lambda)S_tdt+\sigma S_tdW_t^Q.
+
+dS_t=(\mu-\sigma\lambda)S_t\,dt+\sigma S_t\,dW_t^Q.
+
 $$
 
 Choosing $\lambda=(\mu-r)/\sigma$ changes the drift to $r$.
@@ -50,7 +56,9 @@ Choosing $\lambda=(\mu-r)/\sigma$ changes the drift to $r$.
 Take $\mu=0.08$, $r=0.03$, and $\sigma=0.20$. Then
 
 $$
+
 \lambda=\frac{0.08-0.03}{0.20}=\frac{0.05}{0.20}=0.25.
+
 $$
 
 The transformed drift is $0.08-0.20(0.25)=0.08-0.05=0.03=r$.
@@ -92,7 +100,9 @@ For 3 7 girsanov and a change of measure, this distinction matters whenever scal
 For 3 7 girsanov and a change of measure, the hand calculation is
 
 $$
+
 \Delta x=(5)-4=1.
+
 $$
 
 For 3 7 girsanov and a change of measure, the limiting case is obtained by setting the perturbation to zero.
