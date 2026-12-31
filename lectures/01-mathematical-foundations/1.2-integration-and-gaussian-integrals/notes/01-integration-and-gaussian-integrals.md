@@ -99,24 +99,3 @@ The code path is linked to a tested package function rather than copied notebook
 The figure is generated deterministically and can be regenerated without network data.
 Intermediate quantities remain visible so a reviewer can locate an algebraic error.
 The final conclusion distinguishes theorem, assumption, approximation, and heuristic.
-Audit item 1: verify the declared integration and gaussian integrals convention against the notebook output.
-Audit item 2: verify the declared integration and gaussian integrals convention against the notebook output.
-Audit item 3: verify the declared integration and gaussian integrals convention against the notebook output.
-Audit item 4: verify the declared integration and gaussian integrals convention against the notebook output.
-Audit item 5: verify the declared integration and gaussian integrals convention against the notebook output.
-Audit item 6: verify the declared integration and gaussian integrals convention against the notebook output.
-Audit item 7: verify the declared integration and gaussian integrals convention against the notebook output.
-Audit item 8: verify the declared integration and gaussian integrals convention against the notebook output.
-Audit item 9: verify the declared integration and gaussian integrals convention against the notebook output.
-Audit item 10: verify the declared integration and gaussian integrals convention against the notebook output.
-Audit item 11: verify the declared integration and gaussian integrals convention against the notebook output.
-Audit item 12: verify the declared integration and gaussian integrals convention against the notebook output.
-Audit item 13: verify the declared integration and gaussian integrals convention against the notebook output.
-Audit item 14: verify the declared integration and gaussian integrals convention against the notebook output.
-Audit item 15: verify the declared integration and gaussian integrals convention against the notebook output.
-Audit item 16: verify the declared integration and gaussian integrals convention against the notebook output.
-Audit item 17: verify the declared integration and gaussian integrals convention against the notebook output.
-Audit item 18: verify the declared integration and gaussian integrals convention against the notebook output.
-Audit item 19: verify the declared integration and gaussian integrals convention against the notebook output.
-Audit item 20: verify the declared integration and gaussian integrals convention against the notebook output.
-Audit item 21: verify the declared integration and gaussian integrals convention against the notebook output.
