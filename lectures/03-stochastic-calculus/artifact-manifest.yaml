@@ -1,0 +1,17 @@
+module_id: T03
+title: Stochastic Processes and Calculus
+status: canonical
+depth: intermediate
+theory_note: lectures/03-stochastic-calculus/3.1-discrete-processes/notes/01-random-walks-and-markov-chains.md
+notebook: lectures/03-stochastic-calculus/notebooks/01-gbm-euler-milstein.ipynb
+worked_problems:
+- id: T03.P01
+  path: lectures/03-stochastic-calculus/3.1-discrete-processes/worked-problems/01-random-walk-moments.md
+references:
+- path: lectures/03-stochastic-calculus/references.md
+figures: []
+status_gates:
+  mathematical: false
+  numerical: false
+  pedagogical: false
+  software: false
