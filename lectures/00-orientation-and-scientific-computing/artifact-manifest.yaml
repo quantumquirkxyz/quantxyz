@@ -12,7 +12,9 @@ notebook: null
 worked_problems: []
 references:
 - path: lectures/00-orientation-and-scientific-computing/references.md
-figures: []
+figures:
+- path: assets/figures/math-gradient-contours.svg
+  generated_by: scripts/generate_figures.py
 modules:
 - id: T00.01
   path: lectures/00-orientation-and-scientific-computing/0.1-how-quant-finance-works
