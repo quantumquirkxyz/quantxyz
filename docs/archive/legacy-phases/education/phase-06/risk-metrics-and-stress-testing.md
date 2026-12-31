@@ -28,7 +28,7 @@ $$
 k=\lceil\alpha n\rceil=\lceil0.90\times10\rceil=9,
 $$
 
-so (\mathrm{VaR}_{0.90}=9\) percentage points. Other software uses interpolation, so the quantile definition and implementation must be recorded with the result.
+so $\mathrm{VaR}_{0.90}=9$ percentage points. Other software uses interpolation, so the quantile definition and implementation must be recorded with the result.
 
 ## 3. Expected shortfall
 
