@@ -25,16 +25,19 @@ The first object is $Ax=b$, interpreted as a definition or governing equation ra
 $$
 Ax=b
 $$
+
 The next step applies the relevant definition and keeps intermediate terms visible.
 
 $$
 A=LU
 $$
+
 For a second-order or geometric interpretation, the curvature or projection relation is
 
 $$
 \kappa_2(A)=\|A\|_2\|A^{-1}\|_2
 $$
+
 The equations are checked in the companion notebook using exact values before floating-point values are introduced.
 
 ## Step-by-step calculation
@@ -53,11 +56,13 @@ A small perturbation is represented by $h$. The first-order approximation is
 $$
 \Delta f=f'(x)h+o(h),
 $$
+
 and the second-order approximation is
 
 $$
 \Delta f=f'(x)h+\frac12f''(x)h^2+o(h^2).
 $$
+
 In finance this can approximate price, duration, portfolio, or factor changes. It is local; it is not a forecast guarantee.
 
 ## Numerical verification
@@ -70,6 +75,7 @@ $$
 $$
 \mathrm{relative\ error}=\frac{|y_a-y_n|}{\max(1,|y_a|)}.
 $$
+
 A failed assertion is evidence of an implementation or convention mismatch, not a reason to loosen the tolerance.
 
 ## Boundary cases and failure modes
