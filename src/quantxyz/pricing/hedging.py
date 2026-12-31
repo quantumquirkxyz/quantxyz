@@ -48,18 +48,33 @@ def hedge_pnl_attribution(
     dividend_yield: float = 0.0,
 ) -> dict[str, float]:
     """Decompose one-step hedge P&L into delta, gamma, theta, and residual."""
-    value = black_scholes_price(spot_initial, strike, maturity, rate, volatility, option, dividend_yield)
-    delta = black_scholes_delta(spot_initial, strike, maturity, rate, volatility, option, dividend_yield)
+    value = black_scholes_price(
+        spot_initial, strike, maturity, rate, volatility, option, dividend_yield
+    )
+    delta = black_scholes_delta(
+        spot_initial, strike, maturity, rate, volatility, option, dividend_yield
+    )
     bump = max(spot_initial * 1e-4, 1e-6)
-    up = black_scholes_price(spot_initial + bump, strike, maturity, rate, volatility, option, dividend_yield)
-    down = black_scholes_price(spot_initial - bump, strike, maturity, rate, volatility, option, dividend_yield)
+    up = black_scholes_price(
+        spot_initial + bump, strike, maturity, rate, volatility, option, dividend_yield
+    )
+    down = black_scholes_price(
+        spot_initial - bump, strike, maturity, rate, volatility, option, dividend_yield
+    )
     gamma = (up - 2.0 * value + down) / bump**2
-    next_value = black_scholes_price(spot_initial, strike, maturity - dt, rate, volatility, option, dividend_yield)
+    next_value = black_scholes_price(
+        spot_initial, strike, maturity - dt, rate, volatility, option, dividend_yield
+    )
     theta = next_value - value
     move = spot_final - spot_initial
     delta_component = delta * move
     gamma_component = 0.5 * gamma * move**2
-    total = black_scholes_price(spot_final, strike, maturity - dt, rate, volatility, option, dividend_yield) - value
+    total = (
+        black_scholes_price(
+            spot_final, strike, maturity - dt, rate, volatility, option, dividend_yield
+        )
+        - value
+    )
     return {
         "total": total,
         "delta": delta_component,
