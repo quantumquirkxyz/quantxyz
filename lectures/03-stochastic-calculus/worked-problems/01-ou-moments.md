@@ -14,8 +14,10 @@ $\mathbb E[X_t]=2+(1-2)(0.3678794412)=1.6321205588.$
 For $\sigma=0.3$, the variance is
 
 $$
+
 \frac{0.3^2}{2(0.5)}(1-e^{-2})
 =0.09(1-0.1353352832)=0.0778198245.
+
 $$
 
 The standard deviation is $\sqrt{0.0778198245}=0.278962$. This is a conditional
@@ -41,7 +43,9 @@ We compute `slope` as secant approximation [lesson 03-stochastic-calculus].
 10. Report the value only after the check passes (lesson `03-stochastic-calculus`).
 
 $$
+
 slope = (4.0 - 1.0) / (2.0 - 0.0) = 1.5 (lesson `03-stochastic-calculus`) (lesson `03-stochastic-calculus`) (lesson `03-stochastic-calculus`) (lesson `lectures-03-stochastic-calculus-worked-problems-01-ou-moments`).
+
 $$
 
 11. Audit checkpoint 1: retain the input, operation, intermediate value, and unit in the research log (lesson `03-stochastic-calculus`).
