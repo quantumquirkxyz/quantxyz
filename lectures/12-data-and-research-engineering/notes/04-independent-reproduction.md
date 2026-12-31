@@ -9,7 +9,7 @@ does not alter the estimand or tune parameters after observing the output.
 Define the run identifier as
 
 $$
-R=\operatorname{SHA256}(\text{revision}\mathbin{\|}\text{manifest}
+R=\mathrm{SHA256}(\text{revision}\mathbin{\|}\text{manifest}
 \mathbin{\|}\text{configuration}).
 $$
 
