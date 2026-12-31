@@ -2,7 +2,7 @@
 
 ## Objective
 
-This note derives measure-theoretic probability from first principles using `(Ω,F,P), P(Ω)=1`.
+This note derives measure-theoretic probability from first principles using \((Ω,F,P), P(Ω)=1\).
 The identity is mathematical; a financial application requires a separate estimand, dataset, and validation design (lesson `lectures-02-probability-statistics-2.6-measure-theoretic-probability-notes-01-measure-theoretic-probability`).
 Symbols, units, regularity conditions, and information timing are explicit (lesson `lectures-02-probability-statistics-2.6-measure-theoretic-probability-notes-01-measure-theoretic-probability`).
 
@@ -16,15 +16,15 @@ A numerical approximation is local or asymptotic only within its stated regime (
 
 ## Derivation
 
-1. Start with `P(∅)=0`.
+1. Start with \(P(∅)=0\).
 
-2. Start with `P(∪A_n)=ΣP(A_n) for disjoint A_n`.
+2. Start with \(P(∪A_n)=ΣP(A_n) for disjoint A_n\).
 
-3. Start with `E[X]=∫_ΩX dP`.
+3. Start with \(E[X]=∫_ΩX dP\).
 
-4. Start with `P(X>x)=∫1_{X>x}dP`.
+4. Start with \(P(X>x)=∫1_{X>x}dP\).
 
-5. Start with `E[X]=∫₀∞P(X>t)dt-∫₀∞P(X<-t)dt`.
+5. Start with \(E[X]=∫₀∞P(X>t)dt-∫₀∞P(X<-t)dt\).
 
 ## Interpretation
 
