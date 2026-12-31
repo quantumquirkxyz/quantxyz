@@ -92,7 +92,7 @@ The fixture assumes UTC timestamps and stable security identifiers.
 Publication events are immutable once archived.
 The release calendar is available independently of the feature table.
 The audit stores decision time, selected revision, and excluded revisions.
-The first invariant is \(publication_time <= decision_time\).
+The first invariant is $publication_time <= decision_time$.
 The second invariant is one selected revision per entity and feature.
 The third invariant is that an absent release remains missing.
 The fourth invariant is that a delisted asset is not silently dropped.
