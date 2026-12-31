@@ -12,7 +12,9 @@ notebook: lectures/07-fixed-income-rates-and-credit/7.1-time-value-cashflows/not
 worked_problems: []
 references:
 - path: lectures/07-fixed-income-rates-and-credit/references.md
-figures: []
+figures:
+- path: assets/figures/yield-curve-shifts.svg
+  generated_by: scripts/generate_figures.py
 modules:
 - id: T07.01
   path: lectures/07-fixed-income-rates-and-credit/7.1-time-value-cashflows
