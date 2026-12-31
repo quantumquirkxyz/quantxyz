@@ -1,0 +1,15 @@
+module_id: T13
+title: End-to-End Capstone Studies
+status: canonical
+depth: intermediate
+theory_note: lectures/13-end-to-end-capstone-studies/13.1-options-surface-delta-hedging/notes/01-capstone-contract.md
+notebook: lectures/13-end-to-end-capstone-studies/notebooks/01-protocol-checksum.ipynb
+worked_problems: []
+references:
+- path: lectures/13-end-to-end-capstone-studies/references.md
+figures: []
+status_gates:
+  mathematical: false
+  numerical: false
+  pedagogical: false
+  software: false
