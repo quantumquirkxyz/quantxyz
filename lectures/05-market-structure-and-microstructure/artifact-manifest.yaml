@@ -1,0 +1,17 @@
+module_id: T05
+title: Market Structure and Microstructure
+status: canonical
+depth: intermediate
+theory_note: lectures/05-market-structure-and-microstructure/notes/01-market-microstructure.md
+notebook: lectures/05-market-structure-and-microstructure/notebooks/microstructure-lab.ipynb
+worked_problems:
+- id: T05.P01
+  path: lectures/05-market-structure-and-microstructure/worked-problems/01-spread-imbalance-and-vwap.md
+references:
+- path: lectures/05-market-structure-and-microstructure/references.md
+figures: []
+status_gates:
+  mathematical: false
+  numerical: false
+  pedagogical: false
+  software: false
