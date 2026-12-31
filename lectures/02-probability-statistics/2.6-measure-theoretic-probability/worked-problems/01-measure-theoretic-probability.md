@@ -2,39 +2,39 @@
 
 ## Problem
 
-Verify the derivation for \((Ω,F,P), P(Ω)=1\). Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-02-probability-statistics-2.6-measure-theoretic-probability-worked-problems-01-measure-theoretic-probability].
+Verify the derivation for $(Ω,F,P), P(Ω)=1$. Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-02-probability-statistics-2.6-measure-theoretic-probability-worked-problems-01-measure-theoretic-probability].
 
 ## Solution
 
 ### Object and assumptions
 
-The target is \((Ω,F,P), P(Ω)=1\) and all inputs are synthetic for auditability.
+The target is $(Ω,F,P), P(Ω)=1$ and all inputs are synthetic for auditability.
 The calculation verifies an identity; it is not empirical evidence or a trading recommendation (lesson `lectures-02-probability-statistics-2.6-measure-theoretic-probability-worked-problems-01-measure-theoretic-probability`).
 Use one domain, unit, sign, and sample-divisor convention throughout (lesson `lectures-02-probability-statistics-2.6-measure-theoretic-probability-worked-problems-01-measure-theoretic-probability`).
 
 ### Derivation
 
-1. Write \(P(∅)=0\).
+1. Write $P(∅)=0$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.6-measure-theoretic-probability-worked-problems-01-measure-theoretic-probability`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-2. Write \(P(∪A_n)=ΣP(A_n) for disjoint A_n\).
+2. Write $P(∪A_n)=ΣP(A_n) for disjoint A_n$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.6-measure-theoretic-probability-worked-problems-01-measure-theoretic-probability`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-3. Write \(E[X]=∫_ΩX dP\).
+3. Write $E[X]=∫_ΩX dP$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.6-measure-theoretic-probability-worked-problems-01-measure-theoretic-probability`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-4. Write \(P(X>x)=∫1_{X>x}dP\).
+4. Write $P(X>x)=∫1_{X>x}dP$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.6-measure-theoretic-probability-worked-problems-01-measure-theoretic-probability`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-5. Write \(E[X]=∫₀∞P(X>t)dt-∫₀∞P(X<-t)dt\).
+5. Write $E[X]=∫₀∞P(X>t)dt-∫₀∞P(X<-t)dt$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.6-measure-theoretic-probability-worked-problems-01-measure-theoretic-probability`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
