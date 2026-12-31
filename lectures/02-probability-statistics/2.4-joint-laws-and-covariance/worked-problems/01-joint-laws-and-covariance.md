@@ -14,27 +14,27 @@ Use one domain, unit, sign, and sample-divisor convention throughout (lesson `le
 
 ### Derivation
 
-1. Write `E[X]=Σ_i i p_X(i)`.
+1. Write \(E[X]=Σ_i i p_X(i)\).
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.4-joint-laws-and-covariance-worked-problems-01-joint-laws-and-covariance`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-2. Write `E[XY]=Σ_iΣ_jij p_{ij}`.
+2. Write \(E[XY]=Σ_iΣ_jij p_{ij}\).
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.4-joint-laws-and-covariance-worked-problems-01-joint-laws-and-covariance`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-3. Write `Cov(X,Y)=E[XY]-E[X]E[Y]`.
+3. Write \(Cov(X,Y)=E[XY]-E[X]E[Y]\).
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.4-joint-laws-and-covariance-worked-problems-01-joint-laws-and-covariance`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-4. Write `Var(aX+bY)=a²VarX+b²VarY+2abCov`.
+4. Write \(Var(aX+bY)=a²VarX+b²VarY+2abCov\).
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.4-joint-laws-and-covariance-worked-problems-01-joint-laws-and-covariance`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-5. Write `|Cov|≤sqrt(VarX VarY)`.
+5. Write \(|Cov|≤sqrt(VarX VarY)\).
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.4-joint-laws-and-covariance-worked-problems-01-joint-laws-and-covariance`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
