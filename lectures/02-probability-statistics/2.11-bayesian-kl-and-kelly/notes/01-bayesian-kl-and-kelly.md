@@ -18,13 +18,13 @@ A numerical approximation is local or asymptotic only within its stated regime (
 
 1. Start with `posterior∝likelihood×prior`.
 
-2. Start with `D_KL(P||Q)=Σp_i log(p_i/q_i)≥0`.
+2. Start with \(D_KL(P||Q)=Σp_i log(p_i/q_i)≥0\).
 
-3. Start with `g(f)=p log(1+bf)+(1-p)log(1-f)`.
+3. Start with \(g(f)=p log(1+bf)+(1-p)log(1-f)\).
 
-4. Start with `g'(f)=pb/(1+bf)-(1-p)/(1-f)`.
+4. Start with \(g'(f)=pb/(1+bf)-(1-p)/(1-f)\).
 
-5. Start with `f*=((1+b)p-1)/b`.
+5. Start with \(f*=((1+b)p-1)/b\).
 
 ## Interpretation
 
