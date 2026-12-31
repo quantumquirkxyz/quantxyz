@@ -10,7 +10,6 @@ For $S_t=100$, $\mu=0.05$, $\sigma=0.20$, $\Delta t=1/252$, and $Z=0.5$,
 Euler–Maruyama gives
 
 $$
-
 \Delta S=\mu S_t\Delta t+\sigma S_t\sqrt{\Delta t}Z.
 
 $$
@@ -18,7 +17,6 @@ $$
 The drift contribution is
 
 $$
-
 \mu S_t\Delta t=0.05(100)\left(\frac{1}{252}\right)=0.0198412698.
 
 $$
@@ -26,7 +24,6 @@ $$
 The diffusion contribution is
 
 $$
-
 \sigma S_t\sqrt{\Delta t}Z
 =0.20(100)\sqrt{\frac{1}{252}}(0.5)
 =0.6299407883.
@@ -36,7 +33,6 @@ $$
 Therefore
 
 $$
-
 \Delta S=0.0198412698+0.6299407883=0.6497820581,
 
 $$
@@ -44,7 +40,6 @@ $$
 and
 
 $$
-
 S_{t+\Delta t}^{\mathrm{Euler}}=100+0.6497820581=100.6497820581.
 
 $$
@@ -73,7 +68,6 @@ We compute `slope` as secant approximation [lesson 03-stochastic-calculus].
 10. Report the value only after the check passes (lesson `03-stochastic-calculus`).
 
 $$
-
 slope = (4.0 - 1.0) / (2.0 - 0.0) = 1.5 (lesson `03-stochastic-calculus`) (lesson `03-stochastic-calculus`) (lesson `03-stochastic-calculus`) (lesson `lectures-03-stochastic-calculus-worked-problems-01-gbm-discretization-error`).
 
 $$
