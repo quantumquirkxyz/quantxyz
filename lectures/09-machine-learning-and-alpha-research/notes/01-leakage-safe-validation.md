@@ -7,17 +7,21 @@ A label created at event time $t_{0i}$ may use prices until $t_{1i}$. If a train
 ## Formal setup
 
 Use half-open event intervals $t_{0i},t_{1i})$. For test rows $T$, define
+
 $$
 t_0^T=\min_{j\in T}t_{0j},
 \qquad
 t_1^T=\max_{j\in T}t_{1j}.
 $$
+
 A training event is purged when
+
 $$
 t_{0i}<t_1^T
 \quad\text{and}\quad
 t_{1i}>t_0^T.
 $$
+
 With embargo width $h$, also remove events with
 $t_1^T\le t_{0i}<t_1^T+h.$
 
@@ -39,10 +43,12 @@ The safe training rows are $0,4,5$. A model fitted on these rows cannot use a la
 ## Uniqueness weighting
 
 When several labels overlap, each label should not receive the same effective weight. Let $c(t)$ be the number of active events:
+
 $$
 u_i=\frac{1}{t_{1i}-t_{0i}}
 \int_{t_{0i}}^{t_{1i}}\frac{1}{c(t)}\,dt.
 $$
+
 For $0,3),[1,4),[3,5)$, event 0 has concurrency one for one unit and two for two units:
 $u_0=\frac{1+2/2}{3}=\frac23.$
 The implementation evaluates this integral exactly between sorted event boundaries.
