@@ -2,24 +2,24 @@
 
 ## Problem
 
-Verify the derivation for `X=(1,2,4), Y=(2,1,5)`. Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-02-probability-statistics-worked-problems-01-bootstrap-mean-and-covariance].
+Verify the derivation for \(X=(1,2,4), Y=(2,1,5)\). Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-02-probability-statistics-worked-problems-01-bootstrap-mean-and-covariance].
 
 ## Solution
 
 ### Object and assumptions
 
-The target is `X=(1,2,4), Y=(2,1,5)` and all inputs are synthetic for auditability.
+The target is \(X=(1,2,4), Y=(2,1,5)\) and all inputs are synthetic for auditability.
 The calculation verifies an identity; it is not empirical evidence or a trading recommendation (lesson `lectures-02-probability-statistics-worked-problems-01-bootstrap-mean-and-covariance`).
 Use one domain, unit, sign, and sample-divisor convention throughout (lesson `lectures-02-probability-statistics-worked-problems-01-bootstrap-mean-and-covariance`).
 
 ### Derivation
 
-1. Write `x̄=7/3 and ȳ=8/3`.
+1. Write \(x̄=7/3 and ȳ=8/3\).
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-worked-problems-01-bootstrap-mean-and-covariance`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-2. Write `s_xy=Σ(x_i-x̄)(y_i-ȳ)/(n-1)=5/3`.
+2. Write \(s_xy=Σ(x_i-x̄)(y_i-ȳ)/(n-1)=5/3\).
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-worked-problems-01-bootstrap-mean-and-covariance`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
