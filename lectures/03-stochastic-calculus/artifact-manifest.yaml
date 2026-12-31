@@ -12,7 +12,9 @@ notebook: null
 worked_problems: []
 references:
 - path: lectures/03-stochastic-calculus/references.md
-figures: []
+figures:
+- path: assets/figures/gbm-envelopes.svg
+  generated_by: scripts/generate_figures.py
 modules:
 - id: T03.01
   path: lectures/03-stochastic-calculus/3.1-discrete-processes
