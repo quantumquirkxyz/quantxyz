@@ -159,6 +159,11 @@ def _strict_markdown_math_errors(source: str) -> list[str]:
         if re.search(r"`\$\$?|\$\$?`", line):
             errors.append(f"line {number}: do not wrap math delimiters in backticks")
     spans = re.compile(r"\$\$(.*?)\$\$|(?<!\$)\$(?!\$)(.*?)(?<!\$)\$(?!\$)", re.DOTALL)
+    if len(re.findall(r"(?<!\\)\$\$", source)) % 2:
+        errors.append("unbalanced $$ ... $$ math delimiters")
+    single_source = re.sub(r"(?<!\\)\$\$", "", source)
+    if len(re.findall(r"(?<!\\)\$(?!\$)", single_source)) % 2:
+        errors.append("unbalanced $ ... $ math delimiters")
     for match in spans.finditer(source):
         block = match.group(1) if match.group(1) is not None else match.group(2)
         if block is None:
