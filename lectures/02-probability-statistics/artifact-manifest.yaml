@@ -1,15 +1,250 @@
+schema_version: '2.0'
 module_id: T02
 title: Probability and Statistics
 status: canonical
 depth: foundational
+contract:
+  canonical_id_pattern: T02.NN
+  missing_artifacts: explicit-null
+  gate_policy: false means not yet verified; no gate is inferred from file existence
 theory_note: lectures/02-probability-statistics/2.1-counting-and-bayes/notes/01-counting-and-bayes.md
 notebook: lectures/02-probability-statistics/2.1-counting-and-bayes/notebooks/01-bayes.ipynb
-worked_problems:
-- id: T02.P01
-  path: lectures/02-probability-statistics/2.1-counting-and-bayes/worked-problems/01-counting-and-bayes.md
+worked_problems: []
 references:
 - path: lectures/02-probability-statistics/references.md
 figures: []
+modules:
+- id: T02.01
+  path: lectures/02-probability-statistics/2.1-counting-and-bayes
+  theory_note: lectures/02-probability-statistics/2.1-counting-and-bayes/notes/01-counting-and-bayes.md
+  notebook: lectures/02-probability-statistics/2.1-counting-and-bayes/notebooks/01-bayes.ipynb
+  implementation:
+  - src/quantxyz/econometrics
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T02.01.P01
+    path: lectures/02-probability-statistics/2.1-counting-and-bayes/worked-problems/01-counting-and-bayes.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T02.02
+  path: lectures/02-probability-statistics/2.2-random-variables
+  theory_note: lectures/02-probability-statistics/2.2-random-variables/notes/01-random-variables.md
+  notebook: null
+  implementation:
+  - src/quantxyz/econometrics
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T02.02.P01
+    path: lectures/02-probability-statistics/2.2-random-variables/worked-problems/01-random-variables.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T02.03
+  path: lectures/02-probability-statistics/2.3-core-distributions
+  theory_note: lectures/02-probability-statistics/2.3-core-distributions/notes/01-core-distributions.md
+  notebook: lectures/02-probability-statistics/2.3-core-distributions/notebooks/01-normal.ipynb
+  implementation:
+  - src/quantxyz/econometrics
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T02.03.P01
+    path: lectures/02-probability-statistics/2.3-core-distributions/worked-problems/01-core-distributions.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T02.04
+  path: lectures/02-probability-statistics/2.4-joint-laws-and-covariance
+  theory_note: lectures/02-probability-statistics/2.4-joint-laws-and-covariance/notes/01-joint-laws-and-covariance.md
+  notebook: null
+  implementation:
+  - src/quantxyz/econometrics
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T02.04.P01
+    path: lectures/02-probability-statistics/2.4-joint-laws-and-covariance/worked-problems/01-joint-laws-and-covariance.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T02.05
+  path: lectures/02-probability-statistics/2.5-mgf-cf-and-clt
+  theory_note: lectures/02-probability-statistics/2.5-mgf-cf-and-clt/notes/01-mgf-cf-and-clt.md
+  notebook: lectures/02-probability-statistics/2.5-mgf-cf-and-clt/notebooks/01-clt.ipynb
+  implementation:
+  - src/quantxyz/econometrics
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T02.05.P01
+    path: lectures/02-probability-statistics/2.5-mgf-cf-and-clt/worked-problems/01-mgf-cf-and-clt.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T02.06
+  path: lectures/02-probability-statistics/2.6-measure-theoretic-probability
+  theory_note: lectures/02-probability-statistics/2.6-measure-theoretic-probability/notes/01-measure-theoretic-probability.md
+  notebook: null
+  implementation:
+  - src/quantxyz/econometrics
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T02.06.P01
+    path: lectures/02-probability-statistics/2.6-measure-theoretic-probability/worked-problems/01-measure-theoretic-probability.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T02.07
+  path: lectures/02-probability-statistics/2.7-conditional-expectation
+  theory_note: lectures/02-probability-statistics/2.7-conditional-expectation/notes/01-conditional-expectation.md
+  notebook: null
+  implementation:
+  - src/quantxyz/econometrics
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T02.07.P01
+    path: lectures/02-probability-statistics/2.7-conditional-expectation/worked-problems/01-conditional-expectation.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T02.08
+  path: lectures/02-probability-statistics/2.8-heavy-tails-evt-and-copulas
+  theory_note: lectures/02-probability-statistics/2.8-heavy-tails-evt-and-copulas/notes/01-heavy-tails-evt-and-copulas.md
+  notebook: null
+  implementation:
+  - src/quantxyz/econometrics
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T02.08.P01
+    path: lectures/02-probability-statistics/2.8-heavy-tails-evt-and-copulas/worked-problems/01-heavy-tails-evt-and-copulas.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T02.09
+  path: lectures/02-probability-statistics/2.9-mle-and-fisher-information
+  theory_note: lectures/02-probability-statistics/2.9-mle-and-fisher-information/notes/01-mle-and-fisher-information.md
+  notebook: null
+  implementation:
+  - src/quantxyz/econometrics
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T02.09.P01
+    path: lectures/02-probability-statistics/2.9-mle-and-fisher-information/worked-problems/01-mle-and-fisher-information.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T02.10
+  path: lectures/02-probability-statistics/2.10-testing-bootstrap-and-fdr
+  theory_note: lectures/02-probability-statistics/2.10-testing-bootstrap-and-fdr/notes/01-testing-bootstrap-and-fdr.md
+  notebook: null
+  implementation:
+  - src/quantxyz/econometrics
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T02.10.P01
+    path: lectures/02-probability-statistics/2.10-testing-bootstrap-and-fdr/worked-problems/01-testing-bootstrap-and-fdr.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T02.11
+  path: lectures/02-probability-statistics/2.11-bayesian-kl-and-kelly
+  theory_note: lectures/02-probability-statistics/2.11-bayesian-kl-and-kelly/notes/01-bayesian-kl-and-kelly.md
+  notebook: null
+  implementation:
+  - src/quantxyz/econometrics
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T02.11.P01
+    path: lectures/02-probability-statistics/2.11-bayesian-kl-and-kelly/worked-problems/01-bayesian-kl-and-kelly.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
 status_gates:
   mathematical: false
   numerical: false
