@@ -16,15 +16,15 @@ A numerical approximation is local or asymptotic only within its stated regime (
 
 ## Derivation
 
-1. Start with `E[X]=Σ_i i p_X(i)`.
+1. Start with \(E[X]=Σ_i i p_X(i)\).
 
-2. Start with `E[XY]=Σ_iΣ_jij p_{ij}`.
+2. Start with \(E[XY]=Σ_iΣ_jij p_{ij}\).
 
-3. Start with `Cov(X,Y)=E[XY]-E[X]E[Y]`.
+3. Start with \(Cov(X,Y)=E[XY]-E[X]E[Y]\).
 
-4. Start with `Var(aX+bY)=a²VarX+b²VarY+2abCov`.
+4. Start with \(Var(aX+bY)=a²VarX+b²VarY+2abCov\).
 
-5. Start with `|Cov|≤sqrt(VarX VarY)`.
+5. Start with \(|Cov|≤sqrt(VarX VarY)\).
 
 ## Interpretation
 
