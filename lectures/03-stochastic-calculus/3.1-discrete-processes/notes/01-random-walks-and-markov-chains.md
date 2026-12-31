@@ -34,10 +34,10 @@ $$
 =S_0+n(2p-1).
 $$
 
-Also $\operatorname{Var}(X_i)=1-(2p-1)^2=4p(1-p)$. Independence gives
+Also $\mathrm{Var}(X_i)=1-(2p-1)^2=4p(1-p)$. Independence gives
 
 $$
-\operatorname{Var}(S_n)=\sum_{i=1}^n4p(1-p)=4np(1-p).
+\mathrm{Var}(S_n)=\sum_{i=1}^n4p(1-p)=4np(1-p).
 $$
 
 ## 5. Worked numbers
@@ -51,7 +51,7 @@ $$
 and
 
 $$
-\operatorname{Var}(S_5)=4(5)(0.6)(0.4)=4.8.
+\mathrm{Var}(S_5)=4(5)(0.6)(0.4)=4.8.
 $$
 
 ## 6. Pitfalls
