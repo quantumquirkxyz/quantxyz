@@ -75,6 +75,11 @@ def test_schema_and_hash_are_deterministic() -> None:
     assert deterministic_dataset_hash([row]) == deterministic_dataset_hash([row.copy()])
 
 
+def test_dataset_hash_is_independent_of_row_order() -> None:
+    rows = [{"b": 2, "a": 1}, {"b": 4, "a": 3}]
+    assert deterministic_dataset_hash(rows) == deterministic_dataset_hash(list(reversed(rows)))
+
+
 def test_schema_rejects_missing_columns() -> None:
     with pytest.raises(ValueError, match="missing required columns"):
         validate_schema({"revision": 0})
