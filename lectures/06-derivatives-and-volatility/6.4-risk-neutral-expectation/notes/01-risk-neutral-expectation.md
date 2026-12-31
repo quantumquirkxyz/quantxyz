@@ -71,7 +71,6 @@ For 6 4 risk neutral expectation and the heat equation, this distinction matters
 For 6 4 risk neutral expectation and the heat equation, the hand calculation is
 
 $$
-
 \Delta x=(11)-10=1.
 
 $$
