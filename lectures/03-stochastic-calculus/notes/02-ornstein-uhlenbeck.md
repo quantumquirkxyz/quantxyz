@@ -45,7 +45,7 @@ The stochastic integral has zero mean. By Itô isometry,
 
 $$
 \begin{aligned}
-\operatorname{Var}(X_t\mid X_0)
+\mathrm{Var}(X_t\mid X_0)
 &=\sigma^2\int_0^t e^{-2\kappa(t-s)}ds\
 &=\sigma^2\left[\frac{e^{-2\kappa(t-s)}}{2\kappa}\right]_{s=0}^{s=t}\
 &=\frac{\sigma^2}{2\kappa}\left(1-e^{-2\kappa t}\right).
