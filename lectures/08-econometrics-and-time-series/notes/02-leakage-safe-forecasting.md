@@ -56,18 +56,18 @@ For overlapping labels, add a gap or embargo. The gap removes observations close
 For errors (e_i=y_i-\widehat y_i), with (n) test observations:
 
 $$
-\operatorname{MSE}=\frac1n\sum_{i=1}^{n}e_i^2,
+\mathrm{MSE}=\frac1n\sum_{i=1}^{n}e_i^2,
 \qquad
-\operatorname{RMSE}=\sqrt{\operatorname{MSE}},
+\mathrm{RMSE}=\sqrt{\mathrm{MSE}},
 \qquad
-\operatorname{MAE}=\frac1n\sum_{i=1}^{n}|e_i|.
+\mathrm{MAE}=\frac1n\sum_{i=1}^{n}|e_i|.
 $$
 
 If (y_i) is a return, these metrics are in return units or squared-return units. Directional accuracy is
 
 $$
 \frac1n\sum_{i=1}^{n}\mathbf{1}
-\{\operatorname{sign}(y_i)=\operatorname{sign}(\widehat y_i)\}.
+\{\mathrm{sign}(y_i)=\mathrm{sign}(\widehat y_i)\}.
 $$
 
 It is not a substitute for economic evaluation because it ignores magnitude, turnover, costs, and risk.
