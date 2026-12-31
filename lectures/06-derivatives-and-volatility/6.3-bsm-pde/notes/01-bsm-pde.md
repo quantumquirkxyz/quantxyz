@@ -79,7 +79,6 @@ For 6 3 the bsm pde with and without dividends, this distinction matters wheneve
 For 6 3 the bsm pde with and without dividends, the hand calculation is
 
 $$
-
 \Delta x=(6)-5=1.
 
 $$
