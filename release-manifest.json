@@ -1,5 +1,5 @@
 {
-  "file_count": 916,
+  "file_count": 933,
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/quant_update.md",
@@ -793,18 +793,18 @@
     },
     {
       "path": "lectures/01-mathematical-foundations/1.1-single-variable-calculus/notebooks/01-derivative.ipynb",
-      "sha256": "35be8f03a3efa37568204ffa7ba235548f8112a2f57c972a407d315586b91f11",
-      "size_bytes": 47866
+      "sha256": "1a840a6d790083ca2c2e5425ef5404596122428d0a3c26320a19e5f293648451",
+      "size_bytes": 882
     },
     {
       "path": "lectures/01-mathematical-foundations/1.1-single-variable-calculus/notes/01-single-variable-calculus.md",
-      "sha256": "52cf2e492f840cf51b4a9bf26af7163046ba2b271e5cd8383b2666a460ea758d",
-      "size_bytes": 13010
+      "sha256": "881e95d70cff968b45f550a34821ccd3f2ea7458125cf5ce415d98111979ceae",
+      "size_bytes": 6931
     },
     {
       "path": "lectures/01-mathematical-foundations/1.1-single-variable-calculus/worked-problems/01-single-variable-calculus.md",
-      "sha256": "d1f28b7ec70563f560309fca7770f4c05b09f0ccc3593330446dae9f95b47f26",
-      "size_bytes": 7698
+      "sha256": "4cec6e07b13e7a5e145993078a81b2e347a6854a6d5011fcf50498de8a82c9be",
+      "size_bytes": 4558
     },
     {
       "path": "lectures/01-mathematical-foundations/1.10-real-analysis-essentials/README.md",
@@ -812,14 +812,19 @@
       "size_bytes": 555
     },
     {
+      "path": "lectures/01-mathematical-foundations/1.10-real-analysis-essentials/notebooks/01-analysis.ipynb",
+      "sha256": "f1c44b3b2ce428d45c96708de47d0c5434a9b71216097ff349c9a7233c328fa7",
+      "size_bytes": 888
+    },
+    {
       "path": "lectures/01-mathematical-foundations/1.10-real-analysis-essentials/notes/01-real-analysis-essentials.md",
-      "sha256": "a74e151276a541ae76ac1f609f79da4703c3411836c13d3724bfa0ee730cd516",
-      "size_bytes": 12505
+      "sha256": "b4ff07c148cbfc891b0e5669a07f3e1d06abad4ce8c9d67d3684ebcf399580bd",
+      "size_bytes": 7002
     },
     {
       "path": "lectures/01-mathematical-foundations/1.10-real-analysis-essentials/worked-problems/01-real-analysis-essentials.md",
-      "sha256": "bf0d0d9f831bb8fac3dfd651c87f2879463ac1bd2771f5a370468fd9c261d8b5",
-      "size_bytes": 7754
+      "sha256": "d0e29c3471e9a0dffbce8cf31e8af9d7a9e000dcef6d4129aa2c799d27564de0",
+      "size_bytes": 4778
     },
     {
       "path": "lectures/01-mathematical-foundations/1.2-integration-and-gaussian-integrals/README.md",
@@ -827,14 +832,19 @@
       "size_bytes": 584
     },
     {
+      "path": "lectures/01-mathematical-foundations/1.2-integration-and-gaussian-integrals/notebooks/01-gaussian.ipynb",
+      "sha256": "5b4f8cb0d009d8f5efcd45af38a895a27fd5de0e79b86b87de56d4d5f793f84a",
+      "size_bytes": 907
+    },
+    {
       "path": "lectures/01-mathematical-foundations/1.2-integration-and-gaussian-integrals/notes/01-integration-and-gaussian-integrals.md",
-      "sha256": "99cdac70d1fcea602bb17c1428506d4fa8b1496219d7c2e2cf412f4d11c570a7",
-      "size_bytes": 13500
+      "sha256": "01f7db13fe98771dc9050bf47f349ecdb6f3ef1d36f692a579d7debb79c0844e",
+      "size_bytes": 7260
     },
     {
       "path": "lectures/01-mathematical-foundations/1.2-integration-and-gaussian-integrals/worked-problems/01-integration-and-gaussian-integrals.md",
-      "sha256": "0485740627b724dd473e3bc0c771aff36ebfcd560eee10ba0217904d070c6e8f",
-      "size_bytes": 8478
+      "sha256": "afa9f0d9951464b2315dfa605ef12d5492eaedd35b2fba83116d5d69e74e6f8e",
+      "size_bytes": 4844
     },
     {
       "path": "lectures/01-mathematical-foundations/1.3-taylor-series/README.md",
@@ -842,14 +852,19 @@
       "size_bytes": 539
     },
     {
+      "path": "lectures/01-mathematical-foundations/1.3-taylor-series/notebooks/01-taylor.ipynb",
+      "sha256": "02b6700e255854e61ef5bf574a11bf7f4cf4b8c0850776c081c935c1a09a8d9f",
+      "size_bytes": 908
+    },
+    {
       "path": "lectures/01-mathematical-foundations/1.3-taylor-series/notes/01-taylor-series.md",
-      "sha256": "24634b13373ed1b7bc49a1784cf1b37fb29d015ec23181c6938a47115a03f94e",
-      "size_bytes": 12206
+      "sha256": "00ef011945a7e9ac0d3b61f5300077399943d58ef0514ed719d5a1e2ccde307f",
+      "size_bytes": 6826
     },
     {
       "path": "lectures/01-mathematical-foundations/1.3-taylor-series/worked-problems/01-taylor-series.md",
-      "sha256": "18144811eea281947d2f8048e313f7dd26f8bba9d79c235814bf5f4475a75831",
-      "size_bytes": 6944
+      "sha256": "43dd28a37caf64103a260d2b91e5448cd3dad5b55d112b99da253a5aad555093",
+      "size_bytes": 4823
     },
     {
       "path": "lectures/01-mathematical-foundations/1.4-vectors-norms-and-geometry/README.md",
@@ -857,14 +872,19 @@
       "size_bytes": 562
     },
     {
+      "path": "lectures/01-mathematical-foundations/1.4-vectors-norms-and-geometry/notebooks/01-vectors.ipynb",
+      "sha256": "f95754b776be093abaff2e814eb87576b876c0e3cd97b333761baf0e846751d3",
+      "size_bytes": 921
+    },
+    {
       "path": "lectures/01-mathematical-foundations/1.4-vectors-norms-and-geometry/notes/01-vectors-norms-and-geometry.md",
-      "sha256": "8ab343fc68a20f183a6c5653fd56c3a061994da659486d1be335d232faeba909",
-      "size_bytes": 12579
+      "sha256": "c6edf791cde7e2d0a537d621bf4a0ae7c079fdff157f7357389acf12a0141d82",
+      "size_bytes": 7095
     },
     {
       "path": "lectures/01-mathematical-foundations/1.4-vectors-norms-and-geometry/worked-problems/01-vectors-norms-and-geometry.md",
-      "sha256": "006bcd5a3d4e5c8201494bc0fbed2a5fd095e818fd3dfb88ce6b81f3deac464b",
-      "size_bytes": 7863
+      "sha256": "21ef7ff5f8af00af6d63ff4352bbc3de934a096b74fac1ca1ba5f627fd843307",
+      "size_bytes": 4720
     },
     {
       "path": "lectures/01-mathematical-foundations/1.5-linear-systems-and-conditioning/README.md",
@@ -872,14 +892,19 @@
       "size_bytes": 575
     },
     {
+      "path": "lectures/01-mathematical-foundations/1.5-linear-systems-and-conditioning/notebooks/01-systems.ipynb",
+      "sha256": "dc51d2f9a3b5148d6bbdc4d9dc57fc3268561f88a7014a426948f9cc4cf811f7",
+      "size_bytes": 959
+    },
+    {
       "path": "lectures/01-mathematical-foundations/1.5-linear-systems-and-conditioning/notes/01-linear-systems-and-conditioning.md",
-      "sha256": "7bd3b10c0eedc921b49d41d2eb6bbd12482f15b35009497bee97cd3df3c29a81",
-      "size_bytes": 12815
+      "sha256": "eeab24964495bf52d378eab9199d058c90d8228d2dd1d693649a487bf97a49c6",
+      "size_bytes": 7103
     },
     {
       "path": "lectures/01-mathematical-foundations/1.5-linear-systems-and-conditioning/worked-problems/01-linear-systems-and-conditioning.md",
-      "sha256": "936570f3e7f086fa14f3e30d04be07f75353cdd1d8b7fb383c90ab8072a4f7a5",
-      "size_bytes": 8241
+      "sha256": "2280bb8fdeae9f822cc5b3c985faf3f531b1e6c56e78a7ac6107de86c8d9060f",
+      "size_bytes": 4485
     },
     {
       "path": "lectures/01-mathematical-foundations/1.6-eigenvalues-svd-and-pca/README.md",
@@ -888,18 +913,18 @@
     },
     {
       "path": "lectures/01-mathematical-foundations/1.6-eigenvalues-svd-and-pca/notebooks/01-pca.ipynb",
-      "sha256": "551fa0c7c190c97ef23aaebd981281acb8da5810be877c68947423af9eef3ed1",
-      "size_bytes": 46311
+      "sha256": "811386a7da3e4b9f4fb4c4f8baa8cb21eb5cd9f9f1d974146b8b779b7a08e738",
+      "size_bytes": 934
     },
     {
       "path": "lectures/01-mathematical-foundations/1.6-eigenvalues-svd-and-pca/notes/01-eigenvalues-svd-and-pca.md",
-      "sha256": "6f4ab0d9904171a996203feaae272106ceff06375b3fc25f0388b529957fb023",
-      "size_bytes": 13037
+      "sha256": "f5e7456477ea12d203b452f1f01aac8b94a227db8f69ad343dedb4e39df5bfc5",
+      "size_bytes": 6987
     },
     {
       "path": "lectures/01-mathematical-foundations/1.6-eigenvalues-svd-and-pca/worked-problems/01-eigenvalues-svd-and-pca.md",
-      "sha256": "deec2f8c2880c355c7b76f9ab7e9234bcdf5008bcb9ca81a770ccaa6134681b3",
-      "size_bytes": 7657
+      "sha256": "3d3fa0960aee4fc6130ebc7c494c2f39c227001336b4bc0206484d3149008cd7",
+      "size_bytes": 4701
     },
     {
       "path": "lectures/01-mathematical-foundations/1.7-multivariable-and-matrix-calculus/README.md",
@@ -907,14 +932,19 @@
       "size_bytes": 581
     },
     {
+      "path": "lectures/01-mathematical-foundations/1.7-multivariable-and-matrix-calculus/notebooks/01-gradient.ipynb",
+      "sha256": "cd975c70eeec405bf1d5899b484da4f72e5059d3a6ba267ee0c27d45af14d9c5",
+      "size_bytes": 945
+    },
+    {
       "path": "lectures/01-mathematical-foundations/1.7-multivariable-and-matrix-calculus/notes/01-multivariable-and-matrix-calculus.md",
-      "sha256": "5df8e564e1336c9771cbcb4ceff9be56cd182dc6c4db840c3845bab92efb9900",
-      "size_bytes": 13555
+      "sha256": "a4f5ea968c439cd5fed8f1c2661502a5de3a0f952a602bb539959c230f61f4a8",
+      "size_bytes": 7196
     },
     {
       "path": "lectures/01-mathematical-foundations/1.7-multivariable-and-matrix-calculus/worked-problems/01-multivariable-and-matrix-calculus.md",
-      "sha256": "1aed5a5795d7df16d7f287aa602631cd5c8ca8e4c99a2abc740bd4cf20640123",
-      "size_bytes": 8379
+      "sha256": "4c86e2ec12c645bd91c0f3dc4dffbd25723a380e9955e046ba30326f5f88a4df",
+      "size_bytes": 4855
     },
     {
       "path": "lectures/01-mathematical-foundations/1.8-convexity-and-kkt/README.md",
@@ -923,18 +953,18 @@
     },
     {
       "path": "lectures/01-mathematical-foundations/1.8-convexity-and-kkt/notebooks/01-convexity.ipynb",
-      "sha256": "d361ebf96de63bbab94d0293e6ed6ba210de6fbe79c416e30f690a2f78c1b4bc",
-      "size_bytes": 48051
+      "sha256": "4322978942fb7a19f4d9aa43257b4b9897b354d53c8b5803e84cff8df586f565",
+      "size_bytes": 899
     },
     {
       "path": "lectures/01-mathematical-foundations/1.8-convexity-and-kkt/notes/01-convexity-and-kkt.md",
-      "sha256": "e53db2fac6772328731d86dd91d2dee6ccddca177303ebe1a5229307b509ee15",
-      "size_bytes": 12217
+      "sha256": "57f1049e718dcec0bd625e8649e45c5717f5dc7fde695adc2fd5a832e7bc2199",
+      "size_bytes": 6886
     },
     {
       "path": "lectures/01-mathematical-foundations/1.8-convexity-and-kkt/worked-problems/01-convexity-and-kkt.md",
-      "sha256": "199f26f93bf5bd69ffc1f0654232bdc003d3191f4921dc2caaea87095b50b5a5",
-      "size_bytes": 7242
+      "sha256": "2c5af574603a6ae200d08e3b1e26018c72e26c771c9454207ede7be87e216067",
+      "size_bytes": 4987
     },
     {
       "path": "lectures/01-mathematical-foundations/1.9-odes-and-dynamical-systems/README.md",
@@ -942,14 +972,19 @@
       "size_bytes": 560
     },
     {
+      "path": "lectures/01-mathematical-foundations/1.9-odes-and-dynamical-systems/notebooks/01-odes.ipynb",
+      "sha256": "12d4291fe5e188a811acc227c94644dcb743cb234d97efc1b28bdccc7bf3024b",
+      "size_bytes": 880
+    },
+    {
       "path": "lectures/01-mathematical-foundations/1.9-odes-and-dynamical-systems/notes/01-odes-and-dynamical-systems.md",
-      "sha256": "48b2f6cac1cdfa90d18832af8de45a8d226b1eee35e30dc2d661079778d2c414",
-      "size_bytes": 12291
+      "sha256": "9d2082583dee6f2125101167740b812e14f39b3c3d78b80325e1684810ac167d",
+      "size_bytes": 7014
     },
     {
       "path": "lectures/01-mathematical-foundations/1.9-odes-and-dynamical-systems/worked-problems/01-odes-and-dynamical-systems.md",
-      "sha256": "6eb38961642a7c2a83d718cc2e0e0b40c7667c6a118fba94eae2561cc3f70998",
-      "size_bytes": 7875
+      "sha256": "edb71b01cf052caf09e33a01ebbc6198dcf6f027834c4a573d862992a0b527ab",
+      "size_bytes": 4828
     },
     {
       "path": "lectures/01-mathematical-foundations/README.md",
@@ -958,8 +993,58 @@
     },
     {
       "path": "lectures/01-mathematical-foundations/assets/README.md",
-      "sha256": "63228dead13d873b971ee9cf86d7db0214b8b61d0f207c1dfa05cafcb18e92b5",
-      "size_bytes": 263
+      "sha256": "92715e2c42839010bab5b872f3b8a57b5e85a65bbcda94a542f392c169d2f9b9",
+      "size_bytes": 1049
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/assets/calculus.svg",
+      "sha256": "80d07c12e6b58ab51c077e850cac23d277e4f1bb77709495164a4e6622d10fe2",
+      "size_bytes": 719
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/assets/convex-kkt.svg",
+      "sha256": "d04fa54573d0b6f807fdd57da79e1ec37cc7f53d02a882aeff3640b3ed45e7db",
+      "size_bytes": 721
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/assets/gaussian-integral.svg",
+      "sha256": "fae853a92bc5e326ce237648130a124a46d843f68f94e6521f6cb028090cf065",
+      "size_bytes": 728
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/assets/linear-systems.svg",
+      "sha256": "ad9868cdf80c49531cae8eac44cabf00cd47ab8e8dc4ad50e70fdafb10a06227",
+      "size_bytes": 725
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/assets/multivariable-gradient.svg",
+      "sha256": "5132ca5dd82c0773cb6b8484b08140b7fbae5e6c0129dbae09b51396befd21a7",
+      "size_bytes": 733
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/assets/ode-phase-portrait.svg",
+      "sha256": "8c9ecad6bb72d2ebf76f04c93c04938c435e454ccf1e796bff54fcd0a13a3589",
+      "size_bytes": 729
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/assets/real-analysis.svg",
+      "sha256": "7131c18ccea2e7d976ee914f32f062a5e39d8a3dc70bd058b5261b5b0aedd21a",
+      "size_bytes": 724
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/assets/svd-pca.svg",
+      "sha256": "ed6eee5b6cbf44a64879b30a8914b7a4685244ab5f34dd17d0635ca589369b35",
+      "size_bytes": 718
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/assets/taylor-series.svg",
+      "sha256": "dcf599eddb0558810198d9229fa0ebfaad111390ecf6a9f950053714e62d282a",
+      "size_bytes": 724
+    },
+    {
+      "path": "lectures/01-mathematical-foundations/assets/vectors-and-balls.svg",
+      "sha256": "1c5d1f3a1c98ba745cf7e7d078931cac21ed3ec121a1d94c168cdedf7478fecf",
+      "size_bytes": 728
     },
     {
       "path": "lectures/01-mathematical-foundations/curriculum-map.yaml",
@@ -4498,8 +4583,8 @@
     },
     {
       "path": "tests/test_validation_tools.py",
-      "sha256": "d1475719167c76d51ab0d1d724d2ec5160c47c88a5d54de27adc1eb88e0df4f9",
-      "size_bytes": 3860
+      "sha256": "02fea824d1af51db331c2e0ab95953694129268146e368af58688eb6f1cdfe75",
+      "size_bytes": 4547
     },
     {
       "path": "tests/test_wave4_scoped.py",
@@ -4558,8 +4643,8 @@
     },
     {
       "path": "tools/validate_lectures.py",
-      "sha256": "0a5809062592a9dc0a5d4e1557d67e2b94a6f8ea1b7265a4730e5094ac9c8e2b",
-      "size_bytes": 27754
+      "sha256": "b46c3ff015d8bafe9f97c8d7bf356a7f617eab2f5daa34ad111c45ddb678abd8",
+      "size_bytes": 29641
     },
     {
       "path": "tools/validate_mermaid.py",
@@ -4568,8 +4653,8 @@
     },
     {
       "path": "tools/validate_notebooks.py",
-      "sha256": "9b63bdaded43b6c367bea283aa7580c5d85f14bf28d871822a1c797e639d73d0",
-      "size_bytes": 8055
+      "sha256": "1faf729469ca95a96708422e8bd97dbc3585e9db1941250b6d4ed4fe1f429dd9",
+      "size_bytes": 8233
     },
     {
       "path": "tools/verify_worked_examples.py",
@@ -4583,5 +4668,5 @@
     }
   ],
   "schema": "quantxyz.release-manifest.v1",
-  "source_revision": "66bc4a2df3ea6d3bb819e5d13ef4b92507b92519"
+  "source_revision": "4e7e8629362af5aaa6d5c977bda1da81aa163151"
 }
