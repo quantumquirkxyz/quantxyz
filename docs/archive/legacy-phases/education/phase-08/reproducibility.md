@@ -12,15 +12,15 @@ For a configuration object (C), `quantxyz` creates a canonical JSON byte
 string
 
 $$
-  b(C)=\operatorname{UTF8}(\operatorname{JSON}(C;
-       \operatorname{sort\_keys}=\text{true},
-       \operatorname{separators}=(',', ':'))).
+  b(C)=\mathrm{UTF8}(\mathrm{JSON}(C;
+       \mathrm{sort\_keys}=\text{true},
+       \mathrm{separators}=(',', ':'))).
 $$
 
 The configuration digest is
 
 $$
-  H_C = \operatorname{SHA256}(b(C)).
+  H_C = \mathrm{SHA256}(b(C)).
 $$
 
 Sorting keys makes dictionary insertion order irrelevant. Compact separators
@@ -35,8 +35,8 @@ explicit scalar or list values before hashing.
 The run identity includes four lineage inputs:
 
 $$
-  R = \operatorname{trunc}_{16}\left(
-      \operatorname{SHA256}(b(\{G,C,D,S\}))\right),
+  R = \mathrm{trunc}_{16}\left(
+      \mathrm{SHA256}(b(\{G,C,D,S\}))\right),
 $$
 
 where (G) is the source revision, (C) is the configuration, (D) is an
