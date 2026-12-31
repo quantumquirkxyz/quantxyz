@@ -1,0 +1,17 @@
+module_id: T01
+title: Mathematical Foundations
+status: canonical
+depth: foundational
+theory_note: lectures/01-mathematical-foundations/1.1-single-variable-calculus/notes/01-single-variable-calculus.md
+notebook: lectures/01-mathematical-foundations/1.1-single-variable-calculus/notebooks/01-derivative.ipynb
+worked_problems:
+- id: T01.P01
+  path: lectures/01-mathematical-foundations/1.1-single-variable-calculus/worked-problems/01-single-variable-calculus.md
+references:
+- path: lectures/01-mathematical-foundations/references.md
+figures: []
+status_gates:
+  mathematical: false
+  numerical: false
+  pedagogical: false
+  software: false
