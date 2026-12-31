@@ -49,7 +49,7 @@ integrable. With $k=\log K$, the implementation evaluates
 
 $$
 C(K)=\frac{e^{-\alpha k}}{\pi}\int_0^\infty
-\operatorname{Re}\left[e^{-iuk}\psi(u)\right]\,du.
+\mathrm{Re}\left[e^{-iuk}\psi(u)\right]\,du.
 $$
 
 The denominator in $\psi$ is the damping transform of the call payoff. A large
@@ -75,7 +75,7 @@ motion, and 05.2 limit-order books.
 A compound Poisson process is
 
 $$
-J_t=\sum_{j=1}^{N_t}Y_j,\qquad N_t\sim\operatorname{Poisson}(\lambda t).
+J_t=\sum_{j=1}^{N_t}Y_j,\qquad N_t\sim\mathrm{Poisson}(\lambda t).
 $$
 
 Merton's model adds a jump sum to a diffusion and compensates the drift by
@@ -156,11 +156,11 @@ For multi-curve work, distinguish the curve used to discount collateralized cash
 flows, often OIS, from the curve used to project an IBOR-style floating rate.
 The distinction is a data and convention issue before it is numerical.
 
-Expected exposure is $\operatorname{EE}_t=\mathbb E[\max(V_t,0)]$ and a
+Expected exposure is $\mathrm{EE}_t=\mathbb E[\max(V_t,0)]$ and a
 quantile across paths gives PFE. A simple unilateral CVA approximation is
 
 $$
-\operatorname{CVA}=(1-R)\sum_t D(0,t)\operatorname{EE}_t\Delta PD_t.
+\mathrm{CVA}=(1-R)\sum_t D(0,t)\mathrm{EE}_t\Delta PD_t.
 $$
 
 The one-factor Gaussian copula maps a common factor and idiosyncratic normals
