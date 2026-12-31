@@ -1,13 +1,119 @@
+schema_version: '2.0'
 module_id: T11
 title: Digital Assets and DeFi Quantitative Research
 status: canonical
 depth: intermediate
+contract:
+  canonical_id_pattern: T11.NN
+  missing_artifacts: explicit-null
+  gate_policy: false means not yet verified; no gate is inferred from file existence
 theory_note: lectures/11-digital-assets-and-defi-quant/11.1-spot-perpetual-funding/notes/01-funding-mechanics.md
 notebook: lectures/11-digital-assets-and-defi-quant/11.1-spot-perpetual-funding/notebooks/01-funding.ipynb
 worked_problems: []
 references:
 - path: lectures/11-digital-assets-and-defi-quant/references.md
 figures: []
+modules:
+- id: T11.01
+  path: lectures/11-digital-assets-and-defi-quant/11.1-spot-perpetual-funding
+  theory_note: lectures/11-digital-assets-and-defi-quant/11.1-spot-perpetual-funding/notes/01-funding-mechanics.md
+  notebook: lectures/11-digital-assets-and-defi-quant/11.1-spot-perpetual-funding/notebooks/01-funding.ipynb
+  implementation:
+  - src/quantxyz/crypto
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T11.01.P01
+    path: lectures/11-digital-assets-and-defi-quant/11.1-spot-perpetual-funding/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T11.02
+  path: lectures/11-digital-assets-and-defi-quant/11.2-basis-arbitrage-liquidation
+  theory_note: lectures/11-digital-assets-and-defi-quant/11.2-basis-arbitrage-liquidation/notes/01-basis-and-liquidation.md
+  notebook: null
+  implementation:
+  - src/quantxyz/crypto
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T11.02.P01
+    path: lectures/11-digital-assets-and-defi-quant/11.2-basis-arbitrage-liquidation/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T11.03
+  path: lectures/11-digital-assets-and-defi-quant/11.3-constant-product-amms
+  theory_note: lectures/11-digital-assets-and-defi-quant/11.3-constant-product-amms/notes/01-swap-output-and-impact.md
+  notebook: lectures/11-digital-assets-and-defi-quant/11.3-constant-product-amms/notebooks/01-amm.ipynb
+  implementation:
+  - src/quantxyz/crypto
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T11.03.P01
+    path: lectures/11-digital-assets-and-defi-quant/11.3-constant-product-amms/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T11.04
+  path: lectures/11-digital-assets-and-defi-quant/11.4-impermanent-loss-lvr-concentrated-liquidity
+  theory_note: lectures/11-digital-assets-and-defi-quant/11.4-impermanent-loss-lvr-concentrated-liquidity/notes/01-impermanent-loss.md
+  notebook: null
+  implementation:
+  - src/quantxyz/crypto
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T11.04.P01
+    path: lectures/11-digital-assets-and-defi-quant/11.4-impermanent-loss-lvr-concentrated-liquidity/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T11.05
+  path: lectures/11-digital-assets-and-defi-quant/11.5-onchain-provenance-mev-protocol-risk
+  theory_note: lectures/11-digital-assets-and-defi-quant/11.5-onchain-provenance-mev-protocol-risk/notes/01-provenance-and-risk.md
+  notebook: null
+  implementation:
+  - src/quantxyz/crypto
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T11.05.P01
+    path: lectures/11-digital-assets-and-defi-quant/11.5-onchain-provenance-mev-protocol-risk/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
 status_gates:
   mathematical: false
   numerical: false
