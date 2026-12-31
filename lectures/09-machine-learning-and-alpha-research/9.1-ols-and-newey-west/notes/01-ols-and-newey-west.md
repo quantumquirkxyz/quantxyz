@@ -13,6 +13,7 @@ OLS chooses $\hat\beta$ to minimize $\sum_i(y_i-x_i^\top\beta)^2$. The Gauss–M
 ## Full derivation
 
 Use $x=(1,2,3)$ and $y=(2,4,5)$, with an intercept. Then
+
 $$
 X=\begin{bmatrix}1&1\1&2\1&3\end{bmatrix},
 \quad
@@ -20,22 +21,27 @@ X^\top X=\begin{bmatrix}3&6\6&14\end{bmatrix},
 \quad
 X^\top y=\begin{bmatrix}11\25\end{bmatrix}.
 $$
+
 The determinant is $3\cdot14-6\cdot6=6$, so
 $(X^\top X)^{-1}=\frac{1}{6}\begin{bmatrix}14&-6\-6&3\end{bmatrix}.$
 Therefore
+
 $$
 \hat\beta=(X^\top X)^{-1}X^\top y
 =\frac{1}{6}\begin{bmatrix}14(11)-6(25)\-6(11)+3(25)\end{bmatrix}
 =\begin{bmatrix} -\frac{1}{3}\ \frac{3}{2}\end{bmatrix}.
 $$
+
 The fitted values are $7/6,,8/3,,25/6$, and the residuals are $5/6,,4/3,,-5/6$.
 
 Newey–West replaces the iid covariance estimate with a weighted sum of lagged residual products:
+
 $$
 \widehat{\Omega}
 =\Gamma_0+\sum_{\ell=1}^{L}
 \left(1-\frac{\ell}{L+1}\right)(\Gamma_\ell+\Gamma_\ell^\top).
 $$
+
 The Bartlett weight at $L=2$ is $1-1/3=2/3$ for lag one and $1-2/3=1/3$ for lag two.
 
 ## Python parity check
