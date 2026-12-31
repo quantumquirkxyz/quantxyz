@@ -16,15 +16,15 @@ A numerical approximation is local or asymptotic only within its stated regime (
 
 ## Derivation
 
-1. Start with \(∫_G E[X|G]dP=∫_GXdP\).
+1. Start with $∫_G E[X|G]dP=∫_GXdP$.
 
-2. Start with \(E[E[X|G]]=E[X]\).
+2. Start with $E[E[X|G]]=E[X]$.
 
-3. Start with \(E[XY|G]=Y E[X|G]\).
+3. Start with $E[XY|G]=Y E[X|G]$.
 
-4. Start with \(E[X|G] is an L² projection\).
+4. Start with $E[X|G] is an L² projection$.
 
-5. Start with \(VarX=E[Var(X|G)]+Var(E[X|G])\).
+5. Start with $VarX=E[Var(X|G)]+Var(E[X|G])$.
 
 ## Interpretation
 
