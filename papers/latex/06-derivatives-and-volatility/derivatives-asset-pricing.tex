@@ -25,17 +25,17 @@ dS_t=\mu S_t\,dt+\sigma S_t\,dW_t^{\mathbb P}.
 \]
 For an option value $V(t,S)$, Itô's lemma gives
 \[
-dV=\left(V_t+\mu SV_S+\frac12\sigma^2S^2V_{SS}\right)dt
- +\sigma SV_SdW_t^{\mathbb P}.
+dV=\left(V_t+\mu SV_S+\frac12\sigma^2S^2V_{SS}\right)\,dt
+ +\sigma SV_S\,dW_t^{\mathbb P}.
 \]
 Short one option and hold $\Delta_t=V_S$ shares. Then
 \[
 \begin{aligned}
-d\Pi_t&=-dV+V_SdS\\
-&=\left(-V_t-\frac12\sigma^2S^2V_{SS}\right)dt.
+d\Pi_t&=-dV+V_S\,dS\\
+&=\left(-V_t-\frac12\sigma^2S^2V_{SS}\right)\,dt.
 \end{aligned}
 \]
-Since the portfolio is locally riskless, $d\Pi_t=r(-V+SV_S)dt$. Hence
+Since the portfolio is locally riskless, $d\Pi_t=r(-V+SV_S)\,dt$. Hence
 \[
 \boxed{V_t+\frac12\sigma^2S^2V_{SS}+rSV_S-rV=0.}
 \]
@@ -44,7 +44,7 @@ The drift $\mu$ cancels from the replication argument.
 \section{Risk-neutral solution}
 Under the pricing measure $\mathbb Q$,
 \[
-dS_t=(r-q)S_tdt+\sigma S_tdW_t^{\mathbb Q},
+dS_t=(r-q)S_t\,dt+\sigma S_t\,dW_t^{\mathbb Q},
 \qquad
 S_T=S_0\exp\left((r-q-\tfrac12\sigma^2)T+\sigma\sqrt{T}Z\right),
 \]
