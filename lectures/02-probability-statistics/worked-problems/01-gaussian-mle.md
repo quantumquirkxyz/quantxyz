@@ -2,29 +2,29 @@
 
 ## Problem
 
-Verify the derivation for \(x=(1,2,4)\). Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-02-probability-statistics-worked-problems-01-gaussian-mle].
+Verify the derivation for $x=(1,2,4)$. Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-02-probability-statistics-worked-problems-01-gaussian-mle].
 
 ## Solution
 
 ### Object and assumptions
 
-The target is \(x=(1,2,4)\) and all inputs are synthetic for auditability.
+The target is $x=(1,2,4)$ and all inputs are synthetic for auditability.
 The calculation verifies an identity; it is not empirical evidence or a trading recommendation (lesson `lectures-02-probability-statistics-worked-problems-01-gaussian-mle`).
 Use one domain, unit, sign, and sample-divisor convention throughout (lesson `lectures-02-probability-statistics-worked-problems-01-gaussian-mle`).
 
 ### Derivation
 
-1. Write \(ℓ=-3/2log(2πσ²)-Σ(x_i-μ)²/(2σ²)\).
+1. Write $ℓ=-3/2log(2πσ²)-Σ(x_i-μ)²/(2σ²)$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-worked-problems-01-gaussian-mle`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-2. Write \(∂_μℓ=0 implies μ̂=7/3\).
+2. Write $∂_μℓ=0 implies μ̂=7/3$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-worked-problems-01-gaussian-mle`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-3. Write \(σ̂²=n⁻¹Σ(x_i-x̄)²=7/3\).
+3. Write $σ̂²=n⁻¹Σ(x_i-x̄)²=7/3$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-worked-problems-01-gaussian-mle`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
