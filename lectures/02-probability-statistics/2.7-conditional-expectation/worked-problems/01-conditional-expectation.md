@@ -14,27 +14,27 @@ Use one domain, unit, sign, and sample-divisor convention throughout (lesson `le
 
 ### Derivation
 
-1. Write \(∫_G E[X|G]dP=∫_GXdP\).
+1. Write $∫_G E[X|G]dP=∫_GXdP$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.7-conditional-expectation-worked-problems-01-conditional-expectation`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-2. Write \(E[E[X|G]]=E[X]\).
+2. Write $E[E[X|G]]=E[X]$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.7-conditional-expectation-worked-problems-01-conditional-expectation`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-3. Write \(E[XY|G]=Y E[X|G]\).
+3. Write $E[XY|G]=Y E[X|G]$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.7-conditional-expectation-worked-problems-01-conditional-expectation`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-4. Write \(E[X|G] is an L² projection\).
+4. Write $E[X|G] is an L² projection$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.7-conditional-expectation-worked-problems-01-conditional-expectation`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-5. Write \(VarX=E[Var(X|G)]+Var(E[X|G])\).
+5. Write $VarX=E[Var(X|G)]+Var(E[X|G])$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.7-conditional-expectation-worked-problems-01-conditional-expectation`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
