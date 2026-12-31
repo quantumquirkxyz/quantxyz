@@ -7,28 +7,34 @@ Tree ensembles approximate nonlinear decision rules by averaging many weak or un
 ## Brier score derivation
 
 For forecasts $p=(0.8,0.2)$ and outcomes $y=(1,0)$, the Brier score is
+
 $$
 B=\frac{1}{2}[(0.8-1)^2+(0.2-0)^2]
 =\frac{1}{2}[(-0.2)^2+(0.2)^2]
 =\frac{0.04+0.04}{2}=0.04.
 $$
+
 Lower is better, but the score is only comparable when the outcome definition and sample are identical.
 
 ## Ensembles
 
 A random forest averages decorrelated tree predictions. Gradient boosting adds trees sequentially to reduce a loss:
+
 $$
 F_m(x)=F_{m-1}(x)+\eta h_m(x),
 $$
+
 where $\eta$ is the learning rate. Increasing depth or the number of boosting rounds can lower training error while worsening future error, so all tuning belongs inside the training period.
 
 ## Reliability and calibration
 
 Partition predictions into bins $b$. Expected calibration error is
+
 $$
 ECE=\sum_b\frac{n_b}{n}
 \left|\overline p_b-\overline y_b\right|.
 $$
+
 For predictions $0.8,0.2$ in separate bins with outcomes $1,0$, each bin has zero gap and $ECE=0$, even though the Brier score is not zero. This illustrates why calibration and accuracy must be reported together.
 
 ## Python parity check
