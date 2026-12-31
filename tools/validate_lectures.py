@@ -337,7 +337,9 @@ def display_math_spacing_errors(text: str) -> list[str]:
         if index and lines[index - 1].strip():
             errors.append(f"display $$ opening requires a blank line at line {index + 1}")
     for opening in openings:
-        closing = next((i for i in range(opening + 1, len(lines)) if lines[i].strip() == "$$"), None)
+        closing = next(
+            (i for i in range(opening + 1, len(lines)) if lines[i].strip() == "$$"), None
+        )
         if closing is not None and closing + 1 < len(lines) and lines[closing + 1].strip():
             errors.append(f"display $$ closing requires a blank line at line {closing + 1}")
     return errors
@@ -558,7 +560,9 @@ def validate_theory(path: Path) -> list[str]:
         if depth_error:
             errors.append(depth_error)
         if rebuilt_foundations and _compiled_math_count(text) < 8:
-            errors.append("mathematical-foundations note requires at least 8 compiled LaTeX expressions")
+            errors.append(
+                "mathematical-foundations note requires at least 8 compiled LaTeX expressions"
+            )
     if not MATH_DELIMITER_RE.search(text):
         errors.append("theory note must contain delimited LaTeX math")
     lowered = text.lower()
