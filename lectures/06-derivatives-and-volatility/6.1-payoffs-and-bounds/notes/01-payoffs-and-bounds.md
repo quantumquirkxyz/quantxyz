@@ -78,7 +78,6 @@ For 6 1 payoffs discounting and no arbitrage bounds, this distinction matters wh
 For 6 1 payoffs discounting and no arbitrage bounds, the hand calculation is
 
 $$
-
 \Delta x=(4)-3=1.
 
 $$
