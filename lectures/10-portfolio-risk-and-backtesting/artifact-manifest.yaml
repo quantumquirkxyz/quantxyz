@@ -1,15 +1,166 @@
+schema_version: '2.0'
 module_id: T10
 title: Portfolio Risk and Backtesting
 status: canonical
 depth: intermediate
+contract:
+  canonical_id_pattern: T10.NN
+  missing_artifacts: explicit-null
+  gate_policy: false means not yet verified; no gate is inferred from file existence
 theory_note: lectures/10-portfolio-risk-and-backtesting/10.1-diversification-math/notes/01-diversification-math.md
 notebook: lectures/10-portfolio-risk-and-backtesting/10.1-diversification-math/notebooks/01-portfolio.ipynb
-worked_problems:
-- id: T10.P01
-  path: lectures/10-portfolio-risk-and-backtesting/10.1-diversification-math/worked-problems/01-diversification-math.md
+worked_problems: []
 references:
 - path: lectures/10-portfolio-risk-and-backtesting/references.md
 figures: []
+modules:
+- id: T10.01
+  path: lectures/10-portfolio-risk-and-backtesting/10.1-diversification-math
+  theory_note: lectures/10-portfolio-risk-and-backtesting/10.1-diversification-math/notes/01-diversification-math.md
+  notebook: lectures/10-portfolio-risk-and-backtesting/10.1-diversification-math/notebooks/01-portfolio.ipynb
+  implementation:
+  - src/quantxyz/portfolio
+  - src/quantxyz/backtesting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T10.01.P01
+    path: lectures/10-portfolio-risk-and-backtesting/10.1-diversification-math/worked-problems/01-diversification-math.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T10.02
+  path: lectures/10-portfolio-risk-and-backtesting/10.2-markowitz-kkt-and-tangency
+  theory_note: lectures/10-portfolio-risk-and-backtesting/10.2-markowitz-kkt-and-tangency/notes/01-markowitz-kkt-and-tangency.md
+  notebook: null
+  implementation:
+  - src/quantxyz/portfolio
+  - src/quantxyz/backtesting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T10.02.P01
+    path: lectures/10-portfolio-risk-and-backtesting/10.2-markowitz-kkt-and-tangency/worked-problems/01-markowitz-kkt-and-tangency.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T10.03
+  path: lectures/10-portfolio-risk-and-backtesting/10.3-black-litterman-erc-and-hrp
+  theory_note: lectures/10-portfolio-risk-and-backtesting/10.3-black-litterman-erc-and-hrp/notes/01-black-litterman-erc-and-hrp.md
+  notebook: null
+  implementation:
+  - src/quantxyz/portfolio
+  - src/quantxyz/backtesting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T10.03.P01
+    path: lectures/10-portfolio-risk-and-backtesting/10.3-black-litterman-erc-and-hrp/worked-problems/01-black-litterman-erc-and-hrp.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T10.04
+  path: lectures/10-portfolio-risk-and-backtesting/10.4-kelly-and-fractional-kelly
+  theory_note: lectures/10-portfolio-risk-and-backtesting/10.4-kelly-and-fractional-kelly/notes/01-kelly-and-fractional-kelly.md
+  notebook: null
+  implementation:
+  - src/quantxyz/portfolio
+  - src/quantxyz/backtesting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T10.04.P01
+    path: lectures/10-portfolio-risk-and-backtesting/10.4-kelly-and-fractional-kelly/worked-problems/01-kelly-and-fractional-kelly.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T10.05
+  path: lectures/10-portfolio-risk-and-backtesting/10.5-var-cvar-drawdowns-and-stress
+  theory_note: lectures/10-portfolio-risk-and-backtesting/10.5-var-cvar-drawdowns-and-stress/notes/01-var-cvar-drawdowns-and-stress.md
+  notebook: lectures/10-portfolio-risk-and-backtesting/10.5-var-cvar-drawdowns-and-stress/notebooks/01-risk.ipynb
+  implementation:
+  - src/quantxyz/portfolio
+  - src/quantxyz/backtesting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T10.05.P01
+    path: lectures/10-portfolio-risk-and-backtesting/10.5-var-cvar-drawdowns-and-stress/worked-problems/01-var-cvar-drawdowns-and-stress.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T10.06
+  path: lectures/10-portfolio-risk-and-backtesting/10.6-event-ledger-latency-and-fees
+  theory_note: lectures/10-portfolio-risk-and-backtesting/10.6-event-ledger-latency-and-fees/notes/01-event-ledger-latency-and-fees.md
+  notebook: null
+  implementation:
+  - src/quantxyz/portfolio
+  - src/quantxyz/backtesting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T10.06.P01
+    path: lectures/10-portfolio-risk-and-backtesting/10.6-event-ledger-latency-and-fees/worked-problems/01-event-ledger-latency-and-fees.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T10.07
+  path: lectures/10-portfolio-risk-and-backtesting/10.7-sharpe-psr-dsr-pbo-and-capacity
+  theory_note: lectures/10-portfolio-risk-and-backtesting/10.7-sharpe-psr-dsr-pbo-and-capacity/notes/01-sharpe-psr-dsr-pbo-and-capacity.md
+  notebook: lectures/10-portfolio-risk-and-backtesting/10.7-sharpe-psr-dsr-pbo-and-capacity/notebooks/01-sharpe.ipynb
+  implementation:
+  - src/quantxyz/portfolio
+  - src/quantxyz/backtesting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T10.07.P01
+    path: lectures/10-portfolio-risk-and-backtesting/10.7-sharpe-psr-dsr-pbo-and-capacity/worked-problems/01-sharpe-psr-dsr-pbo-and-capacity.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
 status_gates:
   mathematical: false
   numerical: false
