@@ -36,11 +36,14 @@ def deduplicate_events(events: Iterable[MarketEvent]) -> list[MarketEvent]:
 def point_in_time_snapshot(
     events: Iterable[MarketEvent], decision_time: datetime
 ) -> list[MarketEvent]:
-    """Return only records observable at ``decision_time`` after deduplication."""
+    """Return the latest *observable* revision at ``decision_time``.
+
+    Visibility must be applied before revision selection. Otherwise a future
+    correction could hide an older revision available at the decision time.
+    """
     normalized = normalize_events(events)
-    snapshot = [
-        event for event in deduplicate_events(normalized) if event.available_before(decision_time)
-    ]
+    observable = [event for event in normalized if event.available_before(decision_time)]
+    snapshot = deduplicate_events(observable)
     if not snapshot:
         return []
     rows = [
