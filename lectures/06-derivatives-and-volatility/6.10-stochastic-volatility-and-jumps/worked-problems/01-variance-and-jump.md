@@ -25,7 +25,6 @@ We compute `variance` as mean squared return around zero (lesson `6.10-stochasti
 10. Report the value only after the check passes (lesson `6.10-stochastic-volatility-and-jumps`).
 
 $$
-
 variance = (0.02 ** 2 + (-0.01) ** 2) / 2.0 = 0.00025 (lesson `6.10-stochastic-volatility-and-jumps`).
 
 $$
