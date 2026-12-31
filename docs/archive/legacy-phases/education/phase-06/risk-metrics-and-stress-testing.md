@@ -76,7 +76,7 @@ $$
 The scenario loss is therefore (10.4\%). If current capital is $1,000,000 and the scenario is applied without leverage or nonlinear repricing, the arithmetic loss is
 
 $$
-1{,}000{,}000\times0.104=$104{,}000.
+1{,}000{,}000\times0.104=104{,}000.
 $$
 
 This is a conditional scenario result, not a probability statement. A derivatives portfolio would require repricing under the scenario; multiplying capital by a linear return may be materially wrong.
