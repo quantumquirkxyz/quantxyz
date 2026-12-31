@@ -68,7 +68,9 @@ For 6 5 greeks and hedging intuition, this distinction matters whenever scale or
 For 6 5 greeks and hedging intuition, the hand calculation is
 
 $$
+
 \Delta x=(5)-4=1.
+
 $$
 
 For 6 5 greeks and hedging intuition, the limiting case is obtained by setting the perturbation to zero.
