@@ -12,7 +12,9 @@ notebook: null
 worked_problems: []
 references:
 - path: lectures/13-end-to-end-capstone-studies/references.md
-figures: []
+figures:
+- path: assets/figures/efficient-frontier.svg
+  generated_by: scripts/generate_figures.py
 modules:
 - id: T13.01
   path: lectures/13-end-to-end-capstone-studies/13.1-options-surface-delta-hedging
