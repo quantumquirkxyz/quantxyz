@@ -1,0 +1,6006 @@
+version: '1.0'
+generated: true
+artifacts:
+- path: docs/architecture.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/README.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/education/phase-01-foundations.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/education/phase-02-stochastic.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/education/phase-03/01-limit-order-book-events.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/education/phase-03/02-spread-imbalance-impact.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/education/phase-03-microstructure.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/education/phase-04/01-black-scholes-and-implied-volatility.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/education/phase-04/02-discrete-delta-hedging-error.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/education/phase-04-derivatives.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/education/phase-05/estimator-targets-and-inference.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/education/phase-05/leakage-safe-validation.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/education/phase-05-econometrics-ml.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/education/phase-06/portfolio-optimization-constraints.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/education/phase-06/risk-metrics-and-stress-testing.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/education/phase-06-risk-portfolios.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/education/phase-07-backtesting.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/education/phase-08/README.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/education/phase-08/incident-runbook.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/education/phase-08/monitoring-and-model-risk.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/education/phase-08/publication-and-provenance.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/education/phase-08/reproducibility.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/education/phase-08-production-publication.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/latex/phase-01/README.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/latex/phase-01/phase-01-foundations.tex
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/latex/phase-02/README.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/latex/phase-02/phase-02-stochastic-computation.tex
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/phase-02-stochastic-modeling.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/phase-03-markets-microstructure.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/phase-completion-matrix.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/phases/phase-02-computational-finance.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/phases/phase-02-stochastic-computation.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/phases/phase-03-market-microstructure.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/phases/phase-04-derivatives.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/phases/phase-05-econometrics-ml.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/phases/phase-06-risk-portfolios.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/phases/phase-07-backtesting-crypto.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/archive/legacy-phases/phases/phase-08-production-publication.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/curriculum-matrix.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/domain-readiness-matrix.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/frontier-map.yaml
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/guides/advanced-quant-physics-and-mfe.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/guides/devops-cicd-for-quants.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/guides/quant-glossary.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/guides/quant-math-symbols-and-latex-guide.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/implementation-plan.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/migration/legacy-phase-map.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/migration/phase-debris-inventory.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/python-for-quants/01-python-data-model-and-typing.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/python-for-quants/02-numpy-vectorization-and-numerical-stability.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/python-for-quants/03-code-architecture-in-quantxyz.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/python-for-quants/04-debugging-profiling-and-testing.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/python-for-quants/README.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/quant-finance-roadmap.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/research-lifecycle.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/resources/README.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/resources/digital-learning-resources.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/resources/google-drive-inventory.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/resources/quant-finance-resources.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/roadmap-implementation-assessment.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/tech-stack/01-polars-duckdb-arrow-parquet.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/tech-stack/02-high-performance-compute-numba-rust-cpp-jax.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/tech-stack/03-time-series-storage-and-tick-data.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/tech-stack/04-reproducible-environments-uv-conda-docker.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/tech-stack/README.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/wave9/brownian-bridge.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/wave9/credit-copula.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/wave9/fourier.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/wave9/fx.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/wave9/hawkes.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/wave9/jumps.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/wave9/kalman.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/wave9/merton-control.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/wave9/pathwise-lrm.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/wave9/transforms.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: docs/wave9/xva.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: governance/README.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: governance/artifact-registry.yaml
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: governance/branch-workflow.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: governance/curriculum-gates.yaml
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: governance/decision-log.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: governance/evidence-registry.yaml
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: governance/lecture-harness.yaml
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: governance/legacy-migration.yaml
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: governance/swarm-completion-ledger.yaml
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: governance/swarm-operating-model.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: governance/wave5-integrity-audit.yaml
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: governance/work-items.yaml
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/00-orientation-and-scientific-computing/0.1-how-quant-finance-works/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/00-orientation-and-scientific-computing/0.1-how-quant-finance-works/notes/01-market-map.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/00-orientation-and-scientific-computing/0.1-how-quant-finance-works/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/00-orientation-and-scientific-computing/0.2-algebra-exponentials-logs-compounding/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/00-orientation-and-scientific-computing/0.2-algebra-exponentials-logs-compounding/notebooks/02-continuous-compounding.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/00-orientation-and-scientific-computing/0.2-algebra-exponentials-logs-compounding/notes/01-continuous-compounding.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/00-orientation-and-scientific-computing/0.2-algebra-exponentials-logs-compounding/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/00-orientation-and-scientific-computing/0.3-python-numpy-floating-point/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/00-orientation-and-scientific-computing/0.3-python-numpy-floating-point/notes/01-vectorization-and-roundoff.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/00-orientation-and-scientific-computing/0.3-python-numpy-floating-point/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/00-orientation-and-scientific-computing/0.4-pandas-plotting-research/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/00-orientation-and-scientific-computing/0.4-pandas-plotting-research/notes/01-reproducible-figure.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/00-orientation-and-scientific-computing/0.4-pandas-plotting-research/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/00-orientation-and-scientific-computing/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/00-orientation-and-scientific-computing/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/00-orientation-and-scientific-computing/curriculum-map.yaml
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/00-orientation-and-scientific-computing/references.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/00-orientation-and-scientific-computing/theory.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.1-single-variable-calculus/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.1-single-variable-calculus/notebooks/01-derivative.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.1-single-variable-calculus/notes/01-single-variable-calculus.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.1-single-variable-calculus/worked-problems/01-single-variable-calculus.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.10-real-analysis-essentials/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.10-real-analysis-essentials/notebooks/01-analysis.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.10-real-analysis-essentials/notes/01-real-analysis-essentials.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.10-real-analysis-essentials/worked-problems/01-real-analysis-essentials.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.2-integration-and-gaussian-integrals/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.2-integration-and-gaussian-integrals/notebooks/01-gaussian.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.2-integration-and-gaussian-integrals/notes/01-integration-and-gaussian-integrals.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.2-integration-and-gaussian-integrals/worked-problems/01-integration-and-gaussian-integrals.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.3-taylor-series/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.3-taylor-series/notebooks/01-taylor.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.3-taylor-series/notes/01-taylor-series.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.3-taylor-series/worked-problems/01-taylor-series.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.4-vectors-norms-and-geometry/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.4-vectors-norms-and-geometry/notebooks/01-vectors.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.4-vectors-norms-and-geometry/notes/01-vectors-norms-and-geometry.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.4-vectors-norms-and-geometry/worked-problems/01-vectors-norms-and-geometry.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.5-linear-systems-and-conditioning/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.5-linear-systems-and-conditioning/notebooks/01-systems.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.5-linear-systems-and-conditioning/notes/01-linear-systems-and-conditioning.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.5-linear-systems-and-conditioning/worked-problems/01-linear-systems-and-conditioning.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.6-eigenvalues-svd-and-pca/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.6-eigenvalues-svd-and-pca/notebooks/01-pca.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.6-eigenvalues-svd-and-pca/notes/01-eigenvalues-svd-and-pca.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.6-eigenvalues-svd-and-pca/worked-problems/01-eigenvalues-svd-and-pca.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.7-multivariable-and-matrix-calculus/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.7-multivariable-and-matrix-calculus/notebooks/01-gradient.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.7-multivariable-and-matrix-calculus/notes/01-multivariable-and-matrix-calculus.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.7-multivariable-and-matrix-calculus/worked-problems/01-multivariable-and-matrix-calculus.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.8-convexity-and-kkt/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.8-convexity-and-kkt/notebooks/01-convexity.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.8-convexity-and-kkt/notes/01-convexity-and-kkt.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.8-convexity-and-kkt/worked-problems/01-convexity-and-kkt.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.9-odes-and-dynamical-systems/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.9-odes-and-dynamical-systems/notebooks/01-odes.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.9-odes-and-dynamical-systems/notes/01-odes-and-dynamical-systems.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/1.9-odes-and-dynamical-systems/worked-problems/01-odes-and-dynamical-systems.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/curriculum-map.yaml
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/notebooks/01-linear-algebra-and-conditioning.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/notes/01-linear-algebra-and-conditioning.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/notes/02-convexity-and-kkt.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/references.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/worked-problems/01-conditioning-and-portfolio-variance.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/01-mathematical-foundations/worked-problems/01-kkt-allocation.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.1-counting-and-bayes/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.1-counting-and-bayes/notebooks/01-bayes.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.1-counting-and-bayes/notes/01-counting-and-bayes.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.1-counting-and-bayes/worked-problems/01-counting-and-bayes.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.10-testing-bootstrap-and-fdr/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.10-testing-bootstrap-and-fdr/notes/01-testing-bootstrap-and-fdr.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.10-testing-bootstrap-and-fdr/worked-problems/01-testing-bootstrap-and-fdr.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.11-bayesian-kl-and-kelly/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.11-bayesian-kl-and-kelly/notes/01-bayesian-kl-and-kelly.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.11-bayesian-kl-and-kelly/worked-problems/01-bayesian-kl-and-kelly.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.2-random-variables/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.2-random-variables/notes/01-random-variables.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.2-random-variables/worked-problems/01-random-variables.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.3-core-distributions/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.3-core-distributions/notebooks/01-normal.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.3-core-distributions/notes/01-core-distributions.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.3-core-distributions/worked-problems/01-core-distributions.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.4-joint-laws-and-covariance/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.4-joint-laws-and-covariance/notes/01-joint-laws-and-covariance.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.4-joint-laws-and-covariance/worked-problems/01-joint-laws-and-covariance.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.5-mgf-cf-and-clt/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.5-mgf-cf-and-clt/notebooks/01-clt.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.5-mgf-cf-and-clt/notes/01-mgf-cf-and-clt.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.5-mgf-cf-and-clt/worked-problems/01-mgf-cf-and-clt.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.6-measure-theoretic-probability/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.6-measure-theoretic-probability/notes/01-measure-theoretic-probability.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.6-measure-theoretic-probability/worked-problems/01-measure-theoretic-probability.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.7-conditional-expectation/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.7-conditional-expectation/notes/01-conditional-expectation.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.7-conditional-expectation/worked-problems/01-conditional-expectation.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.8-heavy-tails-evt-and-copulas/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.8-heavy-tails-evt-and-copulas/notes/01-heavy-tails-evt-and-copulas.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.8-heavy-tails-evt-and-copulas/worked-problems/01-heavy-tails-evt-and-copulas.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.9-mle-and-fisher-information/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.9-mle-and-fisher-information/notes/01-mle-and-fisher-information.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/2.9-mle-and-fisher-information/worked-problems/01-mle-and-fisher-information.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/curriculum-map.yaml
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/notebooks/01-expectation-covariance-bootstrap.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/notes/01-expectation-covariance-bootstrap.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/notes/02-mle-and-fisher-information.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/references.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/subtracks.yaml
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/worked-problems/01-bootstrap-mean-and-covariance.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/02-probability-statistics/worked-problems/01-gaussian-mle.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/3.1-discrete-processes/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/3.1-discrete-processes/notes/01-random-walks-and-markov-chains.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/3.1-discrete-processes/worked-problems/01-random-walk-moments.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/3.2-discrete-martingales/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/3.3-brownian-motion/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/3.3-brownian-motion/notes/01-brownian-scaling-and-quadratic-variation.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/3.3-brownian-motion/worked-problems/01-brownian-increment.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/3.4-ito-integral/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/3.4-ito-integral/notes/01-ito-isometry.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/3.4-ito-integral/worked-problems/01-step-integral.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/3.5-ito-lemma/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/3.5-ito-lemma/notes/01-log-transform.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/3.5-ito-lemma/worked-problems/01-ito-log-step.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/3.6-sdes/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/3.7-girsanov/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/3.7-girsanov/notes/01-density-process.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/3.7-girsanov/worked-problems/01-market-price-of-risk.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/3.8-feynman-kac/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/3.8-feynman-kac/notes/01-generator-and-pde.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/3.8-feynman-kac/worked-problems/01-generator.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/curriculum-map.yaml
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/notebooks/01-gbm-euler-milstein.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/notebooks/02-stochastic-foundations.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/notes/01-gbm-euler-milstein.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/notes/02-ornstein-uhlenbeck.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/references.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/worked-problems/01-gbm-discretization-error.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/03-stochastic-calculus/worked-problems/01-ou-moments.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.1-floating-point/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.1-floating-point/notes/01-machine-epsilon-and-cancellation.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.1-floating-point/worked-problems/01-cancellation.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.2-root-finding/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.2-root-finding/notes/01-bracketing-and-newton.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.2-root-finding/worked-problems/01-bisection-vs-newton.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.3-quadrature/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.3-quadrature/notes/01-trapezoid-and-simpson.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.3-quadrature/worked-problems/01-simpson-polynomial.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.4-linear-solvers/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.4-linear-solvers/notes/01-tridiagonal-systems.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.4-linear-solvers/worked-problems/01-two-by-two-system.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.5-sde-discretization/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.6-monte-carlo/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.7-variance-reduction/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.7-variance-reduction/notes/01-antithetic-pairs.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.7-variance-reduction/worked-problems/01-antithetic-linear.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.8-finite-difference-pdes/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.8-finite-difference-pdes/notes/01-explicit-heat-equation.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.8-finite-difference-pdes/worked-problems/01-stability-ratio.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.9-calibration/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.9-calibration/notes/01-least-squares-calibration.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/4.9-calibration/worked-problems/01-linear-calibration.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/curriculum-map.yaml
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/notebooks/01-root-quadrature-and-convergence.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/notebooks/02-numerical-error-lab.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/notebooks/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/notes/01-floating-point-stability.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/notes/02-root-finding.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/notes/03-sde-convergence.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/notes/04-monte-carlo-error.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/references.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/04-numerical-methods-and-simulation/worked-problems/01-root-quadrature-and-error.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/5.1-market-structure/notes.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/5.1-market-structure/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/5.2-limit-order-books/notes.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/5.2-limit-order-books/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/5.3-order-flow/notes.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/5.3-order-flow/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/5.4-liquidity-measurement/notes.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/5.4-liquidity-measurement/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/5.5-price-impact/notes.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/5.5-price-impact/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/5.6-execution-algorithms/notes.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/5.6-execution-algorithms/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/5.7-market-data-replay/notes.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/5.7-market-data-replay/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/curriculum-map.yaml
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/notebooks/microstructure-lab.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/notebooks/synthetic_order_book.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/notes/01-market-microstructure.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/notes/02-liquidity-metrics.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/references.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/worked-problems/01-spread-imbalance-and-vwap.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/05-market-structure-and-microstructure/worked-problems/01-vwap-and-imbalance.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.1-payoffs-and-bounds/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.1-payoffs-and-bounds/notebooks/01-payoffs-and-bounds.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.1-payoffs-and-bounds/notes/01-payoffs-and-bounds.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.1-payoffs-and-bounds/worked-problems/01-parity-bounds.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.10-stochastic-volatility-and-jumps/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.10-stochastic-volatility-and-jumps/notebooks/01-stochastic-volatility-jumps.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.10-stochastic-volatility-and-jumps/notes/01-stochastic-volatility-and-jumps.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.10-stochastic-volatility-and-jumps/worked-problems/01-variance-and-jump.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.2-binomial-trees/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.2-binomial-trees/notebooks/01-crr-tree.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.2-binomial-trees/notes/01-crr-tree.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.2-binomial-trees/worked-problems/01-one-step-crr.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.3-bsm-pde/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.3-bsm-pde/notebooks/01-bsm-pde.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.3-bsm-pde/notes/01-bsm-pde.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.3-bsm-pde/worked-problems/01-pde-residual.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.4-risk-neutral-expectation/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.4-risk-neutral-expectation/notebooks/01-risk-neutral-expectation.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.4-risk-neutral-expectation/notes/01-risk-neutral-expectation.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.4-risk-neutral-expectation/worked-problems/01-discounted-martingale.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.5-greeks-and-hedging/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.5-greeks-and-hedging/notebooks/01-greeks.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.5-greeks-and-hedging/notes/01-greeks.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.5-greeks-and-hedging/worked-problems/01-gamma-expansion.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.6-discrete-hedging/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.6-discrete-hedging/notebooks/01-hedging-error.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.6-discrete-hedging/notes/01-discrete-hedging.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.6-discrete-hedging/worked-problems/01-one-step-pnl.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.7-implied-volatility/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.7-implied-volatility/notebooks/01-implied-volatility.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.7-implied-volatility/notes/01-implied-volatility.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.7-implied-volatility/worked-problems/01-newton-iterations.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.8-volatility-surfaces/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.8-volatility-surfaces/notebooks/01-svi-surface.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.8-volatility-surfaces/notes/01-svi-and-surface-diagnostics.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.8-volatility-surfaces/worked-problems/01-svi-total-variance.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.9-exotic-and-american/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.9-exotic-and-american/notebooks/01-path-payoffs.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.9-exotic-and-american/notes/01-path-dependent-options.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/6.9-exotic-and-american/worked-problems/01-path-payoff.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/curriculum-map.yaml
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/notebooks/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/notes/01-derivatives-volatility-overview.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/references.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/worked-problems/01-black-scholes-parity.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/06-derivatives-and-volatility/worked-problems/01-bsm-parity-and-implied-volatility.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/7.1-time-value-cashflows/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/7.1-time-value-cashflows/notebooks/01-cashflows.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/7.1-time-value-cashflows/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/7.2-duration-convexity-dv01/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/7.2-duration-convexity-dv01/notebooks/01-duration.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/7.2-duration-convexity-dv01/notes/01-risk-sensitivities.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/7.2-duration-convexity-dv01/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/7.3-yield-curve-bootstrapping/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/7.3-yield-curve-bootstrapping/notebooks/01-curve.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/7.3-yield-curve-bootstrapping/notes/01-par-and-spot-curves.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/7.3-yield-curve-bootstrapping/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/7.4-parametric-curves-swaps/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/7.4-parametric-curves-swaps/notes/01-nelson-siegel-and-swap-rate.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/7.4-parametric-curves-swaps/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/7.5-short-rate-models/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/7.5-short-rate-models/notes/01-vasicek-bond-price.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/7.5-short-rate-models/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/7.6-credit-risk/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/7.6-credit-risk/notebooks/01-survival.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/7.6-credit-risk/notes/01-hazard-and-survival.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/7.6-credit-risk/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/curriculum-map.yaml
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/notebooks/01-bond-duration.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/notebooks/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/notes/01-bond-duration.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/07-fixed-income-rates-and-credit/references.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.1-returns-and-stylized-facts/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.1-returns-and-stylized-facts/notebooks/01-returns.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.1-returns-and-stylized-facts/notes/01-returns-and-stylized-facts.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.1-returns-and-stylized-facts/worked-problems/01-returns-and-stylized-facts.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.2-stationarity-acf-and-ljung-box/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.2-stationarity-acf-and-ljung-box/notebooks/01-acf.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.2-stationarity-acf-and-ljung-box/notes/01-stationarity-acf-and-ljung-box.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.2-stationarity-acf-and-ljung-box/worked-problems/01-stationarity-acf-and-ljung-box.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.3-arma-and-arima/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.3-arma-and-arima/notes/01-arma-and-arima.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.3-arma-and-arima/worked-problems/01-arma-and-arima.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.4-unit-roots-adf-kpss/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.4-unit-roots-adf-kpss/notes/01-unit-roots-adf-kpss.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.4-unit-roots-adf-kpss/worked-problems/01-unit-roots-adf-kpss.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.5-arch-garch-and-realized-volatility/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.5-arch-garch-and-realized-volatility/notebooks/01-volatility.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.5-arch-garch-and-realized-volatility/notes/01-arch-garch-and-realized-volatility.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.5-arch-garch-and-realized-volatility/worked-problems/01-arch-garch-and-realized-volatility.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.6-var-granger-and-cointegration/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.6-var-granger-and-cointegration/notes/01-var-granger-and-cointegration.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.6-var-granger-and-cointegration/worked-problems/01-var-granger-and-cointegration.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.7-pairs-trading-and-ornstein-uhlenbeck/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.7-pairs-trading-and-ornstein-uhlenbeck/notes/01-pairs-trading-and-ornstein-uhlenbeck.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/8.7-pairs-trading-and-ornstein-uhlenbeck/worked-problems/01-pairs-trading-and-ornstein-uhlenbeck.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/curriculum-map.yaml
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/notebooks/forecasting-leakage-and-baselines.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/notes/01-data-generating-processes.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/notes/02-leakage-safe-forecasting.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/notes/03-inference-and-evaluation.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/notes/04-garch-one-one.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/references.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/subtracks.yaml
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/worked-problems/01-garch-step.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/08-econometrics-and-time-series/worked-problems/01-leakage-safe-forecasting.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.1-ols-and-newey-west/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.1-ols-and-newey-west/notebooks/01-ols.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.1-ols-and-newey-west/notes/01-ols-and-newey-west.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.1-ols-and-newey-west/worked-problems/01-ols-and-newey-west.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.2-regularization-and-bias-variance/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.2-regularization-and-bias-variance/notebooks/01-ridge.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.2-regularization-and-bias-variance/notes/01-regularization-and-bias-variance.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.2-regularization-and-bias-variance/worked-problems/01-regularization-and-bias-variance.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.3-factor-models-and-attribution/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.3-factor-models-and-attribution/notes/01-factor-models-and-attribution.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.3-factor-models-and-attribution/worked-problems/01-factor-models-and-attribution.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.4-covariance-shrinkage-and-rmt/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.4-covariance-shrinkage-and-rmt/notes/01-covariance-shrinkage-and-rmt.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.4-covariance-shrinkage-and-rmt/worked-problems/01-covariance-shrinkage-and-rmt.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.5-features-fractional-diff-and-labels/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.5-features-fractional-diff-and-labels/notes/01-features-fractional-diff-and-labels.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.5-features-fractional-diff-and-labels/worked-problems/01-features-fractional-diff-and-labels.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.6-purged-validation-and-meta-labeling/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.6-purged-validation-and-meta-labeling/notebooks/01-purged.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.6-purged-validation-and-meta-labeling/notes/01-purged-validation-and-meta-labeling.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.6-purged-validation-and-meta-labeling/worked-problems/01-purged-validation-and-meta-labeling.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.7-tree-ensembles-and-calibration/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.7-tree-ensembles-and-calibration/notes/01-tree-ensembles-and-calibration.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.7-tree-ensembles-and-calibration/worked-problems/01-tree-ensembles-and-calibration.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.8-sequence-modeling-and-honest-baselines/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.8-sequence-modeling-and-honest-baselines/notes/01-sequence-modeling-and-honest-baselines.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/9.8-sequence-modeling-and-honest-baselines/worked-problems/01-sequence-modeling-and-honest-baselines.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/curriculum-map.yaml
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/notebooks/01-leakage-safe-mse.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/notebooks/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/notes/01-leakage-safe-validation.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/references.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/09-machine-learning-and-alpha-research/subtracks.yaml
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.1-diversification-math/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.1-diversification-math/notebooks/01-portfolio.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.1-diversification-math/notes/01-diversification-math.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.1-diversification-math/worked-problems/01-diversification-math.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.2-markowitz-kkt-and-tangency/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.2-markowitz-kkt-and-tangency/notes/01-markowitz-kkt-and-tangency.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.2-markowitz-kkt-and-tangency/worked-problems/01-markowitz-kkt-and-tangency.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.3-black-litterman-erc-and-hrp/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.3-black-litterman-erc-and-hrp/notes/01-black-litterman-erc-and-hrp.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.3-black-litterman-erc-and-hrp/worked-problems/01-black-litterman-erc-and-hrp.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.4-kelly-and-fractional-kelly/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.4-kelly-and-fractional-kelly/notes/01-kelly-and-fractional-kelly.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.4-kelly-and-fractional-kelly/worked-problems/01-kelly-and-fractional-kelly.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.5-var-cvar-drawdowns-and-stress/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.5-var-cvar-drawdowns-and-stress/notebooks/01-risk.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.5-var-cvar-drawdowns-and-stress/notes/01-var-cvar-drawdowns-and-stress.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.5-var-cvar-drawdowns-and-stress/worked-problems/01-var-cvar-drawdowns-and-stress.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.6-event-ledger-latency-and-fees/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.6-event-ledger-latency-and-fees/notes/01-event-ledger-latency-and-fees.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.6-event-ledger-latency-and-fees/worked-problems/01-event-ledger-latency-and-fees.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.7-sharpe-psr-dsr-pbo-and-capacity/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.7-sharpe-psr-dsr-pbo-and-capacity/notebooks/01-sharpe.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.7-sharpe-psr-dsr-pbo-and-capacity/notes/01-sharpe-psr-dsr-pbo-and-capacity.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/10.7-sharpe-psr-dsr-pbo-and-capacity/worked-problems/01-sharpe-psr-dsr-pbo-and-capacity.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/curriculum-map.yaml
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/notebooks/portfolio-risk-execution-and-defi.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/notes/01-portfolio-risk-mathematics.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/notes/02-execution-and-transaction-costs.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/notes/03-crypto-and-defi-risk.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/notes/04-markowitz-kkt.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/references.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/subtracks.yaml
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/worked-problems/01-portfolio-risk-and-transaction-costs.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/10-portfolio-risk-and-backtesting/worked-problems/01-two-asset-risk.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/11.1-spot-perpetual-funding/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/11.1-spot-perpetual-funding/notebooks/01-funding.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/11.1-spot-perpetual-funding/notes/01-funding-mechanics.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/11.1-spot-perpetual-funding/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/11.2-basis-arbitrage-liquidation/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/11.2-basis-arbitrage-liquidation/notes/01-basis-and-liquidation.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/11.2-basis-arbitrage-liquidation/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/11.3-constant-product-amms/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/11.3-constant-product-amms/notebooks/01-amm.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/11.3-constant-product-amms/notes/01-swap-output-and-impact.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/11.3-constant-product-amms/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/11.4-impermanent-loss-lvr-concentrated-liquidity/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/11.4-impermanent-loss-lvr-concentrated-liquidity/notes/01-impermanent-loss.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/11.4-impermanent-loss-lvr-concentrated-liquidity/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/11.5-onchain-provenance-mev-protocol-risk/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/11.5-onchain-provenance-mev-protocol-risk/notes/01-provenance-and-risk.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/11.5-onchain-provenance-mev-protocol-risk/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/curriculum-map.yaml
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/notebooks/01-amm-invariant.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/notebooks/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/notes/01-constant-product-amm.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/11-digital-assets-and-defi-quant/references.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/12.1-point-in-time-and-survivorship/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/12.1-point-in-time-and-survivorship/notes/01-point-in-time-and-survivorship.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/12.1-point-in-time-and-survivorship/worked-problems/01-point-in-time-and-survivorship.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/12.2-manifests-hashes-and-partitioned-storage/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/12.2-manifests-hashes-and-partitioned-storage/notes/01-manifests-hashes-and-partitioned-storage.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/12.2-manifests-hashes-and-partitioned-storage/worked-problems/01-manifests-hashes-and-partitioned-storage.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/12.3-preregistration-and-falsification/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/12.3-preregistration-and-falsification/notes/01-preregistration-and-falsification.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/12.3-preregistration-and-falsification/worked-problems/01-preregistration-and-falsification.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/12.4-typed-python-and-property-testing/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/12.4-typed-python-and-property-testing/notes/01-typed-python-and-property-testing.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/12.4-typed-python-and-property-testing/worked-problems/01-typed-python-and-property-testing.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/12.5-deterministic-replay/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/12.5-deterministic-replay/notes/01-deterministic-replay.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/12.5-deterministic-replay/worked-problems/01-deterministic-replay.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/12.6-model-cards-and-latex-publication/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/12.6-model-cards-and-latex-publication/notes/01-model-cards-and-latex-publication.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/12.6-model-cards-and-latex-publication/worked-problems/01-model-cards-and-latex-publication.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/curriculum-map.yaml
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/notebooks/reproducibility-and-publication.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/notes/01-protocols-estimands-and-falsification.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/notes/02-reproducibility-and-provenance.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/notes/03-model-cards-and-publication.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/notes/04-independent-reproduction.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/references.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/subtracks.yaml
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/worked-problems/01-provenance-check.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/12-data-and-research-engineering/worked-problems/01-reproducible-research-record.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/13-end-to-end-capstone-studies/13.1-options-surface-delta-hedging/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/13-end-to-end-capstone-studies/13.1-options-surface-delta-hedging/notes/01-capstone-contract.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/13-end-to-end-capstone-studies/13.1-options-surface-delta-hedging/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/13-end-to-end-capstone-studies/13.2-yield-curve-immunization/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/13-end-to-end-capstone-studies/13.2-yield-curve-immunization/notes/01-capstone-contract.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/13-end-to-end-capstone-studies/13.2-yield-curve-immunization/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/13-end-to-end-capstone-studies/13.3-factor-risk-parity-pipeline/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/13-end-to-end-capstone-studies/13.3-factor-risk-parity-pipeline/notes/01-capstone-contract.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/13-end-to-end-capstone-studies/13.3-factor-risk-parity-pipeline/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/13-end-to-end-capstone-studies/13.4-lob-impact-execution-benchmark/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/13-end-to-end-capstone-studies/13.4-lob-impact-execution-benchmark/notes/01-capstone-contract.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/13-end-to-end-capstone-studies/13.4-lob-impact-execution-benchmark/worked-problem.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/13-end-to-end-capstone-studies/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/13-end-to-end-capstone-studies/assets/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/13-end-to-end-capstone-studies/curriculum-map.yaml
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/13-end-to-end-capstone-studies/notebooks/01-protocol-checksum.ipynb
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/13-end-to-end-capstone-studies/notebooks/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/13-end-to-end-capstone-studies/notes/01-reproducible-capstone-protocol.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/13-end-to-end-capstone-studies/references.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: lectures/learning-graph.yaml
+  status: canonical
+  depth: intermediate
+  role: auxiliary
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: notebooks/README.md
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: notebooks/wave9/brownian-bridge.ipynb
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: notebooks/wave9/credit-copula.ipynb
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: notebooks/wave9/fourier.ipynb
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: notebooks/wave9/fx.ipynb
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: notebooks/wave9/hawkes.ipynb
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: notebooks/wave9/jumps.ipynb
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: notebooks/wave9/kalman.ipynb
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: notebooks/wave9/merton-control.ipynb
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: notebooks/wave9/pathwise-lrm.ipynb
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: notebooks/wave9/transforms.ipynb
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: notebooks/wave9/xva.ipynb
+  status: auxiliary
+  depth: intermediate
+  role: reference_map
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/00-orientation-and-scientific-computing/orientation-and-scientific-computing.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/01-mathematical-foundations/decimal-subtracks.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/01-mathematical-foundations/mathematical-foundations.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/02-probability-statistics/decimal-subtracks.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/02-probability-statistics/probability-statistics.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/03-stochastic-calculus/stochastic-calculus-and-numerics.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/03-stochastic-calculus/stochastic-processes-and-measure-change.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/03-stochastic-calculus/stochastic-processes-wave4.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/04-numerical-methods-and-simulation/numerical-methods-and-simulation.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/04-numerical-methods-and-simulation/numerical-stability-wave4.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/05-market-structure-and-microstructure/market-structure-and-microstructure.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/05-market-structure-and-microstructure/microstructure-wave4.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/06-derivatives-and-volatility/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/06-derivatives-and-volatility/derivatives-asset-pricing.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/06-derivatives-and-volatility/hedging-wave4.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/06-derivatives-and-volatility/volatility-hierarchy.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/07-fixed-income-rates-and-credit/credit-wave4.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/07-fixed-income-rates-and-credit/fixed-income-and-credit.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/07-fixed-income-rates-and-credit/fixed-income-wave4-notes.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/08-econometrics-and-time-series/decimal-subtracks.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/08-econometrics-and-time-series/econometrics-and-machine-learning.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/09-machine-learning-and-alpha-research/decimal-subtracks.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/09-machine-learning-and-alpha-research/machine-learning-and-alpha.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/10-portfolio-risk-and-backtesting/decimal-subtracks.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/10-portfolio-risk-and-backtesting/risk-portfolios-execution-digital-assets.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/11-digital-assets-and-defi-quant/digital-assets-and-defi.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/11-digital-assets-and-defi-quant/digital-assets-wave4-notes.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/12-data-and-research-engineering/brownian-bridge-wave9.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/12-data-and-research-engineering/credit-copula-wave9.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/12-data-and-research-engineering/decimal-subtracks.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/12-data-and-research-engineering/fourier-wave9.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/12-data-and-research-engineering/fx-wave9.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/12-data-and-research-engineering/hawkes-wave9.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/12-data-and-research-engineering/jumps-wave9.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/12-data-and-research-engineering/kalman-wave9.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/12-data-and-research-engineering/merton-control-wave9.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/12-data-and-research-engineering/pathwise-lrm-wave9.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/12-data-and-research-engineering/research-engineering-and-reproducibility.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/12-data-and-research-engineering/transforms-wave9.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/12-data-and-research-engineering/xva-wave9.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/13-end-to-end-capstone-studies/capstone-protocol.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/13-end-to-end-capstone-studies/capstone-wave4-protocols.tex
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/latex/README.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/templates/paper-outline.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: papers/templates/research-protocol.md
+  status: canonical
+  depth: intermediate
+  role: textbook_chapter
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/README.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/advanced-lob-replay-and-almgren-chriss-execution/README.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/advanced-lob-replay-and-almgren-chriss-execution/data-contract.yaml
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/advanced-lob-replay-and-almgren-chriss-execution/math-walkthrough.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/advanced-lob-replay-and-almgren-chriss-execution/notebooks/01_project_lab.ipynb
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/advanced-lob-replay-and-almgren-chriss-execution/protocol.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/advanced-lob-replay-and-almgren-chriss-execution/research-question.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/advanced-purged-ml-factor-and-hrp-backtest/README.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/advanced-purged-ml-factor-and-hrp-backtest/data-contract.yaml
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/advanced-purged-ml-factor-and-hrp-backtest/math-walkthrough.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/advanced-purged-ml-factor-and-hrp-backtest/notebooks/01_project_lab.ipynb
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/advanced-purged-ml-factor-and-hrp-backtest/protocol.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/advanced-purged-ml-factor-and-hrp-backtest/research-question.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/beginner-compound-growth-and-bond-pricer/README.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/beginner-compound-growth-and-bond-pricer/data-contract.yaml
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/beginner-compound-growth-and-bond-pricer/math-walkthrough.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/beginner-compound-growth-and-bond-pricer/notebooks/01_project_lab.ipynb
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/beginner-compound-growth-and-bond-pricer/protocol.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/beginner-compound-growth-and-bond-pricer/research-question.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/beginner-probability-and-monte-carlo-lab/README.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/beginner-probability-and-monte-carlo-lab/data-contract.yaml
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/beginner-probability-and-monte-carlo-lab/math-walkthrough.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/beginner-probability-and-monte-carlo-lab/notebooks/01_project_lab.ipynb
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/beginner-probability-and-monte-carlo-lab/protocol.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/beginner-probability-and-monte-carlo-lab/research-question.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/foundations-study/README.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/foundations-study/execution-spec.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/foundations-study/protocol.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/foundations-study/reports/monte-carlo-convergence-run.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/foundations-study/reports/numerical-error-report.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/foundations-study/reports/phase01-study-report.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/foundations-study/research-question.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/foundations-study/results/README.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/intermediate-binomial-vs-bsm-and-iv-smile/README.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/intermediate-binomial-vs-bsm-and-iv-smile/data-contract.yaml
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/intermediate-binomial-vs-bsm-and-iv-smile/math-walkthrough.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/intermediate-binomial-vs-bsm-and-iv-smile/notebooks/01_project_lab.ipynb
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/intermediate-binomial-vs-bsm-and-iv-smile/protocol.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/intermediate-binomial-vs-bsm-and-iv-smile/research-question.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/intermediate-garch-vol-and-cointegration-pairs/README.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/intermediate-garch-vol-and-cointegration-pairs/data-contract.yaml
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/intermediate-garch-vol-and-cointegration-pairs/math-walkthrough.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/intermediate-garch-vol-and-cointegration-pairs/notebooks/01_project_lab.ipynb
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/intermediate-garch-vol-and-cointegration-pairs/protocol.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/intermediate-garch-vol-and-cointegration-pairs/research-question.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: projects/project-ideas-catalog.md
+  status: canonical
+  depth: intermediate
+  role: protocol
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: research/README.md
+  status: canonical
+  depth: intermediate
+  role: research_log
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: research/archive/legacy-phases/phase-08-template.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: research/archive/legacy-phases/phase-08.md
+  status: historical
+  depth: intermediate
+  role: archive
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: research/backtests/README.md
+  status: canonical
+  depth: intermediate
+  role: research_log
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: research/derivatives/README.md
+  status: canonical
+  depth: intermediate
+  role: research_log
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: research/forecasting/README.md
+  status: canonical
+  depth: intermediate
+  role: research_log
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: research/forecasting/synthetic-baseline-protocol.md
+  status: canonical
+  depth: intermediate
+  role: research_log
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: research/microstructure/README.md
+  status: canonical
+  depth: intermediate
+  role: research_log
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: research/model-cards/README.md
+  status: canonical
+  depth: intermediate
+  role: research_log
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: research/portfolio/README.md
+  status: canonical
+  depth: intermediate
+  role: research_log
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: research/protocols/README.md
+  status: canonical
+  depth: intermediate
+  role: research_log
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: research/protocols/domain-study-matrix.md
+  status: canonical
+  depth: intermediate
+  role: research_log
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: research/questions/README.md
+  status: canonical
+  depth: intermediate
+  role: research_log
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: research/releases/README.md
+  status: canonical
+  depth: intermediate
+  role: research_log
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- path: research/risk-reports/README.md
+  status: canonical
+  depth: intermediate
+  role: research_log
+  verified:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
