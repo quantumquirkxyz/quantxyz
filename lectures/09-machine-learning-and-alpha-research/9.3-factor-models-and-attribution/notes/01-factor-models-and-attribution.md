@@ -14,13 +14,17 @@ $\mathbb E[R_i]=r_f+\beta_i\pi_m.$
 ## Full derivation
 
 Let $r_f=0.02$, $\beta=1.2$, and $\pi_m=0.05$. First compute the factor contribution:
+
 $$
 \beta\pi_m=1.2\times0.05=0.06.
 $$
+
 Then add the risk-free return:
+
 $$
 \mathbb E[R]=0.02+0.06=0.08.
 $$
+
 Thus the model-implied annual expected return is $8\%$, conditional on the stated inputs.
 
 For realized attribution, suppose the observed market excess return is $0.04$ and the asset return is $0.075$. The model contribution is $0.02+1.2(0.04)=0.068$, and the residual is $0.075-0.068=0.007$. The residual is an alpha estimate only after specifying the information set and error model.
