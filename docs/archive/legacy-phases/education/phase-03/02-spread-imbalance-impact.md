@@ -85,17 +85,17 @@ For an aggressive buy of quantity (x>0), define the execution VWAP from the
 ask-side levels consumed by the order as
 
 $$
-\operatorname{VWAP}(x)=\frac{\sum_j p_j x_j}{\sum_j x_j},
+\mathrm{VWAP}(x)=\frac{\sum_j p_j x_j}{\sum_j x_j},
 \qquad \sum_jx_j=x.
 $$
 
 One simple implementation shortfall relative to the midpoint is
 
 $$
-\operatorname{IS}_{buy}(x)=\operatorname{VWAP}(x)-m.
+\mathrm{IS}_{buy}(x)=\mathrm{VWAP}(x)-m.
 $$
 
-For a sell, use (m-\operatorname{VWAP}_{sell}(x)), so positive values mean
+For a sell, use (m-\mathrm{VWAP}_{sell}(x)), so positive values mean
 more adverse execution in both directions. This is an execution-cost measure,
 not the causal price impact of the order. Causal impact requires a counterfactual
 benchmark and a design that addresses market-wide contemporaneous movement.
@@ -106,14 +106,14 @@ Suppose ask levels are ((100.10,5)) and ((100.20,10)), and a buy consumes
 (x=8) units. It takes (5) at (100.10) and (3) at (100.20):
 
 $$
-\operatorname{VWAP}(8)=\frac{5(100.10)+3(100.20)}{8}
+\mathrm{VWAP}(8)=\frac{5(100.10)+3(100.20)}{8}
  =\frac{500.5+300.6}{8}=100.1375.
 $$
 
 With midpoint (m=100.05):
 
 $$
-\operatorname{IS}_{buy}(8)=100.1375-100.05=0.0875
+\mathrm{IS}_{buy}(8)=100.1375-100.05=0.0875
 $$
 
 quote-currency units per base unit. The top-of-book spread alone would have
