@@ -1,13 +1,103 @@
+schema_version: '2.0'
 module_id: T13
 title: End-to-End Capstone Studies
 status: canonical
 depth: intermediate
+contract:
+  canonical_id_pattern: T13.NN
+  missing_artifacts: explicit-null
+  gate_policy: false means not yet verified; no gate is inferred from file existence
 theory_note: lectures/13-end-to-end-capstone-studies/13.1-options-surface-delta-hedging/notes/01-capstone-contract.md
-notebook: lectures/13-end-to-end-capstone-studies/notebooks/01-protocol-checksum.ipynb
+notebook: null
 worked_problems: []
 references:
 - path: lectures/13-end-to-end-capstone-studies/references.md
 figures: []
+modules:
+- id: T13.01
+  path: lectures/13-end-to-end-capstone-studies/13.1-options-surface-delta-hedging
+  theory_note: lectures/13-end-to-end-capstone-studies/13.1-options-surface-delta-hedging/notes/01-capstone-contract.md
+  notebook: null
+  implementation:
+  - src/quantxyz/capstone
+  - src/quantxyz/portfolio
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T13.01.P01
+    path: lectures/13-end-to-end-capstone-studies/13.1-options-surface-delta-hedging/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T13.02
+  path: lectures/13-end-to-end-capstone-studies/13.2-yield-curve-immunization
+  theory_note: lectures/13-end-to-end-capstone-studies/13.2-yield-curve-immunization/notes/01-capstone-contract.md
+  notebook: null
+  implementation:
+  - src/quantxyz/capstone
+  - src/quantxyz/portfolio
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T13.02.P01
+    path: lectures/13-end-to-end-capstone-studies/13.2-yield-curve-immunization/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T13.03
+  path: lectures/13-end-to-end-capstone-studies/13.3-factor-risk-parity-pipeline
+  theory_note: lectures/13-end-to-end-capstone-studies/13.3-factor-risk-parity-pipeline/notes/01-capstone-contract.md
+  notebook: null
+  implementation:
+  - src/quantxyz/capstone
+  - src/quantxyz/portfolio
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T13.03.P01
+    path: lectures/13-end-to-end-capstone-studies/13.3-factor-risk-parity-pipeline/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T13.04
+  path: lectures/13-end-to-end-capstone-studies/13.4-lob-impact-execution-benchmark
+  theory_note: lectures/13-end-to-end-capstone-studies/13.4-lob-impact-execution-benchmark/notes/01-capstone-contract.md
+  notebook: null
+  implementation:
+  - src/quantxyz/capstone
+  - src/quantxyz/portfolio
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T13.04.P01
+    path: lectures/13-end-to-end-capstone-studies/13.4-lob-impact-execution-benchmark/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
 status_gates:
   mathematical: false
   numerical: false
