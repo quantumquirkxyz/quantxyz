@@ -64,11 +64,11 @@ In finance this can approximate price, duration, portfolio, or factor changes. I
 The notebook evaluates the expression through an independent implementation. The assertion compares an analytical value with a numerical value using `math.isclose` only after the tolerance is specified.
 
 $$
-\operatorname{error}=|y_{\mathrm{analytic}}-y_{\mathrm{numeric}}|,
+\mathrm{error}=|y_{\mathrm{analytic}}-y_{\mathrm{numeric}}|,
 $$
 
 $$
-\operatorname{relative\ error}=\frac{|y_a-y_n|}{\max(1,|y_a|)}.
+\mathrm{relative\ error}=\frac{|y_a-y_n|}{\max(1,|y_a|)}.
 $$
 A failed assertion is evidence of an implementation or convention mismatch, not a reason to loosen the tolerance.
 
