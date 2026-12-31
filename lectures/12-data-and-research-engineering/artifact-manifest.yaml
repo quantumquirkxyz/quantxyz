@@ -1,0 +1,17 @@
+module_id: T12
+title: Data and Research Engineering
+status: canonical
+depth: intermediate
+theory_note: lectures/12-data-and-research-engineering/12.1-point-in-time-and-survivorship/notes/01-point-in-time-and-survivorship.md
+notebook: lectures/12-data-and-research-engineering/notebooks/reproducibility-and-publication.ipynb
+worked_problems:
+- id: T12.P01
+  path: lectures/12-data-and-research-engineering/12.1-point-in-time-and-survivorship/worked-problems/01-point-in-time-and-survivorship.md
+references:
+- path: lectures/12-data-and-research-engineering/references.md
+figures: []
+status_gates:
+  mathematical: false
+  numerical: false
+  pedagogical: false
+  software: false
