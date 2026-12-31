@@ -2,7 +2,7 @@
 
 ## Objective
 
-This note derives testing and bootstrap from first principles using \(H₀:μ=0\).
+This note derives testing and bootstrap from first principles using $H₀:μ=0$.
 The identity is mathematical; a financial application requires a separate estimand, dataset, and validation design (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-notes-01-testing-bootstrap-and-fdr`).
 Symbols, units, regularity conditions, and information timing are explicit (lesson `lectures-02-probability-statistics-2.10-testing-bootstrap-and-fdr-notes-01-testing-bootstrap-and-fdr`).
 
@@ -16,15 +16,15 @@ A numerical approximation is local or asymptotic only within its stated regime (
 
 ## Derivation
 
-1. Start with \(t=x̄/(s/sqrt(n))\).
+1. Start with $t=x̄/(s/sqrt(n))$.
 
-2. Start with \(Gaussian H₀ gives Student t\).
+2. Start with $Gaussian H₀ gives Student t$.
 
 3. Start with `bootstrap resamples rows with replacement`.
 
-4. Start with \(p*=P*(T*≥T_obs)\).
+4. Start with $p*=P*(T*≥T_obs)$.
 
-5. Start with \(BH rejects p_(i)≤iq/m\).
+5. Start with $BH rejects p_(i)≤iq/m$.
 
 ## Interpretation
 
