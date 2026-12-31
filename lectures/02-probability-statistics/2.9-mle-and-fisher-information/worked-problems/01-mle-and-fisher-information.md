@@ -2,39 +2,39 @@
 
 ## Problem
 
-Verify the derivation for `X_i~N(μ,σ²)`. Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information].
+Verify the derivation for \(X_i~N(μ,σ²)\). Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information].
 
 ## Solution
 
 ### Object and assumptions
 
-The target is `X_i~N(μ,σ²)` and all inputs are synthetic for auditability.
+The target is \(X_i~N(μ,σ²)\) and all inputs are synthetic for auditability.
 The calculation verifies an identity; it is not empirical evidence or a trading recommendation (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
 Use one domain, unit, sign, and sample-divisor convention throughout (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
 
 ### Derivation
 
-1. Write `ℓ=-n/2log(2πσ²)-Σ(x_i-μ)²/(2σ²)`.
+1. Write \(ℓ=-n/2log(2πσ²)-Σ(x_i-μ)²/(2σ²)\).
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-2. Write `∂_μℓ=Σ(x_i-μ)/σ²`.
+2. Write \(∂_μℓ=Σ(x_i-μ)/σ²\).
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-3. Write `μ̂=x̄`.
+3. Write \(μ̂=x̄\).
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-4. Write `σ̂²=n⁻¹Σ(x_i-x̄)²`.
+4. Write \(σ̂²=n⁻¹Σ(x_i-x̄)²\).
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-5. Write `I_μ=n/σ²`.
+5. Write \(I_μ=n/σ²\).
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.9-mle-and-fisher-information-worked-problems-01-mle-and-fisher-information`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
