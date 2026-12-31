@@ -1,0 +1,15 @@
+module_id: T07
+title: Fixed Income, Rates, and Credit
+status: canonical
+depth: intermediate
+theory_note: lectures/07-fixed-income-rates-and-credit/7.2-duration-convexity-dv01/notes/01-risk-sensitivities.md
+notebook: lectures/07-fixed-income-rates-and-credit/7.1-time-value-cashflows/notebooks/01-cashflows.ipynb
+worked_problems: []
+references:
+- path: lectures/07-fixed-income-rates-and-credit/references.md
+figures: []
+status_gates:
+  mathematical: false
+  numerical: false
+  pedagogical: false
+  software: false
