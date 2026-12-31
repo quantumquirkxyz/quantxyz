@@ -7,10 +7,13 @@ A sequence model must be compared with a baseline that uses exactly the informat
 ## Constant baseline derivation
 
 For observations $y=(1,2,4)$, the training mean is
+
 $$
 \bar y=\frac{1+2+4}{3}=\frac73.
 $$
+
 The constant forecast is $\hat y_i=7/3$ for every training observation. Its mean squared error is
+
 $$
 MSE=\frac13\left[
 \left(1-\frac73\right)^2+
@@ -18,7 +21,9 @@ MSE=\frac13\left[
 \left(4-\frac73\right)^2
 \right].
 $$
+
 The squared deviations are $16/9$, $1/9$, and $25/9$. Thus
+
 $$
 MSE=\frac13\frac{16+1+25}{9}
 =\frac{42}{27}=\frac{14}{9}
