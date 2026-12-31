@@ -12,7 +12,9 @@ notebook: null
 worked_problems: []
 references:
 - path: lectures/04-numerical-methods-and-simulation/references.md
-figures: []
+figures:
+- path: assets/figures/euler-milstein-convergence.svg
+  generated_by: scripts/generate_figures.py
 modules:
 - id: T04.01
   path: lectures/04-numerical-methods-and-simulation/4.1-floating-point
