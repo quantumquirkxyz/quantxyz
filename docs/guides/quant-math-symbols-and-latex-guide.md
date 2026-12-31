@@ -67,6 +67,7 @@ The discount factor is $D(0,T)=e^{-rT}$.
 $$
 D(0,T)=e^{-rT}.
 $$
+
 ~~~
 
 Never put a double-dollar display block in the middle of a sentence or table cell. Use \% for a
