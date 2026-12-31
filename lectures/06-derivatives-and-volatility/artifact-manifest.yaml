@@ -1,15 +1,239 @@
+schema_version: '2.0'
 module_id: T06
 title: Derivatives and Volatility
 status: canonical
 depth: intermediate
+contract:
+  canonical_id_pattern: T06.NN
+  missing_artifacts: explicit-null
+  gate_policy: false means not yet verified; no gate is inferred from file existence
 theory_note: lectures/06-derivatives-and-volatility/6.1-payoffs-and-bounds/notes/01-payoffs-and-bounds.md
 notebook: lectures/06-derivatives-and-volatility/6.1-payoffs-and-bounds/notebooks/01-payoffs-and-bounds.ipynb
-worked_problems:
-- id: T06.P01
-  path: lectures/06-derivatives-and-volatility/6.1-payoffs-and-bounds/worked-problems/01-parity-bounds.md
+worked_problems: []
 references:
 - path: lectures/06-derivatives-and-volatility/references.md
 figures: []
+modules:
+- id: T06.01
+  path: lectures/06-derivatives-and-volatility/6.1-payoffs-and-bounds
+  theory_note: lectures/06-derivatives-and-volatility/6.1-payoffs-and-bounds/notes/01-payoffs-and-bounds.md
+  notebook: lectures/06-derivatives-and-volatility/6.1-payoffs-and-bounds/notebooks/01-payoffs-and-bounds.ipynb
+  implementation:
+  - src/quantxyz/pricing
+  - src/quantxyz/pde
+  - src/quantxyz/greeks
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T06.01.P01
+    path: lectures/06-derivatives-and-volatility/6.1-payoffs-and-bounds/worked-problems/01-parity-bounds.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T06.02
+  path: lectures/06-derivatives-and-volatility/6.2-binomial-trees
+  theory_note: lectures/06-derivatives-and-volatility/6.2-binomial-trees/notes/01-crr-tree.md
+  notebook: lectures/06-derivatives-and-volatility/6.2-binomial-trees/notebooks/01-crr-tree.ipynb
+  implementation:
+  - src/quantxyz/pricing
+  - src/quantxyz/pde
+  - src/quantxyz/greeks
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T06.02.P01
+    path: lectures/06-derivatives-and-volatility/6.2-binomial-trees/worked-problems/01-one-step-crr.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T06.03
+  path: lectures/06-derivatives-and-volatility/6.3-bsm-pde
+  theory_note: lectures/06-derivatives-and-volatility/6.3-bsm-pde/notes/01-bsm-pde.md
+  notebook: lectures/06-derivatives-and-volatility/6.3-bsm-pde/notebooks/01-bsm-pde.ipynb
+  implementation:
+  - src/quantxyz/pricing
+  - src/quantxyz/pde
+  - src/quantxyz/greeks
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T06.03.P01
+    path: lectures/06-derivatives-and-volatility/6.3-bsm-pde/worked-problems/01-pde-residual.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T06.04
+  path: lectures/06-derivatives-and-volatility/6.4-risk-neutral-expectation
+  theory_note: lectures/06-derivatives-and-volatility/6.4-risk-neutral-expectation/notes/01-risk-neutral-expectation.md
+  notebook: lectures/06-derivatives-and-volatility/6.4-risk-neutral-expectation/notebooks/01-risk-neutral-expectation.ipynb
+  implementation:
+  - src/quantxyz/pricing
+  - src/quantxyz/pde
+  - src/quantxyz/greeks
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T06.04.P01
+    path: lectures/06-derivatives-and-volatility/6.4-risk-neutral-expectation/worked-problems/01-discounted-martingale.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T06.05
+  path: lectures/06-derivatives-and-volatility/6.5-greeks-and-hedging
+  theory_note: lectures/06-derivatives-and-volatility/6.5-greeks-and-hedging/notes/01-greeks.md
+  notebook: lectures/06-derivatives-and-volatility/6.5-greeks-and-hedging/notebooks/01-greeks.ipynb
+  implementation:
+  - src/quantxyz/pricing
+  - src/quantxyz/pde
+  - src/quantxyz/greeks
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T06.05.P01
+    path: lectures/06-derivatives-and-volatility/6.5-greeks-and-hedging/worked-problems/01-gamma-expansion.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T06.06
+  path: lectures/06-derivatives-and-volatility/6.6-discrete-hedging
+  theory_note: lectures/06-derivatives-and-volatility/6.6-discrete-hedging/notes/01-discrete-hedging.md
+  notebook: lectures/06-derivatives-and-volatility/6.6-discrete-hedging/notebooks/01-hedging-error.ipynb
+  implementation:
+  - src/quantxyz/pricing
+  - src/quantxyz/pde
+  - src/quantxyz/greeks
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T06.06.P01
+    path: lectures/06-derivatives-and-volatility/6.6-discrete-hedging/worked-problems/01-one-step-pnl.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T06.07
+  path: lectures/06-derivatives-and-volatility/6.7-implied-volatility
+  theory_note: lectures/06-derivatives-and-volatility/6.7-implied-volatility/notes/01-implied-volatility.md
+  notebook: lectures/06-derivatives-and-volatility/6.7-implied-volatility/notebooks/01-implied-volatility.ipynb
+  implementation:
+  - src/quantxyz/pricing
+  - src/quantxyz/pde
+  - src/quantxyz/greeks
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T06.07.P01
+    path: lectures/06-derivatives-and-volatility/6.7-implied-volatility/worked-problems/01-newton-iterations.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T06.08
+  path: lectures/06-derivatives-and-volatility/6.8-volatility-surfaces
+  theory_note: lectures/06-derivatives-and-volatility/6.8-volatility-surfaces/notes/01-svi-and-surface-diagnostics.md
+  notebook: lectures/06-derivatives-and-volatility/6.8-volatility-surfaces/notebooks/01-svi-surface.ipynb
+  implementation:
+  - src/quantxyz/pricing
+  - src/quantxyz/pde
+  - src/quantxyz/greeks
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T06.08.P01
+    path: lectures/06-derivatives-and-volatility/6.8-volatility-surfaces/worked-problems/01-svi-total-variance.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T06.09
+  path: lectures/06-derivatives-and-volatility/6.9-exotic-and-american
+  theory_note: lectures/06-derivatives-and-volatility/6.9-exotic-and-american/notes/01-path-dependent-options.md
+  notebook: lectures/06-derivatives-and-volatility/6.9-exotic-and-american/notebooks/01-path-payoffs.ipynb
+  implementation:
+  - src/quantxyz/pricing
+  - src/quantxyz/pde
+  - src/quantxyz/greeks
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T06.09.P01
+    path: lectures/06-derivatives-and-volatility/6.9-exotic-and-american/worked-problems/01-path-payoff.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T06.10
+  path: lectures/06-derivatives-and-volatility/6.10-stochastic-volatility-and-jumps
+  theory_note: lectures/06-derivatives-and-volatility/6.10-stochastic-volatility-and-jumps/notes/01-stochastic-volatility-and-jumps.md
+  notebook: lectures/06-derivatives-and-volatility/6.10-stochastic-volatility-and-jumps/notebooks/01-stochastic-volatility-jumps.ipynb
+  implementation:
+  - src/quantxyz/pricing
+  - src/quantxyz/pde
+  - src/quantxyz/greeks
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T06.10.P01
+    path: lectures/06-derivatives-and-volatility/6.10-stochastic-volatility-and-jumps/worked-problems/01-variance-and-jump.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
 status_gates:
   mathematical: false
   numerical: false
