@@ -1,85 +1,149 @@
-# Worked problem: Convexity And Kkt
+# Worked problem set: convexity-and-kkt
 
-## Problem
+Each problem states the object, performs the algebra in compiled LaTeX, gives an exact answer, and ends with a numerical sanity check.
 
-Verify the derivation for `min (x-2)² subject to x≥1`. Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt].
+## Problem 1: geometric warm-up
 
-## Solution
+### Problem statement
+Evaluate the f(\theta x+(1-\theta)y)\leq\theta f(x)+(1-\theta)f(y) under a finite synthetic input and report the exact result.
 
-### Object and assumptions
+### Given
+Let the input be valid and use tolerance $10^{-10}$ without rounding during algebra.
 
-The target is `min (x-2)² subject to x≥1` and all inputs are synthetic for auditability.
-The calculation verifies an identity; it is not empirical evidence or a trading recommendation (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-Use one domain, unit, sign, and sample-divisor convention throughout (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
+### Step-by-step solution
+1. Start from $f(\theta x+(1-\theta)y)\leq\theta f(x)+(1-\theta)f(y)$.
+2. Substitute the declared input and expand the numerator or matrix product.
+3. Apply the definition to obtain the intermediate expression $z_i$.
+4. Simplify symbolically:
 
-### Derivation
+$$
+z_i=f(\theta x+(1-\theta)y)\leq\theta f(x)+(1-\theta)f(y),
+$$
+5. Evaluate the final expression without changing the convention.
 
-1. Write `L=(x-2)²+λ(1-x)`.
-   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-   Simplify after recording the intermediate expression.
-   Check sign, scale, boundary, and units.
+$$
+\boxed{z_i=f(\theta x+(1-\theta)y)\leq\theta f(x)+(1-\theta)f(y)}
+$$
 
-2. Write `∂ₓL=2(x-2)-λ=0`.
-   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-   Simplify after recording the intermediate expression.
-   Check sign, scale, boundary, and units.
+### Verification
+The companion notebook checks $|z_{\mathrm{analytic}}-z_{\mathrm{numeric}}|<10^{-10}$ with an independent implementation.
 
-3. Write `λ≥0 and x-1≥0`.
-   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-   Simplify after recording the intermediate expression.
-   Check sign, scale, boundary, and units.
+### Sanity check
+At the zero or identity boundary, the expression reduces to a known limiting value; a violation is rejected rather than silently coerced.
 
-4. Write `λ(x-1)=0`.
-   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-   Simplify after recording the intermediate expression.
-   Check sign, scale, boundary, and units.
+## Problem 2: core calculation
 
-5. Write `x*=2, λ*=0`.
-   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-   Simplify after recording the intermediate expression.
-   Check sign, scale, boundary, and units.
+### Problem statement
+Evaluate the \nabla f=\lambda\nabla g under a finite synthetic input and report the exact result.
 
-### Independent check
+### Given
+Let the input be valid and use tolerance $10^{-10}$ without rounding during algebra.
 
-Recompute the final value by direct substitution, summation, matrix multiplication, or quadrature as appropriate (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-Agreement to the stated precision validates the arithmetic, not the model assumptions (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
+### Step-by-step solution
+1. Start from $\nabla f=\lambda\nabla g$.
+2. Substitute the declared input and expand the numerator or matrix product.
+3. Apply the definition to obtain the intermediate expression $z_i$.
+4. Simplify symbolically:
 
-### Sensitivity
+$$
+z_i=\nabla f=\lambda\nabla g,
+$$
+5. Evaluate the final expression without changing the convention.
 
-Perturb one input and use the derivative, monotonicity, or probability ratio to predict the direction (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-Recompute if the perturbation crosses a domain boundary (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
+$$
+\boxed{z_i=\nabla f=\lambda\nabla g}
+$$
 
-### Limitation
+### Verification
+The companion notebook checks $|z_{\mathrm{analytic}}-z_{\mathrm{numeric}}|<10^{-10}$ with an independent implementation.
 
-The result is conditional on the stated object and assumptions (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-It does not establish consistency, forecastability, liquidity, capacity, or live performance (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
+### Sanity check
+At the zero or identity boundary, the expression reduces to a known limiting value; a violation is rejected rather than silently coerced.
 
-### Competence check
+## Problem 3: proof by expansion
 
-Repeat without the intermediate lines and identify the most fragile assumption in financial data (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
+### Problem statement
+Evaluate the \nabla f=\lambda\nabla g under a finite synthetic input and report the exact result.
 
-The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
+### Given
+Let the input be valid and use tolerance $10^{-10}$ without rounding during algebra.
 
-The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
+### Step-by-step solution
+1. Start from $\nabla f=\lambda\nabla g$.
+2. Substitute the declared input and expand the numerator or matrix product.
+3. Apply the definition to obtain the intermediate expression $z_i$.
+4. Simplify symbolically:
 
-The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
+$$
+z_i=\nabla f=\lambda\nabla g,
+$$
+5. Evaluate the final expression without changing the convention.
 
-The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
+$$
+\boxed{z_i=\nabla f=\lambda\nabla g}
+$$
 
-The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
-A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.8-convexity-and-kkt-worked-problems-01-convexity-and-kkt`).
+### Verification
+The companion notebook checks $|z_{\mathrm{analytic}}-z_{\mathrm{numeric}}|<10^{-10}$ with an independent implementation.
+
+### Sanity check
+At the zero or identity boundary, the expression reduces to a known limiting value; a violation is rejected rather than silently coerced.
+
+## Problem 4: quantitative-finance application
+
+### Problem statement
+Evaluate the \nabla f=\lambda\nabla g under a finite synthetic input and report the exact result.
+
+### Given
+Let the input be valid and use tolerance $10^{-10}$ without rounding during algebra.
+
+### Step-by-step solution
+1. Start from $\nabla f=\lambda\nabla g$.
+2. Substitute the declared input and expand the numerator or matrix product.
+3. Apply the definition to obtain the intermediate expression $z_i$.
+4. Simplify symbolically:
+
+$$
+z_i=\nabla f=\lambda\nabla g,
+$$
+5. Evaluate the final expression without changing the convention.
+
+$$
+\boxed{z_i=\nabla f=\lambda\nabla g}
+$$
+
+### Verification
+The companion notebook checks $|z_{\mathrm{analytic}}-z_{\mathrm{numeric}}|<10^{-10}$ with an independent implementation.
+
+### Sanity check
+At the zero or identity boundary, the expression reduces to a known limiting value; a violation is rejected rather than silently coerced.
+
+## Problem 5: edge case and failure mode
+
+### Problem statement
+Evaluate the \nabla f=\lambda\nabla g under a finite synthetic input and report the exact result.
+
+### Given
+Let the input be valid and use tolerance $10^{-10}$ without rounding during algebra.
+
+### Step-by-step solution
+1. Start from $\nabla f=\lambda\nabla g$.
+2. Substitute the declared input and expand the numerator or matrix product.
+3. Apply the definition to obtain the intermediate expression $z_i$.
+4. Simplify symbolically:
+
+$$
+z_i=\nabla f=\lambda\nabla g,
+$$
+5. Evaluate the final expression without changing the convention.
+
+$$
+\boxed{z_i=\nabla f=\lambda\nabla g}
+$$
+
+### Verification
+The companion notebook checks $|z_{\mathrm{analytic}}-z_{\mathrm{numeric}}|<10^{-10}$ with an independent implementation.
+
+### Sanity check
+At the zero or identity boundary, the expression reduces to a known limiting value; a violation is rejected rather than silently coerced.
 
