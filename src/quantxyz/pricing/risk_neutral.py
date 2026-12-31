@@ -42,14 +42,26 @@ def risk_neutral_monte_carlo_price(
 
 
 def put_call_parity_residual(
-    call: float, put: float, spot: float, strike: float, maturity: float, rate: float, dividend_yield: float = 0.0
+    call: float,
+    put: float,
+    spot: float,
+    strike: float,
+    maturity: float,
+    rate: float,
+    dividend_yield: float = 0.0,
 ) -> float:
     """Return the residual of dividend-adjusted European put-call parity."""
     return call - put - spot * exp(-dividend_yield * maturity) + strike * exp(-rate * maturity)
 
 
 def bsm_reference_price(
-    spot: float, strike: float, maturity: float, rate: float, volatility: float, option: str = "call", dividend_yield: float = 0.0
+    spot: float,
+    strike: float,
+    maturity: float,
+    rate: float,
+    volatility: float,
+    option: str = "call",
+    dividend_yield: float = 0.0,
 ) -> float:
     """Named reference used by model-comparison reports."""
     return black_scholes_price(spot, strike, maturity, rate, volatility, option, dividend_yield)
