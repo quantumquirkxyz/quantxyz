@@ -147,6 +147,41 @@ def _unspaced_math_differential_errors(source: str) -> list[str]:
     return errors
 
 
+def _strict_markdown_math_errors(source: str) -> list[str]:
+    """Enforce the GitHub-safe Markdown math contract for every source file."""
+    errors: list[str] = []
+    lines = source.splitlines()
+    for number, line in enumerate(lines, start=1):
+        if "\\operatorname{" in line:
+            errors.append(f"line {number}: use \\mathrm{{...}} instead of \\operatorname{{...}}")
+        if "\\(" in line or "\\)" in line or "\\[" in line or "\\]" in line:
+            errors.append(f"line {number}: use Markdown $...$ or $$...$$ delimiters")
+        if re.search(r"`\$\$?|\$\$?`", line):
+            errors.append(f"line {number}: do not wrap math delimiters in backticks")
+    spans = re.compile(r"\$\$(.*?)\$\$|(?<!\$)\$(?!\$)(.*?)(?<!\$)\$(?!\$)", re.DOTALL)
+    for match in spans.finditer(source):
+        block = match.group(1) if match.group(1) is not None else match.group(2)
+        if block is None:
+            continue
+        if re.search(r"(?<!\\),d[txsuyzw]\b", block):
+            line = source.count("\n", 0, match.start()) + 1
+            errors.append(rf"line {line}: use \,d<variable> for differentials")
+    display_open = True
+    for index, line in enumerate(lines):
+        if "$$" not in line:
+            continue
+        if line.strip() != "$$":
+            errors.append(f"line {index + 1}: display $$ delimiters must occupy their own lines")
+            continue
+        if display_open:
+            if index > 0 and lines[index - 1].strip():
+                errors.append(f"line {index + 1}: opening $$ requires a blank line")
+        elif index + 1 < len(lines) and lines[index + 1].strip():
+            errors.append(f"line {index + 1}: closing $$ requires a blank line")
+        display_open = not display_open
+    return errors
+
+
 def _markdown_and_notebook_math_errors() -> list[str]:
     errors: list[str] = []
     candidates = list(ROOT.rglob("*.md")) + list(ROOT.rglob("*.ipynb"))
@@ -169,6 +204,10 @@ def _markdown_and_notebook_math_errors() -> list[str]:
         errors.extend(
             f"{path.relative_to(ROOT)}: {message}"
             for message in _unspaced_math_differential_errors(source)
+        )
+        errors.extend(
+            f"{path.relative_to(ROOT)}: {message}"
+            for message in _strict_markdown_math_errors(source)
         )
     return errors
 
