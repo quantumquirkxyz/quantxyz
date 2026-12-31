@@ -13,7 +13,7 @@ not automatic properties of a simulator.
 For sample standard deviation $s=2.00$ and $M=10{,}000$,
 
 $$
-\operatorname{SE}(\bar Y)=\frac{s}{\sqrt{M}}
+\mathrm{SE}(\bar Y)=\frac{s}{\sqrt{M}}
 =\frac{2.00}{100}=0.0200.
 $$
 
