@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from collections.abc import Mapping
+from collections.abc import Mapping, Sequence
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from hashlib import sha256
@@ -75,7 +75,7 @@ def validate_schema(row: Mapping[str, Any]) -> None:
         raise ValueError("revision must be non-negative")
 
 
-def deterministic_dataset_hash(rows: list[Mapping[str, Any]]) -> str:
+def deterministic_dataset_hash(rows: Sequence[Mapping[str, Any]]) -> str:
     """Hash a canonical row representation for deterministic replay."""
     encoded_rows = ["|".join(f"{key}={row[key]}" for key in sorted(row)) for row in rows]
     canonical = "\n".join(sorted(encoded_rows)).encode("utf-8")
