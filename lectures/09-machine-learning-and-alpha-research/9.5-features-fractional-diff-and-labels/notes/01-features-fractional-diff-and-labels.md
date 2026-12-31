@@ -7,14 +7,18 @@ Feature construction changes the information available to a model. Labels must d
 ## Fractional differentiation
 
 For order $d$, the backward fractional-difference weights are
+
 $$
 w_0=1,\qquad
 w_k=-w_{k-1}\frac{d-k+1}{k}.
 $$
+
 For $d=0.5$: $w_0=1$, $w_1=-0.5$, and $w_2=-0.5(-0.5)/2=0.125$. Truncating after two lags gives
+
 $$
 x_t^{(0.5)}=x_t-0.5x_{t-1}+0.125x_{t-2}.
 $$
+
 Truncation is a modelling choice and must be reported.
 
 ## Triple-barrier label
