@@ -34,8 +34,8 @@ when the covariance of the pair is sufficiently negative.
 Let $Y^+=g(Z)$ and $Y^-=g(-Z)$. Then
 
 $$
-\operatorname{Var}\left(\frac{Y^++Y^-}{2}\right)
-=\frac14\left(\operatorname{Var}(Y^+)+\operatorname{Var}(Y^-)+2\operatorname{Cov}(Y^+,Y^-)\right).
+\mathrm{Var}\left(\frac{Y^++Y^-}{2}\right)
+=\frac14\left(\mathrm{Var}(Y^+)+\mathrm{Var}(Y^-)+2\mathrm{Cov}(Y^+,Y^-)\right).
 $$
 
 Negative covariance lowers the result.
