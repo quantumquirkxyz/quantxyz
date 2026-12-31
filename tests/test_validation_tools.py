@@ -104,6 +104,15 @@ def test_markdown_math_validator_rejects_inline_display_and_unspaced_differentia
     assert not validate_latex._unspaced_math_differential_errors(r"$g(x)\,dy$")
 
 
+def test_strict_markdown_math_contract_rejects_unsafe_delimiters() -> None:
+    broken = "text $$x$$\n\\operatorname{Var}(X)\n\\(y\\)\n$z,dt$\n`$q$`"
+    errors = validate_latex._strict_markdown_math_errors(broken)
+    assert len(errors) >= 5
+    assert any("blank line" in error for error in errors)
+    assert any("operatorname" in error for error in errors)
+    assert any("backticks" in error for error in errors)
+
+
 def test_lecture_validator_rejects_template_math_and_missing_display_spacing() -> None:
     broken = "define\n$$\nx^2\n$$\nA training event uses " + chr(96) + "lim_{h→0}" + chr(96) + "."
     assert any(
