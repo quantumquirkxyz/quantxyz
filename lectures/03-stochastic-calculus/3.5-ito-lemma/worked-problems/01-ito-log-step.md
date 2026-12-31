@@ -4,7 +4,6 @@ Let $S_0=80$, $\mu=0.06$, $\sigma=0.25$, $\Delta t=0.5$, and
 $\Delta W=0.3$. Applying the logarithmic Itô formula gives
 
 $$
-
 \Delta\ln S
 =\left(0.06-\frac12(0.25)^2\right)(0.5)+0.25(0.3).
 
@@ -14,7 +13,6 @@ Compute the correction: $\frac12(0.25)^2=0.03125$. The drift part is
 $ (0.06-0.03125)(0.5)=0.014375$. The shock part is $0.075$. Therefore
 
 $$
-
 \Delta\ln S=0.014375+0.075=0.089375.
 
 $$
@@ -44,7 +42,6 @@ We compute `slope` as secant approximation [lesson 3.5-ito-lemma].
 10. Report the value only after the check passes (lesson `3.5-ito-lemma`).
 
 $$
-
 slope = (4.0 - 1.0) / (2.0 - 0.0) = 1.5 (lesson `3.5-ito-lemma`).
 
 $$
