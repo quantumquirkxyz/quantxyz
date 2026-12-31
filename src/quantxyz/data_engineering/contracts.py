@@ -77,7 +77,8 @@ def validate_schema(row: Mapping[str, Any]) -> None:
 
 def deterministic_dataset_hash(rows: list[Mapping[str, Any]]) -> str:
     """Hash a canonical row representation for deterministic replay."""
-    canonical = "\n".join(
+    encoded_rows = [
         "|".join(f"{key}={row[key]}" for key in sorted(row)) for row in rows
-    ).encode("utf-8")
+    ]
+    canonical = "\n".join(sorted(encoded_rows)).encode("utf-8")
     return sha256(canonical).hexdigest()
