@@ -56,7 +56,12 @@ def _validate_module(track_id: str, item: dict[str, object], errors: list[str]) 
             errors.append(f"{prefix}: tolerance.status must explain verification state")
 
     gates = item.get("status_gates")
-    if not isinstance(gates, dict) or set(gates) != {"mathematical", "numerical", "pedagogical", "software"}:
+    if not isinstance(gates, dict) or set(gates) != {
+        "mathematical",
+        "numerical",
+        "pedagogical",
+        "software",
+    }:
         errors.append(f"{prefix}: status_gates must contain the four canonical gates")
     elif any(not isinstance(value, bool) for value in gates.values()):
         errors.append(f"{prefix}: status_gates values must be boolean")
@@ -68,7 +73,9 @@ def _validate_module(track_id: str, item: dict[str, object], errors: list[str]) 
         errors.append(f"{prefix}: worked_problems must be a list")
     else:
         for problem in problems:
-            if not isinstance(problem, dict) or not PROBLEM_ID.fullmatch(str(problem.get("id", ""))):
+            if not isinstance(problem, dict) or not PROBLEM_ID.fullmatch(
+                str(problem.get("id", ""))
+            ):
                 errors.append(f"{prefix}: invalid worked problem id {problem}")
             elif not str(problem["id"]).startswith(f"{module_id}."):
                 errors.append(f"{prefix}: worked problem id is not module-scoped")
@@ -115,7 +122,9 @@ def validate() -> list[str]:
                 errors.append(f"{track['id']}: missing artifact {value}")
         gates = manifest.get("status_gates", {})
         if set(gates) != {"mathematical", "numerical", "pedagogical", "software"}:
-            errors.append(f"{track['id']}: track status_gates must contain the four canonical gates")
+            errors.append(
+                f"{track['id']}: track status_gates must contain the four canonical gates"
+            )
         elif any(not isinstance(value, bool) for value in gates.values()):
             errors.append(f"{track['id']}: track status_gates values must be boolean")
         elif any(gates.values()):
