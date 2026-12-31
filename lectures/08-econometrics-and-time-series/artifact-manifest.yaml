@@ -1,0 +1,17 @@
+module_id: T08
+title: Econometrics and Time Series
+status: canonical
+depth: intermediate
+theory_note: lectures/08-econometrics-and-time-series/8.1-returns-and-stylized-facts/notes/01-returns-and-stylized-facts.md
+notebook: lectures/08-econometrics-and-time-series/8.1-returns-and-stylized-facts/notebooks/01-returns.ipynb
+worked_problems:
+- id: T08.P01
+  path: lectures/08-econometrics-and-time-series/8.1-returns-and-stylized-facts/worked-problems/01-returns-and-stylized-facts.md
+references:
+- path: lectures/08-econometrics-and-time-series/references.md
+figures: []
+status_gates:
+  mathematical: false
+  numerical: false
+  pedagogical: false
+  software: false
