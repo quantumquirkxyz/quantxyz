@@ -28,8 +28,8 @@ typical units, and an interpretation.
 | $(\Omega,\mathcal F,\mathbb P)$ | probability space | outcomes, events, probability measure |
 | $X$ | random variable | domain-specific |
 | $\mathbb E[X]$ | expectation | units of $X$ |
-| $\operatorname{Var}(X)$ | variance | units of $X^2$ |
-| $\operatorname{Cov}(X,Y)$ | covariance | units of $XY$ |
+| $\mathrm{Var}(X)$ | variance | units of $X^2$ |
+| $\mathrm{Cov}(X,Y)$ | covariance | units of $XY$ |
 | $\rho$ | correlation | dimensionless, in $[-1,1]$ |
 | $F_X$ | CDF | probability in $[0,1]$ |
 | $f_X$ | density | inverse units of $X$ |
@@ -54,8 +54,8 @@ typical units, and an interpretation.
 | $D(t,T)$ | discount factor | dimensionless |
 | $w$ | portfolio weights | dimensionless |
 | $\Sigma$ | covariance matrix | return$^2$ |
-| $\operatorname{VaR}_\alpha$ | loss quantile | currency or return |
-| $\operatorname{CVaR}_\alpha$ | expected tail loss | currency or return |
+| $\mathrm{VaR}_\alpha$ | loss quantile | currency or return |
+| $\mathrm{CVaR}_\alpha$ | expected tail loss | currency or return |
 
 ## LaTeX patterns
 
