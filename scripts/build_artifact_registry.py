@@ -43,9 +43,16 @@ def build() -> dict[str, object]:
                 {
                     "path": path.relative_to(ROOT).as_posix(),
                     "status": status,
-                    "depth": "foundational" if path.parts[1:2] == ("00-orientation-and-scientific-computing",) else "intermediate",
+                    "depth": "foundational"
+                    if path.parts[1:2] == ("00-orientation-and-scientific-computing",)
+                    else "intermediate",
                     "role": role,
-                    "verified": {"mathematical": False, "numerical": False, "pedagogical": False, "software": False},
+                    "verified": {
+                        "mathematical": False,
+                        "numerical": False,
+                        "pedagogical": False,
+                        "software": False,
+                    },
                 }
             )
     return {"version": "1.0", "generated": True, "artifacts": artifacts}
@@ -53,7 +60,9 @@ def build() -> dict[str, object]:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--output", type=Path, default=ROOT / "governance" / "artifact-registry.yaml")
+    parser.add_argument(
+        "--output", type=Path, default=ROOT / "governance" / "artifact-registry.yaml"
+    )
     args = parser.parse_args()
     args.output.write_text(yaml.safe_dump(build(), sort_keys=False), encoding="utf-8")
     print(f"registered artifacts in {args.output}")
