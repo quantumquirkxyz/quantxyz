@@ -12,7 +12,29 @@ notebook: lectures/01-mathematical-foundations/1.1-single-variable-calculus/note
 worked_problems: []
 references:
 - path: lectures/01-mathematical-foundations/references.md
-figures: []
+figures:
+- path: assets/figures/svd-ellipse.svg
+  generated_by: scripts/generate_figures.py
+- path: lectures/01-mathematical-foundations/assets/calculus.svg
+  generated_by: hand-authored; see the track assets README
+- path: lectures/01-mathematical-foundations/assets/convex-kkt.svg
+  generated_by: hand-authored; see the track assets README
+- path: lectures/01-mathematical-foundations/assets/gaussian-integral.svg
+  generated_by: hand-authored; see the track assets README
+- path: lectures/01-mathematical-foundations/assets/linear-systems.svg
+  generated_by: hand-authored; see the track assets README
+- path: lectures/01-mathematical-foundations/assets/multivariable-gradient.svg
+  generated_by: hand-authored; see the track assets README
+- path: lectures/01-mathematical-foundations/assets/ode-phase-portrait.svg
+  generated_by: hand-authored; see the track assets README
+- path: lectures/01-mathematical-foundations/assets/real-analysis.svg
+  generated_by: hand-authored; see the track assets README
+- path: lectures/01-mathematical-foundations/assets/svd-pca.svg
+  generated_by: hand-authored; see the track assets README
+- path: lectures/01-mathematical-foundations/assets/taylor-series.svg
+  generated_by: hand-authored; see the track assets README
+- path: lectures/01-mathematical-foundations/assets/vectors-and-balls.svg
+  generated_by: hand-authored; see the track assets README
 modules:
 - id: T01.01
   path: lectures/01-mathematical-foundations/1.1-single-variable-calculus
