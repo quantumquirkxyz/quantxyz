@@ -120,6 +120,19 @@ def validate() -> list[str]:
             value = item.get("path")
             if value and not (ROOT / value).is_file():
                 errors.append(f"{track['id']}: missing artifact {value}")
+        figures = manifest.get("figures", [])
+        if not isinstance(figures, list):
+            errors.append(f"{track['id']}: figures must be a list")
+        else:
+            for figure in figures:
+                if not isinstance(figure, dict):
+                    errors.append(f"{track['id']}: figure entry must be a mapping")
+                    continue
+                value = figure.get("path")
+                if not isinstance(value, str) or not (ROOT / value).is_file():
+                    errors.append(f"{track['id']}: missing figure {value}")
+                if not isinstance(figure.get("generated_by"), str) or not figure["generated_by"]:
+                    errors.append(f"{track['id']}: figure generated_by must be declared")
         gates = manifest.get("status_gates", {})
         if set(gates) != {"mathematical", "numerical", "pedagogical", "software"}:
             errors.append(
