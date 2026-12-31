@@ -10,7 +10,7 @@ $\lfloor0.8n\rfloor$ observations in training and the remainder in testing.
 With $n=10$, training contains indices $1$ through $8$ and testing contains
 $9$ and $10$. If predictions are $(1.2,0.8)$ and outcomes are $(1.0,1.0)$,
 the squared errors are $0.04$ and $0.04$, so
-$\operatorname{MSE}=(0.04+0.04)/2=0.04$ and $\operatorname{RMSE}=0.2$.
+$\mathrm{MSE}=(0.04+0.04)/2=0.04$ and $\mathrm{RMSE}=0.2$.
 \section*{References}
 Hastie, T., Tibshirani, R., and Friedman, J. (2009). \emph{The Elements of Statistical Learning}. Springer.
 
@@ -34,7 +34,7 @@ which equals one for the quadratic example and represents curvature.
 A linear function would produce zero in this residual check.
 The zero-residual boundary is therefore a useful diagnostic for a linearized model.
 egin{equation}
-\operatorname{error}=|Q(s)-1|.
+\mathrm{error}=|Q(s)-1|.
 end{equation}
 At the displayed synthetic input the error is zero to machine precision.
 Changing the input unit without changing the formula would invalidate that statement.
