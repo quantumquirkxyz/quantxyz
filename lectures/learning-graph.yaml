@@ -9,7 +9,6 @@ tracks:
     outputs: [compounding_notebook]
     verification_tests: [lecture_validator, notebook_validator]
     mastery_criteria: "Convert simple returns to log returns and reproduce the calculation in a seeded notebook."
-    legacy_phases: []
   - id: T01
     path: 01-mathematical-foundations
     title: Mathematical Foundations
@@ -18,7 +17,6 @@ tracks:
     outputs: [conditioning_analysis, convex_optimization_experiment]
     verification_tests: [lecture_validator, notebook_validator, linear_algebra_tests]
     mastery_criteria: "Derive and verify a conditioning-sensitive linear model and explain each matrix operation."
-    legacy_phases: [P1]
   - id: T02
     path: 02-probability-statistics
     title: Probability and Statistics
@@ -27,7 +25,6 @@ tracks:
     outputs: [sampling_distribution_report, uncertainty_interval]
     verification_tests: [lecture_validator, notebook_validator, statistics_tests]
     mastery_criteria: "Compute expectation, covariance, and a bootstrap interval while stating the sampling assumptions."
-    legacy_phases: [P1, P5, P6]
   - id: T03
     path: 03-stochastic-calculus
     title: Stochastic Processes and Calculus
@@ -36,7 +33,6 @@ tracks:
     outputs: [sde_discretization_comparison, convergence_diagnostic]
     verification_tests: [lecture_validator, notebook_validator, stochastic_tests]
     mastery_criteria: "Implement and diagnose an SDE discretization without confusing a numerical approximation with the exact process."
-    legacy_phases: [P2]
   - id: T04
     path: 04-numerical-methods-and-simulation
     title: Numerical Methods and Simulation
@@ -45,7 +41,6 @@ tracks:
     outputs: [convergence_report, numerical_error_report, calibration_diagnostic]
     verification_tests: [lecture_validator, notebook_validator, numerical_methods_tests]
     mastery_criteria: "Select, implement, and validate a numerical method while reporting stability, error, and assumptions."
-    legacy_phases: [P2]
   - id: T05
     path: 05-market-structure-and-microstructure
     title: Market Structure and Microstructure
@@ -54,7 +49,6 @@ tracks:
     outputs: [order_book_replay, execution_cost_report]
     verification_tests: [lecture_validator, notebook_validator, microstructure_tests]
     mastery_criteria: "Reconstruct a deterministic book state and quantify spread, imbalance, and execution cost."
-    legacy_phases: [P3]
   - id: T06
     path: 06-derivatives-and-volatility
     title: Derivatives and Volatility
@@ -63,7 +57,6 @@ tracks:
     outputs: [pricing_report, parity_check, sensitivity_report]
     verification_tests: [lecture_validator, notebook_validator, pricing_tests]
     mastery_criteria: "Derive, calculate, and cross-check a vanilla option price and its sensitivities under stated assumptions."
-    legacy_phases: [P4]
   - id: T07
     path: 07-fixed-income-rates-and-credit
     title: Fixed Income, Rates, and Credit
@@ -72,7 +65,6 @@ tracks:
     outputs: [bond_sensitivity_report, curve_bootstrap_report]
     verification_tests: [lecture_validator, notebook_validator, fixed_income_tests]
     mastery_criteria: "Price cash flows and explain duration, convexity, curve construction, and survival assumptions."
-    legacy_phases: [P4]
   - id: T08
     path: 08-econometrics-and-time-series
     title: Econometrics and Time Series
@@ -81,7 +73,6 @@ tracks:
     outputs: [baseline_forecast, stationarity_report, volatility_report]
     verification_tests: [lecture_validator, notebook_validator, forecasting_tests]
     mastery_criteria: "Build a time-ordered baseline and distinguish predictive evaluation from causal inference."
-    legacy_phases: [P5]
   - id: T09
     path: 09-machine-learning-and-alpha-research
     title: Machine Learning and Alpha Research
@@ -90,7 +81,6 @@ tracks:
     outputs: [leakage_audit, validation_report]
     verification_tests: [lecture_validator, notebook_validator, machine_learning_tests]
     mastery_criteria: "Evaluate a time-ordered model without leakage and compare it with a simple baseline."
-    legacy_phases: [P5, P6]
   - id: T10
     path: 10-portfolio-risk-and-backtesting
     title: Portfolio Risk and Backtesting
@@ -99,7 +89,6 @@ tracks:
     outputs: [risk_report, costed_backtest, stress_report]
     verification_tests: [lecture_validator, notebook_validator, risk_tests]
     mastery_criteria: "Produce a risk report and cost-aware backtest while documenting data provenance and limitations."
-    legacy_phases: [P6, P7]
   - id: T11
     path: 11-digital-assets-and-defi-quant
     title: Digital Assets and DeFi Quantitative Research
@@ -108,7 +97,6 @@ tracks:
     outputs: [amm_invariant_report, protocol_risk_record]
     verification_tests: [lecture_validator, notebook_validator, crypto_tests]
     mastery_criteria: "Derive constant-product output and separate market, oracle, contract, provenance, and liquidity risks."
-    legacy_phases: [P7]
   - id: T12
     path: 12-data-and-research-engineering
     title: Data and Research Engineering
@@ -117,7 +105,6 @@ tracks:
     outputs: [reproduction_bundle, model_card, publication_draft]
     verification_tests: [lecture_validator, notebook_validator, reproducibility_tests]
     mastery_criteria: "Reproduce an independent result from a pinned protocol and report failures without changing the estimand post hoc."
-    legacy_phases: [P8]
   - id: T13
     path: 13-end-to-end-capstone-studies
     title: End-to-End Capstone Studies
@@ -126,13 +113,9 @@ tracks:
     outputs: [capstone_protocol, reproducible_paper]
     verification_tests: [lecture_validator, notebook_validator, reproducibility_tests]
     mastery_criteria: "Reproduce an integrated study from a pinned protocol and report limitations honestly."
-    legacy_phases: [P8]
 contracts:
   theory_note:
     required_sections: [objective, prerequisites, definitions, derivation, diagram_or_map, references, competence_check, limitations]
   practical_notebook:
     required_metadata: [objective, prerequisites, seed, units, synthetic_scope, limitations]
     required_features: [step_by_step_calculation, visualization, invariant_or_assertion]
-wave9_frontier:
-  topics: [columnar_data, fractional_brownian_motion, deep_hedging, conformal_prediction]
-  artifacts: [docs/tech-stack, docs/wave9, notebooks/wave9]

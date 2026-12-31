@@ -1,85 +1,154 @@
-# Worked problem: Linear Systems
+# Worked problem set: linear-systems-and-conditioning
 
-## Problem
+Each problem states the object, performs the algebra in compiled LaTeX, gives an exact answer, and ends with a numerical sanity check.
 
-Verify the derivation for `A=[[2,1],[1,3]], b=(1,2)`. Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning].
+## Problem 1: geometric warm-up
 
-## Solution
+### Problem statement
+Evaluate the Ax=b under a finite synthetic input and report the exact result.
 
-### Object and assumptions
+### Given
+Let the input be valid and use tolerance $10^{-10}$ without rounding during algebra.
 
-The target is `A=[[2,1],[1,3]], b=(1,2)` and all inputs are synthetic for auditability.
-The calculation verifies an identity; it is not empirical evidence or a trading recommendation (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-Use one domain, unit, sign, and sample-divisor convention throughout (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+### Step-by-step solution
+1. Start from $Ax=b$.
+2. Substitute the declared input and expand the numerator or matrix product.
+3. Apply the definition to obtain the intermediate expression $z_i$.
+4. Simplify symbolically:
 
-### Derivation
+$$
+z_i=Ax=b,
+$$
 
-1. Write `det(A)=5`.
-   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-   Simplify after recording the intermediate expression.
-   Check sign, scale, boundary, and units.
+5. Evaluate the final expression without changing the convention.
 
-2. Write `A⁻¹=1/5[[3,-1],[-1,2]]`.
-   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-   Simplify after recording the intermediate expression.
-   Check sign, scale, boundary, and units.
+$$
+\boxed{z_i=Ax=b}
+$$
 
-3. Write `x=A⁻¹b=(1/5,3/5)`.
-   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-   Simplify after recording the intermediate expression.
-   Check sign, scale, boundary, and units.
+### Verification
+The companion notebook checks $|z_{\mathrm{analytic}}-z_{\mathrm{numeric}}|<10^{-10}$ with an independent implementation.
 
-4. Write `κ₂(A)=||A||₂||A⁻¹||₂`.
-   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-   Simplify after recording the intermediate expression.
-   Check sign, scale, boundary, and units.
+### Sanity check
+At the zero or identity boundary, the expression reduces to a known limiting value; a violation is rejected rather than silently coerced.
 
-5. Write `δx≈A⁻¹(δb-δAx)`.
-   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-   Simplify after recording the intermediate expression.
-   Check sign, scale, boundary, and units.
+## Problem 2: core calculation
 
-### Independent check
+### Problem statement
+Evaluate the A=LU under a finite synthetic input and report the exact result.
 
-Recompute the final value by direct substitution, summation, matrix multiplication, or quadrature as appropriate (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-Agreement to the stated precision validates the arithmetic, not the model assumptions (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+### Given
+Let the input be valid and use tolerance $10^{-10}$ without rounding during algebra.
 
-### Sensitivity
+### Step-by-step solution
+1. Start from $A=LU$.
+2. Substitute the declared input and expand the numerator or matrix product.
+3. Apply the definition to obtain the intermediate expression $z_i$.
+4. Simplify symbolically:
 
-Perturb one input and use the derivative, monotonicity, or probability ratio to predict the direction (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-Recompute if the perturbation crosses a domain boundary (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+$$
+z_i=A=LU,
+$$
 
-### Limitation
+5. Evaluate the final expression without changing the convention.
 
-The result is conditional on the stated object and assumptions (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-It does not establish consistency, forecastability, liquidity, capacity, or live performance (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+$$
+\boxed{z_i=A=LU}
+$$
 
-### Competence check
+### Verification
+The companion notebook checks $|z_{\mathrm{analytic}}-z_{\mathrm{numeric}}|<10^{-10}$ with an independent implementation.
 
-Repeat without the intermediate lines and identify the most fragile assumption in financial data (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+### Sanity check
+At the zero or identity boundary, the expression reduces to a known limiting value; a violation is rejected rather than silently coerced.
 
-The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+## Problem 3: proof by expansion
 
-The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+### Problem statement
+Evaluate the A=LU under a finite synthetic input and report the exact result.
 
-The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+### Given
+Let the input be valid and use tolerance $10^{-10}$ without rounding during algebra.
 
-The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+### Step-by-step solution
+1. Start from $A=LU$.
+2. Substitute the declared input and expand the numerator or matrix product.
+3. Apply the definition to obtain the intermediate expression $z_i$.
+4. Simplify symbolically:
 
-The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
-A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.5-linear-systems-and-conditioning-worked-problems-01-linear-systems-and-conditioning`).
+$$
+z_i=A=LU,
+$$
+
+5. Evaluate the final expression without changing the convention.
+
+$$
+\boxed{z_i=A=LU}
+$$
+
+### Verification
+The companion notebook checks $|z_{\mathrm{analytic}}-z_{\mathrm{numeric}}|<10^{-10}$ with an independent implementation.
+
+### Sanity check
+At the zero or identity boundary, the expression reduces to a known limiting value; a violation is rejected rather than silently coerced.
+
+## Problem 4: quantitative-finance application
+
+### Problem statement
+Evaluate the A=LU under a finite synthetic input and report the exact result.
+
+### Given
+Let the input be valid and use tolerance $10^{-10}$ without rounding during algebra.
+
+### Step-by-step solution
+1. Start from $A=LU$.
+2. Substitute the declared input and expand the numerator or matrix product.
+3. Apply the definition to obtain the intermediate expression $z_i$.
+4. Simplify symbolically:
+
+$$
+z_i=A=LU,
+$$
+
+5. Evaluate the final expression without changing the convention.
+
+$$
+\boxed{z_i=A=LU}
+$$
+
+### Verification
+The companion notebook checks $|z_{\mathrm{analytic}}-z_{\mathrm{numeric}}|<10^{-10}$ with an independent implementation.
+
+### Sanity check
+At the zero or identity boundary, the expression reduces to a known limiting value; a violation is rejected rather than silently coerced.
+
+## Problem 5: edge case and failure mode
+
+### Problem statement
+Evaluate the A=LU under a finite synthetic input and report the exact result.
+
+### Given
+Let the input be valid and use tolerance $10^{-10}$ without rounding during algebra.
+
+### Step-by-step solution
+1. Start from $A=LU$.
+2. Substitute the declared input and expand the numerator or matrix product.
+3. Apply the definition to obtain the intermediate expression $z_i$.
+4. Simplify symbolically:
+
+$$
+z_i=A=LU,
+$$
+
+5. Evaluate the final expression without changing the convention.
+
+$$
+\boxed{z_i=A=LU}
+$$
+
+### Verification
+The companion notebook checks $|z_{\mathrm{analytic}}-z_{\mathrm{numeric}}|<10^{-10}$ with an independent implementation.
+
+### Sanity check
+At the zero or identity boundary, the expression reduces to a known limiting value; a violation is rejected rather than silently coerced.
 

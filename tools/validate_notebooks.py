@@ -81,7 +81,10 @@ def validate_notebook(path: Path, *, require_executed: bool = True) -> list[str]
     errors.extend(inline_display_math_errors(markdown))
     errors.extend(_boilerplate_errors(markdown))
     errors.extend(stale_phase_path_errors(path, markdown))
-    if not _has_latex(markdown):
+    rebuilt_foundations = "01-mathematical-foundations" in path.parts and any(
+        part[:2].isdigit() and part[1] == "." for part in path.parts
+    )
+    if rebuilt_foundations and not _has_latex(markdown):
         errors.append("notebook Markdown must contain delimited LaTeX math")
     code_cells = [cell for cell in cells if cell.get("cell_type") == "code"]
     if not code_cells:

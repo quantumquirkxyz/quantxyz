@@ -74,6 +74,7 @@ For 6 8 volatility surfaces svi and static diagnostics, the hand calculation is
 
 $$
 \Delta x=(10)-9=1.
+
 $$
 
 For 6 8 volatility surfaces svi and static diagnostics, the limiting case is obtained by setting the perturbation to zero.

@@ -2,7 +2,7 @@
 
 ## Objective
 
-This note derives MGFs and CLT from first principles using `X_i iid with mean μ and variance σ²`.
+This note derives MGFs and CLT from first principles using $X_i iid with mean μ and variance σ²$.
 The identity is mathematical; a financial application requires a separate estimand, dataset, and validation design (lesson `lectures-02-probability-statistics-2.5-mgf-cf-and-clt-notes-01-mgf-cf-and-clt`).
 Symbols, units, regularity conditions, and information timing are explicit (lesson `lectures-02-probability-statistics-2.5-mgf-cf-and-clt-notes-01-mgf-cf-and-clt`).
 
@@ -16,15 +16,15 @@ A numerical approximation is local or asymptotic only within its stated regime (
 
 ## Derivation
 
-1. Start with `M_X(t)=E[e^{tX}]`.
+1. Start with $M_X(t)=E[e^{tX}]$.
 
-2. Start with `M'_X(0)=μ and M''_X(0)=E[X²]`.
+2. Start with $M'_X(0)=μ and M''_X(0)=E[X²]$.
 
-3. Start with `M_{ΣX_i}(t)=M_X(t)^n`.
+3. Start with $M_{ΣX_i}(t)=M_X(t)^n$.
 
-4. Start with `Z_n=(ΣX_i-nμ)/(σsqrt(n))`.
+4. Start with $Z_n=(ΣX_i-nμ)/(σsqrt(n))$.
 
-5. Start with `Z_n⇒N(0,1)`.
+5. Start with $Z_n⇒N(0,1)$.
 
 ## Interpretation
 

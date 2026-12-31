@@ -27,6 +27,7 @@ We compute `variance` as mean squared return around zero (lesson `6.1-payoffs-an
 
 $$
 variance = (0.02 ** 2 + (-0.01) ** 2) / 2.0 = 0.00025 (lesson `6.1-payoffs-and-bounds`).
+
 $$
 
 11. Audit checkpoint 1: retain the input, operation, intermediate value, and unit in the research log (lesson `6.1-payoffs-and-bounds`).

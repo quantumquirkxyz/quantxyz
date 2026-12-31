@@ -1,4 +1,4 @@
-# Phase 1 experiment protocol
+# Foundations numerical study protocol
 
 ## Status
 
@@ -23,6 +23,40 @@ Use synthetic inputs with fixed seeds and several controlled regimes:
 - feasible and infeasible optimization constraints.
 
 No real market data or trading performance is evaluated.
+
+## Estimands and measurement
+
+Each endpoint has a declared estimand. Reconstruction error is the norm of the
+difference between the computed factorization and the original matrix,
+normalized by the matrix norm. Monte Carlo error is the root mean-square
+difference from a known analytic value across independent replications.
+Bootstrap coverage is the fraction of intervals containing the known fixture
+parameter. Constraint violation is the maximum positive residual after solving
+the stated optimization problem. Reproducibility is byte equality for the
+canonical report and equality within tolerance for floating-point metrics.
+
+The study therefore separates numerical error from statistical uncertainty:
+increasing the sample size can reduce Monte Carlo variance, but it cannot fix a
+biased discretization or an incorrectly specified objective.
+
+## Execution and provenance
+
+Run the study from the repository root with the relevant project tests and
+record the Git revision, Python version, dependency lock state, operating
+system, seed list, and configuration hash. Every output table must identify
+the regime, sample size, estimator, and tolerance. Raw data is not required;
+the synthetic fixtures are generated from the protocol and are regenerated at
+runtime.
+
+## Acceptance and falsification
+
+An endpoint is accepted only when its invariant checks pass for every declared
+seed and when the result is stable under the documented tolerance sensitivity.
+The protocol is falsified, rather than repaired, when an ill-conditioned
+fixture causes unexplained divergence, an infeasible constraint is reported as
+feasible, bootstrap coverage is materially below its nominal level, or two
+identical seeded runs produce different artifacts. Any post hoc change to an
+endpoint, regime, or threshold requires a new protocol version.
 
 ## Required controls
 

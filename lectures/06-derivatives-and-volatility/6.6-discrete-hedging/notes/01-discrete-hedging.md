@@ -70,6 +70,7 @@ For 6 6 discrete delta hedging error, the hand calculation is
 
 $$
 \Delta x=(8)-7=1.
+
 $$
 
 For 6 6 discrete delta hedging error, the limiting case is obtained by setting the perturbation to zero.

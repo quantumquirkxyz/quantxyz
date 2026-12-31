@@ -2,39 +2,39 @@
 
 ## Problem
 
-Verify the derivation for `min ½wᵀΣw s.t. 1ᵀw=1`. Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-01-mathematical-foundations-worked-problems-01-kkt-allocation].
+Verify the derivation for $min ½wᵀΣw s.t. 1ᵀw=1$. Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-01-mathematical-foundations-worked-problems-01-kkt-allocation].
 
 ## Solution
 
 ### Object and assumptions
 
-The target is `min ½wᵀΣw s.t. 1ᵀw=1` and all inputs are synthetic for auditability.
+The target is $min ½wᵀΣw s.t. 1ᵀw=1$ and all inputs are synthetic for auditability.
 The calculation verifies an identity; it is not empirical evidence or a trading recommendation (lesson `lectures-01-mathematical-foundations-worked-problems-01-kkt-allocation`).
 Use one domain, unit, sign, and sample-divisor convention throughout (lesson `lectures-01-mathematical-foundations-worked-problems-01-kkt-allocation`).
 
 ### Derivation
 
-1. Write `L=½wᵀΣw+λ(1ᵀw-1)`.
+1. Write $L=½wᵀΣw+λ(1ᵀw-1)$.
    Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-worked-problems-01-kkt-allocation`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-2. Write `Σw+λ1=0`.
+2. Write $Σw+λ1=0$.
    Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-worked-problems-01-kkt-allocation`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-3. Write `w=-λΣ⁻¹1`.
+3. Write $w=-λΣ⁻¹1$.
    Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-worked-problems-01-kkt-allocation`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-4. Write `λ=-1/(1ᵀΣ⁻¹1)`.
+4. Write $λ=-1/(1ᵀΣ⁻¹1)$.
    Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-worked-problems-01-kkt-allocation`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-5. Write `w*=Σ⁻¹1/(1ᵀΣ⁻¹1)`.
+5. Write $w*=Σ⁻¹1/(1ᵀΣ⁻¹1)$.
    Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-worked-problems-01-kkt-allocation`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.

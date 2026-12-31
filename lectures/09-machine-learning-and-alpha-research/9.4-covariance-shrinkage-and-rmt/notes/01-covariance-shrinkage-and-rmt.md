@@ -7,39 +7,48 @@ Sample covariance matrices are noisy when the number of assets is not small rela
 ## Definition
 
 Given a sample covariance $S$ and target matrix $F$, linear shrinkage is
+
 $$
 \widehat\Sigma=(1-\alpha)S+\alpha F,
 \qquad 0\le\alpha\le1.
 $$
+
 A common target is the diagonal of $S$, which removes estimated cross-covariances while preserving individual variances.
 
 ## Full derivation
 
 For a one-dimensional variance, let $S=0.04$, target $F=0.02$, and $\alpha=0.25$:
+
 $$
 (1-\alpha)S=0.75(0.04)=0.03,
 \qquad
 \alpha F=0.25(0.02)=0.005.
 $$
+
 Adding the two contributions gives
+
 $$
 \widehat\Sigma=0.03+0.005=0.035.
 $$
 
 For a two-asset sample covariance
+
 $$
 S=\begin{bmatrix}0.04&0.018\0.018&0.09\end{bmatrix},
 \quad
 F=\begin{bmatrix}0.04&0\0&0.09\end{bmatrix},
 $$
+
 the same $\alpha=0.25$ yields diagonal entries unchanged and off-diagonal entry $0.75(0.018)+0.25(0)=0.0135$.
 
 ## Random-matrix diagnostic
 
 If $p$ assets and $n$ observations produce ratio $q=p/n$, the Marchenko–Pastur noise support for standardized iid data is
+
 $$
 [\lambda_-,\lambda_+]=[(1-\sqrt q)^2,(1+\sqrt q)^2], \quad 0<q\le1.
 $$
+
 With $q=0.25$, the interval is $0.25,2.25$. Eigenvalues inside this band are not automatically signal; the diagnostic assumes an iid reference model.
 
 ## Python parity check

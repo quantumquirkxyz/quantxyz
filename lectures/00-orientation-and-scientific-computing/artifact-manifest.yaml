@@ -1,0 +1,107 @@
+schema_version: '2.0'
+module_id: T00
+title: Orientation and Scientific Computing
+status: canonical
+depth: foundational
+contract:
+  canonical_id_pattern: T00.NN
+  missing_artifacts: explicit-null
+  gate_policy: false means not yet verified; no gate is inferred from file existence
+theory_note: lectures/00-orientation-and-scientific-computing/0.1-how-quant-finance-works/notes/01-market-map.md
+notebook: null
+worked_problems: []
+references:
+- path: lectures/00-orientation-and-scientific-computing/references.md
+figures:
+- path: assets/figures/math-gradient-contours.svg
+  generated_by: scripts/generate_figures.py
+modules:
+- id: T00.01
+  path: lectures/00-orientation-and-scientific-computing/0.1-how-quant-finance-works
+  theory_note: lectures/00-orientation-and-scientific-computing/0.1-how-quant-finance-works/notes/01-market-map.md
+  notebook: null
+  implementation:
+  - src/quantxyz/core
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T00.01.P01
+    path: lectures/00-orientation-and-scientific-computing/0.1-how-quant-finance-works/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T00.02
+  path: lectures/00-orientation-and-scientific-computing/0.2-algebra-exponentials-logs-compounding
+  theory_note: lectures/00-orientation-and-scientific-computing/0.2-algebra-exponentials-logs-compounding/notes/01-continuous-compounding.md
+  notebook: lectures/00-orientation-and-scientific-computing/0.2-algebra-exponentials-logs-compounding/notebooks/02-continuous-compounding.ipynb
+  implementation:
+  - src/quantxyz/core
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T00.02.P01
+    path: lectures/00-orientation-and-scientific-computing/0.2-algebra-exponentials-logs-compounding/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T00.03
+  path: lectures/00-orientation-and-scientific-computing/0.3-python-numpy-floating-point
+  theory_note: lectures/00-orientation-and-scientific-computing/0.3-python-numpy-floating-point/notes/01-vectorization-and-roundoff.md
+  notebook: null
+  implementation:
+  - src/quantxyz/core
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T00.03.P01
+    path: lectures/00-orientation-and-scientific-computing/0.3-python-numpy-floating-point/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T00.04
+  path: lectures/00-orientation-and-scientific-computing/0.4-pandas-plotting-research
+  theory_note: lectures/00-orientation-and-scientific-computing/0.4-pandas-plotting-research/notes/01-reproducible-figure.md
+  notebook: null
+  implementation:
+  - src/quantxyz/core
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T00.04.P01
+    path: lectures/00-orientation-and-scientific-computing/0.4-pandas-plotting-research/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+status_gates:
+  mathematical: false
+  numerical: false
+  pedagogical: false
+  software: false

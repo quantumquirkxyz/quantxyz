@@ -1,0 +1,149 @@
+schema_version: '2.0'
+module_id: T12
+title: Data and Research Engineering
+status: canonical
+depth: intermediate
+contract:
+  canonical_id_pattern: T12.NN
+  missing_artifacts: explicit-null
+  gate_policy: false means not yet verified; no gate is inferred from file existence
+theory_note: lectures/12-data-and-research-engineering/12.1-point-in-time-and-survivorship/notes/01-point-in-time-and-survivorship.md
+notebook: null
+worked_problems: []
+references:
+- path: lectures/12-data-and-research-engineering/references.md
+figures:
+- path: assets/figures/pit-lineage.svg
+  generated_by: scripts/generate_figures.py
+modules:
+- id: T12.01
+  path: lectures/12-data-and-research-engineering/12.1-point-in-time-and-survivorship
+  theory_note: lectures/12-data-and-research-engineering/12.1-point-in-time-and-survivorship/notes/01-point-in-time-and-survivorship.md
+  notebook: null
+  implementation:
+  - src/quantxyz/data_engineering
+  - src/quantxyz/experiments
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T12.01.P01
+    path: lectures/12-data-and-research-engineering/12.1-point-in-time-and-survivorship/worked-problems/01-point-in-time-and-survivorship.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T12.02
+  path: lectures/12-data-and-research-engineering/12.2-manifests-hashes-and-partitioned-storage
+  theory_note: lectures/12-data-and-research-engineering/12.2-manifests-hashes-and-partitioned-storage/notes/01-manifests-hashes-and-partitioned-storage.md
+  notebook: null
+  implementation:
+  - src/quantxyz/data_engineering
+  - src/quantxyz/experiments
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T12.02.P01
+    path: lectures/12-data-and-research-engineering/12.2-manifests-hashes-and-partitioned-storage/worked-problems/01-manifests-hashes-and-partitioned-storage.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T12.03
+  path: lectures/12-data-and-research-engineering/12.3-preregistration-and-falsification
+  theory_note: lectures/12-data-and-research-engineering/12.3-preregistration-and-falsification/notes/01-preregistration-and-falsification.md
+  notebook: null
+  implementation:
+  - src/quantxyz/data_engineering
+  - src/quantxyz/experiments
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T12.03.P01
+    path: lectures/12-data-and-research-engineering/12.3-preregistration-and-falsification/worked-problems/01-preregistration-and-falsification.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T12.04
+  path: lectures/12-data-and-research-engineering/12.4-typed-python-and-property-testing
+  theory_note: lectures/12-data-and-research-engineering/12.4-typed-python-and-property-testing/notes/01-typed-python-and-property-testing.md
+  notebook: null
+  implementation:
+  - src/quantxyz/data_engineering
+  - src/quantxyz/experiments
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T12.04.P01
+    path: lectures/12-data-and-research-engineering/12.4-typed-python-and-property-testing/worked-problems/01-typed-python-and-property-testing.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T12.05
+  path: lectures/12-data-and-research-engineering/12.5-deterministic-replay
+  theory_note: lectures/12-data-and-research-engineering/12.5-deterministic-replay/notes/01-deterministic-replay.md
+  notebook: null
+  implementation:
+  - src/quantxyz/data_engineering
+  - src/quantxyz/experiments
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T12.05.P01
+    path: lectures/12-data-and-research-engineering/12.5-deterministic-replay/worked-problems/01-deterministic-replay.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T12.06
+  path: lectures/12-data-and-research-engineering/12.6-model-cards-and-latex-publication
+  theory_note: lectures/12-data-and-research-engineering/12.6-model-cards-and-latex-publication/notes/01-model-cards-and-latex-publication.md
+  notebook: null
+  implementation:
+  - src/quantxyz/data_engineering
+  - src/quantxyz/experiments
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T12.06.P01
+    path: lectures/12-data-and-research-engineering/12.6-model-cards-and-latex-publication/worked-problems/01-model-cards-and-latex-publication.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+status_gates:
+  mathematical: false
+  numerical: false
+  pedagogical: false
+  software: false

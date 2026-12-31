@@ -71,6 +71,7 @@ For 6 9 path dependent and american options, the hand calculation is
 
 $$
 \Delta x=(5)-4=1.
+
 $$
 
 For 6 9 path dependent and american options, the limiting case is obtained by setting the perturbation to zero.

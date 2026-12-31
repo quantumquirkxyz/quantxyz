@@ -77,6 +77,7 @@ For 6 2 binomial trees and risk neutral pricing, the hand calculation is
 
 $$
 \Delta x=(11)-10=1.
+
 $$
 
 For 6 2 binomial trees and risk neutral pricing, the limiting case is obtained by setting the perturbation to zero.

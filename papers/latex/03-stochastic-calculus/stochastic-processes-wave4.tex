@@ -8,7 +8,7 @@
 This source connects discrete martingales, Brownian motion, and the numerical
 approximation of stochastic differential equations.
 \section{Euler--Maruyama}
-For $dX_t=a(X_t)dt+b(X_t)dW_t$, the grid approximation is
+For $dX_t=a(X_t)\,dt+b(X_t)\,dW_t$, the grid approximation is
 \[
 X_{n+1}=X_n+a(X_n)\Delta t+b(X_n)\sqrt{\Delta t}Z_n,
 \qquad Z_n\sim N(0,1).
@@ -38,7 +38,7 @@ which equals one for the quadratic example and represents curvature.
 A linear function would produce zero in this residual check.
 The zero-residual boundary is therefore a useful diagnostic for a linearized model.
 egin{equation}
-\operatorname{error}=|Q(s)-1|.
+\mathrm{error}=|Q(s)-1|.
 end{equation}
 At the displayed synthetic input the error is zero to machine precision.
 Changing the input unit without changing the formula would invalidate that statement.

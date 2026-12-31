@@ -2,7 +2,7 @@
 
 ## Objective
 
-This note derives portfolio quadratic forms from first principles using `Σ=[[.04,.01],[.01,.09]], w=(.6,.4)`.
+This note derives portfolio quadratic forms from first principles using $Σ=[[.04,.01],[.01,.09]], w=(.6,.4)$.
 The identity is mathematical; a financial application requires a separate estimand, dataset, and validation design (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 Symbols, units, regularity conditions, and information timing are explicit (lesson `lectures-01-mathematical-foundations-notes-01-linear-algebra-and-conditioning`).
 
@@ -16,15 +16,15 @@ A numerical approximation is local or asymptotic only within its stated regime (
 
 ## Derivation
 
-1. Start with `Σw=(.028,.042)`.
+1. Start with $Σw=(.028,.042)$.
 
-2. Start with `wᵀΣw=.0336`.
+2. Start with $wᵀΣw=.0336$.
 
-3. Start with `σ_p=sqrt(.0336)`.
+3. Start with $σ_p=sqrt(.0336)$.
 
-4. Start with `∇_w(wᵀΣw)=2Σw`.
+4. Start with $∇_w(wᵀΣw)=2Σw$.
 
-5. Start with `det(Σ)=.0035>0`.
+5. Start with $det(Σ)=.0035>0$.
 
 ## Interpretation
 

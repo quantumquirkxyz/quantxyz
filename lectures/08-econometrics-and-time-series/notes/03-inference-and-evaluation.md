@@ -15,11 +15,11 @@ Do not present a point estimate as if it were a guaranteed value.
 For fold (k), compute the metric only on that fold:
 
 $$
-\operatorname{MSE}_k=\frac{1}{n_k}\sum_{i\in k}
+\mathrm{MSE}_k=\frac{1}{n_k}\sum_{i\in k}
 (y_i-\widehat y_i)^2.
 $$
 
-Report the vector ((\operatorname{MSE}_1,\ldots,\operatorname{MSE}_K)), not just a pooled average. Fold dispersion reveals regime sensitivity.
+Report the vector ((\mathrm{MSE}_1,\ldots,\mathrm{MSE}_K)), not just a pooled average. Fold dispersion reveals regime sensitivity.
 
 ## 3. Bootstrap caution
 

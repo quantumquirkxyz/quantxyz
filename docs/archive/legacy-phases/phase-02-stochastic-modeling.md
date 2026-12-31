@@ -45,7 +45,7 @@ variance:
 
 $$
 E[S_T] = S_0e^{\mu T},\qquad
-\operatorname{Var}(S_T)=S_0^2e^{2\mu T}(e^{\sigma^2T}-1).
+\mathrm{Var}(S_T)=S_0^2e^{2\mu T}(e^{\sigma^2T}-1).
 $$
 
 This is a methodological vertical slice. Calibration, martingale tests under a

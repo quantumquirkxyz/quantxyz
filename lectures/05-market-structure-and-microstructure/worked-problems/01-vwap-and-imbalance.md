@@ -16,7 +16,7 @@ $I=\frac{4-6}{4+6}=-0.2.$
 
 A buy order fills $2$ units at $101$ and $3$ units at $102$. The total cost
 is $202+306=508$, quantity is $2+3=5$, and
-$\operatorname{VWAP}=508/5=101.6$. The cost above midpoint is $1.6$ per unit.
+$\mathrm{VWAP}=508/5=101.6$. The cost above midpoint is $1.6$ per unit.
 ## Full numerical audit
 
 We compute `quantity` as normalized calculation for 05-market-structure-and-microstructure.

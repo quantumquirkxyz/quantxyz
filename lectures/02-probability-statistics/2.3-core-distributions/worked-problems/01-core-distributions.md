@@ -2,39 +2,39 @@
 
 ## Problem
 
-Verify the derivation for `X~N(μ,σ²)`. Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-02-probability-statistics-2.3-core-distributions-worked-problems-01-core-distributions].
+Verify the derivation for $X~N(μ,σ²)$. Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-02-probability-statistics-2.3-core-distributions-worked-problems-01-core-distributions].
 
 ## Solution
 
 ### Object and assumptions
 
-The target is `X~N(μ,σ²)` and all inputs are synthetic for auditability.
+The target is $X~N(μ,σ²)$ and all inputs are synthetic for auditability.
 The calculation verifies an identity; it is not empirical evidence or a trading recommendation (lesson `lectures-02-probability-statistics-2.3-core-distributions-worked-problems-01-core-distributions`).
 Use one domain, unit, sign, and sample-divisor convention throughout (lesson `lectures-02-probability-statistics-2.3-core-distributions-worked-problems-01-core-distributions`).
 
 ### Derivation
 
-1. Write `f(x)=exp(-(x-μ)²/(2σ²))/(σsqrt(2π))`.
+1. Write $f(x)=exp(-(x-μ)²/(2σ²))/(σsqrt(2π))$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.3-core-distributions-worked-problems-01-core-distributions`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-2. Write `E[X]=μ`.
+2. Write $E[X]=μ$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.3-core-distributions-worked-problems-01-core-distributions`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-3. Write `Var(X)=σ²`.
+3. Write $Var(X)=σ²$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.3-core-distributions-worked-problems-01-core-distributions`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-4. Write `Z=(X-μ)/σ~N(0,1)`.
+4. Write $Z=(X-μ)/σ~N(0,1)$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.3-core-distributions-worked-problems-01-core-distributions`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-5. Write `P(|Z|≤1)=Φ(1)-Φ(-1)`.
+5. Write $P(|Z|≤1)=Φ(1)-Φ(-1)$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.3-core-distributions-worked-problems-01-core-distributions`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.

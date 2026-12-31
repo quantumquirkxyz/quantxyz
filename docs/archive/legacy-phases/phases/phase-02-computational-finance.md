@@ -57,7 +57,7 @@ For a control `C` with independently known mean `m_C`, the adjusted sample is
 
 $$
 Y_i^* = Y_i - \beta(C_i-m_C), \qquad
-\hat\beta = \frac{\widehat{\operatorname{Cov}}(Y,C)}{\widehat{\operatorname{Var}}(C)}.
+\hat\beta = \frac{\widehat{\mathrm{Cov}}(Y,C)}{\widehat{\mathrm{Var}}(C)}.
 $$
 
 The known control mean is a hard assumption. Estimating it from the same

@@ -25,9 +25,9 @@ The cross terms vanish because each coefficient is determined before the new
 Brownian increment.
 
 \section{Itô's lemma and GBM}
-For $dS_t=\mu S_tdt+\sigma S_tdW_t$ and $f(s)=\ln s$,
+For $dS_t=\mu S_t\,dt+\sigma S_t\,dW_t$ and $f(s)=\ln s$,
 \begin{equation}
-d\ln(S_t)=\left(\mu-\frac{1}{2}\sigma^2\right)dt+\sigma dW_t.
+d\ln(S_t)=\left(\mu-\frac{1}{2}\sigma^2\right)\,dt+\sigma dW_t.
 \end{equation}
 Consequently,
 \begin{equation}
@@ -69,7 +69,7 @@ which equals one for the quadratic example and represents curvature.
 A linear function would produce zero in this residual check.
 The zero-residual boundary is therefore a useful diagnostic for a linearized model.
 egin{equation}
-\operatorname{error}=|Q(s)-1|.
+\mathrm{error}=|Q(s)-1|.
 end{equation}
 At the displayed synthetic input the error is zero to machine precision.
 Changing the input unit without changing the formula would invalidate that statement.

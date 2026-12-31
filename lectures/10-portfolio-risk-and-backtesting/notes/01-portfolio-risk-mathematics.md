@@ -24,10 +24,10 @@ A long-only fully invested portfolio satisfies (w_i\ge0) and (sum_iw_i=1).
 
 ## 2. Variance
 
-With covariance matrix (Sigma=\operatorname{Cov}(r_t)),
+With covariance matrix (Sigma=\mathrm{Cov}(r_t)),
 
 $$
-\sigma_p^2=\operatorname{Var}(r_{p,t})=w^\top\Sigma w.
+\sigma_p^2=\mathrm{Var}(r_{p,t})=w^\top\Sigma w.
 $$
 
 For two assets,
@@ -44,19 +44,19 @@ The factor of (2) appears because covariance enters twice in the quadratic expan
 Define marginal contribution to risk for (sigma_p>0):
 
 $$
-\operatorname{MCR}_i=\frac{(\Sigma w)_i}{\sigma_p}.
+\mathrm{MCR}_i=\frac{(\Sigma w)_i}{\sigma_p}.
 $$
 
 Component contribution is
 
 $$
-\operatorname{CR}_i=w_i\operatorname{MCR}_i.
+\mathrm{CR}_i=w_i\mathrm{MCR}_i.
 $$
 
 Summing gives
 
 $$
-\sum_i\operatorname{CR}_i
+\sum_i\mathrm{CR}_i
 =\frac{w^\top\Sigma w}{\sigma_p}
 =\sigma_p.
 $$
@@ -68,7 +68,7 @@ This equality is a diagnostic, not an investment recommendation.
 For loss (L=-V r_p), historical VaR at level (alpha) is the empirical (alpha)-quantile (q_\alpha(L)). Expected shortfall is the mean loss in the worst tail:
 
 $$
-\operatorname{ES}_\alpha=\mathbb{E}[L\mid L\ge\operatorname{VaR}_\alpha].
+\mathrm{ES}_\alpha=\mathbb{E}[L\mid L\ge\mathrm{VaR}_\alpha].
 $$
 
 Finite samples require a precise quantile convention and tail-count rule. A reported number without those conventions is not reproducible.

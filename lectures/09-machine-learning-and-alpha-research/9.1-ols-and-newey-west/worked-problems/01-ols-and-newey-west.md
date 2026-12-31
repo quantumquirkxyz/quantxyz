@@ -13,11 +13,13 @@ $X^\top X=\begin{bmatrix}3&6\6&14\end{bmatrix},\quad X^\top y=\begin{bmatrix}11\
 The determinant is $6$, so
 $(X^\top X)^{-1}=\frac16\begin{bmatrix}14&-6\-6&3\end{bmatrix}.$
 Multiplication gives
+
 $$
 \hat\beta_0=\frac{154-150}{6}=\frac23,
 \qquad
 \hat\beta_1=\frac{-66+75}{6}=\frac32.
 $$
+
 Thus predictions are $13/6,,10/3,,31/6$, and residuals are
 $-1/6,2/3,-1/6$. The residual sum of squares is
 $1/36+4/9+1/36=\frac12.$

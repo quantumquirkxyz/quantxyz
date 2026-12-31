@@ -53,9 +53,9 @@ for a numerical reproduction task, let (y_i) be the reference output and
 \hat y_i the reproduced output for (n) aligned observations. Define
 
 $$
-  \operatorname{MAE}=\frac{1}{n}\sum_{i=1}^{n}|y_i-\hat y_i|,
+  \mathrm{MAE}=\frac{1}{n}\sum_{i=1}^{n}|y_i-\hat y_i|,
   \qquad
-  \operatorname{RMSE}=\sqrt{\frac{1}{n}\sum_{i=1}^{n}(y_i-\hat y_i)^2}.
+  \mathrm{RMSE}=\sqrt{\frac{1}{n}\sum_{i=1}^{n}(y_i-\hat y_i)^2}.
 $$
 
 The protocol must state which one is primary, the units, alignment rule, and

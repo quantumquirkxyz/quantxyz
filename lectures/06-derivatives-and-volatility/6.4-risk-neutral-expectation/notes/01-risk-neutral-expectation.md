@@ -15,7 +15,7 @@ flowchart TD
 
 ## Definitions and assumptions
 
-Under $\mathbb Q$, $dS_t=(r-q)S_tdt+\sigma S_tdW_t^{\mathbb Q}$. For an integrable
+Under $\mathbb Q$, $dS_t=(r-q)S_t\,dt+\sigma S_t\,dW_t^{\mathbb Q}$. For an integrable
 European payoff $H(S_T)$,
 
 $V_0=e^{-rT}\mathbb E^{\mathbb Q}[H(S_T)].$
@@ -72,6 +72,7 @@ For 6 4 risk neutral expectation and the heat equation, the hand calculation is
 
 $$
 \Delta x=(11)-10=1.
+
 $$
 
 For 6 4 risk neutral expectation and the heat equation, the limiting case is obtained by setting the perturbation to zero.

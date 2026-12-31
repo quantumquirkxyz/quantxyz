@@ -16,21 +16,30 @@ assumptions, data timestamp, costs, validation method, and limitations.
 
 ## Recommended Learning Path
 
+<!-- curriculum-index:start -->
 | Order | Learning destination | Purpose |
 |---:|---|---|
-| 1 | [00 — Orientation](lectures/00-orientation-and-scientific-computing/) | Python, data, compounding, plots, and reproducible experiments |
-| 2 | [01 — Mathematical foundations](lectures/01-mathematical-foundations/) and [02 — Probability and statistics](lectures/02-probability-statistics/) | Algebra, calculus, linear algebra, probability, inference, and uncertainty |
-| 3 | [05.1 — Market mechanics](lectures/05-market-structure-and-microstructure/5.1-market-structure/) | Orders, quotes, spreads, liquidity, and how prices are formed |
-| 4 | [07.1 — Cash flows](lectures/07-fixed-income-rates-and-credit/7.1-time-value-cashflows/) and [06.1–06.2 — Payoffs and trees](lectures/06-derivatives-and-volatility/) | Bonds, discounting, option payoffs, and no-arbitrage intuition |
-| 5 | [03 — Stochastic calculus](lectures/03-stochastic-calculus/) and [04 — Numerical methods](lectures/04-numerical-methods-and-simulation/) | Random processes, Itô calculus, simulation, PDEs, and calibration |
-| 6 | [06.3–06.10 — Derivatives](lectures/06-derivatives-and-volatility/) and [07.2–07.6 — Rates and credit](lectures/07-fixed-income-rates-and-credit/) | Black–Scholes, Greeks, volatility surfaces, curves, and credit risk |
-| 7 | [08 — Econometrics](lectures/08-econometrics-and-time-series/) and [09 — ML and alpha research](lectures/09-machine-learning-and-alpha-research/) | Time series, forecasting, leakage control, and honest model evaluation |
-| 8 | [10 — Portfolio and risk](lectures/10-portfolio-risk-and-backtesting/) and [11 — DeFi](lectures/11-digital-assets-and-defi-quant/) | Allocation, execution, stress testing, AMMs, and protocol risk |
-| 9 | [12 — Research engineering](lectures/12-data-and-research-engineering/) and [13 — Capstones](lectures/13-end-to-end-capstone-studies/) | Data lineage, reproducibility, publication, and end-to-end studies |
+| 0 | [00 — Orientation and Scientific Computing](lectures/00-orientation-and-scientific-computing/) | Python, data, compounding, plots, and reproducible experiments |
+| 1 | [01 — Mathematical Foundations](lectures/01-mathematical-foundations/) | Algebra, calculus, linear algebra, analysis, and optimization |
+| 2 | [02 — Probability and Statistics](lectures/02-probability-statistics/) | Probability, inference, dependence, and uncertainty |
+| 3 | [03 — Stochastic Processes and Calculus](lectures/03-stochastic-calculus/) | Brownian motion, martingales, Itô calculus, and SDEs |
+| 4 | [04 — Numerical Methods and Simulation](lectures/04-numerical-methods-and-simulation/) | Stability, Monte Carlo, PDEs, solvers, and calibration |
+| 5 | [05 — Market Structure and Microstructure](lectures/05-market-structure-and-microstructure/) | Orders, quotes, spreads, liquidity, impact, and execution |
+| 6 | [06 — Derivatives and Volatility](lectures/06-derivatives-and-volatility/) | No-arbitrage, options, Greeks, surfaces, and hedging |
+| 7 | [07 — Fixed Income, Rates, and Credit](lectures/07-fixed-income-rates-and-credit/) | Curves, duration, short rates, and credit risk |
+| 8 | [08 — Econometrics and Time Series](lectures/08-econometrics-and-time-series/) | Stationarity, ARIMA, GARCH, cointegration, and forecasting |
+| 9 | [09 — Machine Learning and Alpha Research](lectures/09-machine-learning-and-alpha-research/) | Factors, leakage control, validation, and ML |
+| 10 | [10 — Portfolio Risk and Backtesting](lectures/10-portfolio-risk-and-backtesting/) | Allocation, risk, costs, capacity, and diagnostics |
+| 11 | [11 — Digital Assets and DeFi Quantitative Research](lectures/11-digital-assets-and-defi-quant/) | Perpetuals, AMMs, on-chain risk, and MEV |
+| 12 | [12 — Data and Research Engineering](lectures/12-data-and-research-engineering/) | Data contracts, provenance, testing, and publication |
+| 13 | [13 — End-to-End Capstone Studies](lectures/13-end-to-end-capstone-studies/) | Integrated studies and clean-room reproduction |
+<!-- curriculum-index:end -->
 
-The curriculum places market mechanics before heavy stochastic mathematics:
-understanding orders and fills prevents abstract models from becoming detached
-from execution reality.
+The curriculum builds from orientation and mathematical foundations through
+probability, stochastic calculus, and numerical methods before market
+structure, derivatives, and later research engineering. This dependency order
+lets execution constraints inform applications without replacing the
+mathematical prerequisites those applications require.
 
 ## Five-minute beginner quick start
 

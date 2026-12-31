@@ -32,12 +32,14 @@ Because $\mathbb E[X_i]=p-(1-p)=2p-1$,
 $$
 \mathbb E[S_n]=S_0+\sum_{i=1}^n\mathbb E[X_i]
 =S_0+n(2p-1).
-$$
-
-Also $\operatorname{Var}(X_i)=1-(2p-1)^2=4p(1-p)$. Independence gives
 
 $$
-\operatorname{Var}(S_n)=\sum_{i=1}^n4p(1-p)=4np(1-p).
+
+Also $\mathrm{Var}(X_i)=1-(2p-1)^2=4p(1-p)$. Independence gives
+
+$$
+\mathrm{Var}(S_n)=\sum_{i=1}^n4p(1-p)=4np(1-p).
+
 $$
 
 ## 5. Worked numbers
@@ -46,12 +48,14 @@ Take $S_0=0$, $p=0.6$, and $n=5$. Then
 
 $$
 \mathbb E[S_5]=0+5(2(0.6)-1)=5(0.2)=1,
+
 $$
 
 and
 
 $$
-\operatorname{Var}(S_5)=4(5)(0.6)(0.4)=4.8.
+\mathrm{Var}(S_5)=4(5)(0.6)(0.4)=4.8.
+
 $$
 
 ## 6. Pitfalls
@@ -93,6 +97,7 @@ For 3 1 random walks and markov chains, the hand calculation is
 
 $$
 \Delta x=(6)-5=1.
+
 $$
 
 For 3 1 random walks and markov chains, the limiting case is obtained by setting the perturbation to zero.

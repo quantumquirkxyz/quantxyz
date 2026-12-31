@@ -32,6 +32,7 @@ Therefore the expected sum is
 $$
 \mathbb E\left[\sum_{i=1}^n(\Delta W_i)^2\right]
 =\sum_{i=1}^n\Delta t=n\frac{T}{n}=T.
+
 $$
 
 As the mesh tends to zero, the random sum converges in probability to $T$.
@@ -80,6 +81,7 @@ For 3 3 brownian scaling and quadratic variation, the hand calculation is
 
 $$
 \Delta x=(5)-4=1.
+
 $$
 
 For 3 3 brownian scaling and quadratic variation, the limiting case is obtained by setting the perturbation to zero.

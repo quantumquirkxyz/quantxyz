@@ -6,6 +6,7 @@ The parity calculation first fixes the put value from the call:
 
 $$
 P_0=C_0-S_0+Ke^{-rT}=5.5735260223.
+
 $$
 
 This relation does not identify volatility by itself.  Implied volatility is
@@ -53,6 +54,7 @@ $C_0=100(0.6368306512)-100(0.9512294245)(0.5596176924)=10.4505835722,$
 $$
 P_0=100(0.9512294245)(1-0.5596176924)-100(1-0.6368306512)
 =5.5735260223.
+
 $$
 
 ## Step 2 — verify parity

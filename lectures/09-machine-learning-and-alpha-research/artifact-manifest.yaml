@@ -1,0 +1,191 @@
+schema_version: '2.0'
+module_id: T09
+title: Machine Learning and Alpha Research
+status: canonical
+depth: intermediate
+contract:
+  canonical_id_pattern: T09.NN
+  missing_artifacts: explicit-null
+  gate_policy: false means not yet verified; no gate is inferred from file existence
+theory_note: lectures/09-machine-learning-and-alpha-research/9.1-ols-and-newey-west/notes/01-ols-and-newey-west.md
+notebook: lectures/09-machine-learning-and-alpha-research/9.1-ols-and-newey-west/notebooks/01-ols.ipynb
+worked_problems: []
+references:
+- path: lectures/09-machine-learning-and-alpha-research/references.md
+figures:
+- path: assets/figures/purged-cv-timeline.svg
+  generated_by: scripts/generate_figures.py
+modules:
+- id: T09.01
+  path: lectures/09-machine-learning-and-alpha-research/9.1-ols-and-newey-west
+  theory_note: lectures/09-machine-learning-and-alpha-research/9.1-ols-and-newey-west/notes/01-ols-and-newey-west.md
+  notebook: lectures/09-machine-learning-and-alpha-research/9.1-ols-and-newey-west/notebooks/01-ols.ipynb
+  implementation:
+  - src/quantxyz/ml
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T09.01.P01
+    path: lectures/09-machine-learning-and-alpha-research/9.1-ols-and-newey-west/worked-problems/01-ols-and-newey-west.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T09.02
+  path: lectures/09-machine-learning-and-alpha-research/9.2-regularization-and-bias-variance
+  theory_note: lectures/09-machine-learning-and-alpha-research/9.2-regularization-and-bias-variance/notes/01-regularization-and-bias-variance.md
+  notebook: lectures/09-machine-learning-and-alpha-research/9.2-regularization-and-bias-variance/notebooks/01-ridge.ipynb
+  implementation:
+  - src/quantxyz/ml
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T09.02.P01
+    path: lectures/09-machine-learning-and-alpha-research/9.2-regularization-and-bias-variance/worked-problems/01-regularization-and-bias-variance.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T09.03
+  path: lectures/09-machine-learning-and-alpha-research/9.3-factor-models-and-attribution
+  theory_note: lectures/09-machine-learning-and-alpha-research/9.3-factor-models-and-attribution/notes/01-factor-models-and-attribution.md
+  notebook: null
+  implementation:
+  - src/quantxyz/ml
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T09.03.P01
+    path: lectures/09-machine-learning-and-alpha-research/9.3-factor-models-and-attribution/worked-problems/01-factor-models-and-attribution.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T09.04
+  path: lectures/09-machine-learning-and-alpha-research/9.4-covariance-shrinkage-and-rmt
+  theory_note: lectures/09-machine-learning-and-alpha-research/9.4-covariance-shrinkage-and-rmt/notes/01-covariance-shrinkage-and-rmt.md
+  notebook: null
+  implementation:
+  - src/quantxyz/ml
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T09.04.P01
+    path: lectures/09-machine-learning-and-alpha-research/9.4-covariance-shrinkage-and-rmt/worked-problems/01-covariance-shrinkage-and-rmt.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T09.05
+  path: lectures/09-machine-learning-and-alpha-research/9.5-features-fractional-diff-and-labels
+  theory_note: lectures/09-machine-learning-and-alpha-research/9.5-features-fractional-diff-and-labels/notes/01-features-fractional-diff-and-labels.md
+  notebook: null
+  implementation:
+  - src/quantxyz/ml
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T09.05.P01
+    path: lectures/09-machine-learning-and-alpha-research/9.5-features-fractional-diff-and-labels/worked-problems/01-features-fractional-diff-and-labels.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T09.06
+  path: lectures/09-machine-learning-and-alpha-research/9.6-purged-validation-and-meta-labeling
+  theory_note: lectures/09-machine-learning-and-alpha-research/9.6-purged-validation-and-meta-labeling/notes/01-purged-validation-and-meta-labeling.md
+  notebook: lectures/09-machine-learning-and-alpha-research/9.6-purged-validation-and-meta-labeling/notebooks/01-purged.ipynb
+  implementation:
+  - src/quantxyz/ml
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T09.06.P01
+    path: lectures/09-machine-learning-and-alpha-research/9.6-purged-validation-and-meta-labeling/worked-problems/01-purged-validation-and-meta-labeling.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T09.07
+  path: lectures/09-machine-learning-and-alpha-research/9.7-tree-ensembles-and-calibration
+  theory_note: lectures/09-machine-learning-and-alpha-research/9.7-tree-ensembles-and-calibration/notes/01-tree-ensembles-and-calibration.md
+  notebook: null
+  implementation:
+  - src/quantxyz/ml
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T09.07.P01
+    path: lectures/09-machine-learning-and-alpha-research/9.7-tree-ensembles-and-calibration/worked-problems/01-tree-ensembles-and-calibration.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T09.08
+  path: lectures/09-machine-learning-and-alpha-research/9.8-sequence-modeling-and-honest-baselines
+  theory_note: lectures/09-machine-learning-and-alpha-research/9.8-sequence-modeling-and-honest-baselines/notes/01-sequence-modeling-and-honest-baselines.md
+  notebook: null
+  implementation:
+  - src/quantxyz/ml
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T09.08.P01
+    path: lectures/09-machine-learning-and-alpha-research/9.8-sequence-modeling-and-honest-baselines/worked-problems/01-sequence-modeling-and-honest-baselines.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+status_gates:
+  mathematical: false
+  numerical: false
+  pedagogical: false
+  software: false

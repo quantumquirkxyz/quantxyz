@@ -24,7 +24,7 @@ $$
 For example, a five-period moving average available at (t) is
 
 $$
-\operatorname{MA}_t = \frac{1}{5}\sum_{j=0}^{4}P_{t-j}.
+\mathrm{MA}_t = \frac{1}{5}\sum_{j=0}^{4}P_{t-j}.
 $$
 
 If the feature is computed from a daily bar, the timestamp convention must state whether the bar is known at its close or only at the next session open. A correct formula with an incorrect timestamp convention is still leakage.
@@ -116,7 +116,7 @@ The target must match the decision the model will support.
 For a point forecast (\hat y_t), the squared error is
 
 $$
-\operatorname{MSE}=\frac{1}{n}\sum_{t=1}^n(y_t-\hat y_t)^2.
+\mathrm{MSE}=\frac{1}{n}\sum_{t=1}^n(y_t-\hat y_t)^2.
 $$
 
 For a quantile forecast (\hat q_{\alpha,t}), pinball loss is

@@ -1,0 +1,155 @@
+schema_version: '2.0'
+module_id: T07
+title: Fixed Income, Rates, and Credit
+status: canonical
+depth: intermediate
+contract:
+  canonical_id_pattern: T07.NN
+  missing_artifacts: explicit-null
+  gate_policy: false means not yet verified; no gate is inferred from file existence
+theory_note: null
+notebook: lectures/07-fixed-income-rates-and-credit/7.1-time-value-cashflows/notebooks/01-cashflows.ipynb
+worked_problems: []
+references:
+- path: lectures/07-fixed-income-rates-and-credit/references.md
+figures:
+- path: assets/figures/yield-curve-shifts.svg
+  generated_by: scripts/generate_figures.py
+modules:
+- id: T07.01
+  path: lectures/07-fixed-income-rates-and-credit/7.1-time-value-cashflows
+  theory_note: null
+  notebook: lectures/07-fixed-income-rates-and-credit/7.1-time-value-cashflows/notebooks/01-cashflows.ipynb
+  implementation:
+  - src/quantxyz/instruments
+  - src/quantxyz/curves
+  - src/quantxyz/fixed_income
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T07.01.P01
+    path: lectures/07-fixed-income-rates-and-credit/7.1-time-value-cashflows/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T07.02
+  path: lectures/07-fixed-income-rates-and-credit/7.2-duration-convexity-dv01
+  theory_note: lectures/07-fixed-income-rates-and-credit/7.2-duration-convexity-dv01/notes/01-risk-sensitivities.md
+  notebook: lectures/07-fixed-income-rates-and-credit/7.2-duration-convexity-dv01/notebooks/01-duration.ipynb
+  implementation:
+  - src/quantxyz/instruments
+  - src/quantxyz/curves
+  - src/quantxyz/fixed_income
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T07.02.P01
+    path: lectures/07-fixed-income-rates-and-credit/7.2-duration-convexity-dv01/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T07.03
+  path: lectures/07-fixed-income-rates-and-credit/7.3-yield-curve-bootstrapping
+  theory_note: lectures/07-fixed-income-rates-and-credit/7.3-yield-curve-bootstrapping/notes/01-par-and-spot-curves.md
+  notebook: lectures/07-fixed-income-rates-and-credit/7.3-yield-curve-bootstrapping/notebooks/01-curve.ipynb
+  implementation:
+  - src/quantxyz/instruments
+  - src/quantxyz/curves
+  - src/quantxyz/fixed_income
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T07.03.P01
+    path: lectures/07-fixed-income-rates-and-credit/7.3-yield-curve-bootstrapping/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T07.04
+  path: lectures/07-fixed-income-rates-and-credit/7.4-parametric-curves-swaps
+  theory_note: lectures/07-fixed-income-rates-and-credit/7.4-parametric-curves-swaps/notes/01-nelson-siegel-and-swap-rate.md
+  notebook: lectures/07-fixed-income-rates-and-credit/7.4-parametric-curves-swaps/notebooks/01-nelson-siegel.ipynb
+  implementation:
+  - src/quantxyz/instruments
+  - src/quantxyz/curves
+  - src/quantxyz/fixed_income
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T07.04.P01
+    path: lectures/07-fixed-income-rates-and-credit/7.4-parametric-curves-swaps/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T07.05
+  path: lectures/07-fixed-income-rates-and-credit/7.5-short-rate-models
+  theory_note: lectures/07-fixed-income-rates-and-credit/7.5-short-rate-models/notes/01-vasicek-bond-price.md
+  notebook: lectures/07-fixed-income-rates-and-credit/7.5-short-rate-models/notebooks/01-vasicek-simulation.ipynb
+  implementation:
+  - src/quantxyz/instruments
+  - src/quantxyz/curves
+  - src/quantxyz/fixed_income
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T07.05.P01
+    path: lectures/07-fixed-income-rates-and-credit/7.5-short-rate-models/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T07.06
+  path: lectures/07-fixed-income-rates-and-credit/7.6-credit-risk
+  theory_note: lectures/07-fixed-income-rates-and-credit/7.6-credit-risk/notes/01-hazard-and-survival.md
+  notebook: lectures/07-fixed-income-rates-and-credit/7.6-credit-risk/notebooks/01-survival.ipynb
+  implementation:
+  - src/quantxyz/instruments
+  - src/quantxyz/curves
+  - src/quantxyz/fixed_income
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T07.06.P01
+    path: lectures/07-fixed-income-rates-and-credit/7.6-credit-risk/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+status_gates:
+  mathematical: false
+  numerical: false
+  pedagogical: false
+  software: false

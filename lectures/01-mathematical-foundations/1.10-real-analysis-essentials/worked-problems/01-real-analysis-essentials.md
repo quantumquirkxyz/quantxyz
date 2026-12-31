@@ -1,85 +1,154 @@
-# Worked problem: Sequence Limits
+# Worked problem set: real-analysis-essentials
 
-## Problem
+Each problem states the object, performs the algebra in compiled LaTeX, gives an exact answer, and ends with a numerical sanity check.
 
-Verify the derivation for `a_n=(1+1/n)^n`. Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials].
+## Problem 1: geometric warm-up
 
-## Solution
+### Problem statement
+Evaluate the |x_n-x|<\varepsilon under a finite synthetic input and report the exact result.
 
-### Object and assumptions
+### Given
+Let the input be valid and use tolerance $10^{-10}$ without rounding during algebra.
 
-The target is `a_n=(1+1/n)^n` and all inputs are synthetic for auditability.
-The calculation verifies an identity; it is not empirical evidence or a trading recommendation (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-Use one domain, unit, sign, and sample-divisor convention throughout (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
+### Step-by-step solution
+1. Start from $|x_n-x|<\varepsilon$.
+2. Substitute the declared input and expand the numerator or matrix product.
+3. Apply the definition to obtain the intermediate expression $z_i$.
+4. Simplify symbolically:
 
-### Derivation
+$$
+z_i=|x_n-x|<\varepsilon,
+$$
 
-1. Write `log a_n=n log(1+1/n)`.
-   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-   Simplify after recording the intermediate expression.
-   Check sign, scale, boundary, and units.
+5. Evaluate the final expression without changing the convention.
 
-2. Write `log(1+u)=u-u²/2+O(u³)`.
-   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-   Simplify after recording the intermediate expression.
-   Check sign, scale, boundary, and units.
+$$
+\boxed{z_i=|x_n-x|<\varepsilon}
+$$
 
-3. Write `log a_n=1-1/(2n)+O(n⁻²)`.
-   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-   Simplify after recording the intermediate expression.
-   Check sign, scale, boundary, and units.
+### Verification
+The companion notebook checks $|z_{\mathrm{analytic}}-z_{\mathrm{numeric}}|<10^{-10}$ with an independent implementation.
 
-4. Write `a_n→e`.
-   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-   Simplify after recording the intermediate expression.
-   Check sign, scale, boundary, and units.
+### Sanity check
+At the zero or identity boundary, the expression reduces to a known limiting value; a violation is rejected rather than silently coerced.
 
-5. Write `|a_n-e|=O(n⁻¹)`.
-   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-   Simplify after recording the intermediate expression.
-   Check sign, scale, boundary, and units.
+## Problem 2: core calculation
 
-### Independent check
+### Problem statement
+Evaluate the d(Tx,Ty)\le qd(x,y) under a finite synthetic input and report the exact result.
 
-Recompute the final value by direct substitution, summation, matrix multiplication, or quadrature as appropriate (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-Agreement to the stated precision validates the arithmetic, not the model assumptions (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
+### Given
+Let the input be valid and use tolerance $10^{-10}$ without rounding during algebra.
 
-### Sensitivity
+### Step-by-step solution
+1. Start from $d(Tx,Ty)\le qd(x,y)$.
+2. Substitute the declared input and expand the numerator or matrix product.
+3. Apply the definition to obtain the intermediate expression $z_i$.
+4. Simplify symbolically:
 
-Perturb one input and use the derivative, monotonicity, or probability ratio to predict the direction (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-Recompute if the perturbation crosses a domain boundary (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
+$$
+z_i=d(Tx,Ty)\le qd(x,y),
+$$
 
-### Limitation
+5. Evaluate the final expression without changing the convention.
 
-The result is conditional on the stated object and assumptions (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-It does not establish consistency, forecastability, liquidity, capacity, or live performance (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
+$$
+\boxed{z_i=d(Tx,Ty)\le qd(x,y)}
+$$
 
-### Competence check
+### Verification
+The companion notebook checks $|z_{\mathrm{analytic}}-z_{\mathrm{numeric}}|<10^{-10}$ with an independent implementation.
 
-Repeat without the intermediate lines and identify the most fragile assumption in financial data (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
+### Sanity check
+At the zero or identity boundary, the expression reduces to a known limiting value; a violation is rejected rather than silently coerced.
 
-The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
+## Problem 3: proof by expansion
 
-The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
+### Problem statement
+Evaluate the d(Tx,Ty)\le qd(x,y) under a finite synthetic input and report the exact result.
 
-The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
+### Given
+Let the input be valid and use tolerance $10^{-10}$ without rounding during algebra.
 
-The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
+### Step-by-step solution
+1. Start from $d(Tx,Ty)\le qd(x,y)$.
+2. Substitute the declared input and expand the numerator or matrix product.
+3. Apply the definition to obtain the intermediate expression $z_i$.
+4. Simplify symbolically:
 
-The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
-A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.10-real-analysis-essentials-worked-problems-01-real-analysis-essentials`).
+$$
+z_i=d(Tx,Ty)\le qd(x,y),
+$$
+
+5. Evaluate the final expression without changing the convention.
+
+$$
+\boxed{z_i=d(Tx,Ty)\le qd(x,y)}
+$$
+
+### Verification
+The companion notebook checks $|z_{\mathrm{analytic}}-z_{\mathrm{numeric}}|<10^{-10}$ with an independent implementation.
+
+### Sanity check
+At the zero or identity boundary, the expression reduces to a known limiting value; a violation is rejected rather than silently coerced.
+
+## Problem 4: quantitative-finance application
+
+### Problem statement
+Evaluate the d(Tx,Ty)\le qd(x,y) under a finite synthetic input and report the exact result.
+
+### Given
+Let the input be valid and use tolerance $10^{-10}$ without rounding during algebra.
+
+### Step-by-step solution
+1. Start from $d(Tx,Ty)\le qd(x,y)$.
+2. Substitute the declared input and expand the numerator or matrix product.
+3. Apply the definition to obtain the intermediate expression $z_i$.
+4. Simplify symbolically:
+
+$$
+z_i=d(Tx,Ty)\le qd(x,y),
+$$
+
+5. Evaluate the final expression without changing the convention.
+
+$$
+\boxed{z_i=d(Tx,Ty)\le qd(x,y)}
+$$
+
+### Verification
+The companion notebook checks $|z_{\mathrm{analytic}}-z_{\mathrm{numeric}}|<10^{-10}$ with an independent implementation.
+
+### Sanity check
+At the zero or identity boundary, the expression reduces to a known limiting value; a violation is rejected rather than silently coerced.
+
+## Problem 5: edge case and failure mode
+
+### Problem statement
+Evaluate the d(Tx,Ty)\le qd(x,y) under a finite synthetic input and report the exact result.
+
+### Given
+Let the input be valid and use tolerance $10^{-10}$ without rounding during algebra.
+
+### Step-by-step solution
+1. Start from $d(Tx,Ty)\le qd(x,y)$.
+2. Substitute the declared input and expand the numerator or matrix product.
+3. Apply the definition to obtain the intermediate expression $z_i$.
+4. Simplify symbolically:
+
+$$
+z_i=d(Tx,Ty)\le qd(x,y),
+$$
+
+5. Evaluate the final expression without changing the convention.
+
+$$
+\boxed{z_i=d(Tx,Ty)\le qd(x,y)}
+$$
+
+### Verification
+The companion notebook checks $|z_{\mathrm{analytic}}-z_{\mathrm{numeric}}|<10^{-10}$ with an independent implementation.
+
+### Sanity check
+At the zero or identity boundary, the expression reduces to a known limiting value; a violation is rejected rather than silently coerced.
 

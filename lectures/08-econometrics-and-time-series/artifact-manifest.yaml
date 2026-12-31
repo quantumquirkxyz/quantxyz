@@ -1,0 +1,170 @@
+schema_version: '2.0'
+module_id: T08
+title: Econometrics and Time Series
+status: canonical
+depth: intermediate
+contract:
+  canonical_id_pattern: T08.NN
+  missing_artifacts: explicit-null
+  gate_policy: false means not yet verified; no gate is inferred from file existence
+theory_note: lectures/08-econometrics-and-time-series/8.1-returns-and-stylized-facts/notes/01-returns-and-stylized-facts.md
+notebook: lectures/08-econometrics-and-time-series/8.1-returns-and-stylized-facts/notebooks/01-returns.ipynb
+worked_problems: []
+references:
+- path: lectures/08-econometrics-and-time-series/references.md
+figures:
+- path: assets/figures/garch-diagnostics.svg
+  generated_by: scripts/generate_figures.py
+modules:
+- id: T08.01
+  path: lectures/08-econometrics-and-time-series/8.1-returns-and-stylized-facts
+  theory_note: lectures/08-econometrics-and-time-series/8.1-returns-and-stylized-facts/notes/01-returns-and-stylized-facts.md
+  notebook: lectures/08-econometrics-and-time-series/8.1-returns-and-stylized-facts/notebooks/01-returns.ipynb
+  implementation:
+  - src/quantxyz/econometrics
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T08.01.P01
+    path: lectures/08-econometrics-and-time-series/8.1-returns-and-stylized-facts/worked-problems/01-returns-and-stylized-facts.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T08.02
+  path: lectures/08-econometrics-and-time-series/8.2-stationarity-acf-and-ljung-box
+  theory_note: lectures/08-econometrics-and-time-series/8.2-stationarity-acf-and-ljung-box/notes/01-stationarity-acf-and-ljung-box.md
+  notebook: lectures/08-econometrics-and-time-series/8.2-stationarity-acf-and-ljung-box/notebooks/01-acf.ipynb
+  implementation:
+  - src/quantxyz/econometrics
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T08.02.P01
+    path: lectures/08-econometrics-and-time-series/8.2-stationarity-acf-and-ljung-box/worked-problems/01-stationarity-acf-and-ljung-box.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T08.03
+  path: lectures/08-econometrics-and-time-series/8.3-arma-and-arima
+  theory_note: lectures/08-econometrics-and-time-series/8.3-arma-and-arima/notes/01-arma-and-arima.md
+  notebook: null
+  implementation:
+  - src/quantxyz/econometrics
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T08.03.P01
+    path: lectures/08-econometrics-and-time-series/8.3-arma-and-arima/worked-problems/01-arma-and-arima.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T08.04
+  path: lectures/08-econometrics-and-time-series/8.4-unit-roots-adf-kpss
+  theory_note: lectures/08-econometrics-and-time-series/8.4-unit-roots-adf-kpss/notes/01-unit-roots-adf-kpss.md
+  notebook: null
+  implementation:
+  - src/quantxyz/econometrics
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T08.04.P01
+    path: lectures/08-econometrics-and-time-series/8.4-unit-roots-adf-kpss/worked-problems/01-unit-roots-adf-kpss.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T08.05
+  path: lectures/08-econometrics-and-time-series/8.5-arch-garch-and-realized-volatility
+  theory_note: lectures/08-econometrics-and-time-series/8.5-arch-garch-and-realized-volatility/notes/01-arch-garch-and-realized-volatility.md
+  notebook: lectures/08-econometrics-and-time-series/8.5-arch-garch-and-realized-volatility/notebooks/01-volatility.ipynb
+  implementation:
+  - src/quantxyz/econometrics
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T08.05.P01
+    path: lectures/08-econometrics-and-time-series/8.5-arch-garch-and-realized-volatility/worked-problems/01-arch-garch-and-realized-volatility.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T08.06
+  path: lectures/08-econometrics-and-time-series/8.6-var-granger-and-cointegration
+  theory_note: lectures/08-econometrics-and-time-series/8.6-var-granger-and-cointegration/notes/01-var-granger-and-cointegration.md
+  notebook: null
+  implementation:
+  - src/quantxyz/econometrics
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T08.06.P01
+    path: lectures/08-econometrics-and-time-series/8.6-var-granger-and-cointegration/worked-problems/01-var-granger-and-cointegration.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T08.07
+  path: lectures/08-econometrics-and-time-series/8.7-pairs-trading-and-ornstein-uhlenbeck
+  theory_note: lectures/08-econometrics-and-time-series/8.7-pairs-trading-and-ornstein-uhlenbeck/notes/01-pairs-trading-and-ornstein-uhlenbeck.md
+  notebook: null
+  implementation:
+  - src/quantxyz/econometrics
+  - src/quantxyz/forecasting
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T08.07.P01
+    path: lectures/08-econometrics-and-time-series/8.7-pairs-trading-and-ornstein-uhlenbeck/worked-problems/01-pairs-trading-and-ornstein-uhlenbeck.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+status_gates:
+  mathematical: false
+  numerical: false
+  pedagogical: false
+  software: false

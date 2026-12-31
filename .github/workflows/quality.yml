@@ -24,6 +24,8 @@ jobs:
         run: make quality
       - name: Check internal Markdown links
         run: python tools/check_markdown_links.py
+      - name: Check generated curriculum index
+        run: python scripts/generate_curriculum_index.py check
       - name: Verify release manifest and deterministic replay
         run: |
           python scripts/build_release_manifest.py build

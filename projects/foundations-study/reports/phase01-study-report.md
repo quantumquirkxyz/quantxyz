@@ -56,7 +56,7 @@ an iid bootstrap is not automatically appropriate for them.
 
 ### Conditioning diagnostics
 
-For (A=\operatorname{diag}(1,\epsilon)), (x=(1,-2)^T), and (b=Ax), the
+For (A=\mathrm{diag}(1,\epsilon)), (x=(1,-2)^T), and (b=Ax), the
 condition number is (
 \kappa_2(A)=1/\epsilon). The study compares relative solution error and
 relative residual as (epsilon) decreases. A small residual does not by

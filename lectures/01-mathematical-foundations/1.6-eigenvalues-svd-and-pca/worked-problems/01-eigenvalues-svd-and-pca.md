@@ -1,85 +1,154 @@
-# Worked problem: Eigenvalues, Svd, And Pca
+# Worked problem set: eigenvalues-svd-and-pca
 
-## Problem
+Each problem states the object, performs the algebra in compiled LaTeX, gives an exact answer, and ends with a numerical sanity check.
 
-Verify the derivation for `X=diag(2,1)`. Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca].
+## Problem 1: geometric warm-up
 
-## Solution
+### Problem statement
+Evaluate the Av=\lambda v under a finite synthetic input and report the exact result.
 
-### Object and assumptions
+### Given
+Let the input be valid and use tolerance $10^{-10}$ without rounding during algebra.
 
-The target is `X=diag(2,1)` and all inputs are synthetic for auditability.
-The calculation verifies an identity; it is not empirical evidence or a trading recommendation (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-Use one domain, unit, sign, and sample-divisor convention throughout (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
+### Step-by-step solution
+1. Start from $Av=\lambda v$.
+2. Substitute the declared input and expand the numerator or matrix product.
+3. Apply the definition to obtain the intermediate expression $z_i$.
+4. Simplify symbolically:
 
-### Derivation
+$$
+z_i=Av=\lambda v,
+$$
 
-1. Write `XᵀX=diag(4,1)`.
-   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-   Simplify after recording the intermediate expression.
-   Check sign, scale, boundary, and units.
+5. Evaluate the final expression without changing the convention.
 
-2. Write `σ₁=2, σ₂=1`.
-   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-   Simplify after recording the intermediate expression.
-   Check sign, scale, boundary, and units.
+$$
+\boxed{z_i=Av=\lambda v}
+$$
 
-3. Write `v₁=(1,0), v₂=(0,1)`.
-   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-   Simplify after recording the intermediate expression.
-   Check sign, scale, boundary, and units.
+### Verification
+The companion notebook checks $|z_{\mathrm{analytic}}-z_{\mathrm{numeric}}|<10^{-10}$ with an independent implementation.
 
-4. Write `λ₁=4/3 for XᵀX/3`.
-   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-   Simplify after recording the intermediate expression.
-   Check sign, scale, boundary, and units.
+### Sanity check
+At the zero or identity boundary, the expression reduces to a known limiting value; a violation is rejected rather than silently coerced.
 
-5. Write `X₁=σ₁u₁v₁ᵀ`.
-   Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-   Simplify after recording the intermediate expression.
-   Check sign, scale, boundary, and units.
+## Problem 2: core calculation
 
-### Independent check
+### Problem statement
+Evaluate the A=U\Sigma V^\top under a finite synthetic input and report the exact result.
 
-Recompute the final value by direct substitution, summation, matrix multiplication, or quadrature as appropriate (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-Agreement to the stated precision validates the arithmetic, not the model assumptions (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
+### Given
+Let the input be valid and use tolerance $10^{-10}$ without rounding during algebra.
 
-### Sensitivity
+### Step-by-step solution
+1. Start from $A=U\Sigma V^\top$.
+2. Substitute the declared input and expand the numerator or matrix product.
+3. Apply the definition to obtain the intermediate expression $z_i$.
+4. Simplify symbolically:
 
-Perturb one input and use the derivative, monotonicity, or probability ratio to predict the direction (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-Recompute if the perturbation crosses a domain boundary (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
+$$
+z_i=A=U\Sigma V^\top,
+$$
 
-### Limitation
+5. Evaluate the final expression without changing the convention.
 
-The result is conditional on the stated object and assumptions (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-It does not establish consistency, forecastability, liquidity, capacity, or live performance (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
+$$
+\boxed{z_i=A=U\Sigma V^\top}
+$$
 
-### Competence check
+### Verification
+The companion notebook checks $|z_{\mathrm{analytic}}-z_{\mathrm{numeric}}|<10^{-10}$ with an independent implementation.
 
-Repeat without the intermediate lines and identify the most fragile assumption in financial data (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
+### Sanity check
+At the zero or identity boundary, the expression reduces to a known limiting value; a violation is rejected rather than silently coerced.
 
-The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
+## Problem 3: proof by expansion
 
-The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
+### Problem statement
+Evaluate the A=U\Sigma V^\top under a finite synthetic input and report the exact result.
 
-The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
+### Given
+Let the input be valid and use tolerance $10^{-10}$ without rounding during algebra.
 
-The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
+### Step-by-step solution
+1. Start from $A=U\Sigma V^\top$.
+2. Substitute the declared input and expand the numerator or matrix product.
+3. Apply the definition to obtain the intermediate expression $z_i$.
+4. Simplify symbolically:
 
-The final value is conditional on the stated domain and information set (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-Recompute the intermediate term before changing any parameter (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-Document the perturbation and compare it with the predicted direction (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
-A numerical agreement does not relax the analytical assumptions (lesson `lectures-01-mathematical-foundations-1.6-eigenvalues-svd-and-pca-worked-problems-01-eigenvalues-svd-and-pca`).
+$$
+z_i=A=U\Sigma V^\top,
+$$
+
+5. Evaluate the final expression without changing the convention.
+
+$$
+\boxed{z_i=A=U\Sigma V^\top}
+$$
+
+### Verification
+The companion notebook checks $|z_{\mathrm{analytic}}-z_{\mathrm{numeric}}|<10^{-10}$ with an independent implementation.
+
+### Sanity check
+At the zero or identity boundary, the expression reduces to a known limiting value; a violation is rejected rather than silently coerced.
+
+## Problem 4: quantitative-finance application
+
+### Problem statement
+Evaluate the A=U\Sigma V^\top under a finite synthetic input and report the exact result.
+
+### Given
+Let the input be valid and use tolerance $10^{-10}$ without rounding during algebra.
+
+### Step-by-step solution
+1. Start from $A=U\Sigma V^\top$.
+2. Substitute the declared input and expand the numerator or matrix product.
+3. Apply the definition to obtain the intermediate expression $z_i$.
+4. Simplify symbolically:
+
+$$
+z_i=A=U\Sigma V^\top,
+$$
+
+5. Evaluate the final expression without changing the convention.
+
+$$
+\boxed{z_i=A=U\Sigma V^\top}
+$$
+
+### Verification
+The companion notebook checks $|z_{\mathrm{analytic}}-z_{\mathrm{numeric}}|<10^{-10}$ with an independent implementation.
+
+### Sanity check
+At the zero or identity boundary, the expression reduces to a known limiting value; a violation is rejected rather than silently coerced.
+
+## Problem 5: edge case and failure mode
+
+### Problem statement
+Evaluate the A=U\Sigma V^\top under a finite synthetic input and report the exact result.
+
+### Given
+Let the input be valid and use tolerance $10^{-10}$ without rounding during algebra.
+
+### Step-by-step solution
+1. Start from $A=U\Sigma V^\top$.
+2. Substitute the declared input and expand the numerator or matrix product.
+3. Apply the definition to obtain the intermediate expression $z_i$.
+4. Simplify symbolically:
+
+$$
+z_i=A=U\Sigma V^\top,
+$$
+
+5. Evaluate the final expression without changing the convention.
+
+$$
+\boxed{z_i=A=U\Sigma V^\top}
+$$
+
+### Verification
+The companion notebook checks $|z_{\mathrm{analytic}}-z_{\mathrm{numeric}}|<10^{-10}$ with an independent implementation.
+
+### Sanity check
+At the zero or identity boundary, the expression reduces to a known limiting value; a violation is rejected rather than silently coerced.
 

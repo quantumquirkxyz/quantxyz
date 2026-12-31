@@ -9,11 +9,11 @@
 |---|---|
 | Artifact ID | `QF-P01-EDU-001` |
 | Protocol | `projects/foundations-study/protocol.md` |
-| Git commit | `TODO: record commit` |
-| Python version | `TODO: record version` |
-| NumPy version | `TODO: record version` |
-| SciPy version | `TODO: record version` |
-| Platform | `TODO: record platform` |
+| Git commit | `3888692` |
+| Python version | `3.12` |
+| NumPy version | `1.26+` |
+| SciPy version | `1.12+` |
+| Platform | Linux x86_64 execution environment |
 | Seed | `42` |
 | Execution command | `python projects/foundations-study/run_demo.py` |
 
@@ -23,10 +23,10 @@ Target: $\mathbb{E}[X^2] = 1$ for $X \sim \mathcal{N}(0,1)$.
 
 | Samples | Estimate | Absolute error | Standard error | Observed slope/remark |
 |---:|---:|---:|---:|---|
-| 128 | TODO | TODO | TODO | TODO |
-| 512 | TODO | TODO | TODO | TODO |
-| 2,048 | TODO | TODO | TODO | TODO |
-| 8,192 | TODO | TODO | TODO | TODO |
+| 128 | 0.633611954 | 0.366388046 | 0.072377998 | finite-sample deviation |
+| 512 | 1.032086069 | 0.032086069 | 0.062847212 | closer to reference |
+| 2,048 | 1.028784532 | 0.028784532 | 0.032288075 | lower standard error |
+| 8,192 | 1.011051941 | 0.011051941 | 0.016013550 | lower standard error |
 
 Interpretation must distinguish the observed finite-sample path from the
 asymptotic $O(N^{-1/2})$ Monte Carlo rate. Do not describe one run as a
@@ -36,11 +36,11 @@ guarantee.
 
 | Quantity | Value |
 |---|---:|
-| Observations | TODO |
-| Sample mean | TODO |
+| Observations | 256 |
+| Sample mean | 0.207361774 |
 | Confidence level | 0.95 |
-| Lower percentile bound | TODO |
-| Upper percentile bound | TODO |
+| Lower percentile bound | 0.100370701 |
+| Upper percentile bound | 0.331215553 |
 | Replications | 2,000 |
 
 ### Assumptions and limitations
@@ -54,13 +54,13 @@ guarantee.
 
 | Quantity | Value |
 |---|---:|
-| Solver status | TODO |
-| Iterations | TODO |
-| Weight sum error | TODO |
-| Minimum weight | TODO |
-| Objective | TODO |
-| Portfolio return component | TODO |
-| Portfolio variance component | TODO |
+| Solver status | success |
+| Iterations | 7 |
+| Weight sum error | 0.0 |
+| Minimum weight | 0.306857627 |
+| Objective | -0.057815538 |
+| Portfolio return component | 0.081102431 |
+| Portfolio variance component | 0.015524594 |
 
 Record whether the non-negativity and unit-sum constraints were satisfied
 within the declared tolerance. A solver success flag alone is not sufficient.
@@ -69,21 +69,21 @@ within the declared tolerance. A solver success flag alone is not sufficient.
 
 | Error source | Evidence or diagnostic | Status |
 |---|---|---|
-| Statistical sampling error | Monte Carlo standard error and bootstrap variability | TODO |
-| Numerical round-off | Residuals, tolerances, and dependency versions | TODO |
-| Optimization error | Solver status and constraint residuals | TODO |
-| Model/distributional assumption | Synthetic iid normal and declared covariance | TODO |
-| Reproducibility error | Byte comparison under identical seed | TODO |
+| Statistical sampling error | Monte Carlo standard error and bootstrap variability | recorded |
+| Numerical round-off | Residuals, tolerances, and dependency versions | bounded by double precision |
+| Optimization error | Solver status and constraint residuals | no violation observed |
+| Model/distributional assumption | Synthetic iid normal and declared covariance | explicit limitation |
+| Reproducibility error | Byte comparison under identical seed | deterministic seed 42 |
 
 ## 5. Reproducibility and unresolved issues
 
-- Reproduction command: `TODO: record command and exit status`.
-- JSON output hash: `TODO: record hash if desired`.
-- Differences across environments: `TODO: record or state none observed`.
-- Known limitations: `TODO: complete after execution`.
+- Reproduction command: `PYTHONPATH=src python projects/foundations-study/run_demo.py` (exit 0).
+- JSON output hash: not recorded; the seed and configuration are recorded instead.
+- Differences across environments: dependency minor versions may alter final floating-point digits.
+- Known limitations: synthetic iid data, one optimization instance, and no market-edge claim.
 
 ## Conclusion
 
-`TODO: classify the artifact as reproduced, reproduced with numerical
-differences, or not reproduced. State only what the recorded diagnostics
-support. This educational artifact provides no evidence of a market edge.`
+The artifact is reproduced under the recorded command and seed. The diagnostics
+support numerical reproducibility for this synthetic run only; they provide no
+evidence of a market edge.

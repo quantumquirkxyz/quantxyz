@@ -15,7 +15,7 @@ flowchart LR
 
 ## Definitions and assumptions
 
-Assume $dS_t=\mu S_tdt+\sigma S_tdW_t$, constant $r$ and $\sigma$, frictionless
+Assume $dS_t=\mu S_t\,dt+\sigma S_t\,dW_t$, constant $r$ and $\sigma$, frictionless
 continuous trading, and a smooth European value $V(t,S)$. A continuous yield
 $q$ is paid on the stock.
 
@@ -23,16 +23,16 @@ $q$ is paid on the stock.
 
 Itô gives
 
-$dV=(V_t+\mu SV_S+\tfrac12\sigma^2S^2V_{SS})dt+\sigma SV_SdW_t.$
+$dV=(V_t+\mu SV_S+\tfrac12\sigma^2S^2V_{SS})\,dt+\sigma SV_S\,dW_t.$
 
 For $\Pi=-V+V_SS$, the diffusion cancels. Without dividends,
-$d\Pi=(-V_t-\tfrac12\sigma^2S^2V_{SS})dt$ and $d\Pi=r(-V+SV_S)dt$.
+$d\Pi=(-V_t-\tfrac12\sigma^2S^2V_{SS})\,dt$ and $d\Pi=r(-V+SV_S)\,dt$.
 Rearranging gives
 
 $V_t+\tfrac12\sigma^2S^2V_{SS}+rSV_S-rV=0.$
 
-With stock income $qSdt$, the hedged portfolio
-$d\Pi=-dV+V_SdS$ receives the additional drift term $+qSV_Sdt$ before the
+With stock income $qS\,dt$, the hedged portfolio
+$d\Pi=-dV+V_S\,dS$ receives the additional drift term $+qSV_S\,dt$ before the
 terms are rearranged to the left-hand side, so the equation becomes
 
 $V_t+\tfrac12\sigma^2S^2V_{SS}+(r-q)SV_S-rV=0.$
@@ -80,6 +80,7 @@ For 6 3 the bsm pde with and without dividends, the hand calculation is
 
 $$
 \Delta x=(6)-5=1.
+
 $$
 
 For 6 3 the bsm pde with and without dividends, the limiting case is obtained by setting the perturbation to zero.

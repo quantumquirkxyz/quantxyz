@@ -7,6 +7,7 @@ volatility used to value the two options:
 
 $$
 C_0-P_0=S_0-Ke^{-rT}=100-100e^{-0.05}=4.87705755.
+
 $$
 
 Using the computed call and put gives (10.45058357-5.57352602=4.87705755),
@@ -40,34 +41,40 @@ For a continuously compounded dividend yield,
 
 $$
 C_0-P_0=S_0e^{-qT}-Ke^{-rT}.
+
 $$
 
 Compute the two discounted quantities separately:
 
 $$
 S_0e^{-qT}=100e^{-0.02}=98.01986733,
+
 $$
 
 $$
 Ke^{-rT}=100e^{-0.05}=95.12294245.
+
 $$
 
 Therefore
 
 $$
 C_0-P_0=98.01986733-95.12294245=2.89692488.
+
 $$
 
 Rearrange to isolate the put:
 
 $$
 P_0=C_0-(C_0-P_0)=9.227005-2.89692488=6.33008012.
+
 $$
 
 The result is consistent with the lower bound
 
 $$
 P_0\ge\max(Ke^{-rT}-S_0e^{-qT},0)=0,
+
 $$
 
 and the upper bound $P_0\le Ke^{-rT}=95.12294245$.

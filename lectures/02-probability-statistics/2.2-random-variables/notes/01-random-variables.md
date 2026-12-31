@@ -2,7 +2,7 @@
 
 ## Objective
 
-This note derives transformed random variables from first principles using `X~Uniform(0,1), Y=X²`.
+This note derives transformed random variables from first principles using $X~Uniform(0,1), Y=X²$.
 The identity is mathematical; a financial application requires a separate estimand, dataset, and validation design (lesson `lectures-02-probability-statistics-2.2-random-variables-notes-01-random-variables`).
 Symbols, units, regularity conditions, and information timing are explicit (lesson `lectures-02-probability-statistics-2.2-random-variables-notes-01-random-variables`).
 
@@ -16,15 +16,15 @@ A numerical approximation is local or asymptotic only within its stated regime (
 
 ## Derivation
 
-1. Start with `F_Y(y)=P(X≤sqrt(y))=sqrt(y)`.
+1. Start with $F_Y(y)=P(X≤sqrt(y))=sqrt(y)$.
 
-2. Start with `f_Y(y)=1/(2sqrt(y))`.
+2. Start with $f_Y(y)=1/(2sqrt(y))$.
 
-3. Start with `E[Y]=∫₀¹x²dx=1/3`.
+3. Start with $E[Y]=∫₀¹x²dx=1/3$.
 
-4. Start with `E[Y²]=∫₀¹x⁴dx=1/5`.
+4. Start with $E[Y²]=∫₀¹x⁴dx=1/5$.
 
-5. Start with `Var(Y)=1/5-1/9=4/45`.
+5. Start with $Var(Y)=1/5-1/9=4/45$.
 
 ## Interpretation
 

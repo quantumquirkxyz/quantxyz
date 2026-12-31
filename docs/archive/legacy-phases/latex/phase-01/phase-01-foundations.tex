@@ -7,8 +7,8 @@
 \newtheorem{theorem}{Theorem}
 \newtheorem{remark}{Remark}
 \newcommand{\E}{\mathbb{E}}
-\newcommand{\Var}{\operatorname{Var}}
-\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\Var}{\mathrm{Var}}
+\newcommand{\Cov}{\mathrm{Cov}}
 \title{Phase 1 Foundations: Monte Carlo, Bootstrap, and Conditioning}
 \author{quantxyz research laboratory}
 \date{}
@@ -50,7 +50,7 @@ With
 \[
 s_n^2=\frac{1}{n-1}\sum_{i=1}^n(X_i-\widehat\mu_n)^2,
 \qquad
-\widehat{\operatorname{se}}(\widehat\mu_n)=\frac{s_n}{\sqrt n},
+\widehat{\mathrm{se}}(\widehat\mu_n)=\frac{s_n}{\sqrt n},
 \]
 a nominal normal interval is
 \[
@@ -75,7 +75,7 @@ For $B$ resamples, let
 \]
 The bootstrap standard-error estimate is
 \[
-\widehat{\operatorname{se}}_{\rm boot}
+\widehat{\mathrm{se}}_{\rm boot}
 =\left[\frac1{B-1}\sum_{b=1}^B
 (\widehat\theta_b^*-\overline\theta^*)^2\right]^{1/2}.
 \]

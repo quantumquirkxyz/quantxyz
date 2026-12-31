@@ -54,6 +54,7 @@ For track 06 overview derivatives and volatility hierarchy, the hand calculation
 
 $$
 \Delta x=(4)-3=1.
+
 $$
 
 For track 06 overview derivatives and volatility hierarchy, the limiting case is obtained by setting the perturbation to zero.

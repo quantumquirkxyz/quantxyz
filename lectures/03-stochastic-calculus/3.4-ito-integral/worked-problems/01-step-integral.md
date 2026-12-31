@@ -6,13 +6,15 @@ increments $\Delta W_0=0.4$, $\Delta W_1=-0.1$. The step-process integral is
 $$
 I=H_0\Delta W_0+H_1\Delta W_1
 =1(0.4)+2(-0.1)=0.4-0.2=0.2.
+
 $$
 
 The deterministic isometry target is
 
 $$
-\mathbb E[I^2]=\int_0^1H_t^2dt
+\mathbb E[I^2]=\int_0^1H_t^2\,dt
 =1^2(0.5)+2^2(0.5)=0.5+2=2.5.
+
 $$
 
 The single realized value $I=0.2$ is not expected to equal the population
@@ -39,6 +41,7 @@ We compute `slope` as secant approximation [lesson 3.4-ito-integral].
 
 $$
 slope = (4.0 - 1.0) / (2.0 - 0.0) = 1.5 (lesson `3.4-ito-integral`).
+
 $$
 
 11. Audit checkpoint 1: retain the input, operation, intermediate value, and unit in the research log (lesson `3.4-ito-integral`).

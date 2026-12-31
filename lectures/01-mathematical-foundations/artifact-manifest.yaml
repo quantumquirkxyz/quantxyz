@@ -1,0 +1,253 @@
+schema_version: '2.0'
+module_id: T01
+title: Mathematical Foundations
+status: canonical
+depth: foundational
+contract:
+  canonical_id_pattern: T01.NN
+  missing_artifacts: explicit-null
+  gate_policy: false means not yet verified; no gate is inferred from file existence
+theory_note: lectures/01-mathematical-foundations/1.1-single-variable-calculus/notes/01-single-variable-calculus.md
+notebook: lectures/01-mathematical-foundations/1.1-single-variable-calculus/notebooks/01-derivative.ipynb
+worked_problems: []
+references:
+- path: lectures/01-mathematical-foundations/references.md
+figures:
+- path: assets/figures/svd-ellipse.svg
+  generated_by: scripts/generate_figures.py
+- path: lectures/01-mathematical-foundations/assets/calculus.svg
+  generated_by: hand-authored; see the track assets README
+- path: lectures/01-mathematical-foundations/assets/convex-kkt.svg
+  generated_by: hand-authored; see the track assets README
+- path: lectures/01-mathematical-foundations/assets/gaussian-integral.svg
+  generated_by: hand-authored; see the track assets README
+- path: lectures/01-mathematical-foundations/assets/linear-systems.svg
+  generated_by: hand-authored; see the track assets README
+- path: lectures/01-mathematical-foundations/assets/multivariable-gradient.svg
+  generated_by: hand-authored; see the track assets README
+- path: lectures/01-mathematical-foundations/assets/ode-phase-portrait.svg
+  generated_by: hand-authored; see the track assets README
+- path: lectures/01-mathematical-foundations/assets/real-analysis.svg
+  generated_by: hand-authored; see the track assets README
+- path: lectures/01-mathematical-foundations/assets/svd-pca.svg
+  generated_by: hand-authored; see the track assets README
+- path: lectures/01-mathematical-foundations/assets/taylor-series.svg
+  generated_by: hand-authored; see the track assets README
+- path: lectures/01-mathematical-foundations/assets/vectors-and-balls.svg
+  generated_by: hand-authored; see the track assets README
+modules:
+- id: T01.01
+  path: lectures/01-mathematical-foundations/1.1-single-variable-calculus
+  theory_note: lectures/01-mathematical-foundations/1.1-single-variable-calculus/notes/01-single-variable-calculus.md
+  notebook: lectures/01-mathematical-foundations/1.1-single-variable-calculus/notebooks/01-derivative.ipynb
+  implementation:
+  - src/quantxyz/math
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T01.01.P01
+    path: lectures/01-mathematical-foundations/1.1-single-variable-calculus/worked-problems/01-single-variable-calculus.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T01.02
+  path: lectures/01-mathematical-foundations/1.2-integration-and-gaussian-integrals
+  theory_note: lectures/01-mathematical-foundations/1.2-integration-and-gaussian-integrals/notes/01-integration-and-gaussian-integrals.md
+  notebook: lectures/01-mathematical-foundations/1.2-integration-and-gaussian-integrals/notebooks/01-gaussian.ipynb
+  implementation:
+  - src/quantxyz/math
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T01.02.P01
+    path: lectures/01-mathematical-foundations/1.2-integration-and-gaussian-integrals/worked-problems/01-integration-and-gaussian-integrals.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T01.03
+  path: lectures/01-mathematical-foundations/1.3-taylor-series
+  theory_note: lectures/01-mathematical-foundations/1.3-taylor-series/notes/01-taylor-series.md
+  notebook: lectures/01-mathematical-foundations/1.3-taylor-series/notebooks/01-taylor.ipynb
+  implementation:
+  - src/quantxyz/math
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T01.03.P01
+    path: lectures/01-mathematical-foundations/1.3-taylor-series/worked-problems/01-taylor-series.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T01.04
+  path: lectures/01-mathematical-foundations/1.4-vectors-norms-and-geometry
+  theory_note: lectures/01-mathematical-foundations/1.4-vectors-norms-and-geometry/notes/01-vectors-norms-and-geometry.md
+  notebook: lectures/01-mathematical-foundations/1.4-vectors-norms-and-geometry/notebooks/01-vectors.ipynb
+  implementation:
+  - src/quantxyz/math
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T01.04.P01
+    path: lectures/01-mathematical-foundations/1.4-vectors-norms-and-geometry/worked-problems/01-vectors-norms-and-geometry.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T01.05
+  path: lectures/01-mathematical-foundations/1.5-linear-systems-and-conditioning
+  theory_note: lectures/01-mathematical-foundations/1.5-linear-systems-and-conditioning/notes/01-linear-systems-and-conditioning.md
+  notebook: lectures/01-mathematical-foundations/1.5-linear-systems-and-conditioning/notebooks/01-systems.ipynb
+  implementation:
+  - src/quantxyz/math
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T01.05.P01
+    path: lectures/01-mathematical-foundations/1.5-linear-systems-and-conditioning/worked-problems/01-linear-systems-and-conditioning.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T01.06
+  path: lectures/01-mathematical-foundations/1.6-eigenvalues-svd-and-pca
+  theory_note: lectures/01-mathematical-foundations/1.6-eigenvalues-svd-and-pca/notes/01-eigenvalues-svd-and-pca.md
+  notebook: lectures/01-mathematical-foundations/1.6-eigenvalues-svd-and-pca/notebooks/01-pca.ipynb
+  implementation:
+  - src/quantxyz/math
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T01.06.P01
+    path: lectures/01-mathematical-foundations/1.6-eigenvalues-svd-and-pca/worked-problems/01-eigenvalues-svd-and-pca.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T01.07
+  path: lectures/01-mathematical-foundations/1.7-multivariable-and-matrix-calculus
+  theory_note: lectures/01-mathematical-foundations/1.7-multivariable-and-matrix-calculus/notes/01-multivariable-and-matrix-calculus.md
+  notebook: lectures/01-mathematical-foundations/1.7-multivariable-and-matrix-calculus/notebooks/01-gradient.ipynb
+  implementation:
+  - src/quantxyz/math
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T01.07.P01
+    path: lectures/01-mathematical-foundations/1.7-multivariable-and-matrix-calculus/worked-problems/01-multivariable-and-matrix-calculus.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T01.08
+  path: lectures/01-mathematical-foundations/1.8-convexity-and-kkt
+  theory_note: lectures/01-mathematical-foundations/1.8-convexity-and-kkt/notes/01-convexity-and-kkt.md
+  notebook: lectures/01-mathematical-foundations/1.8-convexity-and-kkt/notebooks/01-convexity.ipynb
+  implementation:
+  - src/quantxyz/math
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T01.08.P01
+    path: lectures/01-mathematical-foundations/1.8-convexity-and-kkt/worked-problems/01-convexity-and-kkt.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T01.09
+  path: lectures/01-mathematical-foundations/1.9-odes-and-dynamical-systems
+  theory_note: lectures/01-mathematical-foundations/1.9-odes-and-dynamical-systems/notes/01-odes-and-dynamical-systems.md
+  notebook: lectures/01-mathematical-foundations/1.9-odes-and-dynamical-systems/notebooks/01-odes.ipynb
+  implementation:
+  - src/quantxyz/math
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T01.09.P01
+    path: lectures/01-mathematical-foundations/1.9-odes-and-dynamical-systems/worked-problems/01-odes-and-dynamical-systems.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T01.10
+  path: lectures/01-mathematical-foundations/1.10-real-analysis-essentials
+  theory_note: lectures/01-mathematical-foundations/1.10-real-analysis-essentials/notes/01-real-analysis-essentials.md
+  notebook: lectures/01-mathematical-foundations/1.10-real-analysis-essentials/notebooks/01-analysis.ipynb
+  implementation:
+  - src/quantxyz/math
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T01.10.P01
+    path: lectures/01-mathematical-foundations/1.10-real-analysis-essentials/worked-problems/01-real-analysis-essentials.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+status_gates:
+  mathematical: false
+  numerical: false
+  pedagogical: false
+  software: false

@@ -1,0 +1,34 @@
+experiment:
+  id: QF-P01-EDU-001
+  hypothesis: Synthetic estimators converge under their declared assumptions.
+  target: estimation_error
+  estimand: finite_sample_error_relative_to_analytic_reference
+  horizon: static_experiment
+  universe: synthetic_normal_and_positive_definite_fixtures
+  data_cutoff: '2026-12-31T00:00:00Z'
+  dataset_hash: synthetic-generated-by-run-demo
+  code_revision: feat/quant-research-foundation
+  config_hash: run-demo-defaults
+  seed: 42
+  primary_metric: monte_carlo_absolute_error
+  metric_direction: minimize
+  artifact_path: projects/foundations-study/reports/numerical-error-report.md
+  train_observations: 256
+  test_observations: 8192
+  features_available_at_decision_time: true
+  data_source: synthetic_local_fixture
+  allowed_transformations: [standardize, bootstrap_resample]
+  transaction_cost_model: not_applicable_synthetic_study
+  slippage_model: not_applicable_synthetic_study
+  latency_assumption: not_applicable_synthetic_study
+  survivorship_bias_check: not_applicable_synthetic_study
+  benchmark: analytic_reference_and_equal_weight_baseline
+  validation:
+    method: walk_forward
+    purging: true
+    embargo: none
+  multiple_testing_control: not_applicable_single_preregistered_study
+  capacity_limit: not_applicable_synthetic_study
+  stress_tests: [sample_size_sweep, conditioning_diagnostic]
+  falsification_test: estimate_does_not_converge_to_declared_reference
+  failed_experiments_log: projects/foundations-study/failed-experiments.md

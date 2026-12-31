@@ -6,12 +6,14 @@ and volatility $\sigma=0.30$. The market price of risk is
 $$
 \lambda=\frac{\mu-r}{\sigma}=\frac{0.10-0.04}{0.30}
 =\frac{0.06}{0.30}=0.20.
+
 $$
 
 Under the measure defined by this constant parameter, the adjusted drift is
 
 $$
 \mu-\sigma\lambda=0.10-0.30(0.20)=0.10-0.06=0.04.
+
 $$
 
 The equality is algebraic under the model assumptions; it is not an empirical
@@ -38,6 +40,7 @@ We compute `loss` as parametric one-tail loss estimate.
 
 $$
 loss = 100.0 * 0.02 * 1.65 = 3.3 (lesson `3.7-girsanov`).
+
 $$
 
 11. Audit checkpoint 1: retain the input, operation, intermediate value, and unit in the research log (lesson `3.7-girsanov`).

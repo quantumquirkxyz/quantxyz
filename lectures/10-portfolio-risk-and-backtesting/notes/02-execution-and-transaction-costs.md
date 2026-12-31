@@ -59,13 +59,13 @@ A market buy crossing the ask has execution price (p=a+delta), where (delta\ge0)
 For portfolio weights (w_t), one-way turnover is
 
 $$
-\operatorname{TO}_t=\frac12\sum_i|w_{i,t}-w_{i,t-1}|.
+\mathrm{TO}_t=\frac12\sum_i|w_{i,t}-w_{i,t-1}|.
 $$
 
-If the proportional cost rate is (c), cost is (c\operatorname{TO}_t) in return units. A simple net return is
+If the proportional cost rate is (c), cost is (c\mathrm{TO}_t) in return units. A simple net return is
 
 $$
-r^{net}_t=w_{t-1}^\top r_t-c\operatorname{TO}_t.
+r^{net}_t=w_{t-1}^\top r_t-c\mathrm{TO}_t.
 $$
 
 All terms are dimensionless. Never subtract a currency amount from a return without normalizing by equity.

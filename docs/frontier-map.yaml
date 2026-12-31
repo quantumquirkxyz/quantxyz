@@ -1,0 +1,18 @@
+version: "1.0"
+purpose: Optional advanced extensions that are not prerequisites for the canonical curriculum.
+extensions:
+  - id: F01
+    title: Rough volatility and Volterra processes
+    topics: [fractional_brownian_motion, rough_volatility, hybrid_simulation]
+    prerequisites: [T03, T04, T06]
+    artifacts: [docs/wave9, lectures/06-derivatives-and-volatility]
+  - id: F02
+    title: Probabilistic machine learning and conformal prediction
+    topics: [probabilistic_ml, conformal_prediction, uncertainty_quantification]
+    prerequisites: [T02, T08, T09]
+    artifacts: [docs/wave9, lectures/09-machine-learning-and-alpha-research]
+  - id: F03
+    title: High-performance quantitative computing
+    topics: [rust, cpp, numba, jax, polars, duckdb, arrow]
+    prerequisites: [T04, T12]
+    artifacts: [docs/tech-stack, lectures/12-data-and-research-engineering]

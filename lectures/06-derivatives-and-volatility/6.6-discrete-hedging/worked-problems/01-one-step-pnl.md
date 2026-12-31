@@ -28,6 +28,7 @@ We compute `variance` as mean squared return around zero (lesson `6.6-discrete-h
 
 $$
 variance = (0.02 ** 2 + (-0.01) ** 2) / 2.0 = 0.00025 (lesson `6.6-discrete-hedging`).
+
 $$
 
 11. Audit checkpoint 1: retain the input, operation, intermediate value, and unit in the research log (lesson `6.6-discrete-hedging`).

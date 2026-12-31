@@ -23,10 +23,11 @@ For a step process $H_t=H_i$ on $(t_i,t_{i+1}]$, define
 
 $$
 \int_0^T H_t\,dW_t=\sum_{i=0}^{n-1}H_i(W_{t_{i+1}}-W_{t_i}),
+
 $$
 
 where $H_i$ is measurable using information available at $t_i$ and
-$\mathbb E[\int_0^T H_t^2dt]<\infty$.
+$\mathbb E[\int_0^T H_t^2\,dt]<\infty$.
 
 ## 4. Itô isometry derivation
 
@@ -37,8 +38,9 @@ $$
 \mathbb E\left[\left(\sum_iH_i\Delta W_i\right)^2\right]
 &=\sum_i\mathbb E[H_i^2(\Delta W_i)^2]\
 &=\sum_i\mathbb E[H_i^2]\Delta t_i\
-&=\mathbb E\left[\int_0^T H_t^2dt\right].
+&=\mathbb E\left[\int_0^T H_t^2\,dt\right].
 \end{aligned}
+
 $$
 
 ## 5. Worked numbers
@@ -46,10 +48,11 @@ $$
 Let $H_t=2$ on $[0,1]$. Then the integral is $2W_1$, its mean is zero, and
 
 $$
-\mathbb E[(2W_1)^2]=4\operatorname{Var}(W_1)=4.
+\mathbb E[(2W_1)^2]=4\mathrm{Var}(W_1)=4.
+
 $$
 
-The isometry gives the same answer: $\int_0^1 2^2dt=4$.
+The isometry gives the same answer: $\int_0^1 2^2\,dt=4$.
 
 ## 6. Pitfalls
 
@@ -89,6 +92,7 @@ For 3 4 it integrals and it isometry, the hand calculation is
 
 $$
 \Delta x=(10)-9=1.
+
 $$
 
 For 3 4 it integrals and it isometry, the limiting case is obtained by setting the perturbation to zero.

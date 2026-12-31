@@ -7,32 +7,40 @@ Regularization deliberately accepts bias to reduce estimator variance. In a high
 ## Definition
 
 Ridge regression solves
+
 $$
 \hat\beta_\lambda
 =\arg\min_\beta \left\{\|y-X\beta\|_2^2+\lambda\|\beta\|_2^2\right\},
 \qquad \lambda\ge0.
 $$
+
 Differentiating gives $X^\top X+\lambda I)\hat\beta=X^\top y$.
 
 ## Full derivation
 
 For one feature $x=2$, one target $y=4$, and $\lambda=1$:
+
 $$
 f(b)=(4-2b)^2+b^2
 =16-16b+5b^2.
 $$
+
 Then
+
 $$
 f'(b)=-16+10b=0
 \quad\Longrightarrow\quad
 \hat b=\frac{16}{10}=1.6.
 $$
+
 The unpenalized solution is $4/2=2$, so the penalty pulls the coefficient toward zero. The objective at the ridge solution is $(4-3.2)^2+1.6^2=0.64+2.56=3.20$.
 
 For a scalar estimator $\hat\theta$ with bias $B$ and variance $V$, squared error decomposes as
+
 $$
 \mathbb E[(\hat\theta-\theta)^2]=V+B^2.
 $$
+
 This identity does not say that more regularization is always better; it says what must be measured.
 
 ## Python parity check

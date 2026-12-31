@@ -2,7 +2,7 @@
 
 ## Objective
 
-This note derives convexity and KKT from first principles using `min (x-2)² subject to x≥1`.
+This note derives convexity and KKT from first principles using $min (x-2)² subject to x≥1$.
 The identity is mathematical; a financial application requires a separate estimand, dataset, and validation design (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
 Symbols, units, regularity conditions, and information timing are explicit (lesson `lectures-01-mathematical-foundations-notes-02-convexity-and-kkt`).
 
@@ -16,15 +16,15 @@ A numerical approximation is local or asymptotic only within its stated regime (
 
 ## Derivation
 
-1. Start with `L=(x-2)²+λ(1-x)`.
+1. Start with $L=(x-2)²+λ(1-x)$.
 
-2. Start with `∂ₓL=2(x-2)-λ=0`.
+2. Start with $∂ₓL=2(x-2)-λ=0$.
 
-3. Start with `λ≥0 and x-1≥0`.
+3. Start with $λ≥0 and x-1≥0$.
 
-4. Start with `λ(x-1)=0`.
+4. Start with $λ(x-1)=0$.
 
-5. Start with `x*=2, λ*=0`.
+5. Start with $x*=2, λ*=0$.
 
 ## Interpretation
 

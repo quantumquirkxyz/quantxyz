@@ -13,7 +13,7 @@ numbers.
 For a floating-point operation, the standard model is
 
 $$
-\operatorname{fl}(x\mathbin{\circ}y)=(x\mathbin{\circ}y)(1+\delta),
+\mathrm{fl}(x\mathbin{\circ}y)=(x\mathbin{\circ}y)(1+\delta),
 \qquad |\delta|\leq u,
 $$
 

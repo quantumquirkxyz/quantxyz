@@ -8,3 +8,26 @@
 - SciPy documentation. [Numerical integration and optimization](https://docs.scipy.org/doc/scipy/)
 
 Examples are self-contained and use no downloaded data.
+
+## How to use the library
+
+Higham's paper and Kloeden--Platen should be read before implementing an SDE
+scheme: they distinguish strong and weak convergence and make clear which
+quantity the discretization is expected to approximate. Glasserman is the
+reference for Monte Carlo estimators, variance reduction, confidence intervals,
+and the distinction between sampling error and model error. Press et al. is a
+useful implementation companion, but numerical recipes are algorithms rather
+than a substitute for a stability argument.
+
+For each numerical experiment, record the following in the notebook or report:
+
+1. the exact or high-precision reference value;
+2. the discretization, tolerance, and stopping rule;
+3. the random seed and number of replications;
+4. the observed error and an uncertainty interval; and
+5. a limiting or pathological case, such as a stiff equation or nearly
+   singular matrix.
+
+The correct conclusion is conditional. A decreasing Monte Carlo error curve
+supports the estimator's finite-sample behavior under the fixture; it does not
+validate a financial model, a market-data feed, or a production calibration.

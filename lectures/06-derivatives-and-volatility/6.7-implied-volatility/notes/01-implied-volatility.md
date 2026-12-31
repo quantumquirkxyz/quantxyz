@@ -25,6 +25,7 @@ $\sigma_M=(\sigma_L+\sigma_U)/2$. Newton follows from
 $$
 \sigma_{n+1}=\sigma_n-\frac{f(\sigma_n)}{f'(\sigma_n)},
 \qquad f'(\sigma)=\mathrm{Vega}(\sigma).
+
 $$
 
 The implementation uses Newton when the candidate remains inside the bracket;
@@ -71,6 +72,7 @@ For 6 7 implied volatility inversion, the hand calculation is
 
 $$
 \Delta x=(5)-4=1.
+
 $$
 
 For 6 7 implied volatility inversion, the limiting case is obtained by setting the perturbation to zero.

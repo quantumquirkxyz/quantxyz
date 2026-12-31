@@ -1,0 +1,15 @@
+version: "1.0"
+purpose: Preserve historical provenance without placing archived material in the learner path.
+rules:
+  canonical_path: lectures/
+  historical_roots:
+    - docs/archive/legacy-phases/
+    - research/archive/
+  learner_navigation_excludes:
+    - docs/archive/
+    - research/archive/
+mappings:
+  - legacy_label: phase
+    replacement: conceptual lecture track
+  - legacy_label: wave
+    replacement: semantic module or frontier extension

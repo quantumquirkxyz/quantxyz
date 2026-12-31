@@ -1,0 +1,165 @@
+schema_version: '2.0'
+module_id: T05
+title: Market Structure and Microstructure
+status: canonical
+depth: intermediate
+contract:
+  canonical_id_pattern: T05.NN
+  missing_artifacts: explicit-null
+  gate_policy: false means not yet verified; no gate is inferred from file existence
+theory_note: null
+notebook: null
+worked_problems: []
+references:
+- path: lectures/05-market-structure-and-microstructure/references.md
+figures:
+- path: assets/figures/lob-book.svg
+  generated_by: scripts/generate_figures.py
+- path: lectures/05-market-structure-and-microstructure/assets/order-book-depth.svg
+  generated_by: hand-authored; see the track assets README
+modules:
+- id: T05.01
+  path: lectures/05-market-structure-and-microstructure/5.1-market-structure
+  theory_note: lectures/05-market-structure-and-microstructure/5.1-market-structure/notes.md
+  notebook: null
+  implementation:
+  - src/quantxyz/microstructure
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T05.01.P01
+    path: lectures/05-market-structure-and-microstructure/5.1-market-structure/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T05.02
+  path: lectures/05-market-structure-and-microstructure/5.2-limit-order-books
+  theory_note: lectures/05-market-structure-and-microstructure/5.2-limit-order-books/notes.md
+  notebook: null
+  implementation:
+  - src/quantxyz/microstructure
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T05.02.P01
+    path: lectures/05-market-structure-and-microstructure/5.2-limit-order-books/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T05.03
+  path: lectures/05-market-structure-and-microstructure/5.3-order-flow
+  theory_note: lectures/05-market-structure-and-microstructure/5.3-order-flow/notes.md
+  notebook: null
+  implementation:
+  - src/quantxyz/microstructure
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T05.03.P01
+    path: lectures/05-market-structure-and-microstructure/5.3-order-flow/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T05.04
+  path: lectures/05-market-structure-and-microstructure/5.4-liquidity-measurement
+  theory_note: lectures/05-market-structure-and-microstructure/5.4-liquidity-measurement/notes.md
+  notebook: null
+  implementation:
+  - src/quantxyz/microstructure
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T05.04.P01
+    path: lectures/05-market-structure-and-microstructure/5.4-liquidity-measurement/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T05.05
+  path: lectures/05-market-structure-and-microstructure/5.5-price-impact
+  theory_note: lectures/05-market-structure-and-microstructure/5.5-price-impact/notes.md
+  notebook: null
+  implementation:
+  - src/quantxyz/microstructure
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T05.05.P01
+    path: lectures/05-market-structure-and-microstructure/5.5-price-impact/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T05.06
+  path: lectures/05-market-structure-and-microstructure/5.6-execution-algorithms
+  theory_note: lectures/05-market-structure-and-microstructure/5.6-execution-algorithms/notes.md
+  notebook: null
+  implementation:
+  - src/quantxyz/microstructure
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T05.06.P01
+    path: lectures/05-market-structure-and-microstructure/5.6-execution-algorithms/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T05.07
+  path: lectures/05-market-structure-and-microstructure/5.7-market-data-replay
+  theory_note: lectures/05-market-structure-and-microstructure/5.7-market-data-replay/notes.md
+  notebook: null
+  implementation:
+  - src/quantxyz/microstructure
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T05.07.P01
+    path: lectures/05-market-structure-and-microstructure/5.7-market-data-replay/worked-problem.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+status_gates:
+  mathematical: false
+  numerical: false
+  pedagogical: false
+  software: false
