@@ -23,6 +23,17 @@ def payload() -> dict[str, object]:
         "stress_tests": ["cost shock", "volatility shock"],
         "falsification_test": "effect vanishes after cost shock",
         "failed_experiments_log": "research/failed-experiments.md",
+        "target": "next_period_return",
+        "horizon": "1 bar",
+        "dataset_hash": "a" * 64,
+        "code_revision": "abc1234",
+        "config_hash": "b" * 64,
+        "seed": 7,
+        "primary_metric": "net_sharpe",
+        "metric_direction": "maximize",
+        "artifact_path": "artifacts/fixture.json",
+        "train_observations": 100,
+        "test_observations": 40,
     }
 
 
@@ -45,7 +56,18 @@ def test_experiment_contract_rejects_unpurged_or_unavailable_features() -> None:
     values["features_available_at_decision_time"] = False
     with pytest.raises(ValueError, match="available"):
         ExperimentContract.from_mapping(values)
+
+
+def test_experiment_contract_rejects_string_boolean_and_naive_cutoff() -> None:
     values = payload()
-    values["validation"] = {"method": "random_split", "purging": False, "embargo": "none"}
+    values["features_available_at_decision_time"] = "false"
+    with pytest.raises(TypeError, match="actual booleans"):
+        ExperimentContract.from_mapping(values)
+    values = payload()
+    values["data_cutoff"] = "2024-01-01T00:00:00"
+    with pytest.raises(ValueError, match="timezone"):
+        ExperimentContract.from_mapping(values)
+    values = payload()
+    values["validation"] = {"method": "walk_forward", "purging": False, "embargo": "none"}
     with pytest.raises(ValueError, match="purging"):
         ExperimentContract.from_mapping(values)
