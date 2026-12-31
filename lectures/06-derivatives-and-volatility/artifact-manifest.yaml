@@ -1,0 +1,17 @@
+module_id: T06
+title: Derivatives and Volatility
+status: canonical
+depth: intermediate
+theory_note: lectures/06-derivatives-and-volatility/6.1-payoffs-and-bounds/notes/01-payoffs-and-bounds.md
+notebook: lectures/06-derivatives-and-volatility/6.1-payoffs-and-bounds/notebooks/01-payoffs-and-bounds.ipynb
+worked_problems:
+- id: T06.P01
+  path: lectures/06-derivatives-and-volatility/6.1-payoffs-and-bounds/worked-problems/01-parity-bounds.md
+references:
+- path: lectures/06-derivatives-and-volatility/references.md
+figures: []
+status_gates:
+  mathematical: false
+  numerical: false
+  pedagogical: false
+  software: false
