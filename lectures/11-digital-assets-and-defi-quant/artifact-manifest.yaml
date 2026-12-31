@@ -12,7 +12,9 @@ notebook: lectures/11-digital-assets-and-defi-quant/11.1-spot-perpetual-funding/
 worked_problems: []
 references:
 - path: lectures/11-digital-assets-and-defi-quant/references.md
-figures: []
+figures:
+- path: assets/figures/amm-slippage.svg
+  generated_by: scripts/generate_figures.py
 modules:
 - id: T11.01
   path: lectures/11-digital-assets-and-defi-quant/11.1-spot-perpetual-funding
