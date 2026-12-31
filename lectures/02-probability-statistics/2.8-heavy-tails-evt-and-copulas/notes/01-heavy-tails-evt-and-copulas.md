@@ -16,15 +16,15 @@ A numerical approximation is local or asymptotic only within its stated regime (
 
 ## Derivation
 
-1. Start with \(E[X^p]<∞ iff p<α\).
+1. Start with $E[X^p]<∞ iff p<α$.
 
-2. Start with \(max(X_i)/n^{1/α} has stable scaling\).
+2. Start with $max(X_i)/n^{1/α} has stable scaling$.
 
-3. Start with \(u=F_X(x), v=F_Y(y) are uniform\).
+3. Start with $u=F_X(x), v=F_Y(y) are uniform$.
 
-4. Start with \(F_{XY}=C(F_X,F_Y)\).
+4. Start with $F_{XY}=C(F_X,F_Y)$.
 
-5. Start with \(α̂⁻¹=k⁻¹Σ_{i=1}^k(logX_{n-i+1}-logX_{n-k})\).
+5. Start with $α̂⁻¹=k⁻¹Σ_{i=1}^k(logX_{n-i+1}-logX_{n-k})$.
 
 ## Interpretation
 
