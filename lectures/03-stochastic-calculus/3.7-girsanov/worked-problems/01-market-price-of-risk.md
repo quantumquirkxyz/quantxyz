@@ -4,7 +4,6 @@ Suppose a synthetic asset has physical drift $\mu=0.10$, short rate $r=0.04$,
 and volatility $\sigma=0.30$. The market price of risk is
 
 $$
-
 \lambda=\frac{\mu-r}{\sigma}=\frac{0.10-0.04}{0.30}
 =\frac{0.06}{0.30}=0.20.
 
@@ -13,7 +12,6 @@ $$
 Under the measure defined by this constant parameter, the adjusted drift is
 
 $$
-
 \mu-\sigma\lambda=0.10-0.30(0.20)=0.10-0.06=0.04.
 
 $$
@@ -41,7 +39,6 @@ We compute `loss` as parametric one-tail loss estimate.
 10. Report the value only after the check passes (lesson `3.7-girsanov`).
 
 $$
-
 loss = 100.0 * 0.02 * 1.65 = 3.3 (lesson `3.7-girsanov`).
 
 $$
