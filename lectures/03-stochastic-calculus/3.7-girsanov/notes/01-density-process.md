@@ -23,7 +23,6 @@ flowchart LR
 For constant market price of risk $\lambda$ over horizon $T$, define
 
 $$
-
 Z_T=\exp\left(-\lambda W_T-\frac12\lambda^2T\right).
 
 $$
@@ -36,7 +35,6 @@ set $dQ=Z_TdP$. Then $W_t^Q=W_t+\lambda t$ is Brownian under $Q$.
 Suppose under $P$,
 
 $$
-
 dS_t=\mu S_t\,dt+\sigma S_t\,dW_t.
 
 $$
@@ -44,7 +42,6 @@ $$
 Since $dW_t=dW_t^Q-\lambda dt$,
 
 $$
-
 dS_t=(\mu-\sigma\lambda)S_t\,dt+\sigma S_t\,dW_t^Q.
 
 $$
@@ -56,7 +53,6 @@ Choosing $\lambda=(\mu-r)/\sigma$ changes the drift to $r$.
 Take $\mu=0.08$, $r=0.03$, and $\sigma=0.20$. Then
 
 $$
-
 \lambda=\frac{0.08-0.03}{0.20}=\frac{0.05}{0.20}=0.25.
 
 $$
@@ -100,7 +96,6 @@ For 3 7 girsanov and a change of measure, this distinction matters whenever scal
 For 3 7 girsanov and a change of measure, the hand calculation is
 
 $$
-
 \Delta x=(5)-4=1.
 
 $$
