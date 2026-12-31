@@ -19,22 +19,22 @@ Use one domain, unit, sign, and sample-divisor convention throughout (lesson `le
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-2. Write `D_KL(P||Q)=Σp_i log(p_i/q_i)≥0`.
+2. Write \(D_KL(P||Q)=Σp_i log(p_i/q_i)≥0\).
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.11-bayesian-kl-and-kelly-worked-problems-01-bayesian-kl-and-kelly`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-3. Write `g(f)=p log(1+bf)+(1-p)log(1-f)`.
+3. Write \(g(f)=p log(1+bf)+(1-p)log(1-f)\).
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.11-bayesian-kl-and-kelly-worked-problems-01-bayesian-kl-and-kelly`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-4. Write `g'(f)=pb/(1+bf)-(1-p)/(1-f)`.
+4. Write \(g'(f)=pb/(1+bf)-(1-p)/(1-f)\).
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.11-bayesian-kl-and-kelly-worked-problems-01-bayesian-kl-and-kelly`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-5. Write `f*=((1+b)p-1)/b`.
+5. Write \(f*=((1+b)p-1)/b\).
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.11-bayesian-kl-and-kelly-worked-problems-01-bayesian-kl-and-kelly`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
