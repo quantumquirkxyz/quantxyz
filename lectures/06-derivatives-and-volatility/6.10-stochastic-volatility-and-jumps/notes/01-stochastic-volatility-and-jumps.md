@@ -18,11 +18,13 @@ flowchart TD
 
 The Heston model uses
 
-$dS_t=rS_tdt+\sqrt{v_t}S_tdW_t^S,$
+$dS_t=rS_t\,dt+\sqrt{v_t}S_t\,dW_t^S,$
 
 $$
-dv_t=\kappa(\theta-v_t)dt+\xi\sqrt{v_t}dW_t^v,
-\qquad dW_t^SdW_t^v=\rho dt.
+
+dv_t=\kappa(\theta-v_t)\,dt+\xi\sqrt{v_t}\,dW_t^v,
+\qquad dW_t^S\,dW_t^v=\rho\,dt.
+
 $$
 
 Merton's jump-diffusion adds compound Poisson jumps to the log return.
@@ -73,7 +75,9 @@ For 6 10 stochastic volatility and jumps, this distinction matters whenever scal
 For 6 10 stochastic volatility and jumps, the hand calculation is
 
 $$
+
 \Delta x=(5)-4=1.
+
 $$
 
 For 6 10 stochastic volatility and jumps, the limiting case is obtained by setting the perturbation to zero.
