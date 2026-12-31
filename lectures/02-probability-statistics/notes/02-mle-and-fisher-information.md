@@ -2,7 +2,7 @@
 
 ## Objective
 
-This note derives Gaussian MLE from first principles using `X_i~N(μ,σ²)`.
+This note derives Gaussian MLE from first principles using \(X_i~N(μ,σ²)\).
 The identity is mathematical; a financial application requires a separate estimand, dataset, and validation design (lesson `lectures-02-probability-statistics-notes-02-mle-and-fisher-information`).
 Symbols, units, regularity conditions, and information timing are explicit (lesson `lectures-02-probability-statistics-notes-02-mle-and-fisher-information`).
 
@@ -16,15 +16,15 @@ A numerical approximation is local or asymptotic only within its stated regime (
 
 ## Derivation
 
-1. Start with `ℓ=-n/2log(2πσ²)-Σ(x_i-μ)²/(2σ²)`.
+1. Start with \(ℓ=-n/2log(2πσ²)-Σ(x_i-μ)²/(2σ²)\).
 
-2. Start with `∂_μℓ=Σ(x_i-μ)/σ²`.
+2. Start with \(∂_μℓ=Σ(x_i-μ)/σ²\).
 
-3. Start with `μ̂=x̄`.
+3. Start with \(μ̂=x̄\).
 
-4. Start with `σ̂²=n⁻¹Σ(x_i-x̄)²`.
+4. Start with \(σ̂²=n⁻¹Σ(x_i-x̄)²\).
 
-5. Start with `I_μ=n/σ²`.
+5. Start with \(I_μ=n/σ²\).
 
 ## Interpretation
 
