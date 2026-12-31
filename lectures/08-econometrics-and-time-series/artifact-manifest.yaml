@@ -12,7 +12,9 @@ notebook: lectures/08-econometrics-and-time-series/8.1-returns-and-stylized-fact
 worked_problems: []
 references:
 - path: lectures/08-econometrics-and-time-series/references.md
-figures: []
+figures:
+- path: assets/figures/garch-diagnostics.svg
+  generated_by: scripts/generate_figures.py
 modules:
 - id: T08.01
   path: lectures/08-econometrics-and-time-series/8.1-returns-and-stylized-facts
