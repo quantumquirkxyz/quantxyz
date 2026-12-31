@@ -19,6 +19,7 @@ Let the input be valid and use tolerance $10^{-10}$ without rounding during alge
 $$
 z_i=I(a)=\int_{-\infty}^{\infty}e^{-ax^2}\,dx,
 $$
+
 5. Evaluate the final expression without changing the convention.
 
 $$
@@ -48,6 +49,7 @@ Let the input be valid and use tolerance $10^{-10}$ without rounding during alge
 $$
 z_i=I(a)=\sqrt{\pi/a},
 $$
+
 5. Evaluate the final expression without changing the convention.
 
 $$
@@ -77,6 +79,7 @@ Let the input be valid and use tolerance $10^{-10}$ without rounding during alge
 $$
 z_i=I(a)=\sqrt{\pi/a},
 $$
+
 5. Evaluate the final expression without changing the convention.
 
 $$
@@ -106,6 +109,7 @@ Let the input be valid and use tolerance $10^{-10}$ without rounding during alge
 $$
 z_i=I(a)=\sqrt{\pi/a},
 $$
+
 5. Evaluate the final expression without changing the convention.
 
 $$
@@ -135,6 +139,7 @@ Let the input be valid and use tolerance $10^{-10}$ without rounding during alge
 $$
 z_i=I(a)=\sqrt{\pi/a},
 $$
+
 5. Evaluate the final expression without changing the convention.
 
 $$
