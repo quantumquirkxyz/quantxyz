@@ -2,7 +2,7 @@
 
 ## Objective
 
-This note derives bootstrap expectation and covariance from first principles using `X=(1,2,4)`.
+This note derives bootstrap expectation and covariance from first principles using \(X=(1,2,4)\).
 The identity is mathematical; a financial application requires a separate estimand, dataset, and validation design (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
 Symbols, units, regularity conditions, and information timing are explicit (lesson `lectures-02-probability-statistics-notes-01-expectation-covariance-bootstrap`).
 
@@ -16,15 +16,15 @@ A numerical approximation is local or asymptotic only within its stated regime (
 
 ## Derivation
 
-1. Start with `x̄=7/3`.
+1. Start with \(x̄=7/3\).
 
-2. Start with `s²=Σ(x_i-x̄)²/(n-1)=7/3`.
+2. Start with \(s²=Σ(x_i-x̄)²/(n-1)=7/3\).
 
-3. Start with `Cov=E[(X-μ_X)(Y-μ_Y)]`.
+3. Start with \(Cov=E[(X-μ_X)(Y-μ_Y)]\).
 
-4. Start with `x̄*=n⁻¹ΣX_i*`.
+4. Start with \(x̄*=n⁻¹ΣX_i*\).
 
-5. Start with `SE*=sqrt(Σ(x̄_b*-x̄**)^2/(B-1))`.
+5. Start with \(SE*=sqrt(Σ(x̄_b*-x̄**)^2/(B-1))\).
 
 ## Interpretation
 
