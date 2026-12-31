@@ -1,0 +1,17 @@
+module_id: T02
+title: Probability and Statistics
+status: canonical
+depth: foundational
+theory_note: lectures/02-probability-statistics/2.1-counting-and-bayes/notes/01-counting-and-bayes.md
+notebook: lectures/02-probability-statistics/2.1-counting-and-bayes/notebooks/01-bayes.ipynb
+worked_problems:
+- id: T02.P01
+  path: lectures/02-probability-statistics/2.1-counting-and-bayes/worked-problems/01-counting-and-bayes.md
+references:
+- path: lectures/02-probability-statistics/references.md
+figures: []
+status_gates:
+  mathematical: false
+  numerical: false
+  pedagogical: false
+  software: false
