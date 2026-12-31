@@ -46,6 +46,20 @@ def test_snapshot_excludes_late_arriving_information() -> None:
     assert result[0].dataset_hash != "raw"
 
 
+def test_snapshot_keeps_visible_revision_when_correction_is_future_dated() -> None:
+    events = [
+        make_event(1, 1, revision=0, value=100.0),
+        make_event(1, 5, revision=1, value=101.0),
+    ]
+    decision = datetime(2024, 1, 1, 0, 3, tzinfo=UTC)
+
+    result = point_in_time_snapshot(events, decision)
+
+    assert len(result) == 1
+    assert result[0].revision == 0
+    assert result[0].value == 100.0
+
+
 def test_snapshot_is_deterministic_and_rejects_naive_decision_time() -> None:
     events = [make_event(1, 2)]
     decision = datetime(2024, 1, 1, 0, 3, tzinfo=UTC)
