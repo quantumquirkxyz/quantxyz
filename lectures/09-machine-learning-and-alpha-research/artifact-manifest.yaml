@@ -1,0 +1,17 @@
+module_id: T09
+title: Machine Learning and Alpha Research
+status: canonical
+depth: intermediate
+theory_note: lectures/09-machine-learning-and-alpha-research/9.1-ols-and-newey-west/notes/01-ols-and-newey-west.md
+notebook: lectures/09-machine-learning-and-alpha-research/9.1-ols-and-newey-west/notebooks/01-ols.ipynb
+worked_problems:
+- id: T09.P01
+  path: lectures/09-machine-learning-and-alpha-research/9.1-ols-and-newey-west/worked-problems/01-ols-and-newey-west.md
+references:
+- path: lectures/09-machine-learning-and-alpha-research/references.md
+figures: []
+status_gates:
+  mathematical: false
+  numerical: false
+  pedagogical: false
+  software: false
