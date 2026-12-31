@@ -21,16 +21,20 @@ flowchart TD
 
 ## 3. Generator
 
-For $dX_t=a(X_t,t)dt+b(X_t,t)dW_t$ and smooth $f$,
+For $dX_t=a(X_t,t)\,dt+b(X_t,t)\,dW_t$ and smooth $f$,
 
 $$
+
 \mathcal Lf=a f_x+\frac12b^2f_{xx}.
+
 $$
 
 The forward density $p$ satisfies
 
 $$
+
 \partial_t p=-\partial_x(ap)+\frac12\partial_{xx}(b^2p).
+
 $$
 
 The backward value $u$ satisfies $u_t+\mathcal Lu=0$ in the simplest
@@ -41,13 +45,17 @@ undiscounted terminal-value problem.
 For short rate $r$ and terminal payoff $g$, define
 
 $$
-u(t,x)=\mathbb E_{t,x}\left[e^{-\int_t^T r_sds}g(X_T)\right].
+
+u(t,x)=\mathbb E_{t,x}\left[e^{-\int_t^T r_s\,ds}g(X_T)\right].
+
 $$
 
 Under regularity and boundary conditions, $u$ solves
 
 $$
+
 u_t+\mathcal Lu-r u=0,\qquad u(T,x)=g(x).
+
 $$
 
 ## 5. Worked numbers
@@ -94,7 +102,9 @@ For 3 8 generators fokker planck and feynman kac, this distinction matters whene
 For 3 8 generators fokker planck and feynman kac, the hand calculation is
 
 $$
+
 \Delta x=(10)-9=1.
+
 $$
 
 For 3 8 generators fokker planck and feynman kac, the limiting case is obtained by setting the perturbation to zero.
