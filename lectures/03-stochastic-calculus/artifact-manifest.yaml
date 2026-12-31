@@ -1,15 +1,175 @@
+schema_version: '2.0'
 module_id: T03
 title: Stochastic Processes and Calculus
 status: canonical
 depth: intermediate
+contract:
+  canonical_id_pattern: T03.NN
+  missing_artifacts: explicit-null
+  gate_policy: false means not yet verified; no gate is inferred from file existence
 theory_note: lectures/03-stochastic-calculus/3.1-discrete-processes/notes/01-random-walks-and-markov-chains.md
-notebook: lectures/03-stochastic-calculus/notebooks/01-gbm-euler-milstein.ipynb
-worked_problems:
-- id: T03.P01
-  path: lectures/03-stochastic-calculus/3.1-discrete-processes/worked-problems/01-random-walk-moments.md
+notebook: null
+worked_problems: []
 references:
 - path: lectures/03-stochastic-calculus/references.md
 figures: []
+modules:
+- id: T03.01
+  path: lectures/03-stochastic-calculus/3.1-discrete-processes
+  theory_note: lectures/03-stochastic-calculus/3.1-discrete-processes/notes/01-random-walks-and-markov-chains.md
+  notebook: null
+  implementation:
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T03.01.P01
+    path: lectures/03-stochastic-calculus/3.1-discrete-processes/worked-problems/01-random-walk-moments.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T03.02
+  path: lectures/03-stochastic-calculus/3.2-discrete-martingales
+  theory_note: null
+  notebook: null
+  implementation:
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems: []
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T03.03
+  path: lectures/03-stochastic-calculus/3.3-brownian-motion
+  theory_note: lectures/03-stochastic-calculus/3.3-brownian-motion/notes/01-brownian-scaling-and-quadratic-variation.md
+  notebook: null
+  implementation:
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T03.03.P01
+    path: lectures/03-stochastic-calculus/3.3-brownian-motion/worked-problems/01-brownian-increment.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T03.04
+  path: lectures/03-stochastic-calculus/3.4-ito-integral
+  theory_note: lectures/03-stochastic-calculus/3.4-ito-integral/notes/01-ito-isometry.md
+  notebook: null
+  implementation:
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T03.04.P01
+    path: lectures/03-stochastic-calculus/3.4-ito-integral/worked-problems/01-step-integral.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T03.05
+  path: lectures/03-stochastic-calculus/3.5-ito-lemma
+  theory_note: lectures/03-stochastic-calculus/3.5-ito-lemma/notes/01-log-transform.md
+  notebook: null
+  implementation:
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T03.05.P01
+    path: lectures/03-stochastic-calculus/3.5-ito-lemma/worked-problems/01-ito-log-step.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T03.06
+  path: lectures/03-stochastic-calculus/3.6-sdes
+  theory_note: null
+  notebook: null
+  implementation:
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems: []
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T03.07
+  path: lectures/03-stochastic-calculus/3.7-girsanov
+  theory_note: lectures/03-stochastic-calculus/3.7-girsanov/notes/01-density-process.md
+  notebook: null
+  implementation:
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T03.07.P01
+    path: lectures/03-stochastic-calculus/3.7-girsanov/worked-problems/01-market-price-of-risk.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
+- id: T03.08
+  path: lectures/03-stochastic-calculus/3.8-feynman-kac
+  theory_note: lectures/03-stochastic-calculus/3.8-feynman-kac/notes/01-generator-and-pde.md
+  notebook: null
+  implementation:
+  - src/quantxyz/numerics
+  tests:
+  - tests/test_artifact_manifests.py
+  tolerance:
+    absolute: 1.0e-10
+    relative: 1.0e-08
+    status: declared; verify against the module invariant
+  worked_problems:
+  - id: T03.08.P01
+    path: lectures/03-stochastic-calculus/3.8-feynman-kac/worked-problems/01-generator.md
+  status_gates:
+    mathematical: false
+    numerical: false
+    pedagogical: false
+    software: false
 status_gates:
   mathematical: false
   numerical: false
