@@ -19,6 +19,7 @@ Let the input be valid and use tolerance $10^{-10}$ without rounding during alge
 $$
 z_i=\dot x=ax+b,
 $$
+
 5. Evaluate the final expression without changing the convention.
 
 $$
@@ -48,6 +49,7 @@ Let the input be valid and use tolerance $10^{-10}$ without rounding during alge
 $$
 z_i=x(t)=x_*+(x_0-x_*)e^{at},
 $$
+
 5. Evaluate the final expression without changing the convention.
 
 $$
@@ -77,6 +79,7 @@ Let the input be valid and use tolerance $10^{-10}$ without rounding during alge
 $$
 z_i=x(t)=x_*+(x_0-x_*)e^{at},
 $$
+
 5. Evaluate the final expression without changing the convention.
 
 $$
@@ -106,6 +109,7 @@ Let the input be valid and use tolerance $10^{-10}$ without rounding during alge
 $$
 z_i=x(t)=x_*+(x_0-x_*)e^{at},
 $$
+
 5. Evaluate the final expression without changing the convention.
 
 $$
@@ -135,6 +139,7 @@ Let the input be valid and use tolerance $10^{-10}$ without rounding during alge
 $$
 z_i=x(t)=x_*+(x_0-x_*)e^{at},
 $$
+
 5. Evaluate the final expression without changing the convention.
 
 $$
