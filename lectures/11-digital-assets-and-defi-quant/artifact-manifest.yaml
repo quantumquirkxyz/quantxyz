@@ -1,0 +1,15 @@
+module_id: T11
+title: Digital Assets and DeFi Quantitative Research
+status: canonical
+depth: intermediate
+theory_note: lectures/11-digital-assets-and-defi-quant/11.1-spot-perpetual-funding/notes/01-funding-mechanics.md
+notebook: lectures/11-digital-assets-and-defi-quant/11.1-spot-perpetual-funding/notebooks/01-funding.ipynb
+worked_problems: []
+references:
+- path: lectures/11-digital-assets-and-defi-quant/references.md
+figures: []
+status_gates:
+  mathematical: false
+  numerical: false
+  pedagogical: false
+  software: false
