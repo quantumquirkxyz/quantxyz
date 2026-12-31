@@ -27,7 +27,6 @@ We compute `variance` as mean squared return around zero (lesson `6.6-discrete-h
 10. Report the value only after the check passes (lesson `6.6-discrete-hedging`).
 
 $$
-
 variance = (0.02 ** 2 + (-0.01) ** 2) / 2.0 = 0.00025 (lesson `6.6-discrete-hedging`).
 
 $$
