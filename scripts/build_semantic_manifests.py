@@ -47,7 +47,9 @@ def _module_entry(track_id: str, module: Path, ordinal: int) -> dict[str, object
     module_id = f"{track_id}.{ordinal:02d}"
     theory_note = _first(module, "notes/*.md") or _first(module, "notes.md")
     notebook = _first(module, "notebooks/*.ipynb")
-    problems = sorted(module.glob("worked-problems/*.md")) or sorted(module.glob("worked-problem.md"))
+    problems = sorted(module.glob("worked-problems/*.md")) or sorted(
+        module.glob("worked-problem.md")
+    )
     problem_entries = [
         {"id": f"{module_id}.P{index:02d}", "path": _relative(path)}
         for index, path in enumerate(problems, start=1)
@@ -103,7 +105,10 @@ def build() -> list[Path]:
             if (directory / "references.md").is_file()
             else [],
             "figures": [],
-            "modules": [_module_entry(track_id, module, index) for index, module in enumerate(modules, start=1)],
+            "modules": [
+                _module_entry(track_id, module, index)
+                for index, module in enumerate(modules, start=1)
+            ],
             "status_gates": {
                 "mathematical": False,
                 "numerical": False,
