@@ -43,6 +43,30 @@ def _implementation_paths(track_id: str) -> list[str]:
     return [path for path in IMPLEMENTATION_ROOTS.get(track_id, ()) if (ROOT / path).exists()]
 
 
+def _figure_entries(track_directory: Path) -> list[dict[str, str]]:
+    """Index every figure surfaced by a track README or stored in its assets."""
+
+    candidates: set[Path] = set(track_directory.glob("assets/*"))
+    readme = track_directory / "README.md"
+    if readme.is_file():
+        for line in readme.read_text(encoding="utf-8").splitlines():
+            marker = "../../assets/figures/"
+            if marker in line:
+                filename = line.split(marker, 1)[1].split(")", 1)[0]
+                candidates.add(ROOT / "assets" / "figures" / filename)
+
+    figures: list[dict[str, str]] = []
+    for path in sorted(candidate for candidate in candidates if candidate.suffix in {".svg", ".png"}):
+        if not path.is_file():
+            continue
+        if path.is_relative_to(ROOT / "assets" / "figures"):
+            generator = "scripts/generate_figures.py"
+        else:
+            generator = "hand-authored; see the track assets README"
+        figures.append({"path": _relative(path), "generated_by": generator})
+    return figures
+
+
 def _module_entry(track_id: str, module: Path, ordinal: int) -> dict[str, object]:
     module_id = f"{track_id}.{ordinal:02d}"
     theory_note = _first(module, "notes/*.md") or _first(module, "notes.md")
@@ -104,7 +128,7 @@ def build() -> list[Path]:
             "references": [{"path": _relative(directory / "references.md")}]
             if (directory / "references.md").is_file()
             else [],
-            "figures": [],
+            "figures": _figure_entries(directory),
             "modules": [
                 _module_entry(track_id, module, index)
                 for index, module in enumerate(modules, start=1)
