@@ -21,7 +21,6 @@ The Heston model uses
 $dS_t=rS_t\,dt+\sqrt{v_t}S_t\,dW_t^S,$
 
 $$
-
 dv_t=\kappa(\theta-v_t)\,dt+\xi\sqrt{v_t}\,dW_t^v,
 \qquad dW_t^S\,dW_t^v=\rho\,dt.
 
@@ -75,7 +74,6 @@ For 6 10 stochastic volatility and jumps, this distinction matters whenever scal
 For 6 10 stochastic volatility and jumps, the hand calculation is
 
 $$
-
 \Delta x=(5)-4=1.
 
 $$
