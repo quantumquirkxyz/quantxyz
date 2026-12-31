@@ -22,7 +22,6 @@ flowchart LR
 For a step process $H_t=H_i$ on $(t_i,t_{i+1}]$, define
 
 $$
-
 \int_0^T H_t\,dW_t=\sum_{i=0}^{n-1}H_i(W_{t_{i+1}}-W_{t_i}),
 
 $$
@@ -35,7 +34,6 @@ $\mathbb E[\int_0^T H_t^2\,dt]<\infty$.
 For independent increments, cross terms have zero expectation. Thus
 
 $$
-
 \begin{aligned}
 \mathbb E\left[\left(\sum_iH_i\Delta W_i\right)^2\right]
 &=\sum_i\mathbb E[H_i^2(\Delta W_i)^2]\
@@ -50,7 +48,6 @@ $$
 Let $H_t=2$ on $[0,1]$. Then the integral is $2W_1$, its mean is zero, and
 
 $$
-
 \mathbb E[(2W_1)^2]=4\mathrm{Var}(W_1)=4.
 
 $$
@@ -94,7 +91,6 @@ For 3 4 it integrals and it isometry, this distinction matters whenever scale or
 For 3 4 it integrals and it isometry, the hand calculation is
 
 $$
-
 \Delta x=(10)-9=1.
 
 $$
