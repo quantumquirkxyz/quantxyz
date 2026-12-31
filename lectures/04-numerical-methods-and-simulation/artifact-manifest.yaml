@@ -1,0 +1,17 @@
+module_id: T04
+title: Numerical Methods and Simulation
+status: canonical
+depth: intermediate
+theory_note: lectures/04-numerical-methods-and-simulation/4.1-floating-point/notes/01-machine-epsilon-and-cancellation.md
+notebook: lectures/04-numerical-methods-and-simulation/notebooks/01-root-quadrature-and-convergence.ipynb
+worked_problems:
+- id: T04.P01
+  path: lectures/04-numerical-methods-and-simulation/4.1-floating-point/worked-problems/01-cancellation.md
+references:
+- path: lectures/04-numerical-methods-and-simulation/references.md
+figures: []
+status_gates:
+  mathematical: false
+  numerical: false
+  pedagogical: false
+  software: false
