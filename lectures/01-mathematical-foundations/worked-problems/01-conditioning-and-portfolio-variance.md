@@ -2,39 +2,39 @@
 
 ## Problem
 
-Verify the derivation for \(wᵀΣw, w=(.6,.4)\). Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-01-mathematical-foundations-worked-problems-01-conditioning-and-portfolio-variance].
+Verify the derivation for $wᵀΣw, w=(.6,.4)$. Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-01-mathematical-foundations-worked-problems-01-conditioning-and-portfolio-variance].
 
 ## Solution
 
 ### Object and assumptions
 
-The target is \(wᵀΣw, w=(.6,.4)\) and all inputs are synthetic for auditability.
+The target is $wᵀΣw, w=(.6,.4)$ and all inputs are synthetic for auditability.
 The calculation verifies an identity; it is not empirical evidence or a trading recommendation (lesson `lectures-01-mathematical-foundations-worked-problems-01-conditioning-and-portfolio-variance`).
 Use one domain, unit, sign, and sample-divisor convention throughout (lesson `lectures-01-mathematical-foundations-worked-problems-01-conditioning-and-portfolio-variance`).
 
 ### Derivation
 
-1. Write \(Σw=(.028,.042)\).
+1. Write $Σw=(.028,.042)$.
    Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-worked-problems-01-conditioning-and-portfolio-variance`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-2. Write \(wᵀΣw=.6(.028)+.4(.042)=.0336\).
+2. Write $wᵀΣw=.6(.028)+.4(.042)=.0336$.
    Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-worked-problems-01-conditioning-and-portfolio-variance`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-3. Write \(σ_p≈.1833\).
+3. Write $σ_p≈.1833$.
    Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-worked-problems-01-conditioning-and-portfolio-variance`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-4. Write \(covariance term=2(.6)(.4)(.01)=.0048\).
+4. Write $covariance term=2(.6)(.4)(.01)=.0048$.
    Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-worked-problems-01-conditioning-and-portfolio-variance`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-5. Write \(dV=wᵀ(dΣ)w\).
+5. Write $dV=wᵀ(dΣ)w$.
    Identify every input term before applying the operation (lesson `lectures-01-mathematical-foundations-worked-problems-01-conditioning-and-portfolio-variance`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
