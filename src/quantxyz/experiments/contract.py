@@ -73,8 +73,13 @@ class ExperimentContract:
             if not getattr(self, field).strip():
                 raise ValueError(f"{field} must be non-empty")
         for field in (
-            "target", "horizon", "dataset_hash", "code_revision", "config_hash",
-            "primary_metric", "artifact_path",
+            "target",
+            "horizon",
+            "dataset_hash",
+            "code_revision",
+            "config_hash",
+            "primary_metric",
+            "artifact_path",
         ):
             if not getattr(self, field).strip():
                 raise ValueError(f"{field} must be non-empty")
