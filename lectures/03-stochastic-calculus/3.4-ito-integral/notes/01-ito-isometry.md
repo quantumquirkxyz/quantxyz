@@ -46,7 +46,7 @@ $$
 Let $H_t=2$ on $[0,1]$. Then the integral is $2W_1$, its mean is zero, and
 
 $$
-\mathbb E[(2W_1)^2]=4\operatorname{Var}(W_1)=4.
+\mathbb E[(2W_1)^2]=4\mathrm{Var}(W_1)=4.
 $$
 
 The isometry gives the same answer: $\int_0^1 2^2dt=4$.
