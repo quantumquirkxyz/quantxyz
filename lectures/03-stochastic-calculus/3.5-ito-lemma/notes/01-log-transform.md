@@ -20,10 +20,12 @@ flowchart TD
 
 ## 3. Formula and assumptions
 
-If $dX_t=a(X_t,t)dt+b(X_t,t)dW_t$, then
+If $dX_t=a(X_t,t)\,dt+b(X_t,t)\,dW_t$, then
 
 $$
-df(X_t,t)=\left(f_t+af_x+\frac12b^2f_{xx}\right)dt+b f_xdW_t.
+
+df(X_t,t)=\left(f_t+af_x+\frac12b^2f_{xx}\right)\,dt+b f_x\,dW_t.
+
 $$
 
 Coefficients are assumed regular enough for the stated solution and integrable
@@ -35,12 +37,14 @@ For GBM, $a=\mu S_t$ and $b=\sigma S_t$. Since
 $f_s=1/S_t$ and $f_{ss}=-1/S_t^2$,
 
 $$
+
 \begin{aligned}
 d\ln(S_t)
-&=\frac{1}{S_t}(\mu S_tdt+\sigma S_tdW_t)
-+\frac12\left(-\frac{1}{S_t^2}\right)\sigma^2S_t^2dt\
-&=\left(\mu-\frac12\sigma^2\right)dt+\sigma dW_t.
+&=\frac{1}{S_t}(\mu S_t\,dt+\sigma S_t\,dW_t)
++\frac12\left(-\frac{1}{S_t^2}\right)\sigma^2S_t^2\,dt\\
+&=\left(\mu-\frac12\sigma^2\right)\,dt+\sigma\,dW_t.
 \end{aligned}
+
 $$
 
 ## 5. Worked numbers
@@ -49,7 +53,9 @@ For $\mu=0.08$, $\sigma=0.30$, and $dt=0.25$, the deterministic log-return
 component is
 
 $$
+
 (0.08-0.5(0.30)^2)(0.25)=(0.08-0.045)(0.25)=0.00875.
+
 $$
 
 If $dW=0.4$, the random component is $0.30(0.4)=0.12$, so the total log change
@@ -91,7 +97,9 @@ For 3 5 it s lemma the logarithm of gbm, this distinction matters whenever scale
 For 3 5 it s lemma the logarithm of gbm, the hand calculation is
 
 $$
+
 \Delta x=(10)-9=1.
+
 $$
 
 For 3 5 it s lemma the logarithm of gbm, the limiting case is obtained by setting the perturbation to zero.
