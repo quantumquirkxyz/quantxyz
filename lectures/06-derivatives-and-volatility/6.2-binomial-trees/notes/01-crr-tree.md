@@ -76,7 +76,6 @@ For 6 2 binomial trees and risk neutral pricing, this distinction matters whenev
 For 6 2 binomial trees and risk neutral pricing, the hand calculation is
 
 $$
-
 \Delta x=(11)-10=1.
 
 $$
