@@ -25,16 +25,19 @@ The first object is $I(a)=\int_{-\infty}^{\infty}e^{-ax^2}\,dx$, interpreted as 
 $$
 I(a)=\int_{-\infty}^{\infty}e^{-ax^2}\,dx
 $$
+
 The next step applies the relevant definition and keeps intermediate terms visible.
 
 $$
 I(a)=\sqrt{\frac{\pi}{a}}
 $$
+
 For a second-order or geometric interpretation, the curvature or projection relation is
 
 $$
 \mathbb{E}[X^2]=\sigma^2
 $$
+
 The equations are checked in the companion notebook using exact values before floating-point values are introduced.
 
 ## Step-by-step calculation
@@ -53,11 +56,13 @@ A small perturbation is represented by $h$. The first-order approximation is
 $$
 \Delta f=f'(x)h+o(h),
 $$
+
 and the second-order approximation is
 
 $$
 \Delta f=f'(x)h+\frac12f''(x)h^2+o(h^2).
 $$
+
 In finance this can approximate price, duration, portfolio, or factor changes. It is local; it is not a forecast guarantee.
 
 ## Numerical verification
@@ -70,6 +75,7 @@ $$
 $$
 \mathrm{relative\ error}=\frac{|y_a-y_n|}{\max(1,|y_a|)}.
 $$
+
 A failed assertion is evidence of an implementation or convention mismatch, not a reason to loosen the tolerance.
 
 ## Boundary cases and failure modes
