@@ -7,18 +7,23 @@ A label beginning at $t_0$ can consume information until $t_1$. Row order alone 
 ## Formal rule
 
 Represent every event as a half-open interval $[t_{0i},t_{1i})$. For a test set $T$, define
+
 $$
 t_0^T=\min_{j\in T}t_{0j},
 \qquad
 t_1^T=\max_{j\in T}t_{1j}.
 $$
+
 A training event $i$ is excluded when
+
 $$
 t_{0i}<t_1^T
 \quad\text{and}\quad
 t_{1i}>t_0^T,
 $$
+
 because the intervals overlap. With embargo width $h$, also exclude
+
 $$
 t_1^T\le t_{0i}<t_1^T+h.
 $$
@@ -44,15 +49,20 @@ The resulting training rows are $0,4,5$. This table shows why removing only rows
 ## Uniqueness weights
 
 If $c(t)$ is the number of active labels, define
+
 $$
 u_i=\frac{1}{t_{1i}-t_{0i}}
 \int_{t_{0i}}^{t_{1i}}\frac{1}{c(t)}\,dt.
 $$
+
 For events $[0,3),[1,4),[3,5)$, event 0 has concurrency 1 on $[0,1)$ and 2 on $[1,3)$:
+
 $$
 u_0=\frac{1(1)+2(1/2)}{3}=\frac23.
 $$
+
 Event 2 has concurrency 2 on $[3,4)$ and 1 on $[4,5)$:
+
 $$
 u_2=\frac{1(1/2)+1(1)}{2}=\frac34.
 $$
