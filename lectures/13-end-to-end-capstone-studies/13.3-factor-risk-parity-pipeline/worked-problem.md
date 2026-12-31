@@ -1,6 +1,6 @@
 # Worked problem: covariance-aware risk parity
 
-Take covariance $\Sigma=\operatorname{diag}(0.01,0.04)$ and long-only weights
+Take covariance $\Sigma=\mathrm{diag}(0.01,0.04)$ and long-only weights
 that sum to one. Portfolio variance is $0.01w_1^2+0.04w_2^2$.
 Equal variance contributions require $0.01w_1^2=0.04w_2^2$.
 For nonnegative weights this gives $w_1=2w_2$.
