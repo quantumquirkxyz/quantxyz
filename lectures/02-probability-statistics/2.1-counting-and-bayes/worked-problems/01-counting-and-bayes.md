@@ -2,39 +2,39 @@
 
 ## Problem
 
-Verify the derivation for \(P(A)=.02, P(+|A)=.90, P(+|Aᶜ)=.10\). Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes].
+Verify the derivation for $P(A)=.02, P(+|A)=.90, P(+|Aᶜ)=.10$. Show the estimand, assumptions, substitutions, and a sanity check [lesson lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes].
 
 ## Solution
 
 ### Object and assumptions
 
-The target is \(P(A)=.02, P(+|A)=.90, P(+|Aᶜ)=.10\) and all inputs are synthetic for auditability.
+The target is $P(A)=.02, P(+|A)=.90, P(+|Aᶜ)=.10$ and all inputs are synthetic for auditability.
 The calculation verifies an identity; it is not empirical evidence or a trading recommendation (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
 Use one domain, unit, sign, and sample-divisor convention throughout (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
 
 ### Derivation
 
-1. Write \(P(+)=.02(.90)+.98(.10)=.116\).
+1. Write $P(+)=.02(.90)+.98(.10)=.116$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-2. Write \(P(A|+)=P(+|A)P(A)/P(+)\).
+2. Write $P(A|+)=P(+|A)P(A)/P(+)$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-3. Write \(P(A|+)=.018/.116=.15517\).
+3. Write $P(A|+)=.018/.116=.15517$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-4. Write \(posterior odds=prior odds×likelihood ratio\).
+4. Write $posterior odds=prior odds×likelihood ratio$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-5. Write \(posterior odds=.15517/.84483=.1837\).
+5. Write $posterior odds=.15517/.84483=.1837$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.1-counting-and-bayes-worked-problems-01-counting-and-bayes`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
