@@ -14,27 +14,27 @@ Use one domain, unit, sign, and sample-divisor convention throughout (lesson `le
 
 ### Derivation
 
-1. Write \(E[X^p]<∞ iff p<α\).
+1. Write $E[X^p]<∞ iff p<α$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.8-heavy-tails-evt-and-copulas-worked-problems-01-heavy-tails-evt-and-copulas`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-2. Write \(max(X_i)/n^{1/α} has stable scaling\).
+2. Write $max(X_i)/n^{1/α} has stable scaling$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.8-heavy-tails-evt-and-copulas-worked-problems-01-heavy-tails-evt-and-copulas`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-3. Write \(u=F_X(x), v=F_Y(y) are uniform\).
+3. Write $u=F_X(x), v=F_Y(y) are uniform$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.8-heavy-tails-evt-and-copulas-worked-problems-01-heavy-tails-evt-and-copulas`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-4. Write \(F_{XY}=C(F_X,F_Y)\).
+4. Write $F_{XY}=C(F_X,F_Y)$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.8-heavy-tails-evt-and-copulas-worked-problems-01-heavy-tails-evt-and-copulas`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
 
-5. Write \(α̂⁻¹=k⁻¹Σ_{i=1}^k(logX_{n-i+1}-logX_{n-k})\).
+5. Write $α̂⁻¹=k⁻¹Σ_{i=1}^k(logX_{n-i+1}-logX_{n-k})$.
    Identify every input term before applying the operation (lesson `lectures-02-probability-statistics-2.8-heavy-tails-evt-and-copulas-worked-problems-01-heavy-tails-evt-and-copulas`).
    Simplify after recording the intermediate expression.
    Check sign, scale, boundary, and units.
