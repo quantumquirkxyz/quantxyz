@@ -19,9 +19,15 @@ def first_match(directory: Path, pattern: str) -> str | None:
 def build_manifest(track: dict[str, object]) -> dict[str, object]:
     directory = ROOT / "lectures" / str(track["path"])
     note = first_match(directory, "**/notes/*.md") or first_match(directory, "notes/*.md")
-    notebook = first_match(directory, "**/notebooks/*.ipynb") or first_match(directory, "notebooks/*.ipynb")
-    problem = first_match(directory, "**/worked-problems/*.md") or first_match(directory, "worked-problems/*.md")
-    references = first_match(directory, "**/references.md") or first_match(directory, "references.md")
+    notebook = first_match(directory, "**/notebooks/*.ipynb") or first_match(
+        directory, "notebooks/*.ipynb"
+    )
+    problem = first_match(directory, "**/worked-problems/*.md") or first_match(
+        directory, "worked-problems/*.md"
+    )
+    references = first_match(directory, "**/references.md") or first_match(
+        directory, "references.md"
+    )
     return {
         "module_id": track["id"],
         "title": track["title"],
@@ -32,7 +38,12 @@ def build_manifest(track: dict[str, object]) -> dict[str, object]:
         "worked_problems": ([{"id": f"{track['id']}.P01", "path": problem}] if problem else []),
         "references": ([{"path": references}] if references else []),
         "figures": [],
-        "status_gates": {"mathematical": False, "numerical": False, "pedagogical": False, "software": False},
+        "status_gates": {
+            "mathematical": False,
+            "numerical": False,
+            "pedagogical": False,
+            "software": False,
+        },
     }
 
 
