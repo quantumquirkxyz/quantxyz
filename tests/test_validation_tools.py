@@ -108,7 +108,7 @@ def test_strict_markdown_math_contract_rejects_unsafe_delimiters() -> None:
     broken = "text $$x$$\n\\operatorname{Var}(X)\n\\(y\\)\n$z,dt$\n`$q$`"
     errors = validate_latex._strict_markdown_math_errors(broken)
     assert len(errors) >= 5
-    assert any("blank line" in error for error in errors)
+    assert any("own lines" in error for error in errors)
     assert any("operatorname" in error for error in errors)
     assert any("backticks" in error for error in errors)
 
