@@ -2,7 +2,7 @@
 
 ## Objective
 
-This note derives Gaussian distribution from first principles using \(X~N(μ,σ²)\).
+This note derives Gaussian distribution from first principles using $X~N(μ,σ²)$.
 The identity is mathematical; a financial application requires a separate estimand, dataset, and validation design (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
 Symbols, units, regularity conditions, and information timing are explicit (lesson `lectures-02-probability-statistics-2.3-core-distributions-notes-01-core-distributions`).
 
@@ -16,15 +16,15 @@ A numerical approximation is local or asymptotic only within its stated regime (
 
 ## Derivation
 
-1. Start with \(f(x)=exp(-(x-μ)²/(2σ²))/(σsqrt(2π))\).
+1. Start with $f(x)=exp(-(x-μ)²/(2σ²))/(σsqrt(2π))$.
 
-2. Start with \(E[X]=μ\).
+2. Start with $E[X]=μ$.
 
-3. Start with \(Var(X)=σ²\).
+3. Start with $Var(X)=σ²$.
 
-4. Start with \(Z=(X-μ)/σ~N(0,1)\).
+4. Start with $Z=(X-μ)/σ~N(0,1)$.
 
-5. Start with \(P(|Z|≤1)=Φ(1)-Φ(-1)\).
+5. Start with $P(|Z|≤1)=Φ(1)-Φ(-1)$.
 
 ## Interpretation
 
