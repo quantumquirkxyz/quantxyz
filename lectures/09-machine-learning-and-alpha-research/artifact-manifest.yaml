@@ -12,7 +12,9 @@ notebook: lectures/09-machine-learning-and-alpha-research/9.1-ols-and-newey-west
 worked_problems: []
 references:
 - path: lectures/09-machine-learning-and-alpha-research/references.md
-figures: []
+figures:
+- path: assets/figures/purged-cv-timeline.svg
+  generated_by: scripts/generate_figures.py
 modules:
 - id: T09.01
   path: lectures/09-machine-learning-and-alpha-research/9.1-ols-and-newey-west
