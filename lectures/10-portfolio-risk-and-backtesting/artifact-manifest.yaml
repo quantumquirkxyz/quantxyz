@@ -12,7 +12,9 @@ notebook: lectures/10-portfolio-risk-and-backtesting/10.1-diversification-math/n
 worked_problems: []
 references:
 - path: lectures/10-portfolio-risk-and-backtesting/references.md
-figures: []
+figures:
+- path: assets/figures/efficient-frontier.svg
+  generated_by: scripts/generate_figures.py
 modules:
 - id: T10.01
   path: lectures/10-portfolio-risk-and-backtesting/10.1-diversification-math
