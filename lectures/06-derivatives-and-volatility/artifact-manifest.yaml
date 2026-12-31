@@ -12,7 +12,9 @@ notebook: lectures/06-derivatives-and-volatility/6.1-payoffs-and-bounds/notebook
 worked_problems: []
 references:
 - path: lectures/06-derivatives-and-volatility/references.md
-figures: []
+figures:
+- path: assets/figures/payoff-parity.svg
+  generated_by: scripts/generate_figures.py
 modules:
 - id: T06.01
   path: lectures/06-derivatives-and-volatility/6.1-payoffs-and-bounds
