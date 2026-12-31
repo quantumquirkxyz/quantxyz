@@ -12,7 +12,11 @@ notebook: null
 worked_problems: []
 references:
 - path: lectures/05-market-structure-and-microstructure/references.md
-figures: []
+figures:
+- path: assets/figures/lob-book.svg
+  generated_by: scripts/generate_figures.py
+- path: lectures/05-market-structure-and-microstructure/assets/order-book-depth.svg
+  generated_by: hand-authored; see the track assets README
 modules:
 - id: T05.01
   path: lectures/05-market-structure-and-microstructure/5.1-market-structure
