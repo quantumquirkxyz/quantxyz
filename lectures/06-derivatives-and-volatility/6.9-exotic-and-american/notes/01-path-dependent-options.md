@@ -70,7 +70,6 @@ For 6 9 path dependent and american options, this distinction matters whenever s
 For 6 9 path dependent and american options, the hand calculation is
 
 $$
-
 \Delta x=(5)-4=1.
 
 $$
