@@ -1,0 +1,15 @@
+module_id: T00
+title: Orientation and Scientific Computing
+status: canonical
+depth: foundational
+theory_note: lectures/00-orientation-and-scientific-computing/0.1-how-quant-finance-works/notes/01-market-map.md
+notebook: lectures/00-orientation-and-scientific-computing/0.2-algebra-exponentials-logs-compounding/notebooks/02-continuous-compounding.ipynb
+worked_problems: []
+references:
+- path: lectures/00-orientation-and-scientific-computing/references.md
+figures: []
+status_gates:
+  mathematical: false
+  numerical: false
+  pedagogical: false
+  software: false
