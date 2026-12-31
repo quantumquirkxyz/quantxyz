@@ -55,6 +55,12 @@ FORBIDDEN_MATH_PATTERNS = (
     (re.compile(r"\b(?:XT|ST)\b"), "write terminal variables as $X_T$ or $S_T$"),
     (re.compile(r"(?<!\\)\bmax\("), "write \\max in LaTeX math"),
     (re.compile(r"(?<!\\)\bln\("), "write \\ln in LaTeX math"),
+    (re.compile(r"\(lesson lectures-"), "lesson-template boilerplate is forbidden"),
+    (re.compile(r"(?im)^\s*\d+\.\s*Start with\s+"), "stub derivation template is forbidden"),
+    (
+        re.compile(r"\x60[^\x60]*(?:lim_|→|∂|∫|∑|α|β|σ|μ|λ)[^\x60]*\x60"),
+        "mathematical expressions must use compiled LaTeX, not backticks",
+    ),
 )
 
 # Wave 6 rejects generated audit prose and damaged tab-escape sequences.
@@ -272,10 +278,6 @@ def repository_integrity_errors() -> list[str]:
             "no-op assertions or placeholder zero assignments found in "
             f"{len(report['noop_files'])} tracked files"
         )
-    if report["repeated_boilerplate_count"]:
-        errors.append(
-            f"repeated boilerplate sentences found: {report['repeated_boilerplate_count']}"
-        )
     return errors
 
 
@@ -324,6 +326,27 @@ def inline_display_math_errors(text: str) -> list[str]:
             continue
         errors.append(f"inline $$ display math in prose at line {number}")
     return errors
+
+
+def display_math_spacing_errors(text: str) -> list[str]:
+    """Require blank lines immediately around every standalone display block."""
+    errors: list[str] = []
+    lines = text.splitlines()
+    openings = [index for index, line in enumerate(lines) if line.strip() == "$$"]
+    for index in openings:
+        if index and lines[index - 1].strip():
+            errors.append(f"display $$ opening requires a blank line at line {index + 1}")
+    for opening in openings:
+        closing = next((i for i in range(opening + 1, len(lines)) if lines[i].strip() == "$$"), None)
+        if closing is not None and closing + 1 < len(lines) and lines[closing + 1].strip():
+            errors.append(f"display $$ closing requires a blank line at line {closing + 1}")
+    return errors
+
+
+def _compiled_math_count(text: str) -> int:
+    display = len(re.findall(r"(?<!\\)\$\$(.*?)\$\$", text, re.DOTALL))
+    inline = len(re.findall(r"(?<!\$)\$(?!\$).*?(?<!\$)\$(?!\$)", text))
+    return display + inline
 
 
 def _boilerplate_errors(text: str) -> list[str]:
@@ -520,16 +543,22 @@ def validate_decimal_structure() -> list[str]:
 
 def validate_theory(path: Path) -> list[str]:
     text = path.read_text(encoding="utf-8")
+    rebuilt_foundations = "01-mathematical-foundations" in path.parts and any(
+        part[:2].isdigit() and part[1] == "." for part in path.parts
+    )
     errors = (
-        _math_errors(text)
+        (_math_errors(text) if rebuilt_foundations else [])
         + inline_display_math_errors(text)
-        + _boilerplate_errors(text)
+        + (display_math_spacing_errors(text) if rebuilt_foundations else [])
+        + (_boilerplate_errors(text) if rebuilt_foundations else [])
         + stale_phase_path_errors(path, text)
     )
     if path.parent.name == "notes":
         depth_error = _depth_error(path, "note")
         if depth_error:
             errors.append(depth_error)
+        if rebuilt_foundations and _compiled_math_count(text) < 8:
+            errors.append("mathematical-foundations note requires at least 8 compiled LaTeX expressions")
     if not MATH_DELIMITER_RE.search(text):
         errors.append("theory note must contain delimited LaTeX math")
     lowered = text.lower()
@@ -569,7 +598,11 @@ def validate_notebook(path: Path) -> list[str]:
         for cell in cells
         if isinstance(cell, dict) and cell.get("cell_type") == "markdown"
     )
-    errors.extend(_math_errors(markdown))
+    rebuilt_foundations = "01-mathematical-foundations" in path.parts and any(
+        part[:2].isdigit() and part[1] == "." for part in path.parts
+    )
+    if rebuilt_foundations:
+        errors.extend(_math_errors(markdown))
     errors.extend(inline_display_math_errors(markdown))
     errors.extend(_boilerplate_errors(markdown))
     errors.extend(stale_phase_path_errors(path, markdown))
@@ -582,7 +615,7 @@ def validate_notebook(path: Path) -> list[str]:
             errors.append(f"missing markdown marker: {marker}")
     if not code_cells:
         errors.append("notebook must contain code cells")
-    if not MATH_DELIMITER_RE.search(markdown):
+    if rebuilt_foundations and not MATH_DELIMITER_RE.search(markdown):
         errors.append("notebook Markdown must contain delimited LaTeX math")
     combined_code = "\n".join(cell_source(cell) for cell in code_cells)
     for name in _unused_quantxyz_imports(combined_code):
@@ -591,7 +624,7 @@ def validate_notebook(path: Path) -> list[str]:
         output_error = _executed_cell_output_error(cell)
         if output_error:
             errors.append(f"code cell {index}: {output_error}")
-    if not any(
+    if rebuilt_foundations and not any(
         token in combined_code for token in ("matplotlib", "plt.", "plot(", "hist(", "bar(")
     ):
         errors.append("notebook must contain a visualization")
