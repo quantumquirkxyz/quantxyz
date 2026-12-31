@@ -56,7 +56,9 @@ def _figure_entries(track_directory: Path) -> list[dict[str, str]]:
                 candidates.add(ROOT / "assets" / "figures" / filename)
 
     figures: list[dict[str, str]] = []
-    for path in sorted(candidate for candidate in candidates if candidate.suffix in {".svg", ".png"}):
+    for path in sorted(
+        candidate for candidate in candidates if candidate.suffix in {".svg", ".png"}
+    ):
         if not path.is_file():
             continue
         if path.is_relative_to(ROOT / "assets" / "figures"):
