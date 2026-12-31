@@ -1,0 +1,17 @@
+module_id: T10
+title: Portfolio Risk and Backtesting
+status: canonical
+depth: intermediate
+theory_note: lectures/10-portfolio-risk-and-backtesting/10.1-diversification-math/notes/01-diversification-math.md
+notebook: lectures/10-portfolio-risk-and-backtesting/10.1-diversification-math/notebooks/01-portfolio.ipynb
+worked_problems:
+- id: T10.P01
+  path: lectures/10-portfolio-risk-and-backtesting/10.1-diversification-math/worked-problems/01-diversification-math.md
+references:
+- path: lectures/10-portfolio-risk-and-backtesting/references.md
+figures: []
+status_gates:
+  mathematical: false
+  numerical: false
+  pedagogical: false
+  software: false
