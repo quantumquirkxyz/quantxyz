@@ -22,7 +22,8 @@ def _observations(returns: np.ndarray) -> np.ndarray:
 def sample_covariance(returns: np.ndarray) -> np.ndarray:
     """Estimate the unbiased sample covariance matrix."""
     values = _observations(returns)
-    return np.asarray(np.cov(values, rowvar=False, ddof=1), dtype=float)
+    covariance = np.asarray(np.cov(values, rowvar=False, ddof=1), dtype=float)
+    return np.atleast_2d(covariance)
 
 
 def diagonal_shrinkage_covariance(

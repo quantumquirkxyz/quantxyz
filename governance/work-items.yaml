@@ -4,6 +4,7 @@ lifecycle_states:
   - in_progress
   - implemented
   - validated
+  - validated_slice
   - blocked
   - promoted
 

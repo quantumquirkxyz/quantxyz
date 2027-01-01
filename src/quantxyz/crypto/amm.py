@@ -55,8 +55,7 @@ def lp_path_pnl(
     if len(fees) != len(prices) or any(value < 0 for value in fees):
         raise ValueError("fee income must align with prices and be non-negative")
     invariant = reserve_x * reserve_y
-    initial_price = reserve_y / reserve_x
-    hodl_values = tuple(reserve_x * initial_price * price + reserve_y for price in prices)
+    hodl_values = tuple(reserve_x * price + reserve_y for price in prices)
     pool_values = tuple(2.0 * sqrt(invariant * price) for price in prices)
     cumulative_fees = []
     running = 0.0

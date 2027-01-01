@@ -169,6 +169,13 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="audit source without requiring saved execution counts",
     )
+    parser.add_argument(
+        "--execute-prefix",
+        dest="execute_prefixes",
+        action="append",
+        default=[],
+        help="restrict headless execution to notebooks under this relative path prefix",
+    )
     args = parser.parse_args(argv)
     failures: dict[str, list[str]] = {}
     integrity_errors = repository_integrity_errors()
@@ -177,7 +184,14 @@ def main(argv: list[str] | None = None) -> int:
     paths = notebook_paths()
     for notebook in paths:
         errors = validate_notebook(notebook, require_executed=not args.allow_unexecuted)
-        if args.execute:
+        execute_this = args.execute and (
+            not args.execute_prefixes
+            or any(
+                str(notebook.relative_to(ROOT)).startswith(prefix)
+                for prefix in args.execute_prefixes
+            )
+        )
+        if execute_this:
             runtime_error = execute_notebook(notebook)
             if runtime_error:
                 errors.append(runtime_error)

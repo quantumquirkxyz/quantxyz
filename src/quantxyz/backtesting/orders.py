@@ -7,6 +7,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from datetime import datetime, timedelta
+from math import isfinite
 from typing import Literal
 
 Side = Literal["buy", "sell"]
@@ -32,11 +33,13 @@ class ResearchOrder:
             raise ValueError("timestamp must be timezone-aware")
         if self.side not in ("buy", "sell"):
             raise ValueError("side must be 'buy' or 'sell'")
-        if self.quantity <= 0:
+        if not isfinite(self.quantity) or self.quantity <= 0:
             raise ValueError("quantity must be positive")
         if self.order_type not in ("market", "limit"):
             raise ValueError("order_type must be 'market' or 'limit'")
-        if self.order_type == "limit" and (self.limit_price is None or self.limit_price <= 0):
+        if self.order_type == "limit" and (
+            self.limit_price is None or not isfinite(self.limit_price) or self.limit_price <= 0
+        ):
             raise ValueError("limit orders require a positive limit_price")
         if self.latency.total_seconds() < 0:
             raise ValueError("latency must be non-negative")
@@ -48,7 +51,7 @@ class ResearchOrder:
 
     def is_marketable(self, price: float) -> bool:
         """Whether a market snapshot price satisfies this order's limit."""
-        if price <= 0:
+        if not isfinite(price) or price <= 0:
             raise ValueError("price must be positive")
         if self.order_type == "market":
             return True

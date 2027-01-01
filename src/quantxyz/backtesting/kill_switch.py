@@ -31,10 +31,14 @@ class KillSwitch:
 
     def reason(self, snapshot: PositionSnapshot) -> str | None:
         """Return the first breached limit, or None."""
-        if self.max_drawdown is not None and snapshot.drawdown > self.max_drawdown:
+        if (
+            self.max_drawdown is not None
+            and snapshot.drawdown is not None
+            and snapshot.drawdown > self.max_drawdown
+        ):
             return "max_drawdown"
         if self.max_abs_position is not None and abs(snapshot.quantity) > self.max_abs_position:
             return "max_abs_position"
-        if self.max_loss is not None and snapshot.equity < -self.max_loss:
+        if self.max_loss is not None and snapshot.initial_equity - snapshot.equity > self.max_loss:
             return "max_loss"
         return None

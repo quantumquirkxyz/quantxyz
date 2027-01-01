@@ -21,7 +21,8 @@ class PositionSnapshot:
     mark_price: float
     equity: float
     peak_equity: float
-    drawdown: float
+    drawdown: float | None
+    initial_equity: float = 0.0
 
 
 class PositionState:
@@ -30,12 +31,13 @@ class PositionState:
     def __init__(self, *, initial_cash: float = 0.0) -> None:
         if initial_cash < 0:
             raise ValueError("initial_cash must be non-negative")
+        self.initial_cash = float(initial_cash)
         self.quantity = 0.0
-        self.cash = float(initial_cash)
+        self.cash = self.initial_cash
         self.average_entry_price = 0.0
         self.realized_pnl = 0.0
         self.fees = 0.0
-        self._peak_equity = float(initial_cash)
+        self._peak_equity = self.initial_cash
 
     def apply_fill(self, *, side: str, quantity: float, price: float, fee: float = 0.0) -> None:
         """Apply a fill and update cash, inventory, and realized P&L."""
@@ -64,8 +66,10 @@ class PositionState:
             raise ValueError("mark_price must be positive")
         equity = self.cash + self.quantity * mark_price
         self._peak_equity = max(self._peak_equity, equity)
+        # A percentage drawdown has no meaningful denominator when the peak
+        # equity is non-positive; expose that state instead of returning 0.
         drawdown = (
-            0.0 if self._peak_equity == 0 else (self._peak_equity - equity) / self._peak_equity
+            (self._peak_equity - equity) / self._peak_equity if self._peak_equity > 0 else None
         )
         return PositionSnapshot(
             quantity=self.quantity,
@@ -77,6 +81,7 @@ class PositionState:
             equity=equity,
             peak_equity=self._peak_equity,
             drawdown=drawdown,
+            initial_equity=self.initial_cash,
         )
 
     def _realize(self, old_quantity: float, signed: float, price: float) -> float:

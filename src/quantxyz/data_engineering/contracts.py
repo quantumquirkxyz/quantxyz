@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import json
+import math
 from collections.abc import Mapping, Sequence
 from dataclasses import dataclass
 from datetime import UTC, datetime
@@ -47,6 +49,13 @@ class MarketEvent:
             raise ValueError("available_at cannot be after ingested_at")
         if self.revision < 0:
             raise ValueError("revision must be non-negative")
+        if not all(
+            isinstance(value, str) and value.strip()
+            for value in (self.source, self.instrument_id, self.venue, self.currency, self.unit)
+        ):
+            raise ValueError("source and identifiers must be non-empty")
+        if not math.isfinite(self.value):
+            raise ValueError("value must be finite")
         if not self.dataset_hash:
             raise ValueError("dataset_hash is required")
 
@@ -54,7 +63,7 @@ class MarketEvent:
         """Return whether this event was observable at the decision timestamp."""
         if decision_time.tzinfo is None or decision_time.utcoffset() is None:
             raise ValueError("decision_time must be timezone-aware")
-        return self.available_at <= decision_time
+        return max(self.available_at, self.ingested_at) <= decision_time
 
 
 def normalize_utc(value: datetime) -> datetime:
@@ -76,7 +85,36 @@ def validate_schema(row: Mapping[str, Any]) -> None:
 
 
 def deterministic_dataset_hash(rows: Sequence[Mapping[str, Any]]) -> str:
-    """Hash a canonical row representation for deterministic replay."""
-    encoded_rows = ["|".join(f"{key}={row[key]}" for key in sorted(row)) for row in rows]
-    canonical = "\n".join(sorted(encoded_rows)).encode("utf-8")
-    return sha256(canonical).hexdigest()
+    """Hash a canonical, type-aware representation for deterministic replay."""
+
+    def canonical(value: Any) -> Any:
+        if isinstance(value, datetime):
+            return {"__type__": "datetime", "value": normalize_utc(value).isoformat()}
+        if value is None or isinstance(value, (str, bool, int)):
+            return value
+        if isinstance(value, float):
+            if not math.isfinite(value):
+                raise ValueError("dataset values must contain finite floats")
+            return {"__type__": "float", "value": value.hex()}
+        if isinstance(value, Mapping):
+            return {
+                "__type__": "mapping",
+                "value": {
+                    str(key): canonical(item)
+                    for key, item in sorted(value.items(), key=lambda pair: str(pair[0]))
+                },
+            }
+        if isinstance(value, Sequence) and not isinstance(value, (bytes, bytearray, str)):
+            return {"__type__": "sequence", "value": [canonical(item) for item in value]}
+        raise TypeError(f"unsupported dataset value type: {type(value).__name__}")
+
+    rows_value = [canonical(row) for row in rows]
+    canonical_rows = sorted(
+        rows_value,
+        key=lambda row: json.dumps(row, sort_keys=True, separators=(",", ":")),
+    )
+    canonical_payload = {"schema": "quantxyz.dataset.v2", "rows": canonical_rows}
+    payload = json.dumps(
+        canonical_payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")
+    ).encode("utf-8")
+    return sha256(payload).hexdigest()
