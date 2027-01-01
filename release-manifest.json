@@ -1,5 +1,5 @@
 {
-  "file_count": 997,
+  "file_count": 999,
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/quant_update.md",
@@ -48,8 +48,8 @@
     },
     {
       "path": "Makefile",
-      "sha256": "45bff5d7a813809eb20d2a148a6531e67ef6cecfebca990ae8610dd8426129a4",
-      "size_bytes": 931
+      "sha256": "1b4c58d256254d3c25141d4ab6535c10c822af2d63f763757393bc43e154355f",
+      "size_bytes": 977
     },
     {
       "path": "README.md",
@@ -562,6 +562,11 @@
       "size_bytes": 57269
     },
     {
+      "path": "docs/remediation/post-merge-audit-2027-01-01.md",
+      "sha256": "eb8e42782a5a6b3d4d75133f0b14fa7a336c149f453ce3fdebea35d514d769dd",
+      "size_bytes": 1928
+    },
+    {
       "path": "docs/research-lifecycle.md",
       "sha256": "7f1da3a3d936845ceaeda95f8501dfb8ed1ccef9428df0b6d3c250f6e9af28e8",
       "size_bytes": 658
@@ -683,8 +688,8 @@
     },
     {
       "path": "governance/README.md",
-      "sha256": "1a94e45b9d576fce1664aab661be0295a7db5a6d46b409bc73b2fe8c8539078a",
-      "size_bytes": 869
+      "sha256": "797e4e1ac0c04dc7a2d3ac83f4bc57d373e61871c30c26a1aae98265a136652e",
+      "size_bytes": 1598
     },
     {
       "path": "governance/artifact-registry.yaml",
@@ -738,8 +743,8 @@
     },
     {
       "path": "governance/work-items.yaml",
-      "sha256": "45d2d8a109e7ae4636b491cdb4838cbfc0f4893125292f634875aeb66196d0fc",
-      "size_bytes": 5295
+      "sha256": "a637bc78b46c119872aca59d95a69f38e48822c314b215d72a70847a4d4fc245",
+      "size_bytes": 5342
     },
     {
       "path": "lectures/00-orientation-and-scientific-computing/0.1-how-quant-finance-works/README.md",
@@ -3783,8 +3788,8 @@
     },
     {
       "path": "pyproject.toml",
-      "sha256": "d8aac1cf047c91392c0546a9277f8a2e7273ba4d92bc740a1cdbc8bf6176f18d",
-      "size_bytes": 956
+      "sha256": "57c520a0c3c5435c9a326f3da21aa8b4cf49afc86bb0140f5399c584878c05ac",
+      "size_bytes": 975
     },
     {
       "path": "research/README.md",
@@ -3947,6 +3952,11 @@
       "size_bytes": 3626
     },
     {
+      "path": "scripts/validate_governance.py",
+      "sha256": "9607c528b6ff5d46324ecaef0895bc4ace3a2614119022133299c2c20e232cea",
+      "size_bytes": 1437
+    },
+    {
       "path": "src/quantxyz/__init__.py",
       "sha256": "66daa420df933a0b67c22980a8661426ad781c82699d64fcd6f0cbc1c38585ef",
       "size_bytes": 106
@@ -3963,13 +3973,13 @@
     },
     {
       "path": "src/quantxyz/backtesting/engine.py",
-      "sha256": "a662d164135d9f72bdbfa022d64c3deab6f4ca87dd1c78c7d030ee585004fd45",
-      "size_bytes": 3481
+      "sha256": "476819e4f6497674274c177131f2a6c36138d8d3dca9497c9a3520b9c6a763ed",
+      "size_bytes": 3670
     },
     {
       "path": "src/quantxyz/backtesting/fills.py",
-      "sha256": "4e81fc0df1cd1815d3fa946a33f5225b5b4c99fef17ff191724b4eeb0bd78e80",
-      "size_bytes": 3269
+      "sha256": "74628236c0c9ab3101f537e3a1824e8fe5bd7992d755e8eb3883fea19434b268",
+      "size_bytes": 3590
     },
     {
       "path": "src/quantxyz/backtesting/kill_switch.py",
@@ -4098,13 +4108,13 @@
     },
     {
       "path": "src/quantxyz/data_engineering/contracts.py",
-      "sha256": "75894e559c0b9ed814d6efb0082eebe0d1163ccea56b8dd45b18009ce5a62ec6",
-      "size_bytes": 4602
+      "sha256": "512ad8ec8ab3c660f7c04eb7901096d5858b1843d5dc3e55e9d309b4a99ff677",
+      "size_bytes": 5165
     },
     {
       "path": "src/quantxyz/data_engineering/pipeline.py",
-      "sha256": "d1f7d477e44c26d40a493480f9c12387279702bf7dac88aa3cdc42938e74c06a",
-      "size_bytes": 3148
+      "sha256": "9cd0368eafcc7c0e635cb41674eb92155cb4907063212fbb06c5bcab603638ac",
+      "size_bytes": 3763
     },
     {
       "path": "src/quantxyz/data_engineering/point_in_time.py",
@@ -4483,8 +4493,8 @@
     },
     {
       "path": "src/quantxyz/portfolio/covariance.py",
-      "sha256": "f27f87f2a3bc714e64712c8e8429f4efa744f0c01fc070d6da5dc2a56f35bfbf",
-      "size_bytes": 2512
+      "sha256": "363e541df9e66b87f81c8b6e770d5fc6cd3308d3e326a85057f7a902caadeab7",
+      "size_bytes": 2542
     },
     {
       "path": "src/quantxyz/portfolio/factors.py",
@@ -4508,8 +4518,8 @@
     },
     {
       "path": "src/quantxyz/portfolio/research_pipeline.py",
-      "sha256": "4e45d519f6f3089e442c8fd0bab75c6ac443260363048c0851cdf0935f491880",
-      "size_bytes": 12272
+      "sha256": "f2c0e4a2b38a5068d00e96fcb78ec643e6f59f88c5743b81138eb83d8bc58b64",
+      "size_bytes": 13314
     },
     {
       "path": "src/quantxyz/portfolio/risk.py",
@@ -4518,8 +4528,8 @@
     },
     {
       "path": "src/quantxyz/portfolio/risk_metrics.py",
-      "sha256": "782eddb947b6cc13002a14542fc8ff7ffacf881e3ce1a6a99859fb9c892ba963",
-      "size_bytes": 996
+      "sha256": "dab2a5290a0d76e3d7bc1f9bea09df9a211a54f2f085dee6a94ae0869f7c7358",
+      "size_bytes": 1354
     },
     {
       "path": "src/quantxyz/portfolio/weights.py",
@@ -4728,13 +4738,13 @@
     },
     {
       "path": "tests/test_data_contracts.py",
-      "sha256": "745f8e77b39bd4cc32c7c75c30feefd5a7941f407c5199bd60f597059feb1b54",
-      "size_bytes": 2616
+      "sha256": "7911361692ba3e907fbc88c884eea783755e9ba012ffa115e8301175a9252e92",
+      "size_bytes": 3028
     },
     {
       "path": "tests/test_data_pipeline.py",
-      "sha256": "d0f6e49ed3cc444497da58a9802b49b96832d5295b683ee1515e344275c96e6e",
-      "size_bytes": 2296
+      "sha256": "255a55b68b1c8e785d167b8ac3cec0cf1f08a2fbde69a93477cd88a858aa5fc2",
+      "size_bytes": 3179
     },
     {
       "path": "tests/test_derivatives.py",
@@ -4758,8 +4768,8 @@
     },
     {
       "path": "tests/test_event_backtesting.py",
-      "sha256": "2072176751cda35138f8b03d367ce131cb4622d36ae7c517997e055bad720110",
-      "size_bytes": 2305
+      "sha256": "0c86d33162168faddd4f3bd6187ff1848c7e3ba62245fe85031a1973c072626a",
+      "size_bytes": 2719
     },
     {
       "path": "tests/test_experiment_contract.py",
@@ -4863,8 +4873,8 @@
     },
     {
       "path": "tests/test_portfolio_research_pipeline.py",
-      "sha256": "0c9ea925a8d1867307da7ed1a637a9ba2b4d3ac5031601099a4c35af9211fcbe",
-      "size_bytes": 3497
+      "sha256": "feafcf511022d7cac4147c85a0de1a1bb6b33c7a567d6d656805d07145a18b4d",
+      "size_bytes": 3974
     },
     {
       "path": "tests/test_portfolio_risk_engineering.py",
@@ -4898,8 +4908,8 @@
     },
     {
       "path": "tests/test_track_slice.py",
-      "sha256": "0c05f299c18c027ed0b99cf03fbb464dba3b61a020f192e4beac25603cd4962e",
-      "size_bytes": 2385
+      "sha256": "aa59121b2c30d30a8c231d33b1902a8efc2fa2b550893ad16b2047f6628a3c13",
+      "size_bytes": 2647
     },
     {
       "path": "tests/test_validation_tools.py",
@@ -4988,5 +4998,5 @@
     }
   ],
   "schema": "quantxyz.release-manifest.v1",
-  "source_revision": "e36a0b174f20ee39f353f8820aea1933b09676ff"
+  "source_revision": "7d8ed03ebdb7403d871f007314e4b47f4001fac8"
 }

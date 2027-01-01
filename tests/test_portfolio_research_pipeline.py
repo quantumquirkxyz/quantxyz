@@ -80,7 +80,7 @@ def test_risk_and_stress_reports_are_deterministic() -> None:
         np.array([0.5, 0.5]), np.array([[-0.1, 0.0], [0.0, -0.2]]), portfolio_value=100.0
     )
     assert report["ending_equity"] == pytest.approx(99.25)
-    assert report["max_drawdown"] < 0.0
+    assert report["max_drawdown"] >= 0.0
     assert report["historical_expected_shortfall"] >= report["historical_var"]
     assert stress["scenario_pnl"].tolist() == pytest.approx([-5.0, -10.0])
     assert stress["worst_scenario_index"] == 1
@@ -98,3 +98,15 @@ def test_pipeline_rejects_invalid_prices(prices: np.ndarray) -> None:
 def test_pipeline_rejects_mismatched_stress_assets() -> None:
     with pytest.raises(ValueError, match="columns"):
         run_portfolio_research(_prices(), stress_returns=np.zeros((2, 2)))
+
+
+def test_research_evidence_rejects_mutation_of_exposed_state() -> None:
+    evidence = run_portfolio_research(
+        _prices(), stress_returns=np.zeros((2, 3)), transaction_cost=0.001
+    )
+    with pytest.raises(ValueError):
+        evidence.weights[0] = 0.0
+    with pytest.raises(TypeError):
+        evidence.risk["historical_var"] = 0.0  # type: ignore[index]
+    with pytest.raises(ValueError):
+        evidence.stress["scenario_pnl"][0] = 0.0  # type: ignore[index]

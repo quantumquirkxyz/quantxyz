@@ -9,6 +9,22 @@ from datetime import datetime
 from .contracts import MarketEvent, deterministic_dataset_hash, normalize_utc
 
 
+def _observation_payload(event: MarketEvent) -> tuple[object, ...]:
+    """Return fields that define an observation, excluding derived identity."""
+    return (
+        event.event_time,
+        event.available_at,
+        event.ingested_at,
+        event.source,
+        event.instrument_id,
+        event.venue,
+        event.currency,
+        event.unit,
+        event.revision,
+        event.value,
+    )
+
+
 def normalize_events(events: Iterable[MarketEvent]) -> list[MarketEvent]:
     """Normalize all event timestamps to UTC without changing event values."""
     return [
@@ -36,7 +52,11 @@ def deduplicate_events(
             continue
         current_rank = (priorities.get(event.source, 0), event.revision, event.source)
         previous_rank = (priorities.get(previous.source, 0), previous.revision, previous.source)
-        if current_rank[:2] == previous_rank[:2] and event.value != previous.value:
+        # Exact duplicates are harmless; source is used only as a stable
+        # tie-breaker so the selected provenance is input-order independent.
+        if current_rank[:2] == previous_rank[:2] and _observation_payload(
+            event
+        ) != _observation_payload(previous):
             raise ValueError(f"conflicting observations with equal precedence for {key}")
         if current_rank > previous_rank:
             selected[key] = event

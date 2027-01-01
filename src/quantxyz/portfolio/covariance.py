@@ -36,7 +36,7 @@ def diagonal_shrinkage_covariance(
     The target is the mean sample variance times the identity matrix. The
     returned matrix is (1 - intensity) * sample + intensity * target.
     """
-    if not 0.0 <= intensity <= 1.0:
+    if not np.isfinite(intensity) or not 0.0 <= intensity <= 1.0:
         raise ValueError("intensity must lie between zero and one")
     sample = sample_covariance(returns)
     target = np.eye(sample.shape[0], dtype=float) * float(np.trace(sample) / sample.shape[0])

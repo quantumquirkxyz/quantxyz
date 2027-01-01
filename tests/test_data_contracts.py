@@ -81,6 +81,17 @@ def test_dataset_hash_is_independent_of_row_order() -> None:
     assert deterministic_dataset_hash(rows) == deterministic_dataset_hash(list(reversed(rows)))
 
 
+def test_dataset_hash_preserves_mapping_key_types() -> None:
+    assert deterministic_dataset_hash([{"mapping": {1: "integer"}}]) != deterministic_dataset_hash(
+        [{"mapping": {"1": "integer"}}]
+    )
+
+
+def test_dataset_hash_rejects_ambiguous_mapping_key_types() -> None:
+    with pytest.raises(TypeError, match="mapping keys"):
+        deterministic_dataset_hash([{"mapping": {(1, 2): "unsupported"}}])
+
+
 def test_schema_rejects_missing_columns() -> None:
     with pytest.raises(ValueError, match="missing required columns"):
         validate_schema({"revision": 0})

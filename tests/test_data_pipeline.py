@@ -68,3 +68,28 @@ def test_snapshot_is_deterministic_and_rejects_naive_decision_time() -> None:
     assert first == second
     with pytest.raises(ValueError, match="timezone-aware"):
         point_in_time_snapshot(events, datetime(2024, 1, 1, 0, 3))
+
+
+def test_equal_precedence_metadata_conflict_is_rejected() -> None:
+    first = make_event(1, 2, value=100.0)
+    conflicting = MarketEvent(
+        event_time=first.event_time,
+        available_at=first.available_at,
+        ingested_at=first.ingested_at,
+        source=first.source,
+        instrument_id=first.instrument_id,
+        venue=first.venue,
+        currency="EUR",
+        unit=first.unit,
+        revision=first.revision,
+        value=first.value,
+        dataset_hash="other",
+    )
+    with pytest.raises(ValueError, match="conflicting observations"):
+        deduplicate_events([first, conflicting])
+
+
+def test_deduplication_is_independent_of_input_order() -> None:
+    first = make_event(1, 2, revision=0, value=100.0)
+    second = make_event(1, 3, revision=1, value=101.0)
+    assert deduplicate_events([first, second]) == deduplicate_events([second, first])

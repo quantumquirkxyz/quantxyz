@@ -97,13 +97,19 @@ def deterministic_dataset_hash(rows: Sequence[Mapping[str, Any]]) -> str:
                 raise ValueError("dataset values must contain finite floats")
             return {"__type__": "float", "value": value.hex()}
         if isinstance(value, Mapping):
-            return {
-                "__type__": "mapping",
-                "value": {
-                    str(key): canonical(item)
-                    for key, item in sorted(value.items(), key=lambda pair: str(pair[0]))
-                },
-            }
+            # JSON object keys are strings.  Serialising mapping keys directly
+            # would therefore make ``1`` and ``"1"`` indistinguishable.  A
+            # sorted sequence of typed key/value pairs preserves identity and
+            # remains deterministic independently of insertion order.
+            pairs = []
+            for key, item in value.items():
+                if isinstance(key, (Mapping, Sequence)) and not isinstance(
+                    key, (str, bytes, bytearray)
+                ):
+                    raise TypeError("mapping keys must be scalar supported types")
+                pairs.append([canonical(key), canonical(item)])
+            pairs.sort(key=lambda pair: json.dumps(pair[0], sort_keys=True, separators=(",", ":")))
+            return {"__type__": "mapping", "value": pairs}
         if isinstance(value, Sequence) and not isinstance(value, (bytes, bytearray, str)):
             return {"__type__": "sequence", "value": [canonical(item) for item in value]}
         raise TypeError(f"unsupported dataset value type: {type(value).__name__}")

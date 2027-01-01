@@ -44,6 +44,18 @@ def test_limit_order_and_unfilled_order() -> None:
     assert result.unfilled_order_ids == ("buy",)
 
 
+def test_fill_ids_are_unique_for_same_timestamp_events() -> None:
+    result = EventBacktestEngine().run(
+        events=[
+            MarketEvent(TS, 100.0, available_quantity=0.5),
+            MarketEvent(TS, 101.0, available_quantity=0.5),
+        ],
+        orders=[ResearchOrder("order", TS, "buy", 1.0)],
+    )
+    assert len(result.fills) == 2
+    assert len({fill.fill_id for fill in result.fills}) == 2
+
+
 def test_kill_switch_stops_after_position_limit() -> None:
     result = EventBacktestEngine(
         kill_switch=KillSwitch(max_abs_position=1.0),
