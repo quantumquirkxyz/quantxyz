@@ -46,8 +46,12 @@ class EventBacktestEngine:
         events: Iterable[MarketEvent],
         orders: Iterable[ResearchOrder],
     ) -> EventBacktestResult:
-        market = tuple(sorted(events, key=lambda event: event.timestamp))
-        intents = tuple(sorted(orders, key=lambda order: order.timestamp))
+        market = tuple(
+            sorted(
+                events, key=lambda event: (event.timestamp, event.price, event.available_quantity)
+            )
+        )
+        intents = tuple(sorted(orders, key=lambda order: (order.timestamp, order.order_id)))
         remaining = {order.order_id: order.quantity for order in intents}
         if len(remaining) != len(intents):
             raise ValueError("order IDs must be unique")
@@ -56,7 +60,7 @@ class EventBacktestEngine:
         snapshots: list[PositionSnapshot] = []
         stop_reason: str | None = None
 
-        for event in market:
+        for event_sequence, event in enumerate(market):
             # An event's liquidity is a shared budget across all eligible orders.
             event_remaining = event.available_quantity
             for order in intents:
@@ -68,6 +72,7 @@ class EventBacktestEngine:
                     remaining_quantity=remaining[order.order_id],
                     fee_bps=self.fee_bps,
                     available_quantity=event_remaining,
+                    event_sequence=event_sequence,
                 )
                 if fill is None:
                     continue

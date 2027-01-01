@@ -11,7 +11,9 @@ from __future__ import annotations
 
 import hashlib
 import json
+from collections.abc import Mapping
 from dataclasses import dataclass
+from types import MappingProxyType
 
 import numpy as np
 
@@ -169,7 +171,7 @@ def risk_report(
     if np.any(equity <= 0.0):
         raise ValueError("equity must remain positive for drawdown metrics")
     losses = -values
-    var = float(np.quantile(losses, confidence, method="linear"))
+    var = max(0.0, float(np.quantile(losses, confidence, method="linear")))
     tail = losses[losses >= var]
     return {
         "mean_pnl": float(values.mean()),
@@ -178,8 +180,8 @@ def risk_report(
         if values.size > 1 and values.std(ddof=1) > 0
         else 0.0,
         "historical_var": var,
-        "historical_expected_shortfall": float(tail.mean()),
-        "max_drawdown": _max_drawdown(equity),
+        "historical_expected_shortfall": max(0.0, float(tail.mean())),
+        "max_drawdown": max(0.0, -_max_drawdown(equity)),
         "ending_equity": float(equity[-1]),
     }
 
@@ -216,10 +218,33 @@ class ResearchEvidence:
     covariance: Array
     pnl: Array
     transaction_cost_paid: float
-    risk: dict[str, float]
-    stress: dict[str, object]
-    invariants: dict[str, bool]
+    risk: Mapping[str, float]
+    stress: Mapping[str, object]
+    invariants: Mapping[str, bool]
     fingerprint: str
+
+    def __post_init__(self) -> None:
+        """Own mutable inputs and expose read-only nested state."""
+        for name in ("weights", "covariance", "pnl"):
+            value = np.array(getattr(self, name), copy=True)
+            value.setflags(write=False)
+            object.__setattr__(self, name, value)
+        object.__setattr__(self, "risk", MappingProxyType(dict(self.risk)))
+        object.__setattr__(self, "invariants", MappingProxyType(dict(self.invariants)))
+        stress = {key: _freeze_evidence_value(value) for key, value in self.stress.items()}
+        object.__setattr__(self, "stress", MappingProxyType(stress))
+
+
+def _freeze_evidence_value(value: object) -> object:
+    if isinstance(value, np.ndarray):
+        frozen = np.array(value, copy=True)
+        frozen.setflags(write=False)
+        return frozen
+    if isinstance(value, dict):
+        return MappingProxyType({key: _freeze_evidence_value(item) for key, item in value.items()})
+    if isinstance(value, list):
+        return tuple(_freeze_evidence_value(item) for item in value)
+    return value
 
 
 def _hash_payload(payload: object) -> str:
@@ -287,15 +312,12 @@ def run_portfolio_research(
     )
     return ResearchEvidence(
         input_hash=input_hash,
-        weights=weights.copy(),
-        covariance=covariance.copy(),
-        pnl=pnl.copy(),
+        weights=weights,
+        covariance=covariance,
+        pnl=pnl,
         transaction_cost_paid=cost,
-        risk=dict(risk),
-        stress={
-            key: value.copy() if isinstance(value, np.ndarray) else value
-            for key, value in stress.items()
-        },
+        risk=risk,
+        stress=stress,
         invariants=invariants,
         fingerprint=fingerprint,
     )

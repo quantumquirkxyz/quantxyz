@@ -1,9 +1,10 @@
 PYTHON ?= python
+UV ?= uv
 
 .PHONY: install test test-collection lint format format-check typecheck validate quality
 
 install:
-	$(PYTHON) -m pip install -e ".[dev]"
+	$(UV) sync --locked --extra dev
 
 test:
 	$(PYTHON) -m pytest
@@ -34,5 +35,6 @@ validate:
 	$(PYTHON) tools/validate_notebooks.py
 	$(PYTHON) tools/validate_latex.py
 	$(PYTHON) tools/verify_worked_examples.py
+	$(PYTHON) scripts/validate_governance.py
 
 quality: lint format-check typecheck test validate

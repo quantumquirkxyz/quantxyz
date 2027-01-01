@@ -12,7 +12,7 @@ work_items:
   - id: QF-P0-FOUNDATION
     title: "Repository foundation and engineering controls"
     curriculum_gate: C0
-    status: validated
+    status: promoted
     owner_role: architect
     evidence:
       - pyproject.toml
@@ -28,7 +28,7 @@ work_items:
   - id: QF-P1-STUDY
     title: "Foundations numerical reliability study"
     curriculum_gate: C1
-    status: validated
+    status: validated_slice
     owner_role: numerical-researcher
     evidence:
       - src/quantxyz/experiments/phase01.py
@@ -45,7 +45,7 @@ work_items:
   - id: QF-P2-COMPUTATIONAL
     title: "Stochastic computation and numerical finance"
     curriculum_gate: C2
-    status: validated
+    status: validated_slice
     owner_role: computational-finance-engineer
     evidence:
       - src/quantxyz/stochastic/
@@ -63,7 +63,7 @@ work_items:
   - id: QF-P3-MICROSTRUCTURE
     title: "Market-data contracts and order-book reconstruction"
     curriculum_gate: C3
-    status: validated
+    status: validated_slice
     owner_role: market-data-engineer
     evidence:
       - src/quantxyz/microstructure/
@@ -79,7 +79,7 @@ work_items:
   - id: QF-P4-DERIVATIVES
     title: "Derivatives instruments, curves, surfaces, and Greeks"
     curriculum_gate: C4
-    status: validated
+    status: validated_slice
     owner_role: derivatives-engineer
     evidence:
       - src/quantxyz/instruments/
@@ -97,7 +97,7 @@ work_items:
   - id: QF-P5-FORECASTING
     title: "Leakage-safe forecasting foundations"
     curriculum_gate: C5
-    status: validated
+    status: validated_slice
     owner_role: econometrics-lead
     evidence:
       - src/quantxyz/features/
@@ -113,7 +113,7 @@ work_items:
   - id: QF-P6-RISK
     title: "Covariance, factor risk, attribution, capacity, and stress"
     curriculum_gate: C6
-    status: validated
+    status: validated_slice
     owner_role: risk-engineer
     evidence:
       - src/quantxyz/portfolio/
@@ -128,7 +128,7 @@ work_items:
   - id: QF-P7-BACKTESTING
     title: "Event-driven research backtesting and execution accounting"
     curriculum_gate: C7
-    status: validated
+    status: validated_slice
     owner_role: execution-engineer
     evidence:
       - src/quantxyz/backtesting/
@@ -144,7 +144,7 @@ work_items:
   - id: QF-P8-REPRODUCIBILITY
     title: "Release manifests and clean-environment reproduction"
     curriculum_gate: C8
-    status: validated
+    status: validated_slice
     owner_role: reproducibility-engineer
     evidence:
       - scripts/build_release_manifest.py

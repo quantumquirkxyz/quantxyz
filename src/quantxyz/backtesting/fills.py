@@ -64,12 +64,15 @@ def simulate_fill(
     remaining_quantity: float,
     fee_bps: float = 0.0,
     available_quantity: float | None = None,
+    event_sequence: int | None = None,
 ) -> SimulatedFill | None:
     """Fill the available quantity if latency and price conditions permit."""
     if remaining_quantity <= 0:
         raise ValueError("remaining_quantity must be positive")
     if fee_bps < 0:
         raise ValueError("fee_bps must be non-negative")
+    if event_sequence is not None and (not isinstance(event_sequence, int) or event_sequence < 0):
+        raise ValueError("event_sequence must be a non-negative integer")
     if available_quantity is not None and (
         available_quantity < 0
         or not isfinite(available_quantity)
@@ -83,8 +86,11 @@ def simulate_fill(
     if quantity <= 0:
         return None
     fee = quantity * event.price * fee_bps / 10_000.0
+    identity = event.timestamp.isoformat()
+    if event_sequence is not None:
+        identity = f"{identity}:{event_sequence}"
     return SimulatedFill(
-        fill_id=f"{order.order_id}:{event.timestamp.isoformat()}",
+        fill_id=f"{order.order_id}:{identity}",
         order_id=order.order_id,
         timestamp=event.timestamp,
         side=order.side,

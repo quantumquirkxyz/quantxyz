@@ -30,6 +30,13 @@ def test_portfolio_and_tail_risk_metrics() -> None:
     assert max_drawdown(np.array([100.0, 110.0, 99.0])) == pytest.approx(0.1)
 
 
+def test_tail_risk_rejects_non_finite_and_invalid_confidence() -> None:
+    with pytest.raises(ValueError):
+        historical_var(np.array([0.01, np.nan]))
+    with pytest.raises(ValueError):
+        expected_shortfall(np.array([0.01, 0.02]), confidence=1.0)
+
+
 def test_cost_aware_returns_are_explicit() -> None:
     result = cost_aware_returns(
         np.array([10.0, -2.0]),
