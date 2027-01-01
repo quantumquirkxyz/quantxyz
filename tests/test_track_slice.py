@@ -37,6 +37,12 @@ def test_tail_risk_rejects_non_finite_and_invalid_confidence() -> None:
         expected_shortfall(np.array([0.01, 0.02]), confidence=1.0)
 
 
+def test_expected_shortfall_uses_fractional_tail_mass() -> None:
+    returns = np.array([0.0, -1.0, -2.0, -3.0])
+    assert historical_var(returns, confidence=0.75) == pytest.approx(2.25)
+    assert expected_shortfall(returns, confidence=0.75) == pytest.approx(3.0)
+
+
 def test_cost_aware_returns_are_explicit() -> None:
     result = cost_aware_returns(
         np.array([10.0, -2.0]),

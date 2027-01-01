@@ -16,9 +16,10 @@ class MarketEvent:
     timestamp: datetime
     price: float
     available_quantity: float = float("inf")
+    sequence: int | None = None
 
     def __post_init__(self) -> None:
-        if self.timestamp.tzinfo is None:
+        if self.timestamp.tzinfo is None or self.timestamp.utcoffset() is None:
             raise ValueError("timestamp must be timezone-aware")
         if not isfinite(self.price) or self.price <= 0:
             raise ValueError("price must be positive")
@@ -28,6 +29,8 @@ class MarketEvent:
             and not isfinite(self.available_quantity)
         ):
             raise ValueError("available_quantity must be positive")
+        if self.sequence is not None and (not isinstance(self.sequence, int) or self.sequence < 0):
+            raise ValueError("sequence must be a non-negative integer or None")
 
 
 @dataclass(frozen=True)
@@ -67,9 +70,9 @@ def simulate_fill(
     event_sequence: int | None = None,
 ) -> SimulatedFill | None:
     """Fill the available quantity if latency and price conditions permit."""
-    if remaining_quantity <= 0:
+    if not isfinite(remaining_quantity) or remaining_quantity <= 0:
         raise ValueError("remaining_quantity must be positive")
-    if fee_bps < 0:
+    if not isfinite(fee_bps) or fee_bps < 0:
         raise ValueError("fee_bps must be non-negative")
     if event_sequence is not None and (not isinstance(event_sequence, int) or event_sequence < 0):
         raise ValueError("event_sequence must be a non-negative integer")
@@ -86,9 +89,10 @@ def simulate_fill(
     if quantity <= 0:
         return None
     fee = quantity * event.price * fee_bps / 10_000.0
-    identity = event.timestamp.isoformat()
-    if event_sequence is not None:
-        identity = f"{identity}:{event_sequence}"
+    sequence = event.sequence if event.sequence is not None else event_sequence
+    if sequence is None:
+        raise ValueError("event_sequence or event.sequence is required for fill identity")
+    identity = f"{event.timestamp.isoformat()}:{sequence}"
     return SimulatedFill(
         fill_id=f"{order.order_id}:{identity}",
         order_id=order.order_id,

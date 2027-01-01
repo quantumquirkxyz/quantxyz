@@ -25,6 +25,8 @@ class ResearchOrder:
     order_type: OrderType = "market"
     limit_price: float | None = None
     latency: timedelta = timedelta(0)
+    priority: int = 0
+    sequence: int | None = None
 
     def __post_init__(self) -> None:
         if not self.order_id:
@@ -43,6 +45,10 @@ class ResearchOrder:
             raise ValueError("limit orders require a positive limit_price")
         if self.latency.total_seconds() < 0:
             raise ValueError("latency must be non-negative")
+        if not isinstance(self.priority, int) or isinstance(self.priority, bool):
+            raise TypeError("priority must be an integer")
+        if self.sequence is not None and (not isinstance(self.sequence, int) or self.sequence < 0):
+            raise ValueError("sequence must be a non-negative integer or None")
 
     @property
     def activation_time(self) -> datetime:

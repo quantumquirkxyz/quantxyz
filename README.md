@@ -46,12 +46,13 @@ mathematical prerequisites those applications require.
 ```bash
 git clone https://github.com/quantumquirkxyz/quantxyz.git
 cd quantxyz
-python -m venv .venv
-# macOS/Linux: source .venv/bin/activate
-# Windows PowerShell: .venv\Scripts\Activate.ps1
-python -m pip install -e ".[dev,notebooks]"
+uv sync --locked --all-extras
 jupyter lab lectures/00-orientation-and-scientific-computing/
 ```
+
+The locked `uv` command is the canonical development installation. If `uv` is
+not installed, install it using the official Astral instructions first; do not
+replace the locked workflow with an unconstrained pip installation.
 
 Open the first notebook in `0.1` or `0.2`. Run one cell at a time, write down
 the units of every quantity, and compare the result with the worked problem.

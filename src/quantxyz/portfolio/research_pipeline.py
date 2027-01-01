@@ -170,9 +170,9 @@ def risk_report(
     equity = float(initial_value) + np.cumsum(values)
     if np.any(equity <= 0.0):
         raise ValueError("equity must remain positive for drawdown metrics")
-    losses = -values
-    var = max(0.0, float(np.quantile(losses, confidence, method="linear")))
-    tail = losses[losses >= var]
+    from .risk import expected_shortfall, historical_var
+
+    var = historical_var(values, confidence=confidence)
     return {
         "mean_pnl": float(values.mean()),
         "volatility": float(values.std(ddof=1)) if values.size > 1 else 0.0,
@@ -180,7 +180,7 @@ def risk_report(
         if values.size > 1 and values.std(ddof=1) > 0
         else 0.0,
         "historical_var": var,
-        "historical_expected_shortfall": max(0.0, float(tail.mean())),
+        "historical_expected_shortfall": expected_shortfall(values, confidence=confidence),
         "max_drawdown": max(0.0, -_max_drawdown(equity)),
         "ending_equity": float(equity[-1]),
     }
@@ -234,6 +234,12 @@ class ResearchEvidence:
         stress = {key: _freeze_evidence_value(value) for key, value in self.stress.items()}
         object.__setattr__(self, "stress", MappingProxyType(stress))
 
+    def __getattribute__(self, name: str) -> object:
+        value = object.__getattribute__(self, name)
+        if name in {"weights", "covariance", "pnl", "risk", "stress", "invariants"}:
+            return _clone_evidence_value(value)
+        return value
+
 
 def _freeze_evidence_value(value: object) -> object:
     if isinstance(value, np.ndarray):
@@ -244,6 +250,21 @@ def _freeze_evidence_value(value: object) -> object:
         return MappingProxyType({key: _freeze_evidence_value(item) for key, item in value.items()})
     if isinstance(value, list):
         return tuple(_freeze_evidence_value(item) for item in value)
+    return value
+
+
+def _clone_evidence_value(value: object) -> object:
+    """Return a detached copy so public access cannot mutate stored evidence."""
+    if isinstance(value, np.ndarray):
+        clone = np.array(value, copy=True)
+        clone.setflags(write=False)
+        return clone
+    if isinstance(value, Mapping):
+        return {key: _clone_evidence_value(item) for key, item in value.items()}
+    if isinstance(value, tuple):
+        return tuple(_clone_evidence_value(item) for item in value)
+    if isinstance(value, list):
+        return [_clone_evidence_value(item) for item in value]
     return value
 
 

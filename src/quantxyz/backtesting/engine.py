@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from collections.abc import Iterable
 from dataclasses import dataclass
+from math import isfinite
 
 from .fills import MarketEvent, SimulatedFill, simulate_fill
 from .kill_switch import KillSwitch
@@ -35,7 +36,7 @@ class EventBacktestEngine:
         fee_bps: float = 0.0,
         kill_switch: KillSwitch | None = None,
     ) -> None:
-        if initial_cash < 0 or fee_bps < 0:
+        if not isfinite(initial_cash) or not isfinite(fee_bps) or initial_cash < 0 or fee_bps < 0:
             raise ValueError("initial_cash and fee_bps must be non-negative")
         self.initial_cash = initial_cash
         self.fee_bps = fee_bps
@@ -46,12 +47,31 @@ class EventBacktestEngine:
         events: Iterable[MarketEvent],
         orders: Iterable[ResearchOrder],
     ) -> EventBacktestResult:
+        indexed_events = tuple(enumerate(events))
         market = tuple(
-            sorted(
-                events, key=lambda event: (event.timestamp, event.price, event.available_quantity)
+            event
+            for _, event in sorted(
+                indexed_events,
+                key=lambda item: (
+                    item[1].timestamp,
+                    item[1].sequence is None,
+                    item[1].sequence if item[1].sequence is not None else item[0],
+                ),
             )
         )
-        intents = tuple(sorted(orders, key=lambda order: (order.timestamp, order.order_id)))
+        indexed_orders = tuple(enumerate(orders))
+        intents = tuple(
+            order
+            for _, order in sorted(
+                indexed_orders,
+                key=lambda item: (
+                    item[1].activation_time,
+                    -item[1].priority,
+                    item[1].sequence is None,
+                    item[1].sequence if item[1].sequence is not None else item[0],
+                ),
+            )
+        )
         remaining = {order.order_id: order.quantity for order in intents}
         if len(remaining) != len(intents):
             raise ValueError("order IDs must be unique")

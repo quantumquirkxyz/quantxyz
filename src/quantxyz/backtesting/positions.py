@@ -7,6 +7,7 @@ average entry price, realized P&L, and fees. It is not a brokerage ledger.
 from __future__ import annotations
 
 from dataclasses import dataclass
+from math import isfinite
 
 
 @dataclass(frozen=True)
@@ -29,7 +30,7 @@ class PositionState:
     """Track one research instrument under signed fills."""
 
     def __init__(self, *, initial_cash: float = 0.0) -> None:
-        if initial_cash < 0:
+        if not isfinite(initial_cash) or initial_cash < 0:
             raise ValueError("initial_cash must be non-negative")
         self.initial_cash = float(initial_cash)
         self.quantity = 0.0
@@ -43,7 +44,14 @@ class PositionState:
         """Apply a fill and update cash, inventory, and realized P&L."""
         if side not in ("buy", "sell"):
             raise ValueError("side must be 'buy' or 'sell'")
-        if quantity <= 0 or price <= 0 or fee < 0:
+        if (
+            not isfinite(quantity)
+            or not isfinite(price)
+            or not isfinite(fee)
+            or quantity <= 0
+            or price <= 0
+            or fee < 0
+        ):
             raise ValueError("quantity and price must be positive; fee non-negative")
         signed = quantity if side == "buy" else -quantity
         old_quantity = self.quantity
@@ -62,7 +70,7 @@ class PositionState:
 
     def snapshot(self, mark_price: float) -> PositionSnapshot:
         """Return marked-to-market equity and drawdown."""
-        if mark_price <= 0:
+        if not isfinite(mark_price) or mark_price <= 0:
             raise ValueError("mark_price must be positive")
         equity = self.cash + self.quantity * mark_price
         self._peak_equity = max(self._peak_equity, equity)

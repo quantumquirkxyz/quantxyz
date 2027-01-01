@@ -106,7 +106,12 @@ def test_research_evidence_rejects_mutation_of_exposed_state() -> None:
     )
     with pytest.raises(ValueError):
         evidence.weights[0] = 0.0
-    with pytest.raises(TypeError):
-        evidence.risk["historical_var"] = 0.0  # type: ignore[index]
+    detached_risk = evidence.risk
+    detached_risk["historical_var"] = 0.0  # type: ignore[index]
+    assert evidence.risk["historical_var"] != 0.0
     with pytest.raises(ValueError):
         evidence.stress["scenario_pnl"][0] = 0.0  # type: ignore[index]
+    detached = evidence.weights
+    detached.setflags(write=True)
+    detached[0] = 0.0
+    assert evidence.weights[0] != 0.0

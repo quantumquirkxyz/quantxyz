@@ -1,7 +1,7 @@
 PYTHON ?= python
 UV ?= uv
 
-.PHONY: install test test-collection lint format format-check typecheck validate quality
+.PHONY: install test test-collection lint format format-check typecheck validate quality benchmark
 
 install:
 	$(UV) sync --locked --extra dev
@@ -38,3 +38,6 @@ validate:
 	$(PYTHON) scripts/validate_governance.py
 
 quality: lint format-check typecheck test validate
+
+benchmark:
+	$(PYTHON) scripts/benchmark_backtesting.py --events 1000 --orders 100

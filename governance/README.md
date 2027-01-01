@@ -20,6 +20,14 @@ The governance registries must agree on the gate and evidence status. Passing
 software tests must not promote a result whose blockers include licensed data or
 independent reproduction.
 
+The validator also rejects duplicate identifiers, unknown gates, missing
+evidence paths, invalid lifecycle states, missing evidence records, and promoted
+gates that still declare blockers.
+
+The aggregate `C0-C8` integration work item is an explicit exceptional
+reference: it tracks cross-gate review and is validated independently from any
+single curriculum gate.
+
 ## Required gates
 
 - preregister the primary endpoint before inspecting final test performance;
