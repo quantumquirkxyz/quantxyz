@@ -18,8 +18,8 @@
     },
     {
       "path": ".github/workflows/reproducibility.yml",
-      "sha256": "e74807c339a084245738ffb8cabe4b9e3f3ae851ca9aae274eabc325ab8f2eea",
-      "size_bytes": 1108
+      "sha256": "1c8586ad8be540f0db9ce9a0580ecdceed0e92d7b23abb894e14d03102929522",
+      "size_bytes": 1198
     },
     {
       "path": ".gitignore",
@@ -4973,8 +4973,8 @@
     },
     {
       "path": "tools/validate_notebooks.py",
-      "sha256": "1faf729469ca95a96708422e8bd97dbc3585e9db1941250b6d4ed4fe1f429dd9",
-      "size_bytes": 8233
+      "sha256": "e515aa11ce6987f79dd92f6619415842261c8523768cce1c3c0ec69c0e656a48",
+      "size_bytes": 8702
     },
     {
       "path": "tools/verify_worked_examples.py",
@@ -4988,5 +4988,5 @@
     }
   ],
   "schema": "quantxyz.release-manifest.v1",
-  "source_revision": "13b6e25c5dcf8badf8d13a6d55e36a4af15e5085"
+  "source_revision": "e36a0b174f20ee39f353f8820aea1933b09676ff"
 }
