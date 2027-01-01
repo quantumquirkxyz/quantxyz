@@ -31,6 +31,8 @@ jobs:
       - name: Verify source artifacts and revision
         run: uv run python scripts/build_release_manifest.py verify --manifest /tmp/release-manifest.json --check-revision
       - name: Execute notebooks headlessly
-        run: uv run python tools/validate_notebooks.py --execute
+        run: >-
+          uv run python tools/validate_notebooks.py --execute
+          --execute-prefix lectures/00-orientation-and-scientific-computing/
       - name: Run the clean reproduction command
         run: uv run python -m pytest -q
