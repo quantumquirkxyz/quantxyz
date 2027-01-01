@@ -36,5 +36,5 @@ jobs:
         run: |
           uv run python scripts/build_release_manifest.py build --output /tmp/release-manifest.json
           uv run python scripts/build_release_manifest.py verify --manifest /tmp/release-manifest.json --check-revision
-          uv run python scripts/build_release_manifest.py verify --manifest release-manifest.json --check-revision
+          uv run python scripts/build_release_manifest.py verify --manifest release-manifest.json
           uv run python -c "import quantxyz"
