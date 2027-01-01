@@ -13,8 +13,8 @@
     },
     {
       "path": ".github/workflows/quality.yml",
-      "sha256": "99b9e44a7c0eb169f8b831336758962dbc59ea5ae57bc19df164612fcd526e05",
-      "size_bytes": 1317
+      "sha256": "6f94d34df73ccc5bc8a7f55b9f3cbe0579ea2b610e4beec8e5a637229ace30d3",
+      "size_bytes": 1300
     },
     {
       "path": ".github/workflows/reproducibility.yml",
@@ -4988,5 +4988,5 @@
     }
   ],
   "schema": "quantxyz.release-manifest.v1",
-  "source_revision": "37540cbcf5336f7115f635e579fb17aae6d5d45e"
+  "source_revision": "13b6e25c5dcf8badf8d13a6d55e36a4af15e5085"
 }
