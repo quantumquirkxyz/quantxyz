@@ -44,5 +44,5 @@ exclude = ["**/*.ipynb"]
 target-version = "py311"
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["tests", "src"]
 addopts = "-ra --strict-markers"

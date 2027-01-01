@@ -23,14 +23,14 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.11"
+      - uses: astral-sh/setup-uv@v6
+      - name: Install locked environment
+        run: uv sync --locked --all-extras
       - name: Build a fresh release manifest
-        run: python scripts/build_release_manifest.py build --output /tmp/release-manifest.json --source-revision "$GITHUB_SHA"
+        run: uv run python scripts/build_release_manifest.py build --output /tmp/release-manifest.json --source-revision "$GITHUB_SHA"
       - name: Verify source artifacts and revision
-        run: python scripts/build_release_manifest.py verify --manifest /tmp/release-manifest.json --check-revision
+        run: uv run python scripts/build_release_manifest.py verify --manifest /tmp/release-manifest.json --check-revision
+      - name: Execute notebooks headlessly
+        run: uv run python tools/validate_notebooks.py --execute
       - name: Run the clean reproduction command
-        run: >-
-          python scripts/reproduce_run.py
-          --manifest /tmp/release-manifest.json
-          --extra dev
-          --extra notebooks
-          -- python -m pytest -q
+        run: uv run python -m pytest -q

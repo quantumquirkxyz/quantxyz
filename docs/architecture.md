@@ -49,3 +49,10 @@ Trace the call path for a European option from a project notebook to
 `black_scholes_price`, then name the first layer where spot, strike, maturity,
 rate, and volatility are validated. Explain why the project should not duplicate
 that formula.
+
+## Architecture decision records
+
+Cross-cutting design decisions are recorded in [`docs/adr/`](adr/). The
+backtesting engine exposes a small deterministic interface while keeping
+liquidity allocation, temporal eligibility, and accounting rules behind its
+implementation seam. Tests exercise that interface rather than private state.

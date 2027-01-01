@@ -1,12 +1,21 @@
 PYTHON ?= python
 
-.PHONY: install test lint format format-check typecheck validate quality
+.PHONY: install test test-collection lint format format-check typecheck validate quality
 
 install:
 	$(PYTHON) -m pip install -e ".[dev]"
 
 test:
 	$(PYTHON) -m pytest
+	@for project in projects/*; do \
+		if [ -d "$$project/tests" ]; then (cd "$$project" && PYTHONPATH=src $(PYTHON) -m pytest tests); fi; \
+	done
+
+test-collection:
+	$(PYTHON) -m pytest --collect-only -q tests src
+	@for project in projects/*; do \
+		if [ -d "$$project/tests" ]; then (cd "$$project" && PYTHONPATH=src $(PYTHON) -m pytest --collect-only -q tests); fi; \
+	done
 
 lint:
 	$(PYTHON) -m ruff check .

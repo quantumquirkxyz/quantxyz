@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from collections.abc import Iterable
+from collections.abc import Iterable, Mapping
 from dataclasses import replace
 from datetime import datetime
 
@@ -22,15 +22,27 @@ def normalize_events(events: Iterable[MarketEvent]) -> list[MarketEvent]:
     ]
 
 
-def deduplicate_events(events: Iterable[MarketEvent]) -> list[MarketEvent]:
-    """Keep the latest revision for each instrument, venue, and event time."""
+def deduplicate_events(
+    events: Iterable[MarketEvent], *, source_priority: Mapping[str, int] | None = None
+) -> list[MarketEvent]:
+    """Select one event using explicit source precedence and revision ordering."""
+    priorities = source_priority or {}
     selected: dict[tuple[str, str, datetime], MarketEvent] = {}
     for event in events:
         key = (event.instrument_id, event.venue, event.event_time)
         previous = selected.get(key)
-        if previous is None or event.revision > previous.revision:
+        if previous is None:
             selected[key] = event
-    return sorted(selected.values(), key=lambda item: (item.event_time, item.instrument_id))
+            continue
+        current_rank = (priorities.get(event.source, 0), event.revision, event.source)
+        previous_rank = (priorities.get(previous.source, 0), previous.revision, previous.source)
+        if current_rank[:2] == previous_rank[:2] and event.value != previous.value:
+            raise ValueError(f"conflicting observations with equal precedence for {key}")
+        if current_rank > previous_rank:
+            selected[key] = event
+    return sorted(
+        selected.values(), key=lambda item: (item.event_time, item.instrument_id, item.venue)
+    )
 
 
 def point_in_time_snapshot(
@@ -42,6 +54,8 @@ def point_in_time_snapshot(
     correction could hide an older revision available at the decision time.
     """
     normalized = normalize_events(events)
+    if decision_time.tzinfo is None or decision_time.utcoffset() is None:
+        raise ValueError("decision_time must be timezone-aware")
     observable = [event for event in normalized if event.available_before(decision_time)]
     snapshot = deduplicate_events(observable)
     if not snapshot:

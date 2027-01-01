@@ -28,7 +28,8 @@ def event() -> MarketEvent:
 
 
 def test_event_contract_rejects_future_information() -> None:
-    assert event().available_before(datetime(2024, 1, 1, 0, 1, tzinfo=UTC))
+    assert not event().available_before(datetime(2024, 1, 1, 0, 1, tzinfo=UTC))
+    assert event().available_before(datetime(2024, 1, 1, 0, 2, tzinfo=UTC))
     assert not event().available_before(datetime(2024, 1, 1, 0, 0, 30, tzinfo=UTC))
 
 

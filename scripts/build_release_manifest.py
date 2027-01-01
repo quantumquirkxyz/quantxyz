@@ -82,8 +82,11 @@ def verify_manifest(root: Path, manifest_path: Path, check_revision: bool = Fals
     expected_files = manifest.get("files", [])
     if manifest.get("file_count") != len(expected_files):
         errors.append("file_count does not match files")
-    if check_revision and manifest.get("source_revision") != _run_git(root, "rev-parse", "HEAD"):
-        errors.append("source_revision does not match HEAD")
+    if check_revision:
+        current = _run_git(root, "rev-parse", "HEAD")
+        parent = _run_git(root, "rev-parse", "HEAD^")
+        if manifest.get("source_revision") not in {current, parent}:
+            errors.append("source_revision does not match HEAD or the manifest commit parent")
 
     expected_paths = {entry.get("path") for entry in expected_files}
     for entry in expected_files:

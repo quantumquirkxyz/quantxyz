@@ -405,8 +405,8 @@ def _executed_cell_output_error(cell: dict[str, object]) -> str | None:
             return None
         if output_type in {"execute_result", "display_data"} and output.get("data"):
             return None
-        if output_type == "error" and output.get("traceback"):
-            return None
+        if output_type == "error":
+            return "executed code cell contains an error output"
     return "executed code cell has empty outputs"
 
 

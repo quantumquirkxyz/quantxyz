@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from datetime import datetime
+from math import isfinite
 
 from .orders import ResearchOrder
 
@@ -19,9 +20,13 @@ class MarketEvent:
     def __post_init__(self) -> None:
         if self.timestamp.tzinfo is None:
             raise ValueError("timestamp must be timezone-aware")
-        if self.price <= 0:
+        if not isfinite(self.price) or self.price <= 0:
             raise ValueError("price must be positive")
-        if self.available_quantity <= 0:
+        if (
+            self.available_quantity <= 0
+            or self.available_quantity != float("inf")
+            and not isfinite(self.available_quantity)
+        ):
             raise ValueError("available_quantity must be positive")
 
 
@@ -37,6 +42,20 @@ class SimulatedFill:
     price: float
     fee: float
 
+    def __post_init__(self) -> None:
+        if not self.fill_id or not self.order_id:
+            raise ValueError("fill_id and order_id must be non-empty")
+        if self.timestamp.tzinfo is None or self.timestamp.utcoffset() is None:
+            raise ValueError("timestamp must be timezone-aware")
+        if self.side not in ("buy", "sell"):
+            raise ValueError("side must be 'buy' or 'sell'")
+        if not isfinite(self.quantity) or self.quantity <= 0:
+            raise ValueError("quantity must be finite and positive")
+        if not isfinite(self.price) or self.price <= 0:
+            raise ValueError("price must be finite and positive")
+        if not isfinite(self.fee) or self.fee < 0:
+            raise ValueError("fee must be finite and non-negative")
+
 
 def simulate_fill(
     order: ResearchOrder,
@@ -44,15 +63,25 @@ def simulate_fill(
     *,
     remaining_quantity: float,
     fee_bps: float = 0.0,
+    available_quantity: float | None = None,
 ) -> SimulatedFill | None:
     """Fill the available quantity if latency and price conditions permit."""
     if remaining_quantity <= 0:
         raise ValueError("remaining_quantity must be positive")
     if fee_bps < 0:
         raise ValueError("fee_bps must be non-negative")
+    if available_quantity is not None and (
+        available_quantity < 0
+        or not isfinite(available_quantity)
+        and available_quantity != float("inf")
+    ):
+        raise ValueError("available_quantity must be non-negative")
     if event.timestamp < order.activation_time or not order.is_marketable(event.price):
         return None
-    quantity = min(remaining_quantity, event.available_quantity)
+    event_capacity = event.available_quantity if available_quantity is None else available_quantity
+    quantity = min(remaining_quantity, event_capacity)
+    if quantity <= 0:
+        return None
     fee = quantity * event.price * fee_bps / 10_000.0
     return SimulatedFill(
         fill_id=f"{order.order_id}:{event.timestamp.isoformat()}",

@@ -57,6 +57,8 @@ class EventBacktestEngine:
         stop_reason: str | None = None
 
         for event in market:
+            # An event's liquidity is a shared budget across all eligible orders.
+            event_remaining = event.available_quantity
             for order in intents:
                 if remaining[order.order_id] <= 0:
                     continue
@@ -65,10 +67,12 @@ class EventBacktestEngine:
                     event,
                     remaining_quantity=remaining[order.order_id],
                     fee_bps=self.fee_bps,
+                    available_quantity=event_remaining,
                 )
                 if fill is None:
                     continue
                 remaining[order.order_id] -= fill.quantity
+                event_remaining -= fill.quantity
                 position.apply_fill(
                     side=fill.side,
                     quantity=fill.quantity,
