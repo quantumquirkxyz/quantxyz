@@ -13,20 +13,29 @@ def _returns(values: np.ndarray) -> np.ndarray:
 
 
 def historical_var(returns: np.ndarray, *, confidence: float = 0.95) -> float:
-    """Return positive loss-at-risk from a historical return sample."""
-    if not 0.0 < confidence < 1.0:
+    """Return empirical VaR as a non-negative loss quantile.
+
+    Returns are expressed in PnL units. Losses are ``max(-return, 0)`` and
+    VaR is the linear-interpolated ``confidence`` quantile of that loss sample.
+    """
+    if not np.isfinite(confidence) or not 0.0 < confidence < 1.0:
         raise ValueError("confidence must lie strictly between zero and one")
-    return float(max(0.0, -np.quantile(_returns(returns), 1.0 - confidence)))
+    losses = np.maximum(-_returns(returns), 0.0)
+    return float(np.quantile(losses, confidence, method="linear"))
 
 
 def expected_shortfall(returns: np.ndarray, *, confidence: float = 0.95) -> float:
-    """Return average loss conditional on returns below the VaR quantile."""
-    if not 0.0 < confidence < 1.0:
+    """Return finite-sample tail mean with fractional boundary mass."""
+    if not np.isfinite(confidence) or not 0.0 < confidence < 1.0:
         raise ValueError("confidence must lie strictly between zero and one")
-    values = _returns(returns)
-    cutoff = np.quantile(values, 1.0 - confidence)
-    tail = values[values <= cutoff]
-    return float(max(0.0, -tail.mean()))
+    losses = np.sort(np.maximum(-_returns(returns), 0.0))[::-1]
+    tail_mass = losses.size * (1.0 - confidence)
+    whole = int(np.floor(tail_mass))
+    fraction = tail_mass - whole
+    weighted_sum = float(losses[:whole].sum())
+    if fraction > 0.0 and whole < losses.size:
+        weighted_sum += fraction * float(losses[whole])
+    return float(weighted_sum / tail_mass)
 
 
 def max_drawdown(equity: np.ndarray) -> float:

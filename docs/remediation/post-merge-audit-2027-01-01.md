@@ -26,3 +26,16 @@ CI configuration require repository permissions and live GitHub state. They are
 not claimed as completed by this local implementation. Benchmarking and deeper
 research validation remain separate tasks because they require representative
 workloads and empirical data, not only unit tests.
+
+## PR #9 integration addendum
+
+PR #9 was opened on `remediation/wave1-integrity`, merged as commit
+`a7190b19a3f131bf5799ac4c672fcace69488357`, and closed Issue #8. Local evidence
+for that increment was 619 passing tests, Ruff, mypy, governance, lecture,
+LaTeX, worked-example, and release-manifest checks. The remote branch inspection
+confirmed that `main` was unprotected at the time of integration. This addendum
+does not promote research evidence beyond the statuses recorded in the
+governance registries.
+
+See [`remediation-roadmap.md`](remediation-roadmap.md) for the current QX-016
+through QX-026 status and explicit blockers.

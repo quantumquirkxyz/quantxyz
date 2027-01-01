@@ -10,6 +10,7 @@ from quantxyz.backtesting import (
     collect_walk_forward_scores,
     walk_forward_windows,
 )
+from quantxyz.backtesting.fills import simulate_fill
 
 TS = datetime(2027, 1, 1, tzinfo=UTC)
 
@@ -56,6 +57,36 @@ def test_fill_ids_are_unique_for_same_timestamp_events() -> None:
     assert len({fill.fill_id for fill in result.fills}) == 2
 
 
+def test_same_timestamp_events_follow_explicit_sequence_not_price() -> None:
+    result = EventBacktestEngine().run(
+        events=[
+            MarketEvent(TS, 200.0, available_quantity=0.5, sequence=1),
+            MarketEvent(TS, 100.0, available_quantity=0.5, sequence=0),
+        ],
+        orders=[ResearchOrder("order", TS, "buy", 1.0)],
+    )
+    assert [fill.price for fill in result.fills] == [100.0, 200.0]
+
+
+def test_direct_fill_requires_explicit_event_identity() -> None:
+    event = MarketEvent(TS, 100.0, available_quantity=1.0)
+    order = ResearchOrder("direct", TS, "buy", 1.0)
+
+    with pytest.raises(ValueError, match="fill identity"):
+        simulate_fill(order, event, remaining_quantity=1.0)
+
+
+def test_scarce_liquidity_uses_explicit_order_priority() -> None:
+    result = EventBacktestEngine().run(
+        events=[MarketEvent(TS, 100.0, available_quantity=1.0, sequence=0)],
+        orders=[
+            ResearchOrder("low", TS, "buy", 1.0, priority=1, sequence=0),
+            ResearchOrder("high", TS, "buy", 1.0, priority=2, sequence=1),
+        ],
+    )
+    assert [fill.order_id for fill in result.fills] == ["high"]
+
+
 def test_kill_switch_stops_after_position_limit() -> None:
     result = EventBacktestEngine(
         kill_switch=KillSwitch(max_abs_position=1.0),
@@ -82,3 +113,10 @@ def test_walk_forward_windows_are_chronological() -> None:
         score=lambda train, test: sum(test) - sum(train[-2:]),
     )
     assert scores == (4.0, 4.0, 4.0)
+
+
+def test_backtesting_rejects_non_finite_financial_inputs() -> None:
+    with pytest.raises(ValueError):
+        EventBacktestEngine(initial_cash=float("nan"))
+    with pytest.raises(ValueError):
+        MarketEvent(TS, float("inf"))

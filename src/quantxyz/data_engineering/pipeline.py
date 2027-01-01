@@ -22,6 +22,7 @@ def _observation_payload(event: MarketEvent) -> tuple[object, ...]:
         event.unit,
         event.revision,
         event.value,
+        event.dataset_hash,
     )
 
 
