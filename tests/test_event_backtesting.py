@@ -68,6 +68,25 @@ def test_same_timestamp_events_follow_explicit_sequence_not_price() -> None:
     assert [fill.price for fill in result.fills] == [100.0, 200.0]
 
 
+def test_duplicate_event_sequences_are_rejected_within_timestamp() -> None:
+    with pytest.raises(ValueError, match="unique within each timestamp"):
+        EventBacktestEngine().run(
+            events=[
+                MarketEvent(TS, 100.0, sequence=0),
+                MarketEvent(TS, 101.0, sequence=0),
+            ],
+            orders=[ResearchOrder("order", TS, "buy", 2.0)],
+        )
+
+
+def test_mixed_event_sequence_modes_are_rejected_within_timestamp() -> None:
+    with pytest.raises(ValueError, match="either explicit or implicit"):
+        EventBacktestEngine().run(
+            events=[MarketEvent(TS, 100.0), MarketEvent(TS, 101.0, sequence=1)],
+            orders=[ResearchOrder("order", TS, "buy", 2.0)],
+        )
+
+
 def test_direct_fill_requires_explicit_event_identity() -> None:
     event = MarketEvent(TS, 100.0, available_quantity=1.0)
     order = ResearchOrder("direct", TS, "buy", 1.0)

@@ -48,6 +48,20 @@ class EventBacktestEngine:
         orders: Iterable[ResearchOrder],
     ) -> EventBacktestResult:
         indexed_events = tuple(enumerate(events))
+        sequence_modes: dict[object, set[bool]] = {}
+        explicit_sequences: dict[object, set[int]] = {}
+        for _, event in indexed_events:
+            mode = sequence_modes.setdefault(event.timestamp, set())
+            mode.add(event.sequence is not None)
+            if event.sequence is not None:
+                sequences = explicit_sequences.setdefault(event.timestamp, set())
+                if event.sequence in sequences:
+                    raise ValueError("event sequences must be unique within each timestamp")
+                sequences.add(event.sequence)
+        if any(len(modes) > 1 for modes in sequence_modes.values()):
+            raise ValueError(
+                "events sharing a timestamp must use either explicit or implicit sequencing"
+            )
         market = tuple(
             event
             for _, event in sorted(
