@@ -493,8 +493,8 @@
     },
     {
       "path": "docs/audits/2027-01-01-cross-pr-integration-audit.md",
-      "sha256": "df365ce77cf250b6f6ea1021ace9e93be5d5b046f20d4833a0134d38b2de1cb5",
-      "size_bytes": 12093
+      "sha256": "fcab01770650e492b6d400266e559a45782866642376f898c6a0c30c743a6b2d",
+      "size_bytes": 11871
     },
     {
       "path": "docs/audits/2027-01-01-independent-post-pr11-audit.md",
@@ -5038,5 +5038,5 @@
     }
   ],
   "schema": "quantxyz.release-manifest.v1",
-  "source_revision": "4912a29209942eb1af055a3611bcdfc8f676b6af"
+  "source_revision": "d0a6f7996e411f482222f41cd0c4fc63d1a49af6"
 }

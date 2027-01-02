@@ -154,10 +154,9 @@ it.
 
 ### Recommendation
 
-**REQUEST CHANGES until the corrected report revision is the PR head and its
-documentation checks pass.** After that update, the report is suitable as an
-audit record because it distinguishes executed facts, CI-verified facts,
-documented policy, and recommendations.
+**APPROVE.** The corrected report revision is the current PR head and its
+quality and reproducibility checks pass. It distinguishes executed facts,
+CI-verified facts, documented policy, and recommendations.
 
 ## 8. Cross-PR dependency graph
 
@@ -232,10 +231,10 @@ Recommended future work:
 
 | PR | Technical status | CI status | Blocking findings | Recommendation |
 | --- | --- | --- | --- | --- |
-| #19 | Corrected and architecturally consistent | Current head requires final post-fix check observation | None unresolved | APPROVE if checks remain green |
-| #20 | Policy documentation is accurate | Current head requires final post-fix check observation | Administrative enforcement not performed | MANUAL VERIFICATION REQUIRED |
-| #21 | Corrected metadata contract and protocol | Current head requires final post-fix check observation | None unresolved | APPROVE if checks remain green |
-| #22 | Report corrected by this audit | New documentation revision requires CI | Earlier combined-run claim corrected | REQUEST CHANGES until updated head passes |
+| #19 | Corrected and architecturally consistent | quality ✅, reproducibility ✅ | None unresolved | APPROVE |
+| #20 | Policy documentation is accurate | quality ✅, reproducibility ✅ | Administrative enforcement not performed | MANUAL VERIFICATION REQUIRED |
+| #21 | Corrected metadata contract and protocol | quality ✅, reproducibility ✅ | None unresolved | APPROVE |
+| #22 | Corrected report and integration evidence | quality ✅, reproducibility ✅ | None unresolved | APPROVE |
 
 ## 13. Actions requiring owner authorization
 
