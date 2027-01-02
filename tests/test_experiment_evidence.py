@@ -45,3 +45,21 @@ def test_independent_reproduction_requires_artifact() -> None:
 def test_primary_metric_must_be_finite_and_declared() -> None:
     with pytest.raises(ValueError, match="primary_metric"):
         _artifact(metrics={"max_drawdown": 0.12})
+
+
+def test_artifact_snapshots_mutable_inputs() -> None:
+    metrics = {"net_sharpe": 0.8}
+    controls = {"point_in_time_features"}
+    artifact = _artifact(
+        evidence_level="in_sample",
+        metrics=metrics,
+        leakage_controls=controls,
+    )
+
+    metrics.clear()
+    controls.clear()
+
+    assert artifact.to_dict()["metrics"] == {"net_sharpe": 0.8}
+    assert artifact.to_dict()["leakage_controls"] == ["point_in_time_features"]
+    with pytest.raises(TypeError):
+        artifact.metrics["new_metric"] = 1.0  # type: ignore[index]

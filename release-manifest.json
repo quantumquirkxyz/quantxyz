@@ -4228,8 +4228,8 @@
     },
     {
       "path": "src/quantxyz/experiments/evidence.py",
-      "sha256": "ddb7ac68a3b07e7e0ad36152213d72c1219a61dfd4f9b35513e7cefb4bd652ec",
-      "size_bytes": 3752
+      "sha256": "ee890393c746a86154202a48a87c7c33273d71057c613d92d41fb603dde3d875",
+      "size_bytes": 3956
     },
     {
       "path": "src/quantxyz/experiments/phase01.py",
@@ -4828,8 +4828,8 @@
     },
     {
       "path": "tests/test_experiment_evidence.py",
-      "sha256": "2168c54cacfa55a178afcbea27d6c9300a725b6d97defbe88abe90467343f680",
-      "size_bytes": 1737
+      "sha256": "e87ac421e9461a9e20b1893fa1367fd05a7b9d84ce550d5f8a056940c1b35c33",
+      "size_bytes": 2287
     },
     {
       "path": "tests/test_experiment_yaml.py",
@@ -5053,5 +5053,5 @@
     }
   ],
   "schema": "quantxyz.release-manifest.v1",
-  "source_revision": "774eeee8b059c30bc953f2a9e3082213fd16d57d"
+  "source_revision": "5e94a7457b0b0cb89f362a72c6bcf9f82ee7c3ec"
 }

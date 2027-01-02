@@ -5,6 +5,7 @@ from __future__ import annotations
 from collections.abc import Mapping
 from dataclasses import dataclass
 from math import isfinite
+from types import MappingProxyType
 from typing import Literal
 
 EvidenceLevel = Literal[
@@ -52,6 +53,8 @@ class ValidationArtifact:
     independent_reproduction_artifact: str | None = None
 
     def __post_init__(self) -> None:
+        object.__setattr__(self, "metrics", MappingProxyType(dict(self.metrics)))
+        object.__setattr__(self, "leakage_controls", frozenset(self.leakage_controls))
         for field in (
             "experiment_id",
             "dataset_id",
