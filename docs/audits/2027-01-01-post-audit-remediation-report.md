@@ -1,0 +1,90 @@
+# QuantXYZ post-audit remediation report
+
+Date: 2027-01-01
+
+Repository: `quantumquirkxyz/quantxyz`
+
+Audited `main` head: `5ff965765c22a616713b7f620c416b877eacb511`
+
+## Executive result
+
+The repository passed its existing quality and reproducibility workflows at
+the audited `main` head. Three focused remediation pull requests were then
+implemented and independently verified by GitHub Actions. All remain open;
+none was merged and no GitHub administrative setting was changed.
+
+| Workstream | Deliverable | PR | CI |
+| --- | --- | --- | --- |
+| QX-029 | Reproducible benchmark runner and artifact protocol | [#19](https://github.com/quantumquirkxyz/quantxyz/pull/19) | quality ✅, reproducibility ✅ |
+| QX-030 | Proposed `main` protection contract and verification procedure | [#20](https://github.com/quantumquirkxyz/quantxyz/pull/20) | quality ✅, reproducibility ✅ |
+| QX-031 | Validation evidence contract, OOS protocol, data gate, template | [#21](https://github.com/quantumquirkxyz/quantxyz/pull/21) | quality ✅, reproducibility ✅ |
+
+## QX-029 — benchmark infrastructure
+
+The former benchmark performed one timing measurement. The new module records
+warmups, repeated elapsed-time samples, traced Python-allocation peaks,
+environment metadata, source commit, workload/config hashes, and summary
+statistics. Baseline comparison is explicit and classifies results as
+informational, suspected regression, confirmed regression, or infrastructure
+failure.
+
+The benchmark workflow is scheduled/manual and separate from the merge gate.
+This prevents a noisy timing measurement from being treated as a trading
+result or an unreviewed merge blocker.
+
+The local smoke run used 20 events, 5 orders, 1 warmup, and 3 repetitions. Its
+timing and memory values are environment-specific engineering observations,
+not evidence of alpha, capacity, or live performance.
+
+## QX-030 — branch governance
+
+The audit found `main` unprotected, required-check enforcement disabled, and
+no repository rulesets. The proposed policy requires pull requests, one
+approval, stale-approval dismissal after relevant changes, resolved review
+conversations, the existing quality and reproducibility checks, an up-to-date
+branch, and prohibition of force-push/deletion.
+
+The policy is documentation only. Applying it requires an authorized GitHub
+administrator and a follow-up verification using a disposable test pull
+request.
+
+## QX-031 — research readiness
+
+The repository already had a deep executable `ExperimentContract`. The new
+`ValidationArtifact` adds a smaller reusable evidence seam for outputs from
+different experiment implementations. It requires provenance, finite declared
+metrics, point-in-time feature control, and an untouched-test control for
+out-of-sample evidence levels.
+
+The protocol and YAML template explicitly require a real point-in-time dataset,
+chronological splits, purging/embargo rules, realistic costs, capacity,
+multiple-testing control, stress tests, falsification, and artifact
+provenance. No market data was downloaded and no OOS performance claim was
+made.
+
+## Verification
+
+Local verification on the combined implementation branch:
+
+- `uv run make quality`
+- 631 tests passed;
+- Ruff check and format check passed;
+- mypy passed for 149 source files;
+- lecture, notebook, LaTeX, worked-example, and governance validators passed.
+
+The three GitHub PR heads also passed both repository workflows after the
+release manifest was regenerated for each changed file set.
+
+## Remaining decisions and blockers
+
+1. A maintainer must review and merge the three focused PRs.
+2. An authorized administrator must decide whether to apply the proposed
+   `main` protection policy.
+3. A research owner must approve a dataset, universe, study specification,
+   and OOS validation plan before empirical execution.
+4. A stable benchmark runner and reviewed baseline/noise policy are required
+   before making benchmarks merge-blocking.
+
+Until these decisions occur, the correct repository status is: engineering
+remediation complete in open PRs; production governance and empirical research
+claims pending explicit authorization and evidence.

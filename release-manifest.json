@@ -1,5 +1,5 @@
 {
-  "file_count": 1005,
+  "file_count": 1006,
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/quant_update.md",
@@ -495,6 +495,11 @@
       "path": "docs/audits/2027-01-01-independent-post-pr11-audit.md",
       "sha256": "528adac9ef2bb9dfd853dadadeba04643c155f0d421a72c6f842f65c370229fe",
       "size_bytes": 12808
+    },
+    {
+      "path": "docs/audits/2027-01-01-post-audit-remediation-report.md",
+      "sha256": "2d31ea850345883d3af539d5bef5bbfc7b46e8ecb4858c272c6e658616fbba79",
+      "size_bytes": 4150
     },
     {
       "path": "docs/curriculum-matrix.md",
@@ -5028,5 +5033,5 @@
     }
   ],
   "schema": "quantxyz.release-manifest.v1",
-  "source_revision": "e48d6d34368cf964cb71d0045e3a035492bf4445"
+  "source_revision": "5850505a03a8338751d87168a734b5c0c8b29d07"
 }
