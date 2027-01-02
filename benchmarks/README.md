@@ -15,9 +15,12 @@ Each artifact records:
 - every traced Python-allocation peak;
 - median, p95, standard deviation, and median peak memory.
 
-The runner measures only the supplied callable. Setup should be constructed
-before the callable is measured. `tracemalloc` reports traced Python
-allocations, not resident set size (RSS).
+The runner invokes the supplied callable once for each timing sample and once
+for each allocation sample. The callable must therefore be repeatable and
+free of externally visible side effects. Setup should be constructed before
+the callable is measured. Timing is collected without `tracemalloc`; memory is
+collected in a separate pass. `tracemalloc` reports traced Python allocations,
+not resident set size (RSS).
 
 ## Usage
 

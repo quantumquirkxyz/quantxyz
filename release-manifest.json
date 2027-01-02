@@ -263,8 +263,8 @@
     },
     {
       "path": "benchmarks/README.md",
-      "sha256": "9bd86cc793597f15ff562590a717fdebea4982658ba20d2ebead8de079fd6757",
-      "size_bytes": 1687
+      "sha256": "86933f025ee3de3a991e153da5302072999985bcd30b2a45bb1b855766187043",
+      "size_bytes": 1915
     },
     {
       "path": "configs/research-default.yaml",
@@ -4053,8 +4053,8 @@
     },
     {
       "path": "src/quantxyz/benchmarks/runner.py",
-      "sha256": "aa95c2b5e579d4a079e4d50ac0075b186196ab7db4ea19c9adbd372e6a0763d3",
-      "size_bytes": 11361
+      "sha256": "7ef1f4a90ba26c5aea0244d07035150752334232f7c739629cdb6f664a8ad1e3",
+      "size_bytes": 12149
     },
     {
       "path": "src/quantxyz/calibration/__init__.py",
@@ -4763,8 +4763,8 @@
     },
     {
       "path": "tests/test_benchmarks.py",
-      "sha256": "db98d35af50e500cfe53a5e1229c55fd2cd67f6a087d3baad0fca489c21a6fcc",
-      "size_bytes": 2506
+      "sha256": "d4ba1c9d82bf126e281b6d1b6abfc24f502f80b04e752d491fb0b79bd246b8ca",
+      "size_bytes": 3421
     },
     {
       "path": "tests/test_black_scholes.py",
@@ -5053,5 +5053,5 @@
     }
   ],
   "schema": "quantxyz.release-manifest.v1",
-  "source_revision": "1f6d9fc9cb3a66a29c2218bcee56135e57e86959"
+  "source_revision": "fcd4889affa448b4066f3077450026aa9a9795dc"
 }

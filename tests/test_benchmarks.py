@@ -45,6 +45,22 @@ def test_benchmark_rejects_invalid_configuration() -> None:
         BenchmarkConfig("fixture", "abc", {"value": float("nan")})
 
 
+def test_benchmark_cleans_up_memory_tracing_when_memory_pass_fails() -> None:
+    import tracemalloc
+
+    calls = 0
+
+    def workload() -> None:
+        nonlocal calls
+        calls += 1
+        if calls == 2:
+            raise RuntimeError("allocation pass failed")
+
+    with pytest.raises(RuntimeError, match="allocation pass failed"):
+        run_benchmark(BenchmarkConfig("fixture", "abc", {}, warmups=0, repetitions=1), workload)
+    assert not tracemalloc.is_tracing()
+
+
 def test_comparison_distinguishes_confirmed_and_suspected_regressions() -> None:
     baseline = _result(repetitions=5, duration=1.0)
     current = _result(repetitions=5, duration=1.2)
@@ -62,5 +78,18 @@ def test_comparison_rejects_different_workloads() -> None:
     other_config = BenchmarkConfig("fixture", "abc123", {"events": 11, "orders": 2}, repetitions=5)
     ticks = iter((0.0, 1.0) * 5)
     current = run_benchmark(other_config, lambda: None, clock=lambda: next(ticks))
+    result = compare_results(current, baseline, RegressionPolicy("median_seconds", 0.1))
+    assert result.status == "infrastructure_failure"
+
+
+def test_comparison_rejects_different_environments() -> None:
+    baseline = _result()
+    current = _result()
+    current = type(current)(
+        current.config,
+        current.elapsed_seconds,
+        current.peak_memory_bytes,
+        {**current.environment, "python": "different"},
+    )
     result = compare_results(current, baseline, RegressionPolicy("median_seconds", 0.1))
     assert result.status == "infrastructure_failure"

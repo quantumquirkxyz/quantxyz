@@ -246,25 +246,33 @@ def run_benchmark(
     *,
     clock: Callable[[], float] = time.perf_counter,
 ) -> BenchmarkResult:
-    """Warm up and measure a workload while isolating setup outside the seam."""
+    """Warm up and measure a repeatable workload at a clean timing seam.
+
+    Each repetition invokes the workload once for timing and once for the
+    separate allocation pass. The callable must therefore be repeatable and
+    free of externally visible side effects.
+    """
     for _ in range(config.warmups):
         workload()
     elapsed: list[float] = []
     memory: list[int] = []
     for _ in range(config.repetitions):
+        started = clock()
+        workload()
+        duration = clock() - started
+        if not isfinite(duration) or duration < 0.0:
+            raise ValueError("benchmark clock produced an invalid duration")
         was_tracing = tracemalloc.is_tracing()
         if was_tracing:
             tracemalloc.reset_peak()
         else:
             tracemalloc.start()
-        started = clock()
-        workload()
-        duration = clock() - started
-        _, peak = tracemalloc.get_traced_memory()
-        if not was_tracing:
-            tracemalloc.stop()
-        if not isfinite(duration) or duration < 0.0:
-            raise ValueError("benchmark clock produced an invalid duration")
+        try:
+            workload()
+            _, peak = tracemalloc.get_traced_memory()
+        finally:
+            if not was_tracing:
+                tracemalloc.stop()
         elapsed.append(float(duration))
         memory.append(int(peak))
     return BenchmarkResult(
@@ -289,6 +297,23 @@ def compare_results(
         return ComparisonResult(
             "infrastructure_failure", policy.metric, None, None, None, "workloads differ"
         )
+    comparable_environment_keys = (
+        "python",
+        "python_implementation",
+        "platform",
+        "machine",
+        "quantxyz_version",
+    )
+    for key in comparable_environment_keys:
+        if current.environment.get(key) != baseline.environment.get(key):
+            return ComparisonResult(
+                "infrastructure_failure",
+                policy.metric,
+                None,
+                None,
+                None,
+                f"benchmark environments differ at {key}",
+            )
     current_value = float(getattr(current, policy.metric))
     baseline_value = float(getattr(baseline, policy.metric))
     if baseline_value <= 0.0 or not isfinite(baseline_value):
