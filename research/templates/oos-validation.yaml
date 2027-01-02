@@ -1,1 +1,37 @@
-m«ëŠÞ±æ«rízjej×¬þŠ,½©bu«b¢|ššSh²ç!~)^¢·b­ç-¢¼
+schema_version: 1
+status: draft
+experiment_id: "REQUIRED"
+hypothesis: "REQUIRED"
+estimand: "REQUIRED"
+universe: "REQUIRED"
+data:
+  dataset_id: "REQUIRED"
+  dataset_hash: "REQUIRED"
+  point_in_time_fields: []
+  provider_and_license: "REQUIRED"
+splits:
+  train_interval: "REQUIRED"
+  validation_interval: "REQUIRED"
+  untouched_test_interval: "REQUIRED"
+  temporal_method: "purged_walk_forward"
+  embargo: "REQUIRED"
+costs:
+  transaction_cost_model: "REQUIRED"
+  slippage_model: "REQUIRED"
+  latency_assumption: "REQUIRED"
+  capacity_limit: "REQUIRED"
+statistics:
+  primary_metric: "REQUIRED"
+  metric_direction: "REQUIRED"
+  multiple_testing_control: "REQUIRED"
+  uncertainty_method: "REQUIRED"
+controls:
+  leakage_controls:
+    - point_in_time_features
+    - untouched_test
+  stress_tests: []
+  falsification_test: "REQUIRED"
+provenance:
+  code_revision: "REQUIRED"
+  config_hash: "REQUIRED"
+  artifact_path: "REQUIRED"
