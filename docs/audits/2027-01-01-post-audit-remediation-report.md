@@ -10,8 +10,10 @@ Audited `main` head: `5ff965765c22a616713b7f620c416b877eacb511`
 
 The repository passed its existing quality and reproducibility workflows at
 the audited `main` head. Three focused remediation pull requests were then
-implemented and independently verified by GitHub Actions. All remain open;
-none was merged and no GitHub administrative setting was changed.
+implemented and independently verified by GitHub Actions. A local isolated
+integration branch also combined QX-029, QX-030, and QX-031 without merging
+the GitHub PRs. All PRs remain open; none was merged and no GitHub
+administrative setting was changed.
 
 | Workstream | Deliverable | PR | CI |
 | --- | --- | --- | --- |
@@ -64,12 +66,18 @@ made.
 
 ## Verification
 
-Local verification on the combined implementation branch:
+Baseline verification on `main` head `774eeee8b059c30bc953f2a9e3082213fd16d57d`:
+
+- 627 tests passed;
+- Ruff, mypy, lecture/notebook/LaTeX, worked-example, and governance validators passed.
+
+Combined local integration verification on isolated commit
+`b6960f2`:
 
 - `uv run make quality`
-- 631 tests passed;
+- 638 tests passed;
 - Ruff check and format check passed;
-- mypy passed for 149 source files;
+- mypy passed for 151 source files;
 - lecture, notebook, LaTeX, worked-example, and governance validators passed.
 
 The three GitHub PR heads also passed both repository workflows after the
