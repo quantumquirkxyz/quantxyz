@@ -26,7 +26,7 @@ the integration evidence. No GitHub administrative setting was changed.
 | #19 | `4e1c93d1c1588a6febbb9b028bec2d4dcb9c5a31` | Post-merge CI passed |
 | #21 | `de7083784473ccf996657a3a76858c2146f080db` | Post-merge CI passed |
 | #20 | `4268054e7e61370df4b9883af8910ad408f83cf9` | Post-merge CI passed |
-| #22 | This report | Pending final merge |
+| #22 | `377a2ae3c9065002bf2e13456cc4c9225a381bf7` | Post-merge CI passed |
 
 ## QX-029 — benchmark infrastructure
 
@@ -92,14 +92,13 @@ release manifest was regenerated for each changed file set.
 
 ## Remaining decisions and blockers
 
-1. A maintainer must review and merge the three focused PRs.
-2. An authorized administrator must decide whether to apply the proposed
+1. An authorized administrator must decide whether to apply the proposed
    `main` protection policy.
-3. A research owner must approve a dataset, universe, study specification,
+2. A research owner must approve a dataset, universe, study specification,
    and OOS validation plan before empirical execution.
-4. A stable benchmark runner and reviewed baseline/noise policy are required
+3. A stable benchmark runner and reviewed baseline/noise policy are required
    before making benchmarks merge-blocking.
 
-Until branch protection is explicitly configured, governance remains
-documented but unenforced. Empirical research claims remain pending an
-authorized dataset, executed study, and independent evidence.
+Until these decisions occur, the correct repository status is: engineering
+remediation complete in open PRs; production governance and empirical research
+claims pending explicit authorization and evidence.
