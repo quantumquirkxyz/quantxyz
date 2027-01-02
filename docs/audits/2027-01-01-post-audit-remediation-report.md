@@ -9,17 +9,24 @@ Audited `main` head: `5ff965765c22a616713b7f620c416b877eacb511`
 ## Executive result
 
 The repository passed its existing quality and reproducibility workflows at
-the audited `main` head. Three focused remediation pull requests were then
-implemented and independently verified by GitHub Actions. A local isolated
-integration branch also combined QX-029, QX-030, and QX-031 without merging
-the GitHub PRs. All PRs remain open; none was merged and no GitHub
-administrative setting was changed.
+the audited `main` head. QX-029, QX-031, and QX-030 were subsequently merged
+in controlled order. PR #22 is the final documentary contribution and records
+the integration evidence. No GitHub administrative setting was changed.
 
 | Workstream | Deliverable | PR | CI |
 | --- | --- | --- | --- |
 | QX-029 | Reproducible benchmark runner and artifact protocol | [#19](https://github.com/quantumquirkxyz/quantxyz/pull/19) | quality ✅, reproducibility ✅ |
 | QX-030 | Proposed `main` protection contract and verification procedure | [#20](https://github.com/quantumquirkxyz/quantxyz/pull/20) | quality ✅, reproducibility ✅ |
 | QX-031 | Validation evidence contract, OOS protocol, data gate, template | [#21](https://github.com/quantumquirkxyz/quantxyz/pull/21) | quality ✅, reproducibility ✅ |
+
+## Controlled integration history
+
+| PR | Merge commit | Result |
+| --- | --- | --- |
+| #19 | `4e1c93d1c1588a6febbb9b028bec2d4dcb9c5a31` | Post-merge CI passed |
+| #21 | `de7083784473ccf996657a3a76858c2146f080db` | Post-merge CI passed |
+| #20 | `4268054e7e61370df4b9883af8910ad408f83cf9` | Post-merge CI passed |
+| #22 | This report | Pending final merge |
 
 ## QX-029 — benchmark infrastructure
 
@@ -93,6 +100,6 @@ release manifest was regenerated for each changed file set.
 4. A stable benchmark runner and reviewed baseline/noise policy are required
    before making benchmarks merge-blocking.
 
-Until these decisions occur, the correct repository status is: engineering
-remediation complete in open PRs; production governance and empirical research
-claims pending explicit authorization and evidence.
+Until branch protection is explicitly configured, governance remains
+documented but unenforced. Empirical research claims remain pending an
+authorized dataset, executed study, and independent evidence.
