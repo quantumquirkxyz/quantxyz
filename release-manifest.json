@@ -4998,3 +4998,105 @@
     },
     {
       "path": "tests/test_stochastic_numerics.py",
+      "sha256": "2f68ec5ffc03db9a9e3dd40055e6200bb5b1d2c3767b28c777d3405d4b38e259",
+      "size_bytes": 2129
+    },
+    {
+      "path": "tests/test_stochastic_processes.py",
+      "sha256": "8060f2d185c9f656659160437e2b57415c65abdfc90309377e4468f9dfa079d0",
+      "size_bytes": 3728
+    },
+    {
+      "path": "tests/test_track_slice.py",
+      "sha256": "f13e390a073b9c3740c0d682abfd3d6ecec9c10e7b68905ce26ff1724c1a4108",
+      "size_bytes": 2915
+    },
+    {
+      "path": "tests/test_validation_tools.py",
+      "sha256": "0c971f9aa23a2c4e56e8c0bd558e7f7d2fbc4fcc3b42eb3a828e162628ec480a",
+      "size_bytes": 4966
+    },
+    {
+      "path": "tests/test_wave4_scoped.py",
+      "sha256": "29307a337bc9f2be33c61139d43a70a476ffd02059f4c4019af94e672c182b97",
+      "size_bytes": 1742
+    },
+    {
+      "path": "tests/test_wave4_subtrack_modules.py",
+      "sha256": "cfa850ac7186d6bee9065325f83f8008dee4755e8a81a19e22ba801d431f8fec",
+      "size_bytes": 2088
+    },
+    {
+      "path": "tests/test_wave6_quant_invariants.py",
+      "sha256": "fd158c4ca5598b289216cd18de268ba17cd4045b95de04c1366f74faf34fa0c0",
+      "size_bytes": 4730
+    },
+    {
+      "path": "tests/test_wave7_project_contracts.py",
+      "sha256": "55701b0d03182d848715676b89dc85a57b993d2fc3538707bdb21a8006e3a4d3",
+      "size_bytes": 4140
+    },
+    {
+      "path": "tests/test_wave8_advanced_primitives.py",
+      "sha256": "12a14dccd205ea8dce48a5475d5c689d2586acf6ae75c4993a86ce7805c73d61",
+      "size_bytes": 6466
+    },
+    {
+      "path": "tests/test_wave9_frontier_primitives.py",
+      "sha256": "f03b1074f8945c7426e519a626241298e6a9b4cddffec9842fa6220b71310d70",
+      "size_bytes": 1479
+    },
+    {
+      "path": "tools/check_markdown_links.py",
+      "sha256": "3f4c02688d2e87529abf6b59b5d52430b58a9b3f1495bbcb54135f35482cf7ad",
+      "size_bytes": 1203
+    },
+    {
+      "path": "tools/create_hierarchical_examples.py",
+      "sha256": "f76fa074d318ac9d18bea53cf22031753ae6fed05eccc543ad04a35ca4efa74a",
+      "size_bytes": 5901
+    },
+    {
+      "path": "tools/generate_wave4_notebooks.py",
+      "sha256": "b620d3f4f693b6dc19680ece865c784aafd348d5bbc2d4819faece336074e68f",
+      "size_bytes": 4793
+    },
+    {
+      "path": "tools/prepare_lecture_notebooks.py",
+      "sha256": "b602bdba687e0e20474a001ab564541d1dbc6dee3674e5030467110a5c3d9375",
+      "size_bytes": 10025
+    },
+    {
+      "path": "tools/validate_latex.py",
+      "sha256": "17cb419cd19eb288acc48cf57b3f33a15fc6b93ba99e15627513c380e7e6fb4f",
+      "size_bytes": 12062
+    },
+    {
+      "path": "tools/validate_lectures.py",
+      "sha256": "0c95dec137415be6e653acb4089e4a5963b53be99c6e54ec10872bd9a1511602",
+      "size_bytes": 29706
+    },
+    {
+      "path": "tools/validate_mermaid.py",
+      "sha256": "1cfa695115414fd0cbcd01dff41697a450ed28b789b49024b9dade69842ce12d",
+      "size_bytes": 480
+    },
+    {
+      "path": "tools/validate_notebooks.py",
+      "sha256": "e515aa11ce6987f79dd92f6619415842261c8523768cce1c3c0ec69c0e656a48",
+      "size_bytes": 8702
+    },
+    {
+      "path": "tools/verify_worked_examples.py",
+      "sha256": "39e1d8a8a6150ffbbaec294b21c53bc03c943f645d08f94bcc3a5d56be4ee8ab",
+      "size_bytes": 2322
+    },
+    {
+      "path": "uv.lock",
+      "sha256": "e1fb219d048cd5cb4acbca1f74c9479327fb9bc0784ac43442c36f40e1c1b21e",
+      "size_bytes": 765310
+    }
+  ],
+  "schema": "quantxyz.release-manifest.v1",
+  "source_revision": "c390cf608d25967cd714b461ba7491e80a1290a1"
+}
