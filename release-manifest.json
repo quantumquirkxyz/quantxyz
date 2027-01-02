@@ -1,5 +1,5 @@
 {
-  "file_count": 1018,
+  "file_count": 1019,
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/quant_update.md",
@@ -500,6 +500,11 @@
       "path": "docs/archive/legacy-phases/phases/phase-08-production-publication.md",
       "sha256": "70720f8246b8f89f561a212d4a70127a47b75113e5050fc7821b99e87e495315",
       "size_bytes": 669
+    },
+    {
+      "path": "docs/audits/2027-01-01-cross-pr-integration-audit.md",
+      "sha256": "df365ce77cf250b6f6ea1021ace9e93be5d5b046f20d4833a0134d38b2de1cb5",
+      "size_bytes": 12093
     },
     {
       "path": "docs/audits/2027-01-01-independent-post-pr11-audit.md",
@@ -5093,5 +5098,5 @@
     }
   ],
   "schema": "quantxyz.release-manifest.v1",
-  "source_revision": "9f466276b2507ad9415d1579edfa8260342e11f6"
+  "source_revision": "c390cf608d25967cd714b461ba7491e80a1290a1"
 }
