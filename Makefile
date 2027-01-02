@@ -40,4 +40,4 @@ validate:
 quality: lint format-check typecheck test validate
 
 benchmark:
-	$(PYTHON) scripts/benchmark_backtesting.py --events 1000 --orders 100
+	$(PYTHON) scripts/benchmark_backtesting.py --events 1000 --orders 100 --commit-sha "$(shell git rev-parse HEAD 2>/dev/null || echo unknown)"
