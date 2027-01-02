@@ -1,0 +1,37 @@
+name: benchmark
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  backtest-benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e # v6.8.0
+      - name: Install locked environment
+        run: uv sync --locked --extra dev
+      - name: Run benchmark and write artifact
+        run: >-
+          uv run python scripts/benchmark_backtesting.py
+          --events 1000
+          --orders 100
+          --warmups 2
+          --repetitions 7
+          --commit-sha "$GITHUB_SHA"
+          --output benchmark-artifact.json
+      - name: Upload benchmark artifact
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: quantxyz-benchmark-${{ github.sha }}
+          path: benchmark-artifact.json
+          if-no-files-found: error
