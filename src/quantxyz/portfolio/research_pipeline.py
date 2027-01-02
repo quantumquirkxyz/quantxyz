@@ -199,7 +199,7 @@ def stress_report(
     if portfolio_value <= 0.0 or not np.isfinite(portfolio_value):
         raise ValueError("portfolio_value must be finite and positive")
     scenario_pnl = float(portfolio_value) * (scenarios @ portfolio_weights)
-    losses = -scenario_pnl
+    losses = np.maximum(-scenario_pnl, 0.0)
     worst = int(np.argmax(losses))
     return {
         "scenario_pnl": scenario_pnl,

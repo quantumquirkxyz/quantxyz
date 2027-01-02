@@ -86,6 +86,13 @@ def test_risk_and_stress_reports_are_deterministic() -> None:
     assert stress["worst_scenario_index"] == 1
 
 
+def test_stress_losses_are_non_negative_when_all_scenarios_gain() -> None:
+    stress = stress_report(np.array([0.5, 0.5]), np.array([[0.1, 0.1]]), portfolio_value=100.0)
+    assert stress["scenario_pnl"].tolist() == pytest.approx([10.0])
+    assert stress["losses"].tolist() == pytest.approx([0.0])
+    assert stress["worst_loss"] == pytest.approx(0.0)
+
+
 @pytest.mark.parametrize(
     "prices",
     [np.array([[1.0, 2.0], [1.0, np.nan]]), np.array([[1.0, 2.0], [0.0, 2.0]])],
