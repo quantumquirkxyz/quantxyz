@@ -1,5 +1,5 @@
 {
-  "file_count": 1010,
+  "file_count": 1015,
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/quant_update.md",
@@ -10,6 +10,11 @@
       "path": ".github/PULL_REQUEST_TEMPLATE.md",
       "sha256": "71007faf2d99007a4fe5a53945cf7a5438ba68435c011b91b8557e696118569b",
       "size_bytes": 545
+    },
+    {
+      "path": ".github/workflows/benchmark.yml",
+      "sha256": "e09cce4f813381eb4eabf270ec4c8ec11916149a94eef9fc73b69ff5e92f2240",
+      "size_bytes": 1137
     },
     {
       "path": ".github/workflows/quality.yml",
@@ -48,8 +53,8 @@
     },
     {
       "path": "Makefile",
-      "sha256": "a045acde31f457353c00ecc06eecf1361334eaacdf62252b43754d96fb851883",
-      "size_bytes": 1070
+      "sha256": "e20bd3c3957f059a2b80fdd2070093be7c957b0f1f51a9efd0682dc01ba2105f",
+      "size_bytes": 1141
     },
     {
       "path": "README.md",
@@ -255,6 +260,11 @@
       "path": "assets/figures/yield-curve-shifts.svg",
       "sha256": "66f5fa2827b04bf356230c19ea4d482764f11377b996040b5ff9db7a49b4d773",
       "size_bytes": 48062
+    },
+    {
+      "path": "benchmarks/README.md",
+      "sha256": "86933f025ee3de3a991e153da5302072999985bcd30b2a45bb1b855766187043",
+      "size_bytes": 1915
     },
     {
       "path": "configs/research-default.yaml",
@@ -3918,8 +3928,8 @@
     },
     {
       "path": "scripts/benchmark_backtesting.py",
-      "sha256": "b49b49c054a919bd280e26d352373518901a55213ec1fffd69454b8599dcd10d",
-      "size_bytes": 2027
+      "sha256": "2ebd21b9c0e529e95118f229560037ed24aeb63a56d23771c8bc49b7f65096ec",
+      "size_bytes": 3962
     },
     {
       "path": "scripts/build_artifact_registry.py",
@@ -4050,6 +4060,16 @@
       "path": "src/quantxyz/backtesting/walk_forward.py",
       "sha256": "e26675826737ec0d640a1f8351cd4d546587224dd3dc8548340d8020458d87e4",
       "size_bytes": 2528
+    },
+    {
+      "path": "src/quantxyz/benchmarks/__init__.py",
+      "sha256": "cd2bd173e2d5e6bc6f2b9ef7edf7cf4e4f7046720e950567e8699136f255992a",
+      "size_bytes": 407
+    },
+    {
+      "path": "src/quantxyz/benchmarks/runner.py",
+      "sha256": "7ef1f4a90ba26c5aea0244d07035150752334232f7c739629cdb6f664a8ad1e3",
+      "size_bytes": 12149
     },
     {
       "path": "src/quantxyz/calibration/__init__.py",
@@ -4762,6 +4782,11 @@
       "size_bytes": 2364
     },
     {
+      "path": "tests/test_benchmarks.py",
+      "sha256": "d4ba1c9d82bf126e281b6d1b6abfc24f502f80b04e752d491fb0b79bd246b8ca",
+      "size_bytes": 3421
+    },
+    {
       "path": "tests/test_black_scholes.py",
       "sha256": "4a354ad727b489ac2436dafdd699d726319c2473ae3be9b7885759778f588695",
       "size_bytes": 1429
@@ -5053,5 +5078,5 @@
     }
   ],
   "schema": "quantxyz.release-manifest.v1",
-  "source_revision": "5e94a7457b0b0cb89f362a72c6bcf9f82ee7c3ec"
+  "source_revision": "d08690139c89901609b6c13c87e067e812efbad3"
 }
