@@ -1,5 +1,5 @@
 {
-  "file_count": 1018,
+  "file_count": 1019,
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/quant_update.md",
@@ -503,8 +503,8 @@
     },
     {
       "path": "docs/audits/2027-01-01-cross-pr-integration-audit.md",
-      "sha256": "fcab01770650e492b6d400266e559a45782866642376f898c6a0c30c743a6b2d",
-      "size_bytes": 11871
+      "sha256": "df365ce77cf250b6f6ea1021ace9e93be5d5b046f20d4833a0134d38b2de1cb5",
+      "size_bytes": 12093
     },
     {
       "path": "docs/audits/2027-01-01-independent-post-pr11-audit.md",
@@ -513,8 +513,13 @@
     },
     {
       "path": "docs/audits/2027-01-01-post-audit-remediation-report.md",
-      "sha256": "d20c907bbbec44b159f920eb5acc2fa242f1889460040843239594ea3f9893df",
-      "size_bytes": 4719
+      "sha256": "f8531fda06c30a65fdab3760a910488e9679f7985ca1d3bffa966e43a0c0eeb3",
+      "size_bytes": 4694
+    },
+    {
+      "path": "docs/audits/2027-01-01-post-merge-verification.md",
+      "sha256": "124cebd931db3171cd3e96abb28526a7cf190dab33749b809bb5e7876fa82796",
+      "size_bytes": 3376
     },
     {
       "path": "docs/curriculum-matrix.md",
@@ -5093,5 +5098,5 @@
     }
   ],
   "schema": "quantxyz.release-manifest.v1",
-  "source_revision": "f5db36814b73397eb49eb054a7c67eb23a6e8408"
+  "source_revision": "c390cf608d25967cd714b461ba7491e80a1290a1"
 }
