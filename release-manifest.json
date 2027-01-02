@@ -1,5 +1,5 @@
 {
-  "file_count": 1010,
+  "file_count": 1015,
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/quant_update.md",
@@ -605,6 +605,16 @@
       "path": "docs/research-lifecycle.md",
       "sha256": "7f1da3a3d936845ceaeda95f8501dfb8ed1ccef9428df0b6d3c250f6e9af28e8",
       "size_bytes": 658
+    },
+    {
+      "path": "docs/research/data-requirements.md",
+      "sha256": "aa7e9c381d66ad57a7dfd74dd087646cfd58521e4283dfa4978cefe9f9fc4153",
+      "size_bytes": 1960
+    },
+    {
+      "path": "docs/research/empirical-validation-protocol.md",
+      "sha256": "588a4b4e9cf37f77235264a30055793c0d178183e5532d5535d1562b362cfc57",
+      "size_bytes": 2677
     },
     {
       "path": "docs/resources/README.md",
@@ -3902,6 +3912,11 @@
       "size_bytes": 337
     },
     {
+      "path": "research/templates/oos-validation.yaml",
+      "sha256": "bffb107db18196f46052ca466ceca065630d9d779b849b8162209b37915a46d5",
+      "size_bytes": 920
+    },
+    {
       "path": "scripts/__init__.py",
       "sha256": "090e5cf0ec9031359e4b13e7b6e5855209812f04743d24ee33f2dab0a3358879",
       "size_bytes": 69
@@ -4223,13 +4238,18 @@
     },
     {
       "path": "src/quantxyz/experiments/__init__.py",
-      "sha256": "257bae3c4b8dbfdb209b69b82a5be79cba073710ad8e005a8bb395363a10e21b",
-      "size_bytes": 163
+      "sha256": "c38b5f87a634a2b382ba80dd88fb46694bb4706b4a28e13561040ba72a760a64",
+      "size_bytes": 258
     },
     {
       "path": "src/quantxyz/experiments/contract.py",
       "sha256": "957afc243f98b7d35c1e670982ac967c39744774940fc72e6912c19b2a51c42c",
       "size_bytes": 5823
+    },
+    {
+      "path": "src/quantxyz/experiments/evidence.py",
+      "sha256": "ee890393c746a86154202a48a87c7c33273d71057c613d92d41fb603dde3d875",
+      "size_bytes": 3956
     },
     {
       "path": "src/quantxyz/experiments/phase01.py",
@@ -4832,6 +4852,11 @@
       "size_bytes": 3052
     },
     {
+      "path": "tests/test_experiment_evidence.py",
+      "sha256": "e87ac421e9461a9e20b1893fa1367fd05a7b9d84ce550d5f8a056940c1b35c33",
+      "size_bytes": 2287
+    },
+    {
       "path": "tests/test_experiment_yaml.py",
       "sha256": "7cd293ad76915f945d1fc52e24486cd7fd478d62d64957c2cc86123baa38f803",
       "size_bytes": 489
@@ -5053,5 +5078,5 @@
     }
   ],
   "schema": "quantxyz.release-manifest.v1",
-  "source_revision": "fcd4889affa448b4066f3077450026aa9a9795dc"
+  "source_revision": "d08690139c89901609b6c13c87e067e812efbad3"
 }
