@@ -1,5 +1,5 @@
 {
-  "file_count": 1015,
+  "file_count": 1016,
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/quant_update.md",
@@ -520,6 +520,11 @@
       "path": "docs/frontier-map.yaml",
       "sha256": "a62083d8cef6d05bfcaabb36916d4f5edb95e4bf7a28c209ad97938752c12daf",
       "size_bytes": 866
+    },
+    {
+      "path": "docs/governance/main-branch-protection-policy.md",
+      "sha256": "0b0a8b972112cfb4546021c0720fd39b792630a4af1fd8c9e33f12712ae6bfe9",
+      "size_bytes": 2518
     },
     {
       "path": "docs/guides/advanced-quant-physics-and-mfe.md",
@@ -5078,5 +5083,5 @@
     }
   ],
   "schema": "quantxyz.release-manifest.v1",
-  "source_revision": "d08690139c89901609b6c13c87e067e812efbad3"
+  "source_revision": "f25785f75bc5d883f5bcf93bc62723ca4ccf17ce"
 }
