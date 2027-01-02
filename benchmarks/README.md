@@ -24,7 +24,7 @@ allocations, not resident set size (RSS).
 ```bash
 uv run python scripts/benchmark_backtesting.py \
   --events 1000 --orders 100 --warmups 2 --repetitions 7 \
-  --commit-sha "$(git rev-parse HEAD)" \
+  --commit-sha "<commit-sha>" \
   --output benchmark-artifact.json
 ```
 
